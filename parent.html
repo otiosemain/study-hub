@@ -212,6 +212,7 @@ th{font-size:12px;color:var(--muted);font-weight:700;background:#f8fafc}
           <div id="radar-qtypes"></div>
         </div>
       </div>
+      <div id="srs-suggest" class="srs-suggest" data-readonly="1" style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px;line-height:1.55"></div>
     </section>
   </div>
 </main>
@@ -500,6 +501,7 @@ th{font-size:12px;color:var(--muted);font-weight:700;background:#f8fafc}
     renderHistory(currentState, histDays);
     renderOverall(currentState);
     renderRadar(currentState);
+    try { if (window.__KS_PARENT_SRS_PAINT) window.__KS_PARENT_SRS_PAINT(map); } catch (e) {}
   }
   window.__KS_PARENT_RENDER = renderDashboard;
   window.__KS_PARENT_KVMAP = kvToFlatMap;
@@ -937,6 +939,71 @@ th{font-size:12px;color:var(--muted);font-weight:700;background:#f8fafc}
   if (/^https?:$/.test(location.protocol)) {
     // Only auto-load Firebase if previously signed in on this origin
     loadFirebase().catch(function () {});   // always restore a persisted parent session; read-only, silent when offline
+  }
+})();
+</script>
+<script type="application/json" id="ks-qunit">{"q011kg85":1,"q0qhdtff":1,"q1x5jkmb":1,"q0f9btjx":1,"q002duo2":1,"q1arbdsu":1,"q0ttcdbh":1,"q1vw39ny":1,"q08yw5gh":1,"q0ph2b3c":1,"q1dhzciu":1,"q0dveaks":1,"q1kixm4s":1,"q08vr9v6":1,"q1pmk58a":1,"q0zyenqq":1,"q1uiewmn":1,"q15yapk8":1,"q1hlwpd6":1,"q1l9kieh":1,"q05ybs9r":1,"q0a7e0c5":1,"q1qnnepd":1,"q1ep2spm":1,"q17q02b4":1,"q1q2iq51":1,"q1va5e72":1,"q1kfmoex":1,"q1t5pyyc":1,"q1lhkm7p":1,"q1gkp1hv":1,"q1sptr01":1,"q0mn2wfz":1,"q077wgey":1,"q0q5xsdf":1,"q0nccdqz":1,"q0yq0pxi":1,"q0yka1o9":1,"q0qk253i":1,"q08m0xky":1,"q0jwq8wx":1,"q016xfml":1,"q0cm9kvd":1,"q1jwrdie":2,"q14ahq3z":2,"q1yla142":2,"q0x7c80c":2,"q05tipw2":2,"q0ejo9he":2,"q0bwybh7":2,"q146hg6w":2,"q0m5qddc":2,"q0hpsx4z":2,"q1arzwuh":2,"q1vb7o5w":2,"q01f14yf":2,"q10gxti4":2,"q1jq5rpv":2,"q0yg196m":2,"q1yxywke":2,"q0cj9kz7":2,"q193s7i6":2,"q12czliy":2,"q1rzgpbv":2,"q0tyl6cx":2,"q1a0eu59":2,"q0x9cl1a":2,"q1dtwbed":2,"q11f3c77":2,"q1sjg4hm":2,"q0gdi08w":2,"q0kbydjn":2,"q1r5ctnm":2,"q1qvoywl":2,"q05dt03w":2,"q0rt8u45":2,"q1pd1k3k":2,"q0ho5bl2":2,"q04fpxm8":2,"q0k9gbkf":2,"q0dm9pnh":2,"q18l3xs1":2,"q09dagun":2,"q1btt5v5":2,"q0uyu4qy":2,"q1sryfv2":2,"q0pa3coi":3,"q0jmhx32":3,"q0msorb7":3,"q16r2sfs":3,"q1a2mqv6":3,"q0lf5wc2":3,"q0lprxf6":3,"q0txulxb":3,"q02a72jj":3,"q1pfzi9t":3,"q1hc2jyc":3,"q1dy0pe0":3,"q0ejcn72":3,"q0smyyre":3,"q0s5eg9n":3,"q02aanzj":3,"q1w1fff5":3,"q06w6ol1":3,"q1jvq3he":3,"q1rt8cke":3,"q1mzwgz6":3,"q0wi4umy":3,"q03ttl2k":3,"q1rpx2mh":3,"q162yulh":3,"q1gx8mk6":3,"q0c7n8uy":3,"q1k73tug":3,"q1ws3s8g":3,"q0zytcdp":3,"q0w2wcb0":3,"q0ee13ix":3,"q1iebv6r":3,"q1r7ddvp":3,"q0pjuj20":3,"q1ctg3xk":3,"q0ci3bp9":3,"q1xzdytj":3,"q1c46cwj":3,"q0m3ytyc":3,"q0fnjp01":3,"q0x6iiko":3,"q1o5inoy":3,"q011xsrs":3,"q12wpiqm":4,"q1uf2egm":4,"q1p9ung3":4,"q0yoedrk":4,"q0j912n4":4,"q1xhzpb4":4,"q1t46m6t":4,"q0yfd77v":4,"q1ijciaj":4,"q0ifzuwz":4,"q1kiza20":4,"q18z4ijy":4,"q0s4k5i9":4,"q031sphc":4,"q0l9wz9n":4,"q1hac21n":4,"q0stf00t":4,"q1eh4ezr":4,"q1gsqk65":4,"q1uzmyj1":4,"q0cr1fxp":4,"q0uy52uz":4,"q08tod58":4,"q15vy2e8":4,"q1lougz0":4,"q0bmwol4":4,"q0boa12x":4,"q0b161p3":4,"q0342fne":4,"q0mf737r":4,"q15gyl9e":4,"q0zv3i9c":4,"q0hk7jq2":4,"q0vnc377":4,"q0ja2228":4,"q0exdjel":4,"q1pny2jd":4,"q06n49d8":4,"q0txaliq":4,"q1ht09ca":4,"q0cv82on":4,"q04gro8x":4,"q1br863k":4,"q06olpaf":5,"q0n0ub6h":5,"q072u25o":5,"q0e93v27":5,"q08x0k4c":5,"q03h1a0d":5,"q03vczaf":5,"q0a71e1x":5,"q1emtfug":5,"q1g9g0ae":5,"q0zakdly":5,"q1qiv8jj":5,"q1ntofd3":5,"q0jk1lf9":5,"q0c4an9z":5,"q1ee9y4d":5,"q1br91wb":5,"q1kzz92j":5,"q0izff7g":5,"q1t2eu2h":5,"q059ji3i":5,"q1b4vdmo":5,"q0bx1bn7":5,"q1tt7ztj":5,"q0g9v1dk":5,"q1ew23er":5,"q0qtkn49":5,"q1g0j8wk":5,"q0nrdqdg":5,"q0v30nau":5,"q146kh3v":5,"q1ufhhyh":5,"q03fysuu":5,"q02p1rcu":5,"q1emhxvj":5,"q0u0d59n":5,"q0c4kjje":5,"q05zvbfc":5,"q1l60sbq":5,"q1gshvm0":5,"q0pw9ux6":5,"q0bh6nrh":5,"q1y9syba":5,"q0s81sel":5,"q0p8snt1":5,"q0kfxyz6":6,"q1rgyo2h":6,"q0sn1pyf":6,"q1j7hynm":6,"q06w29xc":6,"q08gc48d":6,"q0p61zti":6,"q0rfod7q":6,"q0g2lpci":6,"q0gcr8ed":6,"q0icl07r":6,"q1bef6dp":6,"q1qpvlv8":6,"q10dv42z":6,"q0uy6gpk":6,"q1sttzp0":6,"q11668ad":6,"q1e4c7s3":6,"q08fbqf9":6,"q1lwv6cd":6,"q02kr3om":6,"q0ifocdr":6,"q0hb4x3x":6,"q001demw":6,"q0cryj7k":6,"q0mm9gf4":6,"q1bclac5":6,"q1d5gg6s":6,"q0otl7rb":6,"q05z0v3p":6,"q1s64aqa":6,"q13dnole":6,"q04a1s8x":6,"q1skefws":6,"q1c8q9q8":6,"q0679mds":6,"q1vy7t5z":6,"q04nstgf":6,"q0jt5w8w":6,"q0hhkmk8":6,"q0zfi9ql":6,"q1pd44qc":6,"q0sp9yi0":6,"q04f94ye":6,"q0yyryqf":6,"q00bhx8n":6,"q05ycrp9":7,"q08e6tjh":7,"q0mhtaw2":7,"q0ewqcq3":7,"q1nxintw":7,"q0r9wz14":7,"q053cwy7":7,"q0npbbcb":7,"q1qjsxml":7,"q1yigafd":7,"q1mwn2v2":7,"q1ym1iij":7,"q0tjum4e":7,"q012h68u":7,"q1ht75f3":7,"q03c3acq":7,"q13u86fr":7,"q05zv2u2":7,"q0gub3vc":7,"q0evydct":7,"q0yswjif":7,"q03lihct":7,"q0lh58dh":7,"q0lcu7en":7,"q10e68q7":7,"q17u8u63":7,"q1k1swb6":7,"q1hjz77c":7,"q06tk65r":7,"q1n41ibo":7,"q10n9ovf":7,"q1kci8yf":7,"q1h0t3w0":7,"q03tl1ff":7,"q0dl392o":7,"q14knaeu":7,"q06yy5cp":7,"q0jszt4l":7,"q18b3plp":7,"q11au534":7,"q1hjb74o":7,"q13sjlwc":7,"q0711rvc":7,"q1suemd7":7,"q16st6ef":8,"q1k2ionr":8,"q1ixb1ga":8,"q0ubmyg2":8,"q0m8cfy5":8,"q14mc2ko":8,"q0ffumwe":8,"q19iymoe":8,"q0vwkv2j":8,"q1ekexug":8,"q0zltkns":8,"q1h858p5":8,"q1etqkzf":8,"q1ojadqp":8,"q04qz2na":8,"q0p8sats":8,"q077yv78":8,"q1i7i3o8":8,"q1ha4bh8":8,"q0ir4t3u":8,"q1tu6y5n":8,"q0y4r5oo":8,"q0psrdqq":8,"q0oeghsu":8,"q12x83r9":8,"q0biridr":8,"q1ohdchg":8,"q0pxs34b":8,"q0c146re":8,"q1cj816f":8,"q0e6c1eb":8,"q0goe1qo":8,"q1716ily":8,"q1jnmu2v":8,"q17t01dw":8,"q02td5om":8,"q0r8s7bb":8,"q0oj9l44":8,"q07ip6po":8,"q0de5k1p":8,"q19c3ck4":8,"q150cbih":8,"q0e29scu":8,"q0ofj3km":8,"q06hv58i":8,"q0eadlgq":9,"q10jmxp9":9,"q0a6y7aq":9,"q0czy4g6":9,"q0czads2":9,"q1kbdtk1":9,"q11hw6xb":9,"q04m64wx":9,"q08qa66q":9,"q0n9w5gk":9,"q1va0ldt":9,"q11ekdpl":9,"q10kh3z9":9,"q196g3to":9,"q19yf7ej":9,"q0zzdz4b":9,"q0wvg89n":9,"q10sy5rq":9,"q0rpuvy3":9,"q1ck0kdc":9,"q12pqfoj":9,"q0gcof0g":9,"q0vycjxp":9,"q1gjkahf":9,"q1rozf01":9,"q1uxczhe":9,"q0qd5943":9,"q1h9wei2":9,"q1xj4txw":9,"q0vmim6l":9,"q0akie87":9,"q0kwmctu":9,"q0435t1h":9,"q1gn8cl8":9,"q065hb49":9,"q0n7trwu":9,"q0iq3eoi":9,"q0mot8zx":9,"q177p0rn":9,"q0v5l5ny":9,"q1lh14fe":9,"q1h5jk8g":9,"q0xhdtlz":9,"q1o188r9":9,"q0nbkq5z":10,"q1vhk0js":10,"q1lfwfwa":10,"q1v16vm4":10,"q15yqfdj":10,"q15ld3wf":10,"q0z183rn":10,"q1ypzk4l":10,"q1wgljkm":10,"q0jvddxb":10,"q1y2jqgw":10,"q1nttvom":10,"q096ygi9":10,"q0qcya7w":10,"q0bkyadd":10,"q1oe7iwr":10,"q0zqgd8c":10,"q0yjhsru":10,"q1w0q4uq":10,"q01rdij6":10,"q17k69bk":10,"q1272hb0":10,"q1cqcwno":10,"q0piq5ax":10,"q0zmrw1n":10,"q0m0rwyy":10,"q0p1hqs4":10,"q1rq2h7d":10,"q1vy7izp":10,"q0bp2ahh":10,"q1y6paag":10,"q03jzelk":10,"q0v7n0ca":10,"q0xml9by":10,"q13mflmd":10,"q0ggdfmk":10,"q04yfxrl":10,"q0bjfa54":10,"q1d5c8vo":10,"q0pfjemd":10,"q0rnwq7i":10,"q1bv328j":10,"d1npib3z":1,"d0kl7e2q":1,"d0jrgp2b":2,"d0akq4uu":2,"d1s033y8":3,"d0rdrnsl":3,"d10nefsm":4,"d0oi978t":4,"d15wxerv":5,"d0jmwiib":5,"d08i4m5a":6,"d0jiq2sn":6,"d0jqxh7f":7,"d0d87hx0":7,"d0xsksmi":8,"d1p1zxgm":8,"d0mvapqz":9,"d07ovs97":9,"d0e863cl":10,"d1cbpuh4":10,"a1f0ocb7":1,"a0e8860l":1,"a0kxsqfl":1,"a1ks3ilt":1,"a0j9ur9o":1,"a0a4hlml":1,"a0zg4ne7":1,"a0ddimif":1,"a01qwdym":1,"a132vr8o":1,"m1va1mux":1,"m0uvf7lb":1,"m0y0jgaw":1,"m11ege9d":1,"t0snnl94":1,"t04mc7q0":1,"t0an3pji":1,"t16pi266":1,"a0yb5hzb":2,"a1lk5ob9":2,"a0qrnn9c":2,"a1eogla2":2,"a1nvl07d":2,"a0yvmfgv":2,"a1f2hs1o":2,"a1p55lis":2,"a1vssmv2":2,"a1yk0wwi":2,"m06ewebt":2,"m0yazd9s":2,"m0fzs4tg":2,"m1e558vj":2,"t1147f87":2,"t12pxc3u":2,"t0pqjr0c":2,"t1tv9w69":2,"a1sw5goi":3,"a069cjsk":3,"a1j7xegy":3,"a1u34tkz":3,"a1v3dwn8":3,"a19wa12a":3,"a14ymb9q":3,"a00ahl3c":3,"a1uto9rj":3,"a1i1iwxz":3,"m06w52jz":3,"m15rmfp5":3,"m1scwuvu":3,"m1ntfgjr":3,"t1mh3wx7":3,"t01johhx":3,"t1hxhr5s":3,"t0009lh3":3,"a0tupesp":4,"a0jpilh8":4,"a115hfsw":4,"a1r7gca1":4,"a0xupsry":4,"a1cdqgnk":4,"a15co8yz":4,"a1qdvr5n":4,"a006nrdz":4,"a19idmn8":4,"m0ulhujb":4,"m1me3lww":4,"m0ot3a09":4,"m1m2w895":4,"t1669faq":4,"t0j34v0v":4,"t0tm7o59":4,"t1a3vnbz":4,"a1098c6a":5,"a17regjv":5,"a0mdualw":5,"a059ji3i":5,"a1bexxfm":5,"a1xrwhc2":5,"a13livjz":5,"a05tmjmt":5,"a0pldlj3":5,"a0u6uiy7":5,"m040yaxc":5,"m11ked1p":5,"m0jfn63i":5,"m1pdogjv":5,"t0jjpgnt":5,"t1i9ad3n":5,"t1gs4pb3":5,"t1sje68a":5,"a1ns1vzh":6,"a15jquuh":6,"a0b8nbt3":6,"a1fxvw88":6,"a0tl3hux":6,"a15vzn7p":6,"a1m6aru8":6,"a0suvjys":6,"a1xjhfm8":6,"a1ttcz8c":6,"m1hpgkqq":6,"m1ygzp2i":6,"m0uqxp20":6,"m08pf7gg":6,"t16ok6rp":6,"t0ufifcg":6,"t0mbc5kt":6,"t1x3ckxx":6,"a153figu":7,"a13s5oow":7,"a0qf3x3r":7,"a0quymhs":7,"a013qrap":7,"a186bu4l":7,"a0ia6952":7,"a1bddx0e":7,"a0itaa38":7,"a0p9nztz":7,"m1dkyrrr":7,"m189bgrb":7,"m1v40p1m":7,"m1bgs7cn":7,"t1d3vxw4":7,"t1hjbg5k":7,"t19a23lw":7,"t16q8tlv":7,"a0s6x1qp":8,"a0v6cg88":8,"a1qglphe":8,"a0hbgvia":8,"a0yhuzv1":8,"a0qwxrpu":8,"a0qyb28t":8,"a13d2oee":8,"a10ucsta":8,"a0i6zl95":8,"m0cpkub8":8,"m0vl97up":8,"m0vqr10n":8,"m0iq8amm":8,"t1v170ki":8,"t1od9ch3":8,"t0xnaarm":8,"t1j7dt10":8,"a1lwuybv":9,"a09qbmy8":9,"a0rpuvy3":9,"a1l0jop0":9,"a08aggbj":9,"a0egvaoh":9,"a0bplxnx":9,"a1pbkg9b":9,"a1brakvl":9,"a09zu3hw":9,"m04vtbor":9,"m0gdbzt4":9,"m1lo6ee0":9,"m0xsedku":9,"t1d387b6":9,"t0db1mnh":9,"t1xblztx":9,"t0kkqq1i":9,"a03y0fhh":10,"a17k69bk":10,"a1eq64it":10,"a02a9545":10,"a0ahrpoa":10,"a08v5419":10,"a1m8l8mj":10,"a0s5wea2":10,"a1lxnxxx":10,"a1hojsj8":10,"m0f5t0l6":10,"m1iv5m8g":10,"m0ruekoz":10,"m0vqkmi9":10,"t0cozqlj":10,"t0whquzd":10,"t198ql1c":10,"t1614qjw":10,"a1rwq82x":1,"a09c8of7":1,"a0r7c2ie":1,"a0tfygts":2,"a1jvtrpg":2,"a03fsrhc":2,"a0i8n25u":3,"a0a1fjtc":3,"a1xpgyed":4,"a19ahowl":4,"m1xuicqi":1,"m0qpdk7y":1,"m1aepc4r":1,"m0t1sqff":1,"t0j710jo":4,"t0upu8u1":4,"t1u0cyh0":4,"t1nhhgbf":4,"a12wzy9e":1,"a0pw7rck":2,"a1u9pahy":3,"a12jee0m":4,"a0pnnxxk":5,"a1aoeoo1":6,"a1uzfo8k":7,"a06jsppa":8,"a10e3yr3":10,"m19ftffc":7,"m0pzsf8z":7,"m0lr2bux":7,"m0cjbiui":7,"t14yxosu":6,"t1j3sili":6,"t1clj8lc":6,"t0hb29kb":6,"a155oqrq":1,"a1d14j0t":2,"a16c71a7":3,"a09h0sfx":4,"a1gspwcg":6,"a1vlc4f0":7,"a1tiyqob":8,"a0bwoan5":9,"m1mndg7h":3,"m06qw0q4":3,"m04815l9":3,"m10cw9om":3,"t0xjvi5u":5,"t1b65aut":5,"t1f0ommw":5,"t0zfenqf":5,"a06cpi3c":1,"a1biouuf":2,"a10y6kxu":3,"a033lko0":4,"a0gxp7um":5,"a0pe00zs":6,"a1gut2dm":7,"a1sq4812":8,"a171ldnx":9,"a1uuqb4e":10,"m0bifc1m":8,"m0gj0fde":8,"m0ch73xk":8,"m0u5sa7o":8,"t02ohc9b":2,"t1nbgiaj":2,"t18ocguu":2,"t085m0vt":2}</script>
+<script id="ks-srs-parent">
+/* SB-13: read-only "Suggested mini-drill" line for Science. Reads the selected student's map only; never writes. */
+(function(){
+  var QUNIT={}; try{ QUNIT=JSON.parse(document.getElementById('ks-qunit').textContent)||{}; }catch(e){}
+  var UNITS={1:['科学技能','Scientific Skills'],2:['人类','Humans'],3:['动物','Animals'],4:['植物','Plants'],5:['电','Electricity'],6:['热','Heat'],7:['生锈','Rusting'],8:['物质','Matter'],9:['月相和星座','Phases of the Moon and Constellations'],10:['机械','Machines']};
+  function dayNum(ms){var d=new Date(+ms||0);return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);}
+  function unitOfSrc(s){ s=String(s||''); var m;
+    if((m=s.match(/^u:U?(\d+)/i))) return +m[1];
+    if((m=s.match(/^d:(\d+)/))) return +m[1];
+    if((m=s.match(/^e:u(\d+)$/i))) return +m[1];
+    return null; }
+  function J(s,d){ if(s==null) return d; if(typeof s!=='string') return s; try{ var v=JSON.parse(s); return v==null?d:v; }catch(e){ return d; } }
+  function compute(map){
+    map=map||{};
+    var m=J(map['ks:science:mistakes'],{})||{};
+    var today=dayNum(Date.now()), units={}, openTotal=0, dueTotal=0;
+    function U(u){ return units[u]=units[u]||{u:+u,open:0,repeat:0,due:0,acc:null,score:0}; }
+    Object.keys(m).forEach(function(qid){
+      var x=m[qid]; if(!x||x.d) return;
+      var u=QUNIT[qid]||unitOfSrc(x.s); if(!u||!UNITS[u]) return;
+      var g=U(u); g.open++; openTotal++; if((+x.w||0)>=2) g.repeat++;
+      var ds=today-dayNum(x.t); if(ds>=(((+x.r||0)>=1)?3:1)){ g.due++; dueTotal++; }
+    });
+    var att={};
+    Object.keys(map).forEach(function(k){
+      if(k.indexOf('ks:science:')!==0) return;
+      var mm=k.slice(11).match(/^(?:unit-U?(\d+)-quiz|exam-u(\d+))$/i); if(!mm) return;
+      var u=+(mm[1]||mm[2]), arr=J(map[k],[]); if(!Array.isArray(arr)) return;
+      arr.forEach(function(a){ if(!a||!a.n) return;
+        var pct=(a.p!=null&&mm[2])?+a.p:Math.round(100*(+a.s||0)/(+a.n||1));
+        (att[u]=att[u]||[]).push({pct:pct,ts:+a.ts||Date.parse(a.d||0)||0}); });
+    });
+    Object.keys(att).forEach(function(u){ if(!UNITS[u]) return; var l2=att[u].sort(function(a,b){return a.ts-b.ts;}).slice(-2);
+      U(u).acc=Math.round(l2.reduce(function(s,x){return s+x.pct;},0)/l2.length); });
+    var best=null;
+    Object.keys(units).forEach(function(u){ var g=units[u];
+      var weak=g.acc!=null&&g.acc<60, imp=g.acc!=null&&g.acc>=60&&g.acc<80;
+      if(!(g.open>0||weak)) return;
+      g.score=g.open+2*g.repeat+(weak?3:imp?1:0);
+      if(!best||g.score>best.score||(g.score===best.score&&g.open>best.open)||(g.score===best.score&&g.open===best.open&&g.u<best.u)) best=g; });
+    return {best:best, openTotal:openTotal, dueTotal:dueTotal};
+  }
+  function paint(map){
+    var el=document.getElementById('srs-suggest'); if(!el) return;
+    var r=compute(map), html;
+    if(!r.best){
+      html='<div class="zh" style="font-weight:700">🎯 暂无需要强化的弱项</div><div class="en" style="color:var(--muted)">No weak-topic mini-drill needed right now</div>';
+      el.setAttribute('data-unit','');
+    } else {
+      var g=r.best, n=UNITS[g.u];
+      html='<div class="zh" style="font-weight:700">🎯 建议小练习 · Suggested mini-drill: 单元 '+g.u+' '+n[0]+'（'+g.open+' 题待复习，今天要复习 '+g.due+' 题）</div>'+
+        '<div class="en" style="color:var(--muted)">Suggested mini-drill: Unit '+g.u+' '+n[1]+' ('+g.open+' open mistake'+(g.open===1?'':'s')+', '+g.due+' due today)'+(g.acc!=null?' · recent accuracy '+g.acc+'%':'')+' · <a href="science/mistakes.html#minidrill">打开小练习 Open mini-drill</a></div>';
+      el.setAttribute('data-unit', g.u); el.setAttribute('data-open', g.open); el.setAttribute('data-due', g.due);
+    }
+    if(el.innerHTML!==html) el.innerHTML=html;
+  }
+  window.__KS_PARENT_MINIDRILL=compute;
+  window.__KS_PARENT_SRS_PAINT=paint;
+  var orig=window.__KS_PARENT_RENDER;
+  if(typeof orig==='function'){
+    window.__KS_PARENT_RENDER=function(map,opts){ var out=orig.apply(this,arguments); try{ paint(map); }catch(e){} return out; };
   }
 })();
 </script>

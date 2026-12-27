@@ -54,6 +54,13 @@ footer{text-align:center;color:#889;font-size:12px;padding:8px 16px 28px}
 .exam p{margin:4px 0 0;font-size:14.5px}.exam p .en{display:block;opacity:.9;font-size:13.5px}
 @media(max-width:640px){.exam .row{grid-template-columns:1fr 1fr}}
 .tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}.tools a{display:block;background:#fff;border-radius:14px;padding:12px 14px;text-decoration:none;color:inherit;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid #6d4aa0}.tools b{display:block;font-size:18px;color:#6d4aa0}.tools span{font-size:13.5px;color:#1a6f8f}.covnote{background:#fff;border:2px dashed #c9d3de;border-radius:12px;padding:8px 12px;margin:0 0 14px;font-size:14px}.covnote .en{display:block;color:#1a6f8f;font-size:13px}.ucov{margin-top:4px}@media(max-width:640px){.tools{grid-template-columns:1fr}}.covb{display:inline-block;border:2px solid var(--cc);color:var(--cc);background:#fff;border-radius:999px;padding:0 8px;font-size:12px;font-weight:700;margin:2px 4px 0 0}.covb .en{font-weight:400;font-size:11px}.uprog{font-size:12.5px;color:#556;margin-top:6px}.uprog .bar{height:7px;background:#eef1f5;border-radius:7px;overflow:hidden;margin-bottom:2px}.uprog .bar i{display:block;height:100%;background:var(--c)}:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style>
+<style id="ks-srs-css">
+.tools a .ks-srs-due{display:block;margin-top:6px;font-size:13.5px;line-height:1.5;color:var(--color-ink-2,#4a5563)}
+.tools a .ks-srs-due .en{display:block;font-size:13px;color:var(--color-muted,#5b6673)}
+.ks-nudge .ks-srs-nudge{display:block;margin-top:4px;font-size:13.5px;line-height:1.5;color:#283c54}
+.ks-nudge .ks-srs-nudge .en{display:block;font-size:13px;color:#283c54}
+.ks-nudge .ks-srs-nudge a{color:var(--color-primary,#1f5fa8);font-weight:700;display:inline-flex;align-items:center;min-height:44px;padding:0 4px}
+</style>
 </head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script>
 <header>
@@ -82,7 +89,7 @@ footer{text-align:center;color:#889;font-size:12px;padding:8px 16px 28px}
   </div>
 
   <h2 style="margin-top:24px">更多 More<span class="en">Exam skills, My mistakes and exam practice</span></h2>
-<div class="tools"><a href="skills.html"><b>📘 拿分秘诀</b><span>Exam skills: 10 question types, templates, keywords, tables &amp; graphs</span></a><a href="mistakes.html"><b>🔁 我的错题本 <span id="mopen"></span></b><span>My mistakes: review until right twice</span></a></div><div class="covnote">📅 年中考试：单元 1–4（练习册的上半年评审只考 1–4）；单元 5 看学校进度，可能会考。年终考试 UASA：全部 10 个单元。<span class="en">Mid-year exam: Units 1–4 (the workbook&#x27;s mid-year assessment covers only 1–4); Unit 5 depends on the school&#x27;s pace and may be tested. Year-end UASA: all 10 units.</span></div>
+<div class="tools"><a href="skills.html"><b>📘 拿分秘诀</b><span>Exam skills: 10 question types, templates, keywords, tables &amp; graphs</span></a><a href="mistakes.html"><b>🔁 我的错题本 <span id="mopen"></span></b><span>My mistakes: review until right twice</span><span class="ks-srs-due" id="mdue" hidden></span></a></div><div class="covnote">📅 年中考试：单元 1–4（练习册的上半年评审只考 1–4）；单元 5 看学校进度，可能会考。年终考试 UASA：全部 10 个单元。<span class="en">Mid-year exam: Units 1–4 (the workbook&#x27;s mid-year assessment covers only 1–4); Unit 5 depends on the school&#x27;s pace and may be tested. Year-end UASA: all 10 units.</span></div>
 
   <h2 style="margin-top:28px">打印版 Printables<span class="en">PDF notes, question bank, exam papers and answer key</span></h2>
   <div class="pdfs">
@@ -119,5 +126,36 @@ function paintU(){var r=window.KSP('science',{"U1": {"rn": 6, "ln": 6, "kn": 54}
  el.innerHTML='<div class="bar"><i style="width:'+x.p+'%"></i></div>📊 '+x.p+'% · 学习 Learn '+x.l+'/'+x.ln+' · 笔记 Notes '+x.r+'/'+x.rn+' · 闪卡 Cards '+x.c+'/'+x.kn+(x.b!=null?' · 🏆 '+x.b+'%':'');});}
 paintU();addEventListener('ks-synced',paintU);
 function paintM(){try{var m=JSON.parse(localStorage.getItem('ks:science:mistakes')||'{}'),n=Object.keys(m).filter(function(k){return m[k]&&!m[k].d}).length;document.getElementById('mopen').textContent=n?('· '+n+' 题 to review'):'';}catch(e){}}
-paintM();addEventListener('ks-synced',paintM);addEventListener('storage',paintM);addEventListener('storage',paintU);</script></body>
+paintM();addEventListener('ks-synced',paintM);addEventListener('storage',paintM);addEventListener('storage',paintU);</script><script id="ks-srs-home">
+/* SB-13: quiet due count on the existing My mistakes entry + quiet line inside the existing mistakes nudge. Read-only. */
+(function(){
+function dayNum(ms){var d=new Date(+ms||0);return Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);}
+function counts(){var m={};try{m=JSON.parse(localStorage.getItem('ks:science:mistakes')||'{}')||{};}catch(e){}
+ var due=0,open=0,rem=0,today=dayNum(Date.now());
+ Object.keys(m).forEach(function(k){var x=m[k];if(!x)return;var ds=today-dayNum(x.t);
+  if(x.d){if(ds>=7)rem++;return;}
+  open++; if(ds>=((+x.r||0)>=1?3:1)) due++;});
+ return {due:due,open:open,rem:rem};}
+function paint(){var c=counts();var el=document.getElementById('mdue');
+ if(el){ if(c.due>0||c.rem>0){ el.hidden=false;
+   el.innerHTML=(c.due>0?'🗓️ 今天要复习 '+c.due+' 题':'🗓️ 今天没有到期的复习')+(c.rem>0?' · 7天检查 '+c.rem+' 题':'')+
+    '<span class="en">'+(c.due>0?c.due+' due today':'Nothing due today')+(c.rem>0?' · '+c.rem+' for the 7-day check':'')+'</span>';
+   el.setAttribute('data-due',c.due); el.setAttribute('data-rem',c.rem);
+  } else { el.hidden=true; el.innerHTML=''; } }
+ var n=document.getElementById('ks-nudge');
+ if(n && (c.open>0||c.due>0)){ var t=n.querySelector('.ks-nudge-txt'); var line=n.querySelector('.ks-srs-nudge');
+  if(t && !line){ line=document.createElement('span'); line.className='ks-srs-nudge'; t.appendChild(line); }
+  if(n.getAttribute('href')!=='mistakes.html#minidrill') n.setAttribute('href','mistakes.html#minidrill');
+  if(line){ var html='🗓️ 今天要复习 '+c.due+' 题 · <b>🎯 弱项小练习 Mini-drill ➜</b><span class="en">'+c.due+' due today · try the weak-topic mini-drill</span>';
+   if(line.innerHTML!==html) line.innerHTML=html; }
+ } else if(n){ var l2=n.querySelector('.ks-srs-nudge'); if(l2) l2.remove(); }
+}
+var pending=false;
+function soon(){ if(pending) return; pending=true; setTimeout(function(){ pending=false; paint(); }, 60); }
+paint(); soon();
+addEventListener('load', soon); addEventListener('ks-synced', soon); addEventListener('storage', soon);
+if(window.MutationObserver){ new MutationObserver(soon).observe(document.body,{childList:true,subtree:true}); }
+})();
+</script>
+</body>
 </html>
