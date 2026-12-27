@@ -329,7 +329,53 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis[data-vis=clips] .vcl[aria-pressed=true]{border-color:#1f7a4d;background:#e7f6ee}.lvis[data-vis=clips] .vclp{display:block;font-size:12px;font-weight:700}
 .lvis[data-vis=clips] .vclgo{width:100%;justify-content:center;margin:6px 0}
 .lvis .vclt .zh,.lvis .vclt .en{display:block}.lvis .vclt .en{font-size:13px;color:var(--en)}.lvis .vclt b{font-size:inherit}
-:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style></head>
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* ===== SB-12 pilot: Unit 5 guided walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--color-primary,#1f5fa8);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px)}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-cur{background:var(--color-primary,#1f5fa8)}
+.vwl .vwl-legend .lg-glow{background:#ffd84d;border:2px solid #b8860b;box-sizing:border-box}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+@media (max-width:420px){.vwl .vwl-legend{flex-direction:column;gap:4px}.vwl .vwl-legend span{flex-wrap:wrap}.vwl .vwl-legend .en{flex-basis:100%;padding-left:20px}}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl .vwl-next:hover{background:var(--color-primary-hover,#184c87)}
+/* Next step: keep every child (incl. the English span, which .lsec .en colours teal) crisp white, enabled and disabled */
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled{opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+.vwl .vwl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+figure.lvis[data-vis=bright].vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+@media (max-width:420px){.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}.vwl{padding:8px 4px;margin-left:-19px;margin-right:0}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head{margin-left:4px;margin-right:4px}}
+</style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit05-electricity/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 首页 Home</a></p><h1><span class="uic">⚡</span>单元 5：电<small>Unit 5: Electricity</small></h1>
 <p>这一单元学习不同的<mark>电源</mark>、<mark>串联电路</mark>和<mark>并联电路</mark>，以及怎样<mark>安全使用电器</mark>和<mark>节省用电</mark>。<br><span class="en">This unit covers different <mark>power sources</mark>, <mark>series circuits</mark> and <mark>parallel circuits</mark>, and how to <mark>use electrical appliances safely</mark> and <mark>save electricity</mark>.</span></p>
@@ -411,7 +457,18 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ag195" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao195" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
 </defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><path d="M120,250 L120,60 L520,60 L520,250 L120,250 M120,150 L520,150" stroke="#25303b" stroke-width="4" fill="none"/><line x1="312" y1="228" x2="312" y2="272" stroke="#25303b" stroke-width="3"/><line x1="328" y1="238" x2="328" y2="262" stroke="#25303b" stroke-width="6"/><circle cx="320" cy="60" r="16" fill="#ddd" stroke="#25303b" stroke-width="2.5"/><path d="M312,52 L328,68 M328,52 L312,68" stroke="#d9362b" stroke-width="4"/><circle cx="320" cy="150" r="40" fill="#ffe14d" opacity="0.70"/><circle cx="320" cy="150" r="16" fill="#ffe14d" stroke="#25303b" stroke-width="2.5"/><circle r="5" fill="#e08a00"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.00s" path="M120,250 L120,150 L520,150 L520,250 L120,250"/></circle><circle r="5" fill="#e08a00"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.40s" path="M120,250 L120,150 L520,150 L520,250 L120,250"/></circle><circle r="5" fill="#e08a00"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.80s" path="M120,250 L120,150 L520,150 L520,250 L120,250"/></circle><circle r="5" fill="#e08a00"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.20s" path="M120,250 L120,150 L520,150 L520,250 L120,250"/></circle><circle r="5" fill="#e08a00"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.60s" path="M120,250 L120,150 L520,150 L520,250 L120,250"/></circle><circle r="5" fill="#e08a00"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-2.00s" path="M120,250 L120,150 L520,150 L520,250 L120,250"/></circle></svg><div class="acap"><div class="zh">并联电路中一个灯泡坏了：另一条分支仍然完整，另一个灯泡<b>依然发亮</b>。</div><div class="en">Parallel, one bulb breaks: the other branch is still complete, so the other bulb <b>stays lit</b>.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 5</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">串联电路中拿走一个灯泡，其他灯泡会怎样？</div><div class="en">In a series circuit, if one bulb is removed, the other bulbs…</div></div><div class="lopts"><button class="lo" data-k="0">全部熄灭<span class="en">all go out</span></button><button class="lo" data-k="1">更亮<span class="en">get brighter</span></button><button class="lo" data-k="2">没有变化<span class="en">stay the same</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">串联只有一条通路，断了一处就全断。</div><div class="en">Series has one path; one break stops all.</div></div></div></div>
-<div class="chunk"><div class="cnum">步骤 3 <span class="en">Step 3</span></div><h4>灯泡的亮度 <span class="en">How bright are the bulbs?</span></h4><div class="cbody"><div class="zh"><mark>并联电路的灯泡比串联电路的更亮</mark>。串联电路的电量要<mark>平均分给</mark>每个灯泡，所以加灯泡会变<mark>暗</mark>；并联电路每条分支都获得足够的电量，加灯泡亮度<mark>不变</mark>。增加干电池，两种电路的灯泡都<mark>更亮</mark>。</div><div class="en"><mark>Bulbs in parallel are brighter than in series.</mark> In series the energy is <mark>shared</mark> among the bulbs, so adding bulbs makes them <mark>dimmer</mark>; in parallel each branch gets enough, so brightness <mark>stays the same</mark>. Adding dry cells makes both <mark>brighter</mark>.</div></div><figure class="lvis" data-vis="bright" data-b="2" data-m="2">
+<div class="chunk"><div class="cnum">步骤 3 <span class="en">Step 3</span></div><h4>灯泡的亮度 <span class="en">How bright are the bulbs?</span></h4><div class="cbody"><div class="zh"><mark>并联电路的灯泡比串联电路的更亮</mark>。串联电路的电量要<mark>平均分给</mark>每个灯泡，所以加灯泡会变<mark>暗</mark>；并联电路每条分支都获得足够的电量，加灯泡亮度<mark>不变</mark>。增加干电池，两种电路的灯泡都<mark>更亮</mark>。</div><div class="en"><mark>Bulbs in parallel are brighter than in series.</mark> In series the energy is <mark>shared</mark> among the bulbs, so adding bulbs makes them <mark>dimmer</mark>; in parallel each branch gets enough, so brightness <mark>stays the same</mark>. Adding dry cells makes both <mark>brighter</mark>.</div></div><figure class="vwl" id="vwl-u5" data-vwl="u5-series-parallel">
+<div class="vwl-head"><b>👀 一步一步看：串联和并联</b> <span class="en">Watch step by step: series and parallel</span></div>
+<svg class="vwl-svg" id="vwl-svg" viewBox="0 0 520 400" role="img" aria-label="串联和并联电路的分步图 Step-by-step picture of series and parallel circuits" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-cur"></i>蓝点 = 电流 <span class="en">blue dot = current</span></span><span><i class="lg-glow"></i>黄光 = 灯泡亮 <span class="en">yellow glow = bulb lit</span></span><span><i class="lg-hl"></i>琥珀框 = 这一步的变化 <span class="en">amber outline = changed this step</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-cz"></div><div class="en" id="vwl-ce"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-src"></span><span class="vwl-hint" id="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-misc" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>并联电路的灯泡越多，每个灯泡越暗</s></span><span class="en">Wrong idea: <s>More bulbs in parallel = dimmer</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：并联电路：每个灯泡亮度不变</span><span class="en">Right: Parallel: each bulb stays just as bright</span></div></div>
+<div class="vwl-pos" id="vwl-pos"></div>
+<div class="vwl-dots" id="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<button type="button" class="vwl-try" id="vwl-try" hidden>自己试试 Try it yourself ↓</button>
+</figure>
+<figure class="lvis" data-vis="bright" data-b="2" data-m="2">
 <figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption>
 <div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">像实验 1 和实验 2 一样：改变<b>灯泡</b>或<b>干电池</b>的数量，比较串联和并联电路的灯泡亮度。</div><div class="en">Like Experiments 1 and 2: change the number of <b>bulbs</b> or <b>dry cells</b> and compare the bulbs in series and parallel.</div></span></div>
 <div class="vctl" data-k="b"><button type="button" class="vstepb" data-k="b" data-d="-1" aria-label="减少 fewer">−</button><div class="vctlt"><b class="zh">灯泡 <span class="vnum" data-k="b"></span></b><span class="en">bulbs</span></div><button type="button" class="vstepb" data-k="b" data-d="1" aria-label="增加 more">+</button></div><div class="vctl" data-k="m"><button type="button" class="vstepb" data-k="m" data-d="-1" aria-label="减少 fewer">−</button><div class="vctlt"><b class="zh">干电池 <span class="vnum" data-k="m"></span></b><span class="en">dry cells</span></div><button type="button" class="vstepb" data-k="m" data-d="1" aria-label="增加 more">+</button></div>
@@ -1085,4 +1142,305 @@ document.querySelectorAll('figure.lvis[data-vis=clips]').forEach(function(f){
    b.querySelector('.vclp').textContent=(rust?'🟤 生锈了 rusted':'✨ 没有生锈 no rust')+(ok?' ✅':' ❌');b.classList.add(ok?'vok':'vno');});
   t.innerHTML='<span class="zh">你预测对了 <b>'+right+'</b> / 3。只有<b>保持原样</b>的回形针生锈了：它直接接触水和空气。</span><span class="en">You predicted <b>'+right+'</b> / 3 correctly. Only the clip <b>left as it is</b> rusted: it touches the water and air directly.</span>';
   f.querySelector('.vcon').hidden=false;this.disabled=true;};});
-</script></body></html>
+</script><script>
+/* SB-12 pilot: Unit 5 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u5'); if(!root) return;
+var svg=document.getElementById('vwl-svg'), dyn=document.getElementById('vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry ---------- */
+var WIRE='#25303b', CUR='#1f5fa8';
+var SL={x0:60,x1:470,yt:92,yb:292};                  // single loop (steps 1-3)
+var PL={x0:60,x1:470,yt:104,yb:380,cx:265};           // parallel (steps 4-5)
+var BR2=[196,324], BR3=[180,262,344];
+function loopPts(L){return [[L.cx||265,L.yt],[L.x1,L.yt],[L.x1,L.yb],[L.x0,L.yb],[L.x0,L.yt],[L.cx||265,L.yt]];}
+function branchPts(y,fwd){var a=[[PL.cx,PL.yt],[PL.x1,PL.yt],[PL.x1,y],[PL.x0,y],[PL.x0,PL.yt],[PL.cx,PL.yt]]; return a;}
+function bulbXs(n){var a=[]; for(var i=0;i<n;i++) a.push(SL.x0+(SL.x1-SL.x0)*(i+1)/(n+1)); return a;}
+function parBulbX(i,n){return PL.cx;}   // parallel bulbs centred in one vertical column (as in step 6 and the textbook)
+
+/* item makers */
+var wires1=function(){return {type:'wire',d:'M'+SL.x0+','+SL.yt+' L'+SL.x1+','+SL.yt+' L'+SL.x1+','+SL.yb+' L'+SL.x0+','+SL.yb+' Z'};};
+var cellS=function(){return {type:'cell',x:265,y:SL.yt};};
+var bulbS=function(x,g){return {type:'bulb',x:x,y:SL.yb,g:g};};
+var lab=function(x,y,zh,en,o){o=o||{}; return {type:'label',x:x,y:y,zh:zh,en:en,anchor:o.anchor||'middle',c:o.c};};
+
+/* brightness (illustration only): series shares, parallel keeps full */
+var G_FULL=1, G_S2=.55, G_S3=.34;
+
+/* ---------- script ---------- */
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+
+chapter('串联和并联 Series and parallel');
+
+// Step 1: complete circuit, parts introduced one by one, then the current dot travels the loop
+step(7,{zh:'干电池（电源）、电线和一个灯泡连成一个完整的圈，就是完整电路。电流沿着这个圈流动，灯泡就亮了。',
+ en:'A dry cell (power source), wires and one bulb joined in a complete loop make a complete circuit. Current flows around the loop, and the bulb lights.',
+ src:'📗 课本 S6 p.108、p.110'},function(S,u){
+  add(S,seg(u,0,.22),'w1',wires1());
+  add(S,seg(u,.14,.34),'cell',cellS());
+  add(S,seg(u,.14,.34),'lc',lab(16,30,'干电池（电源）','Dry cell (power source)',{anchor:'start'}));
+  add(S,seg(u,.30,.48),'b1',bulbS(265,0));
+  add(S,seg(u,.30,.48),'lb',lab(265,352,'灯泡 Bulb',''));
+  add(S,seg(u,.40,.52),'lw',lab(80,196,'电线','Wires',{anchor:'start'}));
+  fly(S,seg(u,.52,.96),'cur',loopPts({cx:265,yt:SL.yt,yb:SL.yb,x0:SL.x0,x1:SL.x1}),CUR);
+  mv(S,seg(u,.58,.72),'b1',{g:G_FULL});
+});
+
+// Step 2: series, 2 bulbs on one path
+step(7,{zh:'串联电路：两个灯泡一个接一个，电流只有一条通路。电流依次经过两个灯泡。',
+ en:'Series circuit: two bulbs one after another, with only one path for the current. The current passes through both bulbs in turn.',
+ src:'📗 课本 S6 p.111、p.113'},function(S,u){
+  del(S,seg(u,0,.2),'lb'); del(S,seg(u,0,.2),'lw');
+  mv(S,seg(u,.05,.35),'b1',{x:bulbXs(2)[0]});
+  add(S,seg(u,.2,.45),'b2',bulbS(bulbXs(2)[1],0));
+  mv(S,seg(u,.25,.5),'b1',{g:G_S2}); mv(S,seg(u,.3,.5),'b2',{g:G_S2});
+  add(S,seg(u,.3,.5),'tag',lab(265,176,'串联电路 · 一条通路','Series · one path',{c:CUR}));
+  fly(S,seg(u,.5,.98),'cur',loopPts({cx:265,yt:SL.yt,yb:SL.yb,x0:SL.x0,x1:SL.x1}),CUR);
+  hl(S,seg(u,.2,1),'b2');
+});
+
+// Step 3: 3rd bulb in series, dimmer
+step(7,{zh:'串联电路再加一个灯泡：电量要平均分给更多灯泡，所以灯泡变暗。（亮光只是示意）',
+ en:'Add one more bulb in series: the energy is shared among more bulbs, so the bulbs get dimmer. (The glow is an illustration only.)',
+ src:'📗 课本 S6 p.115（教师的话）'},function(S,u){
+  var a=bulbXs(2), b=bulbXs(3);
+  mv(S,seg(u,.05,.35),'b1',{x:b[0]}); mv(S,seg(u,.05,.35),'b2',{x:b[1]});
+  add(S,seg(u,.2,.45),'b3',bulbS(b[2],G_S2));
+  mv(S,seg(u,.4,.65),'b1',{g:G_S3}); mv(S,seg(u,.4,.65),'b2',{g:G_S3}); mv(S,seg(u,.4,.65),'b3',{g:G_S3});
+  add(S,seg(u,.45,.65),'ill',lab(265,372,'亮光只是示意 · illustration only','',{c:'#5b6673'}));
+  fly(S,seg(u,.55,.98),'cur',loopPts({cx:265,yt:SL.yt,yb:SL.yb,x0:SL.x0,x1:SL.x1}),CUR);
+  hl(S,seg(u,.2,1),'b3');
+});
+
+// Step 4: parallel, 2 bulbs on branch paths
+step(8,{zh:'并联电路：两个灯泡在不同的分支通路上。每个灯泡都得到干电池的总电量，所以比串联电路的灯泡更亮。',
+ en:'Parallel circuit: two bulbs on separate branch paths. Each bulb gets the full energy of the dry cells, so the bulbs are brighter than in series.',
+ src:'📗 课本 S6 p.111、p.113（教师的话）'},function(S,u){
+  ['b1','b2','b3','tag','ill'].forEach(function(id){del(S,seg(u,0,.2),id);});
+  del(S,seg(u,0,.2),'w1');
+  mv(S,seg(u,0,.25),'cell',{y:PL.yt});
+  add(S,seg(u,.15,.4),'wp',{type:'par',n:2});
+  add(S,seg(u,.3,.5),'p1',{type:'bulb',x:parBulbX(0,2),y:BR2[0],g:0});
+  add(S,seg(u,.3,.5),'p2',{type:'bulb',x:parBulbX(1,2),y:BR2[1],g:0});
+  mv(S,seg(u,.45,.6),'p1',{g:G_FULL}); mv(S,seg(u,.45,.6),'p2',{g:G_FULL});
+  add(S,seg(u,.35,.55),'ptag',lab(78,262,'并联电路','Parallel',{anchor:'start',c:CUR}));
+  // current splits: one dot down each branch
+  fly(S,seg(u,.58,.98),'curA',branchPts(BR2[0]),CUR);
+  fly(S,seg(u,.58,.98),'curB',branchPts(BR2[1]),CUR);
+  hl(S,seg(u,.3,1),'p1','p2');
+});
+
+// Step 5: 3rd bulb in parallel, brightness stays the same; misconception
+step(8,{zh:'并联电路再加一个灯泡，每个灯泡的亮度不变！下面划掉的是错误的想法。',
+ en:'Add one more bulb in parallel: each bulb stays just as bright! The crossed-out sentence below is the wrong idea.',
+ src:'📗 课本 S6 p.115（教师的话）'},function(S,u){
+  mv(S,seg(u,.05,.35),'wp',{n:3});
+  mv(S,seg(u,.05,.35),'p1',{y:BR3[0]}); mv(S,seg(u,.05,.35),'p2',{y:BR3[1]});
+  add(S,seg(u,.25,.5),'p3',{type:'bulb',x:parBulbX(2,3),y:BR3[2],g:G_FULL});
+  del(S,seg(u,0,.2),'ptag');
+  add(S,seg(u,.45,.6),'misc',{type:'flag'});
+  fly(S,seg(u,.55,.98),'curA',branchPts(BR3[0]),CUR);
+  fly(S,seg(u,.55,.98),'curB',branchPts(BR3[1]),CUR);
+  fly(S,seg(u,.55,.98),'curC',branchPts(BR3[2]),CUR);
+  hl(S,seg(u,.25,1),'p3');
+});
+
+// Step 6: recap side by side
+step(6,{zh:'串联：一条通路，灯泡越多越暗。并联：分支通路，亮度不变。现在轮到你自己试试！',
+ en:'Series: one path, dimmer with more bulbs. Parallel: branch paths, brightness stays the same. Now try it yourself!',
+ src:'📗 课本 S6 p.113、p.115（教师的话）'},function(S,u){
+  ['wp','p1','p2','p3','misc','cell','lc'].forEach(function(id){del(S,seg(u,0,.25),id);});
+  add(S,seg(u,.2,.5),'rc',{type:'recap'});
+});
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+
+/* ---------- drawing ---------- */
+function glowEl(x,y,g,op){
+  if(g<=.02) return '';
+  var r=22+14*g;
+  return '<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r)+'" fill="#ffd84d" opacity="'+f1(op*(.25+.6*g))+'"/>'+
+         '<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r+6)+'" fill="#ffe58a" opacity="'+f1(op*(.12+.3*g))+'"/>';
+}
+function bulbEl(x,y,g,op){
+  var s=glowEl(x,y,g,op);
+  s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="19" fill="'+(g>.05?'#fff6cc':'#ffffff')+'" stroke="'+WIRE+'" stroke-width="3.5"/>';
+  s+='<path d="M'+f1(x-13)+','+f1(y-13)+' L'+f1(x+13)+','+f1(y+13)+' M'+f1(x-13)+','+f1(y+13)+' L'+f1(x+13)+','+f1(y-13)+'" stroke="'+WIRE+'" stroke-width="3"/>';
+  return s;
+}
+function cellEl(x,y){
+  return '<rect x="'+f1(x-40)+'" y="'+f1(y-16)+'" width="80" height="32" fill="#fff"/>'+
+   '<line x1="'+f1(x-16)+'" y1="'+f1(y-15)+'" x2="'+f1(x-16)+'" y2="'+f1(y+15)+'" stroke="'+WIRE+'" stroke-width="3.5"/>'+
+   '<line x1="'+f1(x+4)+'" y1="'+f1(y-8)+'" x2="'+f1(x+4)+'" y2="'+f1(y+8)+'" stroke="'+WIRE+'" stroke-width="9"/>'+
+   '<text x="'+f1(x-30)+'" y="'+f1(y-8)+'" font-size="28" font-weight="700" fill="'+WIRE+'" text-anchor="middle">+</text>';
+}
+function parWires(n){
+  var ys=n>=2.5?BR3:BR2, nn=n>=2.5?3:2;
+  // smooth branch count: draw 2 branches, and 3rd fades in as n goes 2 -> 3
+  var s='<path d="M'+PL.x0+','+PL.yt+' L'+PL.x1+','+PL.yt+'" stroke="'+WIRE+'" stroke-width="4" fill="none"/>';
+  var yTop=BR3[0], yBot2=BR2[1], yBot3=BR3[2];
+  var k=clamp(n-2);
+  var yb=yBot2+(yBot3-yBot2)*k;
+  s+='<path d="M'+PL.x0+','+PL.yt+' L'+PL.x0+','+f1(yb)+' M'+PL.x1+','+PL.yt+' L'+PL.x1+','+f1(yb)+'" stroke="'+WIRE+'" stroke-width="4" fill="none"/>';
+  var ys2=[BR2[0]+(BR3[0]-BR2[0])*k, BR2[1]+(BR3[1]-BR2[1])*k];
+  s+='<line x1="'+PL.x0+'" y1="'+f1(ys2[0])+'" x2="'+PL.x1+'" y2="'+f1(ys2[0])+'" stroke="'+WIRE+'" stroke-width="4"/>';
+  s+='<line x1="'+PL.x0+'" y1="'+f1(ys2[1])+'" x2="'+PL.x1+'" y2="'+f1(ys2[1])+'" stroke="'+WIRE+'" stroke-width="4"/>';
+  if(k>0) s+='<line x1="'+PL.x0+'" y1="'+BR3[2]+'" x2="'+PL.x1+'" y2="'+BR3[2]+'" stroke="'+WIRE+'" stroke-width="4" opacity="'+f1(k)+'"/>';
+  return s;
+}
+function labelEl(it,op){
+  var a=it.anchor||'middle', c=it.c||WIRE;
+  var s='<text x="'+f1(it.x)+'" y="'+f1(it.y)+'" text-anchor="'+a+'" font-size="30" font-weight="700" fill="'+c+'">'+esc(it.zh)+'</text>';
+  if(it.en) s+='<text x="'+f1(it.x)+'" y="'+f1(it.y+28)+'" text-anchor="'+a+'" font-size="27" fill="#4a5563">'+esc(it.en)+'</text>';
+  return s;
+}
+function smallBulb(x,y,g){
+  var r=15+9*g, s='';
+  s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r+4)+'" fill="#ffe58a" opacity="'+f1(.12+.3*g)+'"/>';
+  s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r)+'" fill="#ffd84d" opacity="'+f1(.25+.6*g)+'"/>';
+  s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="14" fill="'+(g>.45?'#fff6cc':'#fffbe8')+'" stroke="'+WIRE+'" stroke-width="3"/>';
+  s+='<path d="M'+f1(x-9.5)+','+f1(y-9.5)+' L'+f1(x+9.5)+','+f1(y+9.5)+' M'+f1(x-9.5)+','+f1(y+9.5)+' L'+f1(x+9.5)+','+f1(y-9.5)+'" stroke="'+WIRE+'" stroke-width="2.5"/>';
+  return s;}
+function smallCell(x,y){
+  return '<rect x="'+f1(x-30)+'" y="'+f1(y-13)+'" width="60" height="26" fill="#fff"/>'+
+   '<line x1="'+f1(x-10)+'" y1="'+f1(y-12)+'" x2="'+f1(x-10)+'" y2="'+f1(y+12)+'" stroke="'+WIRE+'" stroke-width="3"/>'+
+   '<line x1="'+f1(x+6)+'" y1="'+f1(y-7)+'" x2="'+f1(x+6)+'" y2="'+f1(y+7)+'" stroke="'+WIRE+'" stroke-width="7"/>'+
+   '<text x="'+f1(x-22)+'" y="'+f1(y-6)+'" font-size="27" font-weight="700" fill="'+WIRE+'" text-anchor="middle">+</text>';
+}
+function miniSeries(ox){
+  var x0=ox+22,x1=ox+238,yt=104,yb=262, cx=(x0+x1)/2, s='';
+  s+='<text x="'+f1(cx)+'" y="36" text-anchor="middle" font-size="30" font-weight="800" fill="'+CUR+'">串联电路</text>';
+  s+='<text x="'+f1(cx)+'" y="66" text-anchor="middle" font-size="27" fill="#4a5563">Series</text>';
+  s+='<path d="M'+x0+','+yt+' L'+x1+','+yt+' L'+x1+','+yb+' L'+x0+','+yb+' Z" fill="none" stroke="'+WIRE+'" stroke-width="4"/>';
+  s+=smallCell(cx,yt);
+  for(var i=0;i<3;i++){var x=x0+(x1-x0)*(i+1)/4; s+=smallBulb(x,yb,G_S3);}
+  s+='<text x="'+f1(cx)+'" y="326" text-anchor="middle" font-size="28" font-weight="700" fill="'+WIRE+'">一条通路</text>';
+  s+='<text x="'+f1(cx)+'" y="362" text-anchor="middle" font-size="28" font-weight="700" fill="'+WIRE+'">灯泡越多越暗</text>';
+  return s;
+}
+function miniPar(ox){
+  var x0=ox+22,x1=ox+238,yt=104, cx=(x0+x1)/2, s='';
+  var ys=[150,206,262];
+  s+='<text x="'+f1(cx)+'" y="36" text-anchor="middle" font-size="30" font-weight="800" fill="'+CUR+'">并联电路</text>';
+  s+='<text x="'+f1(cx)+'" y="66" text-anchor="middle" font-size="27" fill="#4a5563">Parallel</text>';
+  s+='<path d="M'+x0+','+yt+' L'+x1+','+yt+'" stroke="'+WIRE+'" stroke-width="4"/>';
+  s+='<path d="M'+x0+','+yt+' L'+x0+','+ys[2]+' M'+x1+','+yt+' L'+x1+','+ys[2]+'" stroke="'+WIRE+'" stroke-width="4" fill="none"/>';
+  ys.forEach(function(y){s+='<line x1="'+x0+'" y1="'+y+'" x2="'+x1+'" y2="'+y+'" stroke="'+WIRE+'" stroke-width="4"/>';});
+  s+=smallCell(cx,yt);
+  ys.forEach(function(y){s+=smallBulb(cx,y,G_FULL);});
+  s+='<text x="'+f1(cx)+'" y="326" text-anchor="middle" font-size="28" font-weight="700" fill="'+WIRE+'">分支通路</text>';
+  s+='<text x="'+f1(cx)+'" y="362" text-anchor="middle" font-size="28" font-weight="700" fill="'+WIRE+'">亮度不变</text>';
+  return s;
+}
+function hlRect(x,y,w,h,op){return '<rect class="vwl-hl" x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="none" stroke="#9a6a00" stroke-width="5" opacity="'+f1(op)+'"/>';}
+var ORDER={wire:0,par:0,cell:1,bulb:2,label:3,recap:2,dot:5,flag:4};
+function render(S){
+  var ids=Object.keys(S).sort(function(a,b){return (ORDER[S[a].type]||0)-(ORDER[S[b].type]||0);});
+  var out='', miscOn=false;
+  ids.forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='wire') g+='<path d="'+it.d+'" fill="none" stroke="'+WIRE+'" stroke-width="4"/>';
+    else if(it.type==='par') g+=parWires(it.n);
+    else if(it.type==='cell') g+=cellEl(it.x,it.y);
+    else if(it.type==='bulb'){ g=glowEl(it.x,it.y,it.g||0,op)+g; g+=bulbEl(it.x,it.y,0,1).replace(glowEl(it.x,it.y,0,1),''); }
+    else if(it.type==='label') g+=labelEl(it,op);
+    else if(it.type==='dot') g+='<circle cx="'+f1(it.x)+'" cy="'+f1(it.y)+'" r="11" fill="'+CUR+'" stroke="#fff" stroke-width="3"/>';
+    else if(it.type==='recap') g+=miniSeries(0)+'<line x1="260" y1="16" x2="260" y2="392" stroke="#d9e0e8" stroke-width="3"/>'+miniPar(260);
+    else if(it.type==='flag'){ miscOn=true; }
+    g+='</g>';
+    if(it.hl && it.type==='bulb'){ var rr=42; g+=hlRect(it.x-rr,it.y-rr,rr*2,rr*2,op); }
+    out+=g;
+  });
+  dyn.innerHTML=out;
+  document.getElementById('vwl-misc').hidden=!miscOn;
+}
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-cz').textContent=b.cap.zh; $('vwl-ce').textContent=b.cap.en; $('vwl-src').textContent=b.cap.src;
+  $('vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-back').disabled=(i===0);
+  $('vwl-next').disabled=(i===BEATS.length-1);
+  $('vwl-try').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="bright"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
