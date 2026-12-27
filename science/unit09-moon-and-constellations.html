@@ -372,7 +372,52 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis[data-vis=starnav] .vsnx{opacity:0}.lvis[data-vis=starnav][data-on="1"] .vsnx{opacity:1}
 .lvis[data-vis=starnav] .vsngo{width:100%;justify-content:center;margin-top:6px}
 .lvis .vsnt .zh,.lvis .vsnt .en{display:block}.lvis .vsnt .en{font-size:13px;color:var(--en)}.lvis .vsnt b{font-size:inherit}
-:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style></head>
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}/* ===== Phase 2: Unit 9 guided walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--color-primary,#1f5fa8);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px)}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-cur{background:var(--color-primary,#1f5fa8)}
+.vwl .vwl-legend .lg-glow{background:#ffd84d;border:2px solid #b8860b;box-sizing:border-box}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+@media (max-width:420px){.vwl .vwl-legend{flex-direction:column;gap:4px}.vwl .vwl-legend span{flex-wrap:wrap}.vwl .vwl-legend .en{flex-basis:100%;padding-left:20px}}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl .vwl-next:hover{background:var(--color-primary-hover,#184c87)}
+/* Next step: keep every child (incl. the English span, which .lsec .en colours teal) crisp white, enabled and disabled */
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled{opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+.vwl .vwl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+figure.lvis[data-vis=phases].vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+@media (max-width:420px){.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}.vwl{padding:8px 4px;margin-left:-19px;margin-right:0}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head{margin-left:4px;margin-right:4px}}
+</style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit09-moon-and-constellations/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 首页 Home</a></p><h1><span class="uic">🌙</span>单元 9：月相和星座<small>Unit 9: Phases of the Moon and Constellations</small></h1>
 <p>这一单元学习月球为什么看起来会发光、月球的<mark>自转</mark>和<mark>公转</mark>、各种<mark>月相</mark>，以及<mark>星座</mark>怎样帮助我们<mark>辨别方向</mark>和<mark>确认季节</mark>。<br><span class="en">This unit covers why the Moon seems to shine, the Moon&#x27;s <mark>rotation</mark> and <mark>revolution</mark>, the <mark>phases of the Moon</mark>, and how <mark>constellations</mark> help us <mark>find directions</mark> and <mark>identify seasons</mark>.</span></p>
@@ -469,7 +514,18 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ab252" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag252" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao252" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#11152b"/><circle cx="-20" cy="170" r="70" fill="#ffcc33"/><text x="22" y="168" text-anchor="middle" font-size="14" fill="#11152b" font-weight="700" >太阳</text><text x="22" y="185" text-anchor="middle" font-size="12" fill="#11152b" font-weight="700" >Sun</text><line x1="60" y1="90" x2="110" y2="90" stroke="#ffcc33" stroke-width="3"/><line x1="60" y1="170" x2="110" y2="170" stroke="#ffcc33" stroke-width="3"/><line x1="60" y1="250" x2="110" y2="250" stroke="#ffcc33" stroke-width="3"/><circle cx="300" cy="170" r="115" fill="none" stroke="#6a7099" stroke-width="2" stroke-dasharray="6 6"/><circle cx="300" cy="170" r="28" fill="#3b82c4"/><path d="M300,142 A28,28 0 0 0 300,198 z" fill="#6ab0ea"/><text x="300" y="175" text-anchor="middle" font-size="12" fill="#fff" font-weight="700" >地球</text><g opacity="0.25"><circle cx="185" cy="170" r="13" fill="#3a3f55" stroke="#888"/><path d="M185,157 A13,13 0 0 0 185,183 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="219" cy="251" r="13" fill="#3a3f55" stroke="#888"/><path d="M219,238 A13,13 0 0 0 219,264 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="300" cy="285" r="13" fill="#3a3f55" stroke="#888"/><path d="M300,272 A13,13 0 0 0 300,298 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="381" cy="251" r="13" fill="#3a3f55" stroke="#888"/><path d="M381,238 A13,13 0 0 0 381,264 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="415" cy="170" r="13" fill="#3a3f55" stroke="#888"/><path d="M415,157 A13,13 0 0 0 415,183 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="381" cy="89" r="13" fill="#3a3f55" stroke="#888"/><path d="M381,76 A13,13 0 0 0 381,102 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="300" cy="55" r="13" fill="#3a3f55" stroke="#888"/><path d="M300,42 A13,13 0 0 0 300,68 z" fill="#ffe873"/></g><g opacity="1"><circle cx="219" cy="89" r="13" fill="#3a3f55" stroke="#888"/><path d="M219,76 A13,13 0 0 0 219,102 z" fill="#ffe873"/></g><circle cx="219" cy="89" r="20" fill="none" stroke="#7CFC9A" stroke-width="3"/><rect x="470" y="40" width="155" height="260" rx="10" fill="#1d2244" stroke="#6a7099" stroke-width="2"/><text x="547" y="66" text-anchor="middle" font-size="11" fill="#cfd6ff" >从地球看到 Seen from Earth</text><circle cx="547" cy="150" r="52" fill="#3a3f55" stroke="#888" stroke-width="1"/><path d="M547,98 A52,52 0 0 0 547,202 A36.77,52 0 0 1 547,98 z" fill="#ffe873"/><text x="547" y="232" text-anchor="middle" font-size="20" fill="#fff" font-weight="700" >娥眉月</text><text x="547" y="252" text-anchor="middle" font-size="13" fill="#cfd6ff" >Crescent</text><text x="547" y="276" text-anchor="middle" font-size="12" fill="#ffe873" >约二十六 ~day 26</text></svg><div class="acap"><div class="zh">第 8 步：月球转到这个位置时，我们看到<b>娥眉月</b>（农历 约二十六）。</div><div class="en">Step 8: with the Moon here, we see a <b>crescent</b> (~day 26).</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 8</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="lvis" data-vis="phases" data-i="0" data-p='[[&quot;新月&quot;, &quot;new moon&quot;, &quot;农历初一或三十&quot;, &quot;lunar day 1 or 30&quot;], [&quot;娥眉月&quot;, &quot;crescent&quot;, &quot;&quot;, &quot;&quot;], [&quot;上弦月&quot;, &quot;first quarter&quot;, &quot;农历初八至初九&quot;, &quot;lunar days 8–9&quot;], [&quot;凸月&quot;, &quot;gibbous&quot;, &quot;&quot;, &quot;&quot;], [&quot;满月&quot;, &quot;full moon&quot;, &quot;农历十五至十六&quot;, &quot;lunar days 15–16&quot;], [&quot;凸月&quot;, &quot;gibbous&quot;, &quot;&quot;, &quot;&quot;], [&quot;下弦月&quot;, &quot;last quarter&quot;, &quot;农历二十二至二十三&quot;, &quot;lunar days 22–23&quot;], [&quot;娥眉月&quot;, &quot;crescent&quot;, &quot;&quot;, &quot;&quot;]]'>
+</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#11152b"/><circle cx="-20" cy="170" r="70" fill="#ffcc33"/><text x="22" y="168" text-anchor="middle" font-size="14" fill="#11152b" font-weight="700" >太阳</text><text x="22" y="185" text-anchor="middle" font-size="12" fill="#11152b" font-weight="700" >Sun</text><line x1="60" y1="90" x2="110" y2="90" stroke="#ffcc33" stroke-width="3"/><line x1="60" y1="170" x2="110" y2="170" stroke="#ffcc33" stroke-width="3"/><line x1="60" y1="250" x2="110" y2="250" stroke="#ffcc33" stroke-width="3"/><circle cx="300" cy="170" r="115" fill="none" stroke="#6a7099" stroke-width="2" stroke-dasharray="6 6"/><circle cx="300" cy="170" r="28" fill="#3b82c4"/><path d="M300,142 A28,28 0 0 0 300,198 z" fill="#6ab0ea"/><text x="300" y="175" text-anchor="middle" font-size="12" fill="#fff" font-weight="700" >地球</text><g opacity="0.25"><circle cx="185" cy="170" r="13" fill="#3a3f55" stroke="#888"/><path d="M185,157 A13,13 0 0 0 185,183 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="219" cy="251" r="13" fill="#3a3f55" stroke="#888"/><path d="M219,238 A13,13 0 0 0 219,264 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="300" cy="285" r="13" fill="#3a3f55" stroke="#888"/><path d="M300,272 A13,13 0 0 0 300,298 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="381" cy="251" r="13" fill="#3a3f55" stroke="#888"/><path d="M381,238 A13,13 0 0 0 381,264 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="415" cy="170" r="13" fill="#3a3f55" stroke="#888"/><path d="M415,157 A13,13 0 0 0 415,183 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="381" cy="89" r="13" fill="#3a3f55" stroke="#888"/><path d="M381,76 A13,13 0 0 0 381,102 z" fill="#ffe873"/></g><g opacity="0.25"><circle cx="300" cy="55" r="13" fill="#3a3f55" stroke="#888"/><path d="M300,42 A13,13 0 0 0 300,68 z" fill="#ffe873"/></g><g opacity="1"><circle cx="219" cy="89" r="13" fill="#3a3f55" stroke="#888"/><path d="M219,76 A13,13 0 0 0 219,102 z" fill="#ffe873"/></g><circle cx="219" cy="89" r="20" fill="none" stroke="#7CFC9A" stroke-width="3"/><rect x="470" y="40" width="155" height="260" rx="10" fill="#1d2244" stroke="#6a7099" stroke-width="2"/><text x="547" y="66" text-anchor="middle" font-size="11" fill="#cfd6ff" >从地球看到 Seen from Earth</text><circle cx="547" cy="150" r="52" fill="#3a3f55" stroke="#888" stroke-width="1"/><path d="M547,98 A52,52 0 0 0 547,202 A36.77,52 0 0 1 547,98 z" fill="#ffe873"/><text x="547" y="232" text-anchor="middle" font-size="20" fill="#fff" font-weight="700" >娥眉月</text><text x="547" y="252" text-anchor="middle" font-size="13" fill="#cfd6ff" >Crescent</text><text x="547" y="276" text-anchor="middle" font-size="12" fill="#ffe873" >约二十六 ~day 26</text></svg><div class="acap"><div class="zh">第 8 步：月球转到这个位置时，我们看到<b>娥眉月</b>（农历 约二十六）。</div><div class="en">Step 8: with the Moon here, we see a <b>crescent</b> (~day 26).</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 8</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="vwl" id="vwl-u9" data-vwl="u9-phases">
+<div class="vwl-head"><b>👀 一步一步看：月相的变化</b> <span class="en">Watch step by step: the phases of the Moon</span></div>
+<svg class="vwl-svg" id="vwl-svg" viewBox="0 0 520 440" role="img" aria-label="月相变化的分步图 Step-by-step picture of the phases of the Moon" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span>黄色 = 我们看到被太阳照亮的部分 <span class="en">yellow = the sunlit part we see</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-cz"></div><div class="en" id="vwl-ce"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-src"></span><span class="vwl-hint" id="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-misc" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>月相是地球的影子挡住了月亮</s></span><span class="en">Wrong idea: <s>Moon phases are Earth’s shadow covering the Moon</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：月相是因为我们看到月球被太阳照亮的部分不同；地球影子挡住月亮是月食</span><span class="en">Right: Phases happen because we see different amounts of the sunlit half; Earth’s shadow on the Moon is a lunar eclipse</span></div></div>
+<div class="vwl-pos" id="vwl-pos"></div>
+<div class="vwl-dots" id="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<button type="button" class="vwl-try" id="vwl-try" hidden>自己试试 Try it yourself ↓</button>
+</figure>
+<figure class="lvis" data-vis="phases" data-i="0" data-p='[[&quot;新月&quot;, &quot;new moon&quot;, &quot;农历初一或三十&quot;, &quot;lunar day 1 or 30&quot;], [&quot;娥眉月&quot;, &quot;crescent&quot;, &quot;&quot;, &quot;&quot;], [&quot;上弦月&quot;, &quot;first quarter&quot;, &quot;农历初八至初九&quot;, &quot;lunar days 8–9&quot;], [&quot;凸月&quot;, &quot;gibbous&quot;, &quot;&quot;, &quot;&quot;], [&quot;满月&quot;, &quot;full moon&quot;, &quot;农历十五至十六&quot;, &quot;lunar days 15–16&quot;], [&quot;凸月&quot;, &quot;gibbous&quot;, &quot;&quot;, &quot;&quot;], [&quot;下弦月&quot;, &quot;last quarter&quot;, &quot;农历二十二至二十三&quot;, &quot;lunar days 22–23&quot;], [&quot;娥眉月&quot;, &quot;crescent&quot;, &quot;&quot;, &quot;&quot;]]'>
 <figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption>
 <div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">拉动滑杆，让月球绕地球公转。月球总是一半被太阳照亮；看看右上角，在地球上看到的月相怎样改变。</div><div class="en">Move the slider to send the Moon round Earth. Half of the Moon is always lit by the Sun; watch the top-right corner to see how the phase seen from Earth changes.</div></span></div>
 <div class="vsl-row"><button type="button" class="vstepb" data-d="-1" aria-label="前一个 previous">−</button><input class="vrange" type="range" min="0" max="7" step="1" value="0" aria-label="月球的位置 Moon position"><button type="button" class="vstepb" data-d="1" aria-label="下一个 next">+</button></div>
@@ -1264,4 +1320,337 @@ document.querySelectorAll('figure.lvis[data-vis=starnav]').forEach(function(f){
   f.querySelectorAll('.vsnb').forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});txt();};});
  f.querySelector('.vsngo').onclick=function(){f.dataset.on='1';seen[f.dataset.k]=1;txt();var n=Object.keys(seen).length;f.querySelector('.vseen').textContent=n;if(n>=3)f.querySelector('.vcon').hidden=false;};
  txt();});
-</script></body></html>
+</script><script>
+/* Phase 2: Unit 9 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u9'); if(!root) return;
+var svg=document.getElementById('vwl-svg'), dyn=document.getElementById('vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry (Phase 2 Unit 9) ---------- */
+var INK='#25303b', CUR='#1f5fa8', GRN='#1d6b3c', GOLD='#f2c14e';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||26)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function bil(x,y,zh,en,size,o){o=o||{}; size=size||26; return txt(x,y,zh,size,o)+txt(x,y+size*1.22,en,Math.max(15,size*0.72),{anchor:o.anchor,c:'#4a5563',w:400});}
+function pill(x,y,w,h,fill,stroke){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2.5"/>';}
+function arrow(x1,y1,x2,y2,c,w){var a=Math.atan2(y2-y1,x2-x1), L=14; c=c||CUR; w=w||5;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>'+
+   '<path d="M'+f1(x2)+','+f1(y2)+' L'+f1(bx-7*Math.sin(a))+','+f1(by+7*Math.cos(a))+' L'+f1(bx+7*Math.sin(a))+','+f1(by-7*Math.cos(a))+' Z" fill="'+c+'"/>';}
+
+/* phase disc as seen from Earth. lit: 'new','cresR','halfR','gibR','full','gibL','halfL','cresL' */
+function phaseDisc(x,y,r,kind){
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r)+'" fill="#2b3340" stroke="#d6dde6" stroke-width="2"/>';
+  if(kind==='full') s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r-1)+'" fill="'+GOLD+'"/>';
+  else if(kind==='halfR') s+='<path d="M'+f1(x)+','+f1(y-r)+' A'+f1(r)+','+f1(r)+' 0 0 1 '+f1(x)+','+f1(y+r)+' Z" fill="'+GOLD+'"/>';
+  else if(kind==='halfL') s+='<path d="M'+f1(x)+','+f1(y-r)+' A'+f1(r)+','+f1(r)+' 0 0 0 '+f1(x)+','+f1(y+r)+' Z" fill="'+GOLD+'"/>';
+  else if(kind==='cresR') s+='<path d="M'+f1(x)+','+f1(y-r)+' A'+f1(r)+','+f1(r)+' 0 0 1 '+f1(x)+','+f1(y+r)+' A'+f1(r*0.45)+','+f1(r)+' 0 0 0 '+f1(x)+','+f1(y-r)+' Z" fill="'+GOLD+'"/>';
+  else if(kind==='cresL') s+='<path d="M'+f1(x)+','+f1(y-r)+' A'+f1(r)+','+f1(r)+' 0 0 0 '+f1(x)+','+f1(y+r)+' A'+f1(r*0.45)+','+f1(r)+' 0 0 1 '+f1(x)+','+f1(y-r)+' Z" fill="'+GOLD+'"/>';
+  else if(kind==='gibR') s+='<path d="M'+f1(x)+','+f1(y-r)+' A'+f1(r)+','+f1(r)+' 0 0 1 '+f1(x)+','+f1(y+r)+' A'+f1(r*0.55)+','+f1(r)+' 0 0 1 '+f1(x)+','+f1(y-r)+' Z" fill="'+GOLD+'"/>';
+  else if(kind==='gibL') s+='<path d="M'+f1(x)+','+f1(y-r)+' A'+f1(r)+','+f1(r)+' 0 0 0 '+f1(x)+','+f1(y+r)+' A'+f1(r*0.55)+','+f1(r)+' 0 0 0 '+f1(x)+','+f1(y-r)+' Z" fill="'+GOLD+'"/>';
+  return s;
+}
+
+function lightEl(it){
+  var s='';
+  s+='<rect x="8" y="8" width="504" height="424" rx="16" fill="#142033"/>';
+  s+=txt(260,42,'月球本身不会发光',28,{c:'#ffffff'});
+  s+=txt(260,68,'The Moon gives out no light of its own',16,{c:'#d6dde6',w:400});
+  s+='<circle cx="92" cy="190" r="46" fill="#f6b21a" stroke="#ffe08a" stroke-width="4"/>';
+  s+=txt(92,262,'太阳',22,{c:'#ffffff'});
+  s+=txt(92,284,'Sun',15,{c:'#d6dde6',w:400});
+  s+=arrow(146,176,300,150,'#ffe08a',4);
+  s+=txt(220,132,'直射',16,{c:'#ffe08a'});
+  s+='<circle cx="360" cy="150" r="34" fill="#d9c27a" stroke="#f6e7b0" stroke-width="2"/>';
+  s+='<path d="M360,116 A34,34 0 0 0 360,184 A34,34 0 0 0 360,116" fill="#8d7a45" opacity="0.35"/>';
+  s+=txt(418,214,'月球',22,{c:'#ffffff'});
+  s+=txt(418,236,'Moon',15,{c:'#d6dde6',w:400});
+  s+=arrow(340,184,300,250,'#f6e7b0',4);
+  s+=txt(348,268,'反射',16,{c:'#f6e7b0'});
+  s+='<circle cx="250" cy="300" r="40" fill="#3b82c4" stroke="#bfe0fb" stroke-width="2"/>';
+  s+='<path d="M250,260 A40,40 0 0 0 250,340 A40,40 0 0 0 250,260" fill="#1e3a5f" opacity="0.45"/>';
+  s+=txt(250,364,'地球',22,{c:'#ffffff'});
+  s+=txt(250,386,'Earth',15,{c:'#d6dde6',w:400});
+  s+=txt(260,418,'月球反射太阳的光，成为夜空中明亮的天体',16,{c:'#ffffff'});
+  return s;
+}
+
+function orbitEl(it){
+  var s='';
+  s+='<rect x="8" y="8" width="504" height="424" rx="16" fill="#142033"/>';
+  s+=txt(260,40,'月球的公转',28,{c:'#ffffff'});
+  s+=txt(260,66,'The Moon revolves around Earth',16,{c:'#d6dde6',w:400});
+  var cx=250, cy=230, R=120;
+  s+='<ellipse cx="'+cx+'" cy="'+cy+'" rx="'+R+'" ry="78" fill="none" stroke="#8aa0b8" stroke-width="2" stroke-dasharray="7 6"/>';
+  s+='<circle cx="'+cx+'" cy="'+cy+'" r="36" fill="#3b82c4" stroke="#bfe0fb" stroke-width="2"/>';
+  s+=txt(cx,cy+6,'地球',18,{c:'#ffffff'});
+  var a=(it.ang||0)*Math.PI*2 - Math.PI/2;
+  // west to east: anticlockwise on this view? textbook says 由西向东. Draw arrow anticlockwise.
+  var mx=cx+Math.cos(a)*R, my=cy+Math.sin(a)*78;
+  s+='<circle cx="'+f1(mx)+'" cy="'+f1(my)+'" r="18" fill="#d9c27a" stroke="#f6e7b0" stroke-width="2"/>';
+  s+=arrow(cx+R-6, cy-18, cx+R-28, cy-40, '#ffe08a', 3);
+  s+=pill(28,330,464,78,'#1d2c44','#8aa0b8');
+  s+=txt(260,360,'由西向东公转，完成一周需 27⅓ 天',20,{c:'#ffffff'});
+  s+=txt(260,386,'west to east; one revolution takes 27⅓ days',15,{c:'#d6dde6',w:400});
+  return s;
+}
+
+var WAX=[
+  ['new','新月','new moon','初一或三十'],
+  ['cresR','娥眉月','crescent',''],
+  ['halfR','上弦月','first quarter','初八至初九'],
+  ['gibR','凸月','gibbous',''],
+  ['full','满月','full moon','十五至十六']
+];
+var WANE=[
+  ['full','满月','full moon','十五至十六'],
+  ['gibL','凸月','gibbous',''],
+  ['halfL','下弦月','last quarter','二十二至二十三'],
+  ['cresL','娥眉月','crescent',''],
+  ['new','新月','new moon','初一或三十']
+];
+function rowEl(list, title, sub, show){
+  var s='';
+  s+='<rect x="8" y="8" width="504" height="424" rx="16" fill="#142033"/>';
+  s+=txt(260,42,title,28,{c:'#ffffff'});
+  s+=txt(260,68,sub,16,{c:'#d6dde6',w:400});
+  list.forEach(function(p,i){
+    var x=62+i*99;
+    var on=show>=i+0.2;
+    if(!on) return;
+    s+=phaseDisc(x,170,32,p[0]);
+    s+=txt(x,230,p[1],20,{c:'#ffffff'});
+    s+=txt(x,252,p[2],13,{c:'#d6dde6',w:400});
+    if(p[3]) s+=txt(x,274,p[3],13,{c:'#ffe08a',w:400});
+    if(i<list.length-1 && show>=i+1) s+=arrow(x+36,170,x+62,170,'#ffe08a',3);
+  });
+  s+=txt(260,330,'在地球上的我们只能看到月球被太阳照到的那一部分',16,{c:'#ffffff'});
+  s+=txt(260,356,'From Earth we see only the part lit by the Sun',15,{c:'#d6dde6',w:400});
+  s+=txt(260,396,'月亮在圆缺变化过程中呈现的各种形状就是月相',16,{c:'#ffe08a'});
+  return s;
+}
+function waxEl(it){ return rowEl(WAX,'月相：由缺到圆','Phases: from new moon to full moon', it.show==null?5:it.show); }
+function waneEl(it){ return rowEl(WANE,'月相：由圆到缺','Phases: from full moon back to new moon', it.show==null?5:it.show); }
+
+function miscEl(it){
+  var s='';
+  s+='<rect x="8" y="8" width="504" height="424" rx="16" fill="#142033"/>';
+  s+=txt(260,40,'月相不是地球的影子',26,{c:'#ffffff'});
+  s+=txt(260,66,'Phases are not caused by Earth’s shadow',16,{c:'#d6dde6',w:400});
+  // sun on right, moon always half lit
+  s+='<circle cx="470" cy="150" r="22" fill="#f6b21a"/>';
+  s+=txt(470,188,'太阳',14,{c:'#ffffff'});
+  var spots=[
+    [150,150,'new','新月'],
+    [250,96,'halfR','上弦月'],
+    [340,150,'full','满月'],
+    [250,214,'halfL','下弦月']
+  ];
+  s+='<circle cx="250" cy="150" r="28" fill="#3b82c4" stroke="#bfe0fb" stroke-width="2"/>';
+  s+=txt(250,156,'地球',14,{c:'#ffffff'});
+  s+='<ellipse cx="250" cy="150" rx="100" ry="68" fill="none" stroke="#8aa0b8" stroke-width="2" stroke-dasharray="6 5"/>';
+  spots.forEach(function(p){
+    s+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="16" fill="#2b3340" stroke="#d6dde6" stroke-width="1.5"/>';
+    s+='<path d="M'+p[0]+','+(p[1]-16)+' A16,16 0 0 1 '+p[0]+','+(p[1]+16)+' Z" fill="'+GOLD+'"/>';
+  });
+  s+=txt(150,128,'满月',13,{c:'#ffe08a'});
+  s+=txt(340,128,'新月',13,{c:'#ffe08a'});
+  s+=txt(250,268,'月球总是一半被太阳照亮',16,{c:'#ffffff'});
+  var views=[['new','新月'],['halfR','上弦月'],['full','满月'],['halfL','下弦月']];
+  views.forEach(function(v,i){
+    var x=78+i*122;
+    s+=phaseDisc(x,330,26,v[0]);
+    s+=txt(x,376,v[1],16,{c:'#ffffff'});
+  });
+  s+=txt(260,412,'我们看到的亮面不同，月球本身的形状没有变',15,{c:'#ffe08a'});
+  return s;
+}
+
+function recapEl(){
+  var s='';
+  s+='<rect x="8" y="8" width="504" height="424" rx="16" fill="#142033"/>';
+  s+=txt(260,38,'月相的规律',26,{c:'#ffffff'});
+  s+=txt(260,62,'The pattern of the Moon’s phases',15,{c:'#d6dde6',w:400});
+  var all=[
+    ['new','新月','初一或三十'],
+    ['cresR','娥眉月',''],
+    ['halfR','上弦月','初八至初九'],
+    ['gibR','凸月',''],
+    ['full','满月','十五至十六'],
+    ['gibL','凸月',''],
+    ['halfL','下弦月','二十二至二十三'],
+    ['cresL','娥眉月','']
+  ];
+  all.forEach(function(p,i){
+    var x=46+i*61;
+    s+=phaseDisc(x,130,22,p[0]);
+    s+=txt(x,172,p[1],14,{c:'#ffffff'});
+    if(p[2]) s+=txt(x,190,p[2],11,{c:'#ffe08a',w:400});
+  });
+  s+=pill(28,214,464,70,'#1d2c44','#8aa0b8');
+  s+=txt(260,242,'月球不是光源，它反射太阳的光',18,{c:'#ffffff'});
+  s+=txt(260,266,'The Moon is not a light source; it reflects sunlight',14,{c:'#d6dde6',w:400});
+  s+=pill(28,296,464,70,'#1d2c44','#8aa0b8');
+  s+=txt(260,324,'由西向东公转一周需 27⅓ 天',18,{c:'#ffffff'});
+  s+=txt(260,348,'It revolves west to east; one revolution takes 27⅓ days',14,{c:'#d6dde6',w:400});
+  s+=txt(260,400,'月相有规律地由缺到圆，再由圆到缺',16,{c:'#ffe08a'});
+  return s;
+}
+
+/* ---------- script ---------- */
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+
+chapter('月相 Phases of the Moon');
+
+step(7,{zh:'月球不是光源，它不会发光。月球的表面被太阳照射后，反射太阳的光，成为夜空中明亮的天体。',
+ en:'The Moon is not a light source and does not give out light. Its surface is lit by the Sun and reflects sunlight, so it shines in the night sky.',
+ src:'📗 课本 S6 p.188-189'},function(S,u){
+  add(S,seg(u,0,.35),'light',{type:'light'});
+});
+
+step(7,{zh:'月球自转的同时，也沿着轨道绕着地球由西向东公转。完成一周公转需 27⅓ 天。月球自转和公转的方向都是一样的。',
+ en:'While the Moon rotates, it also revolves around Earth from west to east. One revolution takes 27⅓ days. Its rotation and revolution go in the same direction.',
+ src:'📗 课本 S6 p.190-191'},function(S,u){
+  del(S,seg(u,0,.2),'light');
+  add(S,seg(u,.15,.4),'orb',{type:'orbit',ang:0});
+  mv(S,seg(u,.45,.98),'orb',{ang:1});
+});
+
+step(8,{zh:'月球绕地球公转时，相对位置改变，我们看到被太阳照亮的部分也改变。由缺到圆：新月（农历初一或三十）→ 娥眉月 → 上弦月（初八至初九）→ 凸月 → 满月（十五至十六）。',
+ en:'As the Moon revolves, the positions change and so does the sunlit part we see. Waxing: new moon (lunar day 1 or 30) → crescent → first quarter (days 8–9) → gibbous → full moon (days 15–16).',
+ src:'📗 课本 S6 p.192-193'},function(S,u){
+  del(S,seg(u,0,.2),'orb');
+  add(S,seg(u,.1,.3),'wax',{type:'wax',show:1});
+  mv(S,seg(u,.3,.95),'wax',{show:5});
+});
+
+step(8,{zh:'满月之后，月相再由圆到缺：满月 → 凸月 → 下弦月（农历二十二至二十三）→ 娥眉月 → 新月。月相的变化是有规律的。',
+ en:'After full moon, the phases wane: full moon → gibbous → last quarter (lunar days 22–23) → crescent → new moon. The changes of the phases follow a regular pattern.',
+ src:'📗 课本 S6 p.192-193'},function(S,u){
+  del(S,seg(u,0,.2),'wax');
+  add(S,seg(u,.1,.3),'wane',{type:'wane',show:1});
+  mv(S,seg(u,.3,.95),'wane',{show:5});
+});
+
+step(8,{zh:'别误会：月相不是地球的影子挡住了月亮，月球本身的形状也没有变。月球总是一半被太阳照亮。它绕地球公转时，我们从地球看到的亮面多少不同，所以看起来形状在变。地球的影子挡住月亮，那是月食。',
+ en:'Don’t be fooled: phases are not Earth’s shadow covering the Moon, and the Moon does not change its real shape. Half of the Moon is always lit by the Sun. As it revolves, we see different amounts of that lit half. Earth’s shadow on the Moon is a lunar eclipse.',
+ src:'📗 课本 S6 p.192-193'},function(S,u){
+  del(S,seg(u,0,.2),'wane');
+  add(S,seg(u,.15,.4),'miscfig',{type:'miscfig'});
+  add(S,seg(u,.5,.75),'misc',{type:'flag'});
+});
+
+step(6,{zh:'月球反射太阳的光，并由西向东绕地球公转。月相依次是新月、娥眉月、上弦月、凸月、满月，然后凸月、下弦月、娥眉月，再回到新月。现在轮到你自己试试！',
+ en:'The Moon reflects sunlight and revolves around Earth from west to east. The phases go new moon, crescent, first quarter, gibbous, full moon, then gibbous, last quarter, crescent, and back to new moon. Now try it yourself!',
+ src:'📗 课本 S6 p.188-193'},function(S,u){
+  del(S,seg(u,0,.2),'miscfig'); del(S,seg(u,0,.2),'misc');
+  add(S,seg(u,.2,.5),'rc',{type:'recap'});
+});
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+
+function render(S){
+  var ids=Object.keys(S);
+  var out='', miscOn=false;
+  ids.forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='light') g+=lightEl(it);
+    else if(it.type==='orbit') g+=orbitEl(it);
+    else if(it.type==='wax') g+=waxEl(it);
+    else if(it.type==='wane') g+=waneEl(it);
+    else if(it.type==='miscfig') g+=miscEl(it);
+    else if(it.type==='recap') g+=recapEl();
+    else if(it.type==='flag'){ miscOn=true; }
+    g+='</g>';
+    out+=g;
+  });
+  dyn.innerHTML=out;
+  document.getElementById('vwl-misc').hidden=!miscOn;
+}
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-cz').textContent=b.cap.zh; $('vwl-ce').textContent=b.cap.en; $('vwl-src').textContent=b.cap.src;
+  $('vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-back').disabled=(i===0);
+  $('vwl-next').disabled=(i===BEATS.length-1);
+  $('vwl-try').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="phases"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>

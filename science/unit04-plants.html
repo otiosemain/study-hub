@@ -329,7 +329,52 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis[data-vis=clips] .vcl[aria-pressed=true]{border-color:#1f7a4d;background:#e7f6ee}.lvis[data-vis=clips] .vclp{display:block;font-size:12px;font-weight:700}
 .lvis[data-vis=clips] .vclgo{width:100%;justify-content:center;margin:6px 0}
 .lvis .vclt .zh,.lvis .vclt .en{display:block}.lvis .vclt .en{font-size:13px;color:var(--en)}.lvis .vclt b{font-size:inherit}
-:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style></head>
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}/* ===== Phase 2: Unit 4 guided walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--color-primary,#1f5fa8);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px)}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-cur{background:var(--color-primary,#1f5fa8)}
+.vwl .vwl-legend .lg-glow{background:#ffd84d;border:2px solid #b8860b;box-sizing:border-box}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+@media (max-width:420px){.vwl .vwl-legend{flex-direction:column;gap:4px}.vwl .vwl-legend span{flex-wrap:wrap}.vwl .vwl-legend .en{flex-basis:100%;padding-left:20px}}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl .vwl-next:hover{background:var(--color-primary-hover,#184c87)}
+/* Next step: keep every child (incl. the English span, which .lsec .en colours teal) crisp white, enabled and disabled */
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled{opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+.vwl .vwl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+figure.lvis[data-vis=disperse].vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+@media (max-width:420px){.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}.vwl{padding:8px 4px;margin-left:-19px;margin-right:0}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head{margin-left:4px;margin-right:4px}}
+</style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit04-plants/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 首页 Home</a></p><h1><span class="uic">🌱</span>单元 4：植物<small>Unit 4: Plants</small></h1>
 <p>这一单元学习植物怎样<mark>保护自己</mark>、<mark>适应恶劣气候</mark>，以及种子和果实的<mark>传播方法</mark>。<br><span class="en">This unit covers how plants <mark>protect themselves</mark>, <mark>adapt to harsh climates</mark>, and the ways <mark>seeds and fruits are dispersed</mark>.</span></p>
@@ -417,7 +462,18 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ab180" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag180" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao180" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><text x="120" y="230" text-anchor="middle" font-size="90">🐒</text><text x="230" y="200" text-anchor="middle" font-size="40">🥭</text><line x1="270" y1="200" x2="420" y2="200" stroke="#e08a00" stroke-width="4" marker-end="url(#ao180)"/><text x="500" y="250" text-anchor="middle" font-size="60">🌱</text><text x="470" y="140" text-anchor="middle" font-size="46">🧦</text><text x="470" y="100" text-anchor="middle" font-size="13" fill="#25303b" font-weight="700" >钩刺黏在袜子上 hooks on socks</text><text x="320" y="40" text-anchor="middle" font-size="20" fill="#25303b" font-weight="700" >🐾 人类或动物 Humans / animals</text></svg><div class="acap"><div class="zh"><b>靠人类或动物</b>：动物吃了鲜艳香甜的果实，把种子带到远处；有钩刺的种子黏在衣服或毛上。</div><div class="en"><b>By humans or animals</b>: animals eat bright, sweet fruit and carry the seeds away; hooked seeds cling to clothes or fur.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 4</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="lvis vsort" data-vis="disperse" data-hz="再想一想：看看它的<b>结构</b>，是轻的、能浮的、干瘪的，还是香甜或有钩刺？" data-he="Think again: look at its <b>structure</b>. Is it light, does it float, is it a dry pod, or is it sweet or hooked?">
+</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><text x="120" y="230" text-anchor="middle" font-size="90">🐒</text><text x="230" y="200" text-anchor="middle" font-size="40">🥭</text><line x1="270" y1="200" x2="420" y2="200" stroke="#e08a00" stroke-width="4" marker-end="url(#ao180)"/><text x="500" y="250" text-anchor="middle" font-size="60">🌱</text><text x="470" y="140" text-anchor="middle" font-size="46">🧦</text><text x="470" y="100" text-anchor="middle" font-size="13" fill="#25303b" font-weight="700" >钩刺黏在袜子上 hooks on socks</text><text x="320" y="40" text-anchor="middle" font-size="20" fill="#25303b" font-weight="700" >🐾 人类或动物 Humans / animals</text></svg><div class="acap"><div class="zh"><b>靠人类或动物</b>：动物吃了鲜艳香甜的果实，把种子带到远处；有钩刺的种子黏在衣服或毛上。</div><div class="en"><b>By humans or animals</b>: animals eat bright, sweet fruit and carry the seeds away; hooked seeds cling to clothes or fur.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 4</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="vwl" id="vwl-u4" data-vwl="u4-dispersal">
+<div class="vwl-head"><b>👀 一步一步看：种子的传播方法</b> <span class="en">Watch step by step: how seeds are dispersed</span></div>
+<svg class="vwl-svg" id="vwl-svg" viewBox="0 0 520 440" role="img" aria-label="种子传播方法的分步图 Step-by-step picture of how seeds are dispersed" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-cz"></div><div class="en" id="vwl-ce"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-src"></span><span class="vwl-hint" id="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-misc" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>椰子很大很重，所以靠动物传播</s></span><span class="en">Wrong idea: <s>The coconut is big and heavy, so animals spread it</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：椰子靠水力传播：蜡质外皮防水，壳内纤维和气室让它浮</span><span class="en">Right: The coconut is spread by water: its waxy skin and fibrous, air-filled husk let it float</span></div></div>
+<div class="vwl-pos" id="vwl-pos"></div>
+<div class="vwl-dots" id="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<button type="button" class="vwl-try" id="vwl-try" hidden>自己试试 Try it yourself ↓</button>
+</figure>
+<figure class="lvis vsort" data-vis="disperse" data-hz="再想一想：看看它的<b>结构</b>，是轻的、能浮的、干瘪的，还是香甜或有钩刺？" data-he="Think again: look at its <b>structure</b>. Is it light, does it float, is it a dry pod, or is it sweet or hooked?">
 <figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption>
 <div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">像活动 5 的探索站一样：点一种种子或果实，看它的<b>特征</b>，选出它的<b>传播方法</b>。</div><div class="en">Like the Activity 5 stations: tap a seed or fruit, think about its <b>features</b>, and choose how it is <b>dispersed</b>.</div></span></div>
 <div class="vgh"><b class="zh">课本例子</b> <span class="en">Textbook examples</span></div><div class="vroles vgo3 vhab"><button type="button" class="vobj" data-f="keruing" aria-pressed="false"><span class="vri">🍂</span><span class="vrt"><b class="zh">龙脑香</b><span class="en">keruing</span></span></button><button type="button" class="vobj" data-f="dand" aria-pressed="false"><span class="vri">🌼</span><span class="vrt"><b class="zh">蒲公英</b><span class="en">dandelion</span></span></button><button type="button" class="vobj" data-f="coco" aria-pressed="false"><span class="vri">🥥</span><span class="vrt"><b class="zh">椰子</b><span class="en">coconut</span></span></button><button type="button" class="vobj" data-f="lotus" aria-pressed="false"><span class="vri">🪷</span><span class="vrt"><b class="zh">莲蓬</b><span class="en">lotus pod</span></span></button><button type="button" class="vobj" data-f="balsam" aria-pressed="false"><span class="vri">🌺</span><span class="vrt"><b class="zh">凤仙花</b><span class="en">balsam</span></span></button><button type="button" class="vobj" data-f="okra" aria-pressed="false"><span class="vri">🫛</span><span class="vrt"><b class="zh">羊角豆</b><span class="en">okra</span></span></button><button type="button" class="vobj" data-f="rubber" aria-pressed="false"><span class="vri">🌰</span><span class="vrt"><b class="zh">橡胶</b><span class="en">rubber</span></span></button><button type="button" class="vobj" data-f="papaya" aria-pressed="false"><span class="vri">🧡</span><span class="vrt"><b class="zh">木瓜</b><span class="en">papaya</span></span></button><button type="button" class="vobj" data-f="mango" aria-pressed="false"><span class="vri">🥭</span><span class="vrt"><b class="zh">芒果</b><span class="en">mango</span></span></button><button type="button" class="vobj" data-f="hook" aria-pressed="false"><span class="vri">🌾</span><span class="vrt"><b class="zh">相思草、梵天花</b><span class="en">love grass, Caesarweed</span></span></button></div><div class="vask" data-f="keruing" data-a="wind" hidden><div class="vq"><span class="zh">🍂 龙脑香的种子或果实怎样传播？</span><span class="en">How is the keruing seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">龙脑香和青龙木种子有<b>薄翅及伞状结构</b>，排出水分干瘪后呈褐色状，会变得<b>更轻</b>。</div><div class="en">Keruing and angsana seeds have <b>thin wings and a parachute shape</b>; when they dry out and turn brown they become <b>even lighter</b>.</div><span class="vtag bk">📗 课本 S6 p.96</span></div></div><div class="vask" data-f="dand" data-a="wind" hidden><div class="vq"><span class="zh">🌼 蒲公英的种子或果实怎样传播？</span><span class="en">How is the dandelion seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">蒲公英的种子<b>细小</b>，长有<b>细毛</b>，呈<b>伞状</b>，有利随风飘扬。</div><div class="en">Dandelion seeds are <b>tiny</b> with <b>fine hairs</b> in a <b>parachute shape</b>, so they float on the wind.</div><span class="vtag bk">📗 课本 S6 p.96</span></div></div><div class="vask" data-f="coco" data-a="water" hidden><div class="vq"><span class="zh">🥥 椰子的种子或果实怎样传播？</span><span class="en">How is the coconut seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">椰子有<b>不透水的蜡质外皮</b>，壳内含<b>纤维和气室</b>。</div><div class="en">A coconut has a <b>waterproof waxy skin</b>, and its husk holds <b>fibres and air spaces</b>.</div><span class="vtag bk">📗 课本 S6 p.97</span></div></div><div class="vask" data-f="lotus" data-a="water" hidden><div class="vq"><span class="zh">🪷 莲蓬的种子或果实怎样传播？</span><span class="en">How is the lotus pod seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">莲子<b>轻盈</b>，莲蓬内充满<b>气囊和纤维</b>。</div><div class="en">Lotus seeds are <b>light</b> and the pod is full of <b>air sacs and fibres</b>.</div><span class="vtag bk">📗 课本 S6 p.97</span></div></div><div class="vask" data-f="balsam" data-a="burst" hidden><div class="vq"><span class="zh">🌺 凤仙花的种子或果实怎样传播？</span><span class="en">How is the balsam seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">果实成熟后会变得<b>干瘪</b>，然后<b>自动爆裂</b>，将种子弹射到远处。凤仙花成熟后裂开的包囊。</div><div class="en">The ripe fruit <b>dries out</b>, then <b>bursts open by itself</b>, flinging the seeds far. Balsam's ripe pod splits open.</div><span class="vtag bk">📗 课本 S6 p.98</span></div></div><div class="vask" data-f="okra" data-a="burst" hidden><div class="vq"><span class="zh">🫛 羊角豆的种子或果实怎样传播？</span><span class="en">How is the okra seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">羊角豆和相思豆<b>变干瘪后爆裂</b>的果荚。</div><div class="en">Okra and saga pods <b>burst open after drying out</b>.</div><span class="vtag bk">📗 课本 S6 p.98</span></div></div><div class="vask" data-f="rubber" data-a="burst" hidden><div class="vq"><span class="zh">🌰 橡胶的种子或果实怎样传播？</span><span class="en">How is the rubber seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">橡胶果实<b>成熟后裂开</b>的壳，把种子弹射出去。</div><div class="en">The rubber fruit's shell <b>splits open when ripe</b>, flinging out the seeds.</div><span class="vtag bk">📗 课本 S6 p.98</span></div></div><div class="vask" data-f="papaya" data-a="animal" hidden><div class="vq"><span class="zh">🧡 木瓜的种子或果实怎样传播？</span><span class="en">How is the papaya seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">木瓜的种子数量多，<b>细小坚硬，不能消化</b>，会随着动物的<b>粪便排出</b>体外。</div><div class="en">Papaya has many seeds that are <b>small, hard and can't be digested</b>, so they <b>pass out in animal droppings</b>.</div><span class="vtag bk">📗 课本 S6 p.99</span></div></div><div class="vask" data-f="mango" data-a="animal" hidden><div class="vq"><span class="zh">🥭 芒果的种子或果实怎样传播？</span><span class="en">How is the mango seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">芒果的种子<b>太大，不能吞食</b>，会被<b>丢到另一个地方</b>。</div><div class="en">A mango seed is <b>too big to swallow</b>, so it gets <b>thrown away somewhere else</b>.</div><span class="vtag bk">📗 课本 S6 p.99</span></div></div><div class="vask" data-f="hook" data-a="animal" hidden><div class="vq"><span class="zh">🌾 相思草、梵天花的种子或果实怎样传播？</span><span class="en">How is the love grass, Caesarweed seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">相思草和梵天花的种子长有<b>钩刺</b>，会<b>依附在人类的衣物或动物的毛发上</b>。</div><div class="en">Love grass and Caesarweed seeds have <b>hooks</b> that <b>cling to people's clothes or animals' fur</b>.</div><span class="vtag bk">📗 课本 S6 p.99</span></div></div><div class="vgh"><b class="zh">挑战：活动 6</b> <span class="en">Challenge: Activity 6</span></div><div class="vroles vgo3 vhab"><button type="button" class="vobj" data-f="maple" aria-pressed="false"><span class="vri">🍁</span><span class="vrt"><b class="zh">枫树种子</b><span class="en">maple seed</span></span></button><button type="button" class="vobj" data-f="pea" aria-pressed="false"><span class="vri">🫛</span><span class="vrt"><b class="zh">豌豆</b><span class="en">pea</span></span></button><button type="button" class="vobj" data-f="grass" aria-pressed="false"><span class="vri">🌿</span><span class="vrt"><b class="zh">龙爪茅</b><span class="en">crowfoot grass</span></span></button><button type="button" class="vobj" data-f="caltrop" aria-pressed="false"><span class="vri">🟤</span><span class="vrt"><b class="zh">红菱</b><span class="en">water caltrop</span></span></button></div><div class="vask" data-f="maple" data-a="wind" hidden><div class="vq"><span class="zh">🍁 枫树种子的种子或果实怎样传播？</span><span class="en">How is the maple seed seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">枫树种子有<b>薄翅</b>，像龙脑香一样<b>靠风力</b>传播。</div><div class="en">A maple seed has <b>thin wings</b>, so like keruing it is spread <b>by wind</b>.</div><span class="vtag bk">📗 课本 S6 p.100（活动 6，教师的话）</span></div></div><div class="vask" data-f="pea" data-a="burst" hidden><div class="vq"><span class="zh">🫛 豌豆的种子或果实怎样传播？</span><span class="en">How is the pea seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">豌豆<b>被果荚包裹</b>，像羊角豆一样，果荚干瘪后<b>爆裂</b>。</div><div class="en">Peas are <b>wrapped in a pod</b>; like okra, the dry pod <b>bursts open</b>.</div><span class="vtag bk">📗 课本 S6 p.100（活动 6，教师的话）</span></div></div><div class="vask" data-f="grass" data-a="animal" hidden><div class="vq"><span class="zh">🌿 龙爪茅的种子或果实怎样传播？</span><span class="en">How is the crowfoot grass seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">龙爪茅<b>带钩刺</b>，像相思草一样<b>依附在衣物或毛发上</b>。</div><div class="en">Crowfoot grass has <b>hooks</b>, so like love grass it <b>clings to clothes or fur</b>.</div><span class="vtag bk">📗 课本 S6 p.100（活动 6，教师的话）</span></div></div><div class="vask" data-f="caltrop" data-a="water" hidden><div class="vq"><span class="zh">🟤 红菱的种子或果实怎样传播？</span><span class="en">How is the water caltrop seed or fruit dispersed?</span></div><div class="vroles vgo4"><button type="button" class="vobj vopt" data-p="wind"><span class="vri">🌬️</span><span class="vrt"><b class="zh">靠风力</b><span class="en">by wind</span></span></button><button type="button" class="vobj vopt" data-p="water"><span class="vri">🌊</span><span class="vrt"><b class="zh">靠水力</b><span class="en">by water</span></span></button><button type="button" class="vobj vopt" data-p="burst"><span class="vri">💥</span><span class="vrt"><b class="zh">靠自动爆裂</b><span class="en">by bursting open</span></span></button><button type="button" class="vobj vopt" data-p="animal"><span class="vri">🐒</span><span class="vrt"><b class="zh">靠人类或动物</b><span class="en">by humans or animals</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">红菱有<b>防水的空心壳</b>，像椰子一样能<b>浮在水面</b>。</div><div class="en">Water caltrop has a <b>waterproof hollow shell</b>, so like a coconut it <b>floats</b>.</div><span class="vtag bk">📗 课本 S6 p.100（活动 6，教师的话）</span></div></div>
@@ -1051,4 +1107,370 @@ document.querySelectorAll('figure.lvis[data-vis=clips]').forEach(function(f){
    b.querySelector('.vclp').textContent=(rust?'🟤 生锈了 rusted':'✨ 没有生锈 no rust')+(ok?' ✅':' ❌');b.classList.add(ok?'vok':'vno');});
   t.innerHTML='<span class="zh">你预测对了 <b>'+right+'</b> / 3。只有<b>保持原样</b>的回形针生锈了：它直接接触水和空气。</span><span class="en">You predicted <b>'+right+'</b> / 3 correctly. Only the clip <b>left as it is</b> rusted: it touches the water and air directly.</span>';
   f.querySelector('.vcon').hidden=false;this.disabled=true;};});
-</script></body></html>
+</script><script>
+/* Phase 2: Unit 4 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u4'); if(!root) return;
+var svg=document.getElementById('vwl-svg'), dyn=document.getElementById('vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry (Phase 2 Unit 4) ---------- */
+var INK='#25303b', CUR='#1f5fa8', GRN='#1d6b3c', BRN='#7a4a1e';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||26)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function bil(x,y,zh,en,size,o){o=o||{}; size=size||26; return txt(x,y,zh,size,o)+txt(x,y+size*1.22,en,Math.max(15,size*0.78),{anchor:o.anchor,c:'#4a5563',w:400});}
+function pill(x,y,w,h,fill,stroke){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2.5"/>';}
+function arrow(x1,y1,x2,y2,c,w){var a=Math.atan2(y2-y1,x2-x1), L=14; c=c||CUR; w=w||5;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>'+
+   '<path d="M'+f1(x2)+','+f1(y2)+' L'+f1(bx-7*Math.sin(a))+','+f1(by+7*Math.cos(a))+' L'+f1(bx+7*Math.sin(a))+','+f1(by-7*Math.cos(a))+' Z" fill="'+c+'"/>';}
+
+function tree(x,gy,s){ s=s||1;
+  var o='<rect x="'+f1(x-9*s)+'" y="'+f1(gy-70*s)+'" width="'+f1(18*s)+'" height="'+f1(70*s)+'" rx="4" fill="#8a5a2b" stroke="'+INK+'" stroke-width="2"/>';
+  o+='<circle cx="'+f1(x)+'" cy="'+f1(gy-100*s)+'" r="'+f1(48*s)+'" fill="#4f9d4a" stroke="'+INK+'" stroke-width="2.5"/>';
+  o+='<circle cx="'+f1(x-34*s)+'" cy="'+f1(gy-78*s)+'" r="'+f1(32*s)+'" fill="#5cb356" stroke="'+INK+'" stroke-width="2.5"/>';
+  o+='<circle cx="'+f1(x+34*s)+'" cy="'+f1(gy-78*s)+'" r="'+f1(32*s)+'" fill="#5cb356" stroke="'+INK+'" stroke-width="2.5"/>';
+  o+='<circle cx="'+f1(x)+'" cy="'+f1(gy-100*s)+'" r="'+f1(46*s)+'" fill="#4f9d4a"/>';
+  return o;
+}
+function seedling(x,gy,s,weak){ s=s||1; var c=weak?'#9bbf6a':'#3f8f3a';
+  return '<path d="M'+f1(x)+','+f1(gy)+' L'+f1(x)+','+f1(gy-(weak?22:34)*s)+'" stroke="'+c+'" stroke-width="'+f1(4*s)+'" stroke-linecap="round"/>'+
+   '<ellipse cx="'+f1(x-10*s)+'" cy="'+f1(gy-(weak?20:30)*s)+'" rx="'+f1(11*s)+'" ry="'+f1(6*s)+'" fill="'+c+'" transform="rotate(-25 '+f1(x-10*s)+' '+f1(gy-(weak?20:30)*s)+')"/>'+
+   '<ellipse cx="'+f1(x+10*s)+'" cy="'+f1(gy-(weak?22:32)*s)+'" rx="'+f1(11*s)+'" ry="'+f1(6*s)+'" fill="'+c+'" transform="rotate(25 '+f1(x+10*s)+' '+f1(gy-(weak?22:32)*s)+')"/>';
+}
+function seedDot(x,y){return '<ellipse cx="'+f1(x)+'" cy="'+f1(y)+'" rx="7" ry="5" fill="#8a5a2b" stroke="'+INK+'" stroke-width="1.5"/>';}
+
+/* Step 1: why disperse. it.mode 0 = seeds fall under parent, 1 = seeds travel away */
+function whyEl(it){
+  var s='', gy=300;
+  s+='<rect x="14" y="'+gy+'" width="492" height="26" rx="6" fill="#c9a36a"/>';
+  s+='<rect x="14" y="'+gy+'" width="492" height="6" fill="#6aa84f"/>';
+  s+=tree(150,gy,1);
+  s+=bil(150,340,'母树','parent plant',22);
+  if(it.mode<0.5){
+    var k=it.mode*2; // unused
+    [[112,292],[132,296],[168,296],[188,292],[150,294]].forEach(function(p){s+=seedDot(p[0],p[1]);});
+    s+=seedling(118,gy,1,true)+seedling(182,gy,1,true);
+    s+=pill(262,70,240,150,'#fff4e5','#b45309');
+    s+=txt(382,104,'幼苗和母树争夺',24,{c:'#8a3b06'});
+    s+=txt(382,136,'阳光、水和养料',24,{c:'#8a3b06'});
+    s+=txt(382,166,'compete for light,',19,{c:'#4a5563',w:400});
+    s+=txt(382,190,'water and nutrients',19,{c:'#4a5563',w:400});
+    s+=arrow(262,150,214,236,'#b45309',4);
+    s+=bil(382,262,'幼苗长不好','seedlings grow poorly',24,{c:'#8a3b06'});
+  } else {
+    s+=arrow(210,200,420,236,CUR,5);
+    s+=seedDot(300,214)+seedDot(350,224);
+    s+=seedling(440,gy,1.1,false);
+    s+=pill(262,50,240,120,'#e8f6ec','#1d6b3c');
+    s+=txt(382,84,'种子传播到远处',25,{c:GRN});
+    s+=txt(382,112,'竞争少，幼苗长得好',22,{c:GRN});
+    s+=txt(382,140,'far away: less competition',18,{c:'#4a5563',w:400});
+    s+=bil(440,340,'新的地方','a new place',22);
+    s+=bil(260,400,'为了物种的生存，种子必须离开母树','For survival, seeds must leave the parent plant',22,{c:CUR});
+  }
+  return s;
+}
+
+/* seed drawings */
+function wingSeed(x,y,rot){
+  return '<g transform="translate('+f1(x)+' '+f1(y)+') rotate('+(rot||0)+')"><path d="M0,0 C-10,-30 -6,-62 14,-78 C22,-52 18,-22 6,-4 Z" fill="#d9a066" stroke="'+BRN+'" stroke-width="2"/><path d="M0,0 C12,-26 34,-44 58,-46 C46,-24 24,-8 6,2 Z" fill="#c98a52" stroke="'+BRN+'" stroke-width="2"/><ellipse cx="2" cy="4" rx="9" ry="7" fill="#7a4a1e" stroke="'+INK+'" stroke-width="1.5"/></g>';
+}
+function dandelion(x,y,sc){ sc=sc||1; var s='<g transform="translate('+f1(x)+' '+f1(y)+') scale('+sc+')">';
+  for(var i=0;i<11;i++){var a=-Math.PI*0.95+i*(Math.PI*0.9/10); var ex=Math.cos(a)*34, ey=Math.sin(a)*34-6;
+    s+='<line x1="0" y1="-4" x2="'+f1(ex)+'" y2="'+f1(ey)+'" stroke="#8a94a0" stroke-width="1.6"/>';
+    s+='<circle cx="'+f1(ex)+'" cy="'+f1(ey)+'" r="2.4" fill="#cfd6dd"/>';}
+  s+='<line x1="0" y1="-4" x2="0" y2="22" stroke="#8a7a4a" stroke-width="2"/>';
+  s+='<ellipse cx="0" cy="28" rx="4" ry="8" fill="#8a6a2a" stroke="'+INK+'" stroke-width="1.2"/></g>';
+  return s;
+}
+function windGust(x,y){ var s='';
+  for(var i=0;i<3;i++){ s+='<path d="M'+x+','+(y+i*22)+' q30,-12 60,0 t60,0" fill="none" stroke="#7fb3e6" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+function windEl(it){
+  var s='';
+  s+=bil(260,44,'靠风力传播','Dispersal by wind',30,{c:CUR});
+  s+=windGust(30,120);
+  s+=wingSeed(190,200,-10);
+  s+=dandelion(380,170,1.3);
+  s+=pill(96,246,196,124,'#eef5fd',CUR);
+  s+=txt(194,292,'龙脑香、青龙木',23);
+  s+=txt(194,318,'有薄翅及伞状结构',21);
+  s+=txt(194,342,'keruing, angsana:',17,{c:'#4a5563',w:400});
+  s+=txt(194,362,'thin wings',17,{c:'#4a5563',w:400});
+  s+=pill(306,246,196,124,'#eef5fd',CUR);
+  s+=txt(404,292,'蒲公英',23);
+  s+=txt(404,318,'细小，细毛呈伞状',21);
+  s+=txt(404,342,'dandelion: tiny, with',17,{c:'#4a5563',w:400});
+  s+=txt(404,362,'parachute-like hairs',17,{c:'#4a5563',w:400});
+  s+=bil(260,398,'细小轻盈，随风飘扬到远处','small and light, blown far by the wind',22);
+  return s;
+}
+function coconut(x,y,r){
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r)+'" fill="#8a5a2b" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="'+f1(r*0.62)+'" fill="#f4ead6" stroke="#b08a55" stroke-width="2"/>';
+  for(var i=0;i<8;i++){var a=i*Math.PI/4+0.3; s+='<line x1="'+f1(x+Math.cos(a)*r*0.66)+'" y1="'+f1(y+Math.sin(a)*r*0.66)+'" x2="'+f1(x+Math.cos(a)*r*0.94)+'" y2="'+f1(y+Math.sin(a)*r*0.94)+'" stroke="#c9a36a" stroke-width="1.6"/>';}
+  return s;
+}
+function lotus(x,y){
+  var s='<path d="M'+f1(x-40)+','+f1(y-10)+' Q'+f1(x)+','+f1(y+34)+' '+f1(x+40)+','+f1(y-10)+' Z" fill="#b9c98a" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<ellipse cx="'+f1(x)+'" cy="'+f1(y-10)+'" rx="40" ry="12" fill="#d6e0ad" stroke="'+INK+'" stroke-width="2.5"/>';
+  [[-20,-12],[0,-14],[20,-12],[-10,-8],[10,-8]].forEach(function(p){s+='<circle cx="'+f1(x+p[0])+'" cy="'+f1(y+p[1])+'" r="5" fill="#6b7f3a"/>';});
+  return s;
+}
+function waterEl(it){
+  var s='', wy=250;
+  s+=bil(260,44,'靠水力传播','Dispersal by water',30,{c:'#1d5f8a'});
+  s+='<rect x="14" y="'+wy+'" width="492" height="70" fill="#bfe0fb"/>';
+  s+='<path d="M14,'+wy+' q30,-10 60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0 t60,0" fill="none" stroke="#3b82c4" stroke-width="3"/>';
+  s+=coconut(170,wy-6,52);
+  s+=lotus(380,wy-4);
+  s+=pill(40,334,220,96,'#eef7fd','#1d5f8a');
+  s+=txt(150,360,'椰子',23);
+  s+=txt(150,384,'不透水的蜡质外皮',20);
+  s+=txt(150,406,'壳内含纤维和气室',20);
+  s+=txt(150,424,'waxy skin, fibres, air spaces',16,{c:'#4a5563',w:400});
+  s+=pill(276,330,210,104,'#eef7fd','#1d5f8a');
+  s+=txt(381,354,'莲蓬',22);
+  s+=txt(381,378,'莲子轻盈',19);
+  s+=txt(381,402,'内充满气囊和纤维',19);
+  s+=txt(381,424,'air sacs and fibres',14,{c:'#4a5563',w:400});
+  return s;
+}
+function burstEl(it){
+  var s='', k=it.open||0;
+  s+=bil(260,44,'靠自动爆裂传播','Dispersal by explosion',30,{c:'#9a3412'});
+  // dry pod in the middle, splitting
+  var cx=260, cy=190;
+  s+='<g transform="rotate('+f1(-18-22*k)+' '+cx+' '+cy+')"><path d="M'+cx+','+(cy-80)+' Q'+(cx-46)+','+cy+' '+cx+','+(cy+80)+' Q'+(cx-8)+','+cy+' '+cx+','+(cy-80)+' Z" fill="#c9a15a" stroke="'+BRN+'" stroke-width="3"/></g>';
+  s+='<g transform="rotate('+f1(18+22*k)+' '+cx+' '+cy+')"><path d="M'+cx+','+(cy-80)+' Q'+(cx+46)+','+cy+' '+cx+','+(cy+80)+' Q'+(cx+8)+','+cy+' '+cx+','+(cy-80)+' Z" fill="#d8b26c" stroke="'+BRN+'" stroke-width="3"/></g>';
+  if(k>0.05){
+    var fl=[[-120,-60],[-150,10],[-110,70],[120,-60],[150,10],[110,70]];
+    fl.forEach(function(p,i){ var f=Math.min(1,k*(1.1)); var x=cx+p[0]*f, y=cy+p[1]*f;
+      s+='<circle cx="'+f1(x)+'" cy="'+f1(y)+'" r="11" fill="#6b4a2a" stroke="'+INK+'" stroke-width="2" opacity="'+f1(Math.min(1,k*2))+'"/>'; });
+  }
+  s+=pill(30,312,460,122,'#fff3ea','#9a3412');
+  s+=txt(260,344,'果实成熟后会变得干瘪，然后自动爆裂，',23);
+  s+=txt(260,372,'将种子弹射到远处',23);
+  s+=txt(260,398,'ripe fruit dries, bursts open by itself and flings seeds far',17,{c:'#4a5563',w:400});
+  s+=txt(260,420,'凤仙花、羊角豆、橡胶 · balsam, okra, rubber',17,{c:'#4a5563',w:400});
+  return s;
+}
+function animalEl(it){
+  var s='';
+  s+=txt(260,40,'靠人类或动物传播',28,{c:'#7a2e6b'})+txt(260,68,'Dispersal by humans or animals',22,{c:'#4a5563',w:400});
+  // left card: eaten fruit
+  s+=pill(20,80,232,350,'#fdf0f8','#7a2e6b');
+  s+='<ellipse cx="96" cy="140" rx="40" ry="30" fill="#f6a23a" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M70,140 q26,-16 52,0 q-26,18 -52,0" fill="#ffd27a"/>';
+  [[86,136],[98,144],[108,134],[94,132]].forEach(function(p){s+='<ellipse cx="'+p[0]+'" cy="'+p[1]+'" rx="3.5" ry="5" fill="#2b2b2b"/>';});
+  s+='<circle cx="176" cy="140" r="30" fill="#e0a020" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<ellipse cx="176" cy="140" rx="12" ry="18" fill="#f7e3a1" stroke="#a8741a" stroke-width="2"/>';
+  s+=txt(136,196,'鲜艳、香甜的果实',22);
+  s+=txt(136,218,'bright, sweet, fragrant fruit',15,{c:'#4a5563',w:400});
+  s+=txt(136,252,'木瓜：种子细小坚硬，',20);
+  s+=txt(136,276,'随粪便排出体外',20);
+  s+=txt(136,298,'papaya seeds pass out',15,{c:'#4a5563',w:400});
+  s+=txt(136,316,'in droppings',15,{c:'#4a5563',w:400});
+  s+=txt(136,346,'芒果：种子太大，',20);
+  s+=txt(136,370,'被丢到另一个地方',20);
+  s+=txt(136,394,'mango seed is thrown away',15,{c:'#4a5563',w:400});
+  // right card: hooks
+  s+=pill(268,80,232,350,'#f4f7ea','#4d6b1f');
+  s+='<ellipse cx="384" cy="140" rx="34" ry="26" fill="#8a7a3a" stroke="'+INK+'" stroke-width="2.5"/>';
+  for(var i=0;i<12;i++){var a=i*Math.PI/6; var x1=384+Math.cos(a)*32, y1=140+Math.sin(a)*24, x2=384+Math.cos(a)*46, y2=140+Math.sin(a)*36;
+    s+='<path d="M'+f1(x1)+','+f1(y1)+' L'+f1(x2)+','+f1(y2)+' q4,4 -1,7" fill="none" stroke="#5b4a1e" stroke-width="2.2"/>';}
+  s+='<path d="M312,196 L456,196 L456,214 L312,214 Z" fill="#6f8fd6" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(384,240,'种子长有钩刺',22);
+  s+=txt(384,264,'seeds with hooks',16,{c:'#4a5563',w:400});
+  s+=txt(384,300,'依附在人类的衣物',20);
+  s+=txt(384,324,'或动物的毛发上',20);
+  s+=txt(384,350,'cling to clothes or fur',16,{c:'#4a5563',w:400});
+  s+=txt(384,382,'相思草、梵天花、含羞草',19);
+  s+=txt(384,404,'love grass, Caesarweed',15,{c:'#4a5563',w:400});
+  return s;
+}
+function recapEl(){
+  var s='';
+  s+=pill(16,14,488,70,'#e8f6ec',GRN);
+  s+=txt(260,42,'为什么？种子要远离母树，减少竞争，物种才能生存',21,{c:GRN});
+  s+=txt(260,68,'Why? Far from the parent: less competition',16,{c:'#4a5563',w:400});
+  var rows=[
+    ['🌬️','靠风力','by wind','轻、有薄翅或伞状细毛','light, wings or hairs','龙脑香、蒲公英','#eef5fd',CUR],
+    ['🌊','靠水力','by water','蜡质外皮、纤维和气室','waxy skin, fibres, air spaces','椰子、莲蓬','#eef7fd','#1d5f8a'],
+    ['💥','靠自动爆裂','by explosion','果实干瘪后自动裂开','dry fruit bursts open','凤仙花、橡胶','#fff3ea','#9a3412'],
+    ['🐒','靠人类或动物','humans or animals','香甜果实或钩刺','sweet fruit or hooks','木瓜、相思草','#fdf0f8','#7a2e6b']
+  ];
+  rows.forEach(function(r,i){
+    var y=96+i*84;
+    s+=pill(16,y,488,76,r[6],r[7]);
+    s+=txt(92,y+34,r[1],24,{c:r[7]});
+    s+=txt(92,y+58,r[2],16,{c:'#4a5563',w:400});
+    s+=txt(232,y+32,r[3],21,{anchor:'start'});
+    s+=txt(232,y+56,r[4]+' · '+r[5],15,{anchor:'start',c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+/* ---------- script ---------- */
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+
+chapter('植物的传播方法 Seed and fruit dispersal');
+
+step(7,{zh:'孩子，为了我们物种的生存，你必须离开我。种子落在母树下，会和母树争夺阳光、水和养料，幼苗长不好。所以植物要把种子传播到远处。',
+ en:'“Child, for our species to survive, you must leave me.” Seeds that fall under the parent plant compete with it for light, water and nutrients, so the seedlings grow poorly. So plants spread their seeds far away.',
+ src:'📗 课本 S6 p.93'},function(S,u){
+  add(S,seg(u,0,.3),'why',{type:'why',mode:0});
+  mv(S,seg(u,.45,.8),'why',{mode:1});
+});
+
+step(7,{zh:'靠风力传播：细小轻盈的种子或果实，可以随风飘扬到远处，例如龙脑香、青龙木、茅草和蒲公英。龙脑香和青龙木有薄翅及伞状结构；蒲公英细小，长有细毛，呈伞状。',
+ en:'By wind: small, light seeds or fruits can be blown far away, e.g. keruing, angsana, lalang and dandelion. Keruing and angsana have thin wings and a parachute shape; dandelion seeds are tiny with fine hairs in a parachute shape.',
+ src:'📗 课本 S6 p.96'},function(S,u){
+  del(S,seg(u,0,.2),'why');
+  add(S,seg(u,.15,.45),'wind',{type:'wind'});
+});
+
+step(8,{zh:'靠水力传播：生长在河边、海边或沼泽地带的植物，果实通常能浮于水面，随着水流漂流到远处，例如莲、红树、椰子、水椰。椰子有不透水的蜡质外皮，壳内含纤维和气室。别误会：椰子虽然很大很重，但不是靠动物传播；它能浮在水面上，靠水力传播。',
+ en:'By water: plants by rivers, the sea or swamps usually have fruits that float and drift far with the current, e.g. lotus, mangrove, coconut, nipah palm. A coconut has a waterproof waxy skin, and its husk holds fibres and air spaces. Don’t be fooled: a coconut is big and heavy, but animals do not spread it; it floats, so it is spread by water.',
+ src:'📗 课本 S6 p.93、p.97'},function(S,u){
+  del(S,seg(u,0,.2),'wind');
+  add(S,seg(u,.15,.45),'water',{type:'water'});
+  add(S,seg(u,.55,.8),'misc',{type:'flag'});
+});
+
+step(8,{zh:'靠自动爆裂传播：有些植物的果实成熟后会变得干瘪，然后自动爆裂，将种子弹射到远处，例如凤仙花、羊角豆、相思豆、橡胶、凤凰木、臭豆。',
+ en:'By explosion: some fruits dry out when ripe, then burst open by themselves and fling the seeds far away, e.g. balsam, okra, saga, rubber, flame of the forest, petai.',
+ src:'📗 课本 S6 p.98'},function(S,u){
+  del(S,seg(u,0,.2),'water'); del(S,seg(u,0,.2),'misc');
+  add(S,seg(u,.15,.4),'burst',{type:'burst',open:0});
+  mv(S,seg(u,.5,.85),'burst',{open:1});
+});
+
+step(8,{zh:'靠人类或动物传播：鲜艳、香甜、诱人的果实吸引人类或动物来吃，把种子带到远处。木瓜种子随粪便排出；芒果种子太大，被丢到别处。相思草、梵天花、含羞草的种子有钩刺，会依附在衣物或毛发上。',
+ en:'By humans or animals: bright, sweet, tempting fruits attract people or animals to eat them and carry the seeds away. Papaya seeds pass out in droppings; a mango seed is too big and is thrown away elsewhere. Love grass, Caesarweed and mimosa seeds have hooks that cling to clothes or fur.',
+ src:'📗 课本 S6 p.99'},function(S,u){
+  del(S,seg(u,0,.2),'burst');
+  add(S,seg(u,.15,.45),'animal',{type:'animal'});
+});
+
+step(6,{zh:'种子要远离母树，减少竞争，物种才能生存。四种传播方法：风力、水力、自动爆裂、人类或动物。看看种子的特征，就能知道它怎样传播。现在轮到你自己试试！',
+ en:'Seeds must go far from the parent to reduce competition so the species survives. Four ways: wind, water, explosion, humans or animals. Look at a seed’s features to tell how it is dispersed. Now try it yourself!',
+ src:'📗 课本 S6 p.93、p.96-99'},function(S,u){
+  del(S,seg(u,0,.2),'animal');
+  add(S,seg(u,.2,.5),'rc',{type:'recap'});
+});
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+
+/* ---------- drawing ---------- */
+function hlRect(x,y,w,h,op){return '<rect class="vwl-hl" x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="none" stroke="#9a6a00" stroke-width="5" opacity="'+f1(op)+'"/>';}
+var ORDER={};
+var HLB={water:function(it){return [34,328,232,108];}};
+function render(S){
+  var ids=Object.keys(S);
+  var out='', miscOn=false;
+  ids.forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='why') g+=whyEl(it);
+    else if(it.type==='wind') g+=windEl(it);
+    else if(it.type==='water') g+=waterEl(it);
+    else if(it.type==='burst') g+=burstEl(it);
+    else if(it.type==='animal') g+=animalEl(it);
+    else if(it.type==='recap') g+=recapEl();
+    else if(it.type==='flag'){ miscOn=true; }
+    g+='</g>';
+    if(it.hl && HLB[it.type]){ var b=HLB[it.type](it); g+=hlRect(b[0],b[1],b[2],b[3],op); }
+    out+=g;
+  });
+  dyn.innerHTML=out;
+  document.getElementById('vwl-misc').hidden=!miscOn;
+}
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-cz').textContent=b.cap.zh; $('vwl-ce').textContent=b.cap.en; $('vwl-src').textContent=b.cap.src;
+  $('vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-back').disabled=(i===0);
+  $('vwl-next').disabled=(i===BEATS.length-1);
+  $('vwl-try').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="disperse"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
