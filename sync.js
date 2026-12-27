@@ -14,7 +14,7 @@
     appId: '1:244133783793:web:0a8e4502cca2877d682150'
   };
   var SDK = 'https://www.gstatic.com/firebasejs/13.4.0/';
-  var SITE = 'https://otiosemain.github.io/keira-science/';
+  var SITE = 'https://otiosemain.github.io/study-hub/';
   var PFX = 'ks:', META = 'ks:_';            // data keys start with ks:<subject>:, meta keys with ks:_
   var SELF_SRC = (document.currentScript && document.currentScript.src) || '';
   var LS; try { LS = window.localStorage; LS.getItem('x'); } catch (e) { LS = null; }
@@ -441,7 +441,7 @@
     for (var i = segs.length - 1; i >= 0; i--) {
       var seg = segs[i];
       if (/\.html?$/i.test(seg)) continue;
-      if (seg === 'keira-science' || seg === 'hub' || seg === 'log' || seg === 'relay') continue;
+      if (seg === 'study-hub' || seg === 'keira-science' || seg === 'hub' || seg === 'log' || seg === 'relay') continue;
       return /phonics/i.test(seg) ? null : seg.toLowerCase();
     }
     return null;

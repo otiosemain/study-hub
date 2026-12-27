@@ -2,7 +2,7 @@
 
 Bilingual (Chinese + English) study site for Keira, Standard 5.
 
-**Site:** https://otiosemain.github.io/keira-science/
+**Site:** https://otiosemain.github.io/study-hub/
 
 | Folder | Subject | Status |
 |---|---|---|
