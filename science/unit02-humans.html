@@ -279,7 +279,52 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis .vwe{transition:none}.lvis[data-vis=web][data-c] .vwe{opacity:.25}.lvis[data-vis=web] .vwe.on{opacity:1;stroke:#e08a00;stroke-width:4;marker-end:url(#vwo)}
 .lvis[data-vis=web][data-c] .vwn{opacity:.35}.lvis[data-vis=web] .vwn.on{opacity:1}.lvis[data-vis=web] .vwn.on rect{stroke:#e08a00;fill:#fff8e1}
 .lvis .vwt .zh,.lvis .vwt .en{display:block}.lvis .vwt .en{font-size:13px;color:var(--en)}.lvis .vwt b{font-size:inherit}
-:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style></head>
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}/* ===== Phase 3: Unit 2 guided walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--color-primary,#1f5fa8);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px)}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-cur{background:var(--color-primary,#1f5fa8)}
+.vwl .vwl-legend .lg-glow{background:#ffd84d;border:2px solid #b8860b;box-sizing:border-box}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+@media (max-width:420px){.vwl .vwl-legend{flex-direction:column;gap:4px}.vwl .vwl-legend span{flex-wrap:wrap}.vwl .vwl-legend .en{flex-basis:100%;padding-left:20px}}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl .vwl-next:hover{background:var(--color-primary-hover,#184c87)}
+/* Next step: keep every child (incl. the English span, which .lsec .en colours teal) crisp white, enabled and disabled */
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled{opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+.vwl .vwl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+figure.lvis[data-vis=route].vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+@media (max-width:420px){.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}.vwl{padding:8px 4px;margin-left:-19px;margin-right:0}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head{margin-left:4px;margin-right:4px}}
+</style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit02-humans/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 首页 Home</a></p><h1><span class="uic">🫀</span>单元 2：人类<small>Unit 2: Humans</small></h1>
 <p>这一单元认识人体的<mark>骨骼系统</mark>和<mark>血液循环系统</mark>，以及身体各系统怎样互相配合。<br><span class="en">This unit covers the human <mark>skeletal system</mark> and <mark>circulatory system</mark>, and how body systems work together.</span></p>
@@ -384,7 +429,18 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ab154" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag154" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao154" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><path d="M300,200 L180,200 L180,60 L300,60" fill="none" stroke="#2a6fdb" stroke-width="10" opacity=".35"/><path d="M340,60 L460,60 L460,200 L340,200" fill="none" stroke="#d9362b" stroke-width="10" opacity=".35"/><path d="M340,215 L560,215 L560,300 L480,300" fill="none" stroke="#d9362b" stroke-width="10" opacity=".35"/><path d="M480,300 L260,300 L260,215 L300,215" fill="none" stroke="#2a6fdb" stroke-width="10" opacity=".35"/><text x="320" y="80" text-anchor="middle" font-size="54">🫁</text><text x="390" y="30" text-anchor="middle" font-size="14" fill="#25303b" font-weight="700" >肺 Lungs</text><text x="320" y="225" text-anchor="middle" font-size="54">🫀</text><text x="390" y="250" text-anchor="middle" font-size="14" fill="#25303b" font-weight="700" >心脏 Heart</text><text x="560" y="300" text-anchor="middle" font-size="54">🧍</text><text x="600" y="250" text-anchor="middle" font-size="13" fill="#25303b" font-weight="700" >人体各部分</text><text x="600" y="268" text-anchor="middle" font-size="12" fill="#1a6f8f" >Body</text><circle cx="550" cy="260" r="16" fill="#d9362b" stroke="#fff" stroke-width="3"/><text x="550" y="265" text-anchor="middle" font-size="13" fill="#fff" font-weight="700" >血</text><text x="90" y="330" text-anchor="start" font-size="12" fill="#2a6fdb" font-weight="700" >🔵 含较多二氧化碳 more CO₂</text><text x="330" y="330" text-anchor="start" font-size="12" fill="#d9362b" font-weight="700" >🔴 含较多氧气 more O₂</text></svg><div class="acap"><div class="zh">⑤ 心脏把含氧气多的血液推送到<b>人体各部分</b>，再重新开始循环。</div><div class="en">⑤ The heart pumps oxygen-rich blood to the <b>body</b>, and the cycle starts again.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 5</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="lvis" data-vis="route" data-route='[{&quot;at&quot;: &quot;body&quot;, &quot;c&quot;: &quot;b&quot;, &quot;cap&quot;: [&quot;① 血液里的&lt;b&gt;氧气&lt;/b&gt;进入人体。同时，人体产生的排泄物如&lt;b&gt;二氧化碳&lt;/b&gt;被带到血液里。&quot;, &quot;① Oxygen in the blood goes into the body. At the same time, waste the body makes, such as &lt;b&gt;carbon dioxide&lt;/b&gt;, is carried into the blood.&quot;], &quot;nx&quot;: &quot;heart&quot;, &quot;hint&quot;: [&quot;从人体各部分回来的血液，先回到哪里？&quot;, &quot;Where does blood from the body go back to first?&quot;]}, {&quot;at&quot;: &quot;heart&quot;, &quot;c&quot;: &quot;b&quot;, &quot;cap&quot;: [&quot;② &lt;b&gt;二氧化碳含量较高&lt;/b&gt;的血液进入&lt;b&gt;心脏&lt;/b&gt;，并被推送到肺。&quot;, &quot;② Blood &lt;b&gt;high in carbon dioxide&lt;/b&gt; enters the &lt;b&gt;heart&lt;/b&gt; and is pumped to the lungs.&quot;], &quot;nx&quot;: &quot;lung&quot;, &quot;hint&quot;: [&quot;这些血液含较多二氧化碳，要到哪里把二氧化碳排出？&quot;, &quot;This blood has lots of CO₂. Where does it go to get rid of it?&quot;]}, {&quot;at&quot;: &quot;lung&quot;, &quot;c&quot;: &quot;r&quot;, &quot;cap&quot;: [&quot;③ 二氧化碳进入&lt;b&gt;肺泡&lt;/b&gt;，被呼出体外；同时肺里的&lt;b&gt;氧气&lt;/b&gt;透过肺泡进入血管。&quot;, &quot;③ Carbon dioxide passes into the &lt;b&gt;air sacs&lt;/b&gt; and is breathed out; at the same time &lt;b&gt;oxygen&lt;/b&gt; in the lungs passes into the blood vessels.&quot;], &quot;nx&quot;: &quot;heart&quot;, &quot;hint&quot;: [&quot;装满氧气的血液，先回到哪里，才能被推送到全身？&quot;, &quot;Oxygen-rich blood goes back where first, so it can be pumped round the body?&quot;]}, {&quot;at&quot;: &quot;heart&quot;, &quot;c&quot;: &quot;r&quot;, &quot;cap&quot;: [&quot;④ 重新装载了&lt;b&gt;丰富氧气&lt;/b&gt;的血液被输送到&lt;b&gt;心脏&lt;/b&gt;。&quot;, &quot;④ Blood reloaded with &lt;b&gt;plenty of oxygen&lt;/b&gt; is carried to the &lt;b&gt;heart&lt;/b&gt;.&quot;], &quot;nx&quot;: &quot;body&quot;, &quot;hint&quot;: [&quot;心脏要把含氧气多的血液推送到哪里？&quot;, &quot;Where does the heart pump the oxygen-rich blood?&quot;]}, {&quot;at&quot;: &quot;body&quot;, &quot;c&quot;: &quot;r&quot;, &quot;cap&quot;: [&quot;⑤ &lt;b&gt;氧气含量较高&lt;/b&gt;的血液被心脏推送到&lt;b&gt;人体各部分&lt;/b&gt;，然后重新开始循环。&quot;, &quot;⑤ Blood &lt;b&gt;high in oxygen&lt;/b&gt; is pumped by the heart to &lt;b&gt;every part of the body&lt;/b&gt;, and the cycle starts again.&quot;], &quot;nx&quot;: null, &quot;hint&quot;: null}]' data-pos='{"body": [180, 222], "heart": [180, 134], "lung": [180, 44]}'>
+</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><path d="M300,200 L180,200 L180,60 L300,60" fill="none" stroke="#2a6fdb" stroke-width="10" opacity=".35"/><path d="M340,60 L460,60 L460,200 L340,200" fill="none" stroke="#d9362b" stroke-width="10" opacity=".35"/><path d="M340,215 L560,215 L560,300 L480,300" fill="none" stroke="#d9362b" stroke-width="10" opacity=".35"/><path d="M480,300 L260,300 L260,215 L300,215" fill="none" stroke="#2a6fdb" stroke-width="10" opacity=".35"/><text x="320" y="80" text-anchor="middle" font-size="54">🫁</text><text x="390" y="30" text-anchor="middle" font-size="14" fill="#25303b" font-weight="700" >肺 Lungs</text><text x="320" y="225" text-anchor="middle" font-size="54">🫀</text><text x="390" y="250" text-anchor="middle" font-size="14" fill="#25303b" font-weight="700" >心脏 Heart</text><text x="560" y="300" text-anchor="middle" font-size="54">🧍</text><text x="600" y="250" text-anchor="middle" font-size="13" fill="#25303b" font-weight="700" >人体各部分</text><text x="600" y="268" text-anchor="middle" font-size="12" fill="#1a6f8f" >Body</text><circle cx="550" cy="260" r="16" fill="#d9362b" stroke="#fff" stroke-width="3"/><text x="550" y="265" text-anchor="middle" font-size="13" fill="#fff" font-weight="700" >血</text><text x="90" y="330" text-anchor="start" font-size="12" fill="#2a6fdb" font-weight="700" >🔵 含较多二氧化碳 more CO₂</text><text x="330" y="330" text-anchor="start" font-size="12" fill="#d9362b" font-weight="700" >🔴 含较多氧气 more O₂</text></svg><div class="acap"><div class="zh">⑤ 心脏把含氧气多的血液推送到<b>人体各部分</b>，再重新开始循环。</div><div class="en">⑤ The heart pumps oxygen-rich blood to the <b>body</b>, and the cycle starts again.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 5</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="vwl" id="vwl-u2" data-vwl="u2-circulation">
+<div class="vwl-head"><b>👀 一步一步看：血液循环的途径</b> <span class="en">Watch step by step: the path of blood circulation</span></div>
+<svg class="vwl-svg" id="vwl-svg" viewBox="0 0 520 440" role="img" aria-label="血液循环途径的分步图 Step-by-step picture of blood circulation" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-water"></i>蓝色 = 二氧化碳含量较高 <span class="en">blue = richer in carbon dioxide</span></span><span><i class="lg-rust"></i>红色 = 氧气含量较高 <span class="en">red = richer in oxygen</span></span><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-cz"></div><div class="en" id="vwl-ce"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-src"></span><span class="vwl-hint" id="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-misc" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>氧气含量较高的血液从肺直接去人体各部分</s></span><span class="en">Wrong idea: <s>Oxygen-rich blood goes straight from the lungs to the body</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：它先回到心脏，心脏再把它推送到人体各部分</span><span class="en">Right: It returns to the heart first, then the heart pumps it to the body</span></div></div>
+<div class="vwl-pos" id="vwl-pos"></div>
+<div class="vwl-dots" id="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<button type="button" class="vwl-try" id="vwl-try" hidden>自己试试 Try it yourself ↓</button>
+</figure>
+<figure class="lvis" data-vis="route" data-route='[{&quot;at&quot;: &quot;body&quot;, &quot;c&quot;: &quot;b&quot;, &quot;cap&quot;: [&quot;① 血液里的&lt;b&gt;氧气&lt;/b&gt;进入人体。同时，人体产生的排泄物如&lt;b&gt;二氧化碳&lt;/b&gt;被带到血液里。&quot;, &quot;① Oxygen in the blood goes into the body. At the same time, waste the body makes, such as &lt;b&gt;carbon dioxide&lt;/b&gt;, is carried into the blood.&quot;], &quot;nx&quot;: &quot;heart&quot;, &quot;hint&quot;: [&quot;从人体各部分回来的血液，先回到哪里？&quot;, &quot;Where does blood from the body go back to first?&quot;]}, {&quot;at&quot;: &quot;heart&quot;, &quot;c&quot;: &quot;b&quot;, &quot;cap&quot;: [&quot;② &lt;b&gt;二氧化碳含量较高&lt;/b&gt;的血液进入&lt;b&gt;心脏&lt;/b&gt;，并被推送到肺。&quot;, &quot;② Blood &lt;b&gt;high in carbon dioxide&lt;/b&gt; enters the &lt;b&gt;heart&lt;/b&gt; and is pumped to the lungs.&quot;], &quot;nx&quot;: &quot;lung&quot;, &quot;hint&quot;: [&quot;这些血液含较多二氧化碳，要到哪里把二氧化碳排出？&quot;, &quot;This blood has lots of CO₂. Where does it go to get rid of it?&quot;]}, {&quot;at&quot;: &quot;lung&quot;, &quot;c&quot;: &quot;r&quot;, &quot;cap&quot;: [&quot;③ 二氧化碳进入&lt;b&gt;肺泡&lt;/b&gt;，被呼出体外；同时肺里的&lt;b&gt;氧气&lt;/b&gt;透过肺泡进入血管。&quot;, &quot;③ Carbon dioxide passes into the &lt;b&gt;air sacs&lt;/b&gt; and is breathed out; at the same time &lt;b&gt;oxygen&lt;/b&gt; in the lungs passes into the blood vessels.&quot;], &quot;nx&quot;: &quot;heart&quot;, &quot;hint&quot;: [&quot;装满氧气的血液，先回到哪里，才能被推送到全身？&quot;, &quot;Oxygen-rich blood goes back where first, so it can be pumped round the body?&quot;]}, {&quot;at&quot;: &quot;heart&quot;, &quot;c&quot;: &quot;r&quot;, &quot;cap&quot;: [&quot;④ 重新装载了&lt;b&gt;丰富氧气&lt;/b&gt;的血液被输送到&lt;b&gt;心脏&lt;/b&gt;。&quot;, &quot;④ Blood reloaded with &lt;b&gt;plenty of oxygen&lt;/b&gt; is carried to the &lt;b&gt;heart&lt;/b&gt;.&quot;], &quot;nx&quot;: &quot;body&quot;, &quot;hint&quot;: [&quot;心脏要把含氧气多的血液推送到哪里？&quot;, &quot;Where does the heart pump the oxygen-rich blood?&quot;]}, {&quot;at&quot;: &quot;body&quot;, &quot;c&quot;: &quot;r&quot;, &quot;cap&quot;: [&quot;⑤ &lt;b&gt;氧气含量较高&lt;/b&gt;的血液被心脏推送到&lt;b&gt;人体各部分&lt;/b&gt;，然后重新开始循环。&quot;, &quot;⑤ Blood &lt;b&gt;high in oxygen&lt;/b&gt; is pumped by the heart to &lt;b&gt;every part of the body&lt;/b&gt;, and the cycle starts again.&quot;], &quot;nx&quot;: null, &quot;hint&quot;: null}]' data-pos='{"body": [180, 222], "heart": [180, 134], "lung": [180, 44]}'>
 <figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption>
 <div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">你是一滴血！读一读你现在在哪里，再点一点你<b>下一站</b>要去哪里。</div><div class="en">You are a drop of blood! Read where you are now, then tap where you go <b>next</b>.</div></span></div>
 <svg class="vsvg" viewBox="0 0 360 260" role="img" aria-label="血液循环的途径：人体各部分、心脏、肺 The route of blood: body, heart, lungs">
@@ -972,4 +1028,281 @@ document.querySelectorAll('figure.lvis[data-vis=web]').forEach(function(f){
   if(k==='all'){f.querySelector('.vwt').innerHTML='<span class="zh">5 条食物链连在一起 = <b>食物网</b></span><span class="en">5 food chains joined together = a <b>food web</b></span>';f.querySelector('.vcon').hidden=false;}
   else{var c=C[+k];f.querySelector('.vwt').innerHTML='<span class="zh">'+c.map(function(n){return N[n][0]}).join(' → ')+'</span><span class="en">'+c.map(function(n){return N[n][1]}).join(' → ')+'</span>';}
   seen[k]=1;};});});
-</script></body></html>
+</script><script>
+/* Phase 3: Unit 2 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u2'); if(!root) return;
+var svg=document.getElementById('vwl-svg'), dyn=document.getElementById('vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry (Phase 3 Unit 2) ---------- */
+var INK='#25303b', CUR='#1f5fa8', RED='#b42318', BLU='#1d4e89', GRN='#1d6b3c';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||26)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function bil(x,y,zh,en,size,o){o=o||{}; size=size||26; return txt(x,y,zh,size,o)+txt(x,y+size*1.15,en,Math.max(14,size*0.7),{anchor:o.anchor,c:'#4a5563',w:400});}
+function pill(x,y,w,h,fill,stroke){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2.5"/>';}
+function arrow(x1,y1,x2,y2,c,w){var a=Math.atan2(y2-y1,x2-x1), L=13; c=c||CUR; w=w||5;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+c+'" stroke-width="'+w+'" stroke-linecap="round"/>'+
+   '<path d="M'+f1(x2)+','+f1(y2)+' L'+f1(bx-6.5*Math.sin(a))+','+f1(by+6.5*Math.cos(a))+' L'+f1(bx+6.5*Math.sin(a))+','+f1(by-6.5*Math.cos(a))+' Z" fill="'+c+'"/>';}
+function heartShape(cx,cy,s,fill){
+  return '<path transform="translate('+f1(cx)+','+f1(cy)+') scale('+s+')" d="M0,26 C-34,2 -30,-26 -12,-26 C-4,-26 0,-18 0,-14 C0,-18 4,-26 12,-26 C30,-26 34,2 0,26 Z" fill="'+fill+'" stroke="#7a1f1f" stroke-width="2.5"/>';
+}
+function lungsShape(cx,cy){
+  return '<path d="M'+f1(cx-4)+','+f1(cy-28)+' C'+f1(cx-30)+','+f1(cy-30)+' '+f1(cx-46)+','+f1(cy-4)+' '+f1(cx-40)+','+f1(cy+26)+' C'+f1(cx-36)+','+f1(cy+40)+' '+f1(cx-10)+','+f1(cy+36)+' '+f1(cx-6)+','+f1(cy+16)+' Z" fill="#f6b7c4" stroke="#9d3b55" stroke-width="2.5"/>'+
+   '<path d="M'+f1(cx+4)+','+f1(cy-28)+' C'+f1(cx+30)+','+f1(cy-30)+' '+f1(cx+46)+','+f1(cy-4)+' '+f1(cx+40)+','+f1(cy+26)+' C'+f1(cx+36)+','+f1(cy+40)+' '+f1(cx+10)+','+f1(cy+36)+' '+f1(cx+6)+','+f1(cy+16)+' Z" fill="#f6b7c4" stroke="#9d3b55" stroke-width="2.5"/>'+
+   '<path d="M'+f1(cx)+','+f1(cy-40)+' L'+f1(cx)+','+f1(cy-16)+' M'+f1(cx)+','+f1(cy-16)+' L'+f1(cx-12)+','+f1(cy-2)+' M'+f1(cx)+','+f1(cy-16)+' L'+f1(cx+12)+','+f1(cy-2)+'" stroke="#9d3b55" stroke-width="3" fill="none"/>';
+}
+
+/* Step 1: four parts */
+function partsEl(it){
+  var s='';
+  s+=bil(260,40,'血液循环系统的主要部分','Main parts of the circulatory system',26,{c:CUR});
+  var cards=[
+    [16,78,'❤️','心脏','heart','能把血液推送到','肺和全身','pumps blood to the','lungs and the body','#fff1f1','#b42318'],
+    [268,78,'🩸','血管','blood vessels','能把血液','输送到全身','carry blood','round the body','#fff6ee','#b45309'],
+    [16,250,'🔴','血液','blood','把氧气和营养素送到全身，','带走二氧化碳和废物','carries oxygen and nutrients,','takes away CO₂ and waste','#f3f0ff','#5b3ea6'],
+    [268,250,'🫁','肺','lungs','是氧气和二氧化碳','进行交换的场所','where oxygen and','carbon dioxide are exchanged','#eef7fd',CUR]
+  ];
+  cards.forEach(function(c){
+    s+=pill(c[0],c[1],236,156,c[9],c[10]);
+    s+=txt(c[0]+118,c[1]+36,c[2]+' '+c[3],24,{c:c[10]});
+    s+=txt(c[0]+118,c[1]+58,c[4],15,{c:'#4a5563',w:400});
+    s+=txt(c[0]+118,c[1]+88,c[5],16);
+    s+=txt(c[0]+118,c[1]+110,c[6],16);
+    s+=txt(c[0]+118,c[1]+128,c[7],13,{c:'#4a5563',w:400});
+    s+=txt(c[0]+118,c[1]+148,c[8],13,{c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+/* circulation diagram used by steps 2-5. it.phase: 0 body exchange, 1 to heart to lungs, 2 lungs exchange, 3 lungs to heart to body, 4 misconception */
+function flowEl(it){
+  var s='', ph=it.phase||0;
+  s+=bil(260,36,'血液循环的途径','The path of blood circulation',26,{c:CUR});
+  // lungs
+  s+=lungsShape(260,108);
+  s+=txt(260,168,'肺 lungs',18,{c:'#9d3b55'});
+  // heart
+  s+=heartShape(260,236,1.15,'#f28b8b');
+  s+=txt(260,286,'心脏 heart',18,{c:'#7a1f1f'});
+  // body
+  s+=pill(150,330,220,78,'#f7f4ea','#8a6a2f');
+  s+='<circle cx="260" cy="352" r="12" fill="#f2c9a0" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<path d="M236,392 Q260,366 284,392" fill="#f2c9a0" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(260,404,'人体各部分 body',16);
+
+  // left path body -> heart -> lungs (blue, CO2-rich) ; right path lungs -> heart -> body (red, O2-rich)
+  var leftOn = ph>=0.5 && ph<2.6;
+  var rightOn = ph>=2.6;
+  var blue = '#2f6fbf', red='#d23b3b';
+  // body up to heart left
+  s+=arrow(150,360,150,250, blue, 6);
+  s+=arrow(150,236,196,236, blue, 6);
+  // heart up to lungs left
+  s+=arrow(214,214,214,150, blue, 6);
+  s+=arrow(214,146,228,128, blue, 6);
+  // lungs down to heart right
+  s+=arrow(292,128,306,150, red, 6);
+  s+=arrow(306,156,306,214, red, 6);
+  // heart to body right
+  s+=arrow(324,236,370,236, red, 6);
+  s+=arrow(370,250,370,360, red, 6);
+
+  // side labels
+  s+=pill(14,176,118,92,'#eaf2fc',blue);
+  s+=txt(73,200,'二氧化碳',16,{c:BLU});
+  s+=txt(73,220,'含量较高',16,{c:BLU});
+  s+=txt(73,242,'richer in CO₂',13,{c:'#4a5563',w:400});
+  s+=txt(73,258,'身体 → 心脏 → 肺',12,{c:BLU});
+
+  s+=pill(388,176,118,92,'#fdecec',red);
+  s+=txt(447,200,'氧气',16,{c:RED});
+  s+=txt(447,220,'含量较高',16,{c:RED});
+  s+=txt(447,242,'richer in O₂',13,{c:'#4a5563',w:400});
+  s+=txt(447,258,'肺 → 心脏 → 身体',12,{c:RED});
+
+  if(ph<0.5){
+    s+=pill(16,414,488,0,'#fff','#fff');
+  }
+  var note='';
+  if(ph<0.5) note=['在人体各部分：血液里的氧气进入人体，二氧化碳进入血液','In the body: oxygen enters the body; carbon dioxide enters the blood'];
+  else if(ph<1.5) note=['二氧化碳含量较高的血液进入心脏，并被推送到肺','Blood richer in carbon dioxide enters the heart and is pumped to the lungs'];
+  else if(ph<2.6) note=['在肺：二氧化碳被呼出，氧气透过肺泡进入血管','In the lungs: CO₂ is breathed out; oxygen enters the blood vessels'];
+  else if(ph<3.6) note=['氧气含量较高的血液回到心脏，再被推送到人体各部分','Blood richer in oxygen returns to the heart, then is pumped to the body'];
+  else note=['血液不会从肺直接去人体各部分，一定先回到心脏','Blood does not go straight from the lungs to the body; it returns to the heart first'];
+  s+=txt(260,428,note[0],15,{c: ph>=3.6?GRN:INK});
+  return s;
+}
+
+function recapEl(){
+  var s='';
+  s+=pill(16,14,488,70,'#e8f6ec',GRN);
+  s+=txt(260,42,'人体各部分 → 心脏 → 肺 → 心脏 → 人体各部分',20,{c:GRN});
+  s+=txt(260,68,'body → heart → lungs → heart → body',16,{c:'#4a5563',w:400});
+  var rows=[
+    ['① 人体各部分','body','氧气进入人体，二氧化碳进入血液','oxygen enters the body; CO₂ enters the blood','#f7f4ea','#8a6a2f'],
+    ['② 心脏 → 肺','heart → lungs','二氧化碳含量较高的血液被推送到肺','blood richer in CO₂ is pumped to the lungs','#eaf2fc',BLU],
+    ['③ 肺','lungs','呼出二氧化碳，氧气进入血管','CO₂ breathed out; oxygen enters the vessels','#fdeef2','#9d3b55'],
+    ['④ 肺 → 心脏','lungs → heart','氧气含量较高的血液回到心脏','blood richer in oxygen returns to the heart','#fdecec',RED],
+    ['⑤ 心脏 → 人体各部分','heart → body','心脏把氧气含量较高的血液推送到全身','the heart pumps oxygen-rich blood to the body','#eef7fd',CUR]
+  ];
+  rows.forEach(function(r,i){
+    var y=98+i*66;
+    s+=pill(16,y,488,58,r[4],r[5]);
+    s+=txt(118,y+26,r[0],18,{c:r[5]});
+    s+=txt(118,y+46,r[1],13,{c:'#4a5563',w:400});
+    s+=txt(214,y+26,r[2],16,{anchor:'start'});
+    s+=txt(214,y+46,r[3],13,{anchor:'start',c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+/* ---------- script ---------- */
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+
+chapter('血液循环 Blood circulation');
+
+step(7,{zh:'人体的血液循环系统涉及心脏、血管、血液以及肺。心脏能把血液推送到肺和全身。血管能把血液输送到全身。血液把氧气和营养素输送到全身，并把二氧化碳和其他废物带走。肺是氧气和二氧化碳进行交换的场所。',
+ en:'The circulatory system involves the heart, blood vessels, blood and lungs. The heart pumps blood to the lungs and the body. Blood vessels carry blood round the body. Blood carries oxygen and nutrients round the body and takes away carbon dioxide and other waste. The lungs are where oxygen and carbon dioxide are exchanged.',
+ src:'📗 课本 S6 p.21'},function(S,u){
+  add(S,seg(u,0,.3),'parts',{type:'parts'});
+});
+
+step(8,{zh:'血液里的氧气将进入人体。同时，人体所产生的排泄物如二氧化碳，将被带到血液里。这时血液里的二氧化碳含量较高。',
+ en:'Oxygen in the blood enters the body. At the same time, waste such as carbon dioxide produced by the body is carried into the blood. The blood is now richer in carbon dioxide.',
+ src:'📗 课本 S6 p.24 ①'},function(S,u){
+  del(S,seg(u,0,.2),'parts');
+  add(S,seg(u,.15,.4),'flow',{type:'flow',phase:0});
+});
+
+step(8,{zh:'二氧化碳含量较高的血液进入心脏，并被推送到肺。血液不会从人体各部分直接去肺，一定要先经过心脏。',
+ en:'Blood richer in carbon dioxide enters the heart and is pumped to the lungs. Blood does not go straight from the body to the lungs; it passes through the heart first.',
+ src:'📗 课本 S6 p.23-24 ②'},function(S,u){
+  mv(S,seg(u,.1,.5),'flow',{phase:1});
+});
+
+step(8,{zh:'在肺里，二氧化碳通过血管进入肺泡，并被呼出体外。同时，肺里的氧气透过肺泡进入血管。重新装载了丰富氧气的血液被输送到心脏。',
+ en:'In the lungs, carbon dioxide passes into the air sacs and is breathed out. At the same time, oxygen in the lungs passes through the air sacs into the blood vessels. Blood newly loaded with oxygen is carried back to the heart.',
+ src:'📗 课本 S6 p.24-25 ③④'},function(S,u){
+  mv(S,seg(u,.1,.5),'flow',{phase:2});
+});
+
+step(8,{zh:'别误会：氧气含量较高的血液不会从肺直接去人体各部分。它先回到心脏，心脏再把它推送到人体各部分。“含量较高”是指比较多，不是“只有”氧气或“只有”二氧化碳。',
+ en:'Don’t be fooled: blood richer in oxygen does not go straight from the lungs to the body. It returns to the heart first, and the heart pumps it to the body. “Richer in” means more of that gas, not “only” oxygen or “only” carbon dioxide.',
+ src:'📗 课本 S6 p.25 ④⑤'},function(S,u){
+  mv(S,seg(u,.05,.35),'flow',{phase:4});
+  add(S,seg(u,.45,.7),'misc',{type:'flag'});
+});
+
+step(6,{zh:'血液循环的途径：人体各部分 → 心脏 → 肺 → 心脏 → 人体各部分。二氧化碳含量较高的血液由身体经心脏到肺；氧气含量较高的血液由肺经心脏到全身。现在轮到你自己试试！',
+ en:'The path: body → heart → lungs → heart → body. Blood richer in carbon dioxide goes from the body through the heart to the lungs; blood richer in oxygen goes from the lungs through the heart to the body. Now try it yourself!',
+ src:'📗 课本 S6 p.22-25'},function(S,u){
+  del(S,seg(u,0,.2),'flow'); del(S,seg(u,0,.2),'misc');
+  add(S,seg(u,.2,.5),'rc',{type:'recap'});
+});
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+
+/* ---------- drawing ---------- */
+function render(S){
+  var ids=Object.keys(S);
+  var out='', miscOn=false;
+  ids.forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='parts') g+=partsEl(it);
+    else if(it.type==='flow') g+=flowEl(it);
+    else if(it.type==='recap') g+=recapEl();
+    else if(it.type==='flag'){ miscOn=true; }
+    g+='</g>';
+    out+=g;
+  });
+  dyn.innerHTML=out;
+  document.getElementById('vwl-misc').hidden=!miscOn;
+}
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-cz').textContent=b.cap.zh; $('vwl-ce').textContent=b.cap.en; $('vwl-src').textContent=b.cap.src;
+  $('vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-back').disabled=(i===0);
+  $('vwl-next').disabled=(i===BEATS.length-1);
+  $('vwl-try').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="route"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>

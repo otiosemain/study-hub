@@ -198,6 +198,13 @@ h2.st{color:var(--c);margin:22px 0 10px}h2.st .en{display:block;font-size:15px;f
 :focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media (max-width:599px){select{width:100%;max-width:100%}}
 a.btn{display:inline-flex;align-items:center;box-sizing:border-box}
+
+/* Phase 3: keep data tables inside the page on narrow phones; text unchanged */
+@media (max-width:480px){
+  table.dtab{max-width:100%;width:100%;}
+  table.dtab th,table.dtab td{padding:4px 3px;overflow-wrap:anywhere;word-break:break-word;}
+  table.dtab .en{font-size:11px;}
+}
 </style></head><body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/skills/" defer></script><header><div class="hi">🎯 拿分秘诀 <span class="en">How to score</span></div><h1>📘 答题技巧和题型练习<small>Exam skills: question types, answer templates, keywords and data practice</small></h1>
 <p><a href="./" style="color:#fff">🏠 首页 Home</a> · <a href="exam.html" style="color:#fff">📝 考试练习 Exam practice</a> · <a href="mistakes.html" style="color:#fff">🔁 我的错题本 My mistakes</a> · <a href="exam-guide.html" style="color:#fff">📘 C 组答题技巧 Section C guide</a></p></header>
 <main>

@@ -282,6 +282,51 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 :focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media (max-width:599px){select{width:100%;max-width:100%}}
 a.btn{display:inline-flex;align-items:center;box-sizing:border-box}
+/* ===== Phase 3: Unit 1 guided walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--color-primary,#1f5fa8);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px)}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-cur{background:var(--color-primary,#1f5fa8)}
+.vwl .vwl-legend .lg-glow{background:#ffd84d;border:2px solid #b8860b;box-sizing:border-box}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+@media (max-width:420px){.vwl .vwl-legend{flex-direction:column;gap:4px}.vwl .vwl-legend span{flex-wrap:wrap}.vwl .vwl-legend .en{flex-basis:100%;padding-left:20px}}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl .vwl-next:hover{background:var(--color-primary-hover,#184c87)}
+/* Next step: keep every child (incl. the English span, which .lsec .en colours teal) crisp white, enabled and disabled */
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled{opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+.vwl .vwl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+figure.lvis[data-vis=shadow].vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+@media (max-width:420px){.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}.vwl{padding:8px 4px;margin-left:-19px;margin-right:0}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head{margin-left:4px;margin-right:4px}}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit01-science-skills/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 首页 Home</a></p><h1><span class="uic">🔬</span>单元 1：科学技能<small>Unit 1: Scientific Skills</small></h1>
@@ -314,7 +359,18 @@ a.btn{display:inline-flex;align-items:center;box-sizing:border-box}
 <marker id="ag95" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao95" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
 </defs><rect x="20" y="40" width="250" height="190" rx="16" fill="#fff" stroke="#e8505b" stroke-width="4"/><rect x="20" y="40" width="250" height="52" rx="16" fill="#e8505b"/><text x="145" y="64" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">✋ 操纵性变数</text><text x="145" y="79" text-anchor="middle" font-size="12" fill="#fff">Manipulated variable</text><text x="145" y="140" text-anchor="middle" font-size="15" fill="#25303b">我们故意改变的</text><text x="145" y="155" text-anchor="middle" font-size="12" fill="#1a6f8f">what we change on purpose</text><rect x="325" y="40" width="250" height="190" rx="16" fill="#fff" stroke="#2f7fd1" stroke-width="4"/><rect x="325" y="40" width="250" height="52" rx="16" fill="#2f7fd1"/><text x="450" y="64" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">👀 反应性变数</text><text x="450" y="79" text-anchor="middle" font-size="12" fill="#fff">Responding variable</text><text x="450" y="140" text-anchor="middle" font-size="15" fill="#25303b">我们测量/观察的结果</text><text x="450" y="155" text-anchor="middle" font-size="12" fill="#1a6f8f">what we measure / observe</text><rect x="630" y="40" width="250" height="190" rx="16" fill="#fff" stroke="#2e9e5b" stroke-width="4"/><rect x="630" y="40" width="250" height="52" rx="16" fill="#2e9e5b"/><text x="755" y="64" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">🔒 固定性变数</text><text x="755" y="79" text-anchor="middle" font-size="12" fill="#fff">Fixed (constant) variable</text><text x="755" y="140" text-anchor="middle" font-size="15" fill="#25303b">保持不变的</text><text x="755" y="155" text-anchor="middle" font-size="12" fill="#1a6f8f">what we keep the same</text><line x1="272" y1="135" x2="322" y2="135" stroke="#25303b" stroke-width="3" marker-end="url(#ak95)"/><text x="450" y="270" text-anchor="middle" font-size="14" fill="#25303b" font-weight="700" >例 Example：植物实验 plant investigation</text><text x="450" y="295" text-anchor="middle" font-size="13" fill="#1a6f8f" >水的供应 water supply → 植物的生长 plant growth；植物的种类不变 same type of plant</text><text x="450" y="320" text-anchor="middle" font-size="13.5" fill="#d9362b" font-weight="700" >只有一个操纵性变数 = 公平测试  Only ONE manipulated variable = a fair test</text></svg></div></div><figcaption>🖼️ 三种变数 <span class="en">The three kinds of variables</span></figcaption></figure><div class="lq" data-a="2"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">植物实验中，“水的供应”被故意改变，它是什么变数？</div><div class="en">In a plant experiment, &quot;water supply&quot; is changed on purpose. Which variable is it?</div></div><div class="lopts"><button class="lo" data-k="0">固定性变数<span class="en">constant</span></button><button class="lo" data-k="1">反应性变数<span class="en">responding</span></button><button class="lo" data-k="2">操纵性变数<span class="en">manipulated</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">故意改变的 = 操纵性变数。</div><div class="en">Changed on purpose = manipulated.</div></div></div><div class="lsrc">S1 p.2, p.7</div></div>
-<div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>影子实验 <span class="en">The shadow experiment</span></h4><div class="cbody"><div class="zh">旭文改变木块与光源的<mark>距离</mark>（操纵性），量屏幕上<mark>影子的长度</mark>（反应性），木块大小和光源位置不变（固定性）。结果：8 cm 时影子 10 cm；16 cm 时影子 4 cm。结论：物体<mark>越靠近光源，影子越大</mark>。</div><div class="en">Xu Wen changes the <mark>distance</mark> between block and light (manipulated), measures the <mark>shadow length</mark> (responding) and keeps the block size and lamp position the same (constant). Result: 8 cm → 10 cm shadow; 16 cm → 4 cm. Conclusion: <mark>the closer to the light, the bigger the shadow</mark>.</div></div><figure class="lvis" data-vis="shadow" data-d0="8" data-d1="16" data-l0="10" data-l1="4">
+<div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>影子实验 <span class="en">The shadow experiment</span></h4><div class="cbody"><div class="zh">旭文改变木块与光源的<mark>距离</mark>（操纵性），量屏幕上<mark>影子的长度</mark>（反应性），木块大小和光源位置不变（固定性）。结果：8 cm 时影子 10 cm；16 cm 时影子 4 cm。结论：物体<mark>越靠近光源，影子越大</mark>。</div><div class="en">Xu Wen changes the <mark>distance</mark> between block and light (manipulated), measures the <mark>shadow length</mark> (responding) and keeps the block size and lamp position the same (constant). Result: 8 cm → 10 cm shadow; 16 cm → 4 cm. Conclusion: <mark>the closer to the light, the bigger the shadow</mark>.</div></div><figure class="vwl" id="vwl-u1" data-vwl="u1-variables">
+<div class="vwl-head"><b>👀 一步一步看：变数和公平测试</b> <span class="en">Watch step by step: variables and fair tests</span></div>
+<svg class="vwl-svg" id="vwl-svg" viewBox="0 0 520 440" role="img" aria-label="变数和公平测试的分步图 Step-by-step picture of variables and fair tests" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-cz"></div><div class="en" id="vwl-ce"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-src"></span><span class="vwl-hint" id="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-misc" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>同时改变两样东西，可以更快得到答案</s></span><span class="en">Wrong idea: <s>Changing two things at once gets the answer faster</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：同时改变两样，就不知道是哪一样造成结果</span><span class="en">Right: If two things change, you cannot tell which caused the result</span></div></div>
+<div class="vwl-pos" id="vwl-pos"></div>
+<div class="vwl-dots" id="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<button type="button" class="vwl-try" id="vwl-try" hidden>自己试试 Try it yourself ↓</button>
+</figure>
+<figure class="lvis" data-vis="shadow" data-d0="8" data-d1="16" data-l0="10" data-l1="4">
 <figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption>
 <div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">点一点下面三个按钮，看看图里哪一部分是哪种变数。</div><div class="en">Tap the three buttons to see which part of the picture is which variable.</div></span></div>
 <div class="vroles"><button type="button" class="vrole" data-r="man" aria-pressed="false"><span class="vri">🔧</span><span class="vrt"><b class="zh">操纵性变数</b><span class="en">Manipulated</span><span class="zh vrs">木块和光源的距离</span><span class="en vrs">distance from block to lamp</span></span></button><button type="button" class="vrole" data-r="res" aria-pressed="false"><span class="vri">📏</span><span class="vrt"><b class="zh">反应性变数</b><span class="en">Responding</span><span class="zh vrs">影子的长度</span><span class="en vrs">length of the shadow</span></span></button><button type="button" class="vrole" data-r="con" aria-pressed="false"><span class="vri">🔒</span><span class="vrt"><b class="zh">固定性变数</b><span class="en">Constant</span><span class="zh vrs">木块大小、光源位置</span><span class="en vrs">block size, lamp position</span></span></button></div><div class="vex" data-r="man" hidden><div class="zh">我们<b>故意改变</b>的：木块离光源有多远。</div><div class="en">What we <b>change on purpose</b>: how far the block is from the lamp.</div></div><div class="vex" data-r="res" hidden><div class="zh">我们<b>测量</b>的结果：屏幕上影子有多长。</div><div class="en">The result we <b>measure</b>: how long the shadow on the screen is.</div></div><div class="vex" data-r="con" hidden><div class="zh"><b>保持不变</b>，实验才公平：同一个木块，光源不移动。</div><div class="en">Kept the <b>same</b> so the test is fair: the same block, the lamp does not move.</div></div>
@@ -967,4 +1023,310 @@ document.querySelectorAll('figure.lvis[data-vis=web]').forEach(function(f){
   if(k==='all'){f.querySelector('.vwt').innerHTML='<span class="zh">5 条食物链连在一起 = <b>食物网</b></span><span class="en">5 food chains joined together = a <b>food web</b></span>';f.querySelector('.vcon').hidden=false;}
   else{var c=C[+k];f.querySelector('.vwt').innerHTML='<span class="zh">'+c.map(function(n){return N[n][0]}).join(' → ')+'</span><span class="en">'+c.map(function(n){return N[n][1]}).join(' → ')+'</span>';}
   seen[k]=1;};});});
-</script></body></html>
+</script><script>
+/* Phase 3: Unit 1 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u1'); if(!root) return;
+var svg=document.getElementById('vwl-svg'), dyn=document.getElementById('vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry (Phase 3 Unit 1) ---------- */
+var INK='#25303b', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', PUR='#5b3ea6';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||26)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function bil(x,y,zh,en,size,o){o=o||{}; size=size||26; return txt(x,y,zh,size,o)+txt(x,y+size*1.15,en,Math.max(14,size*0.7),{anchor:o.anchor,c:'#4a5563',w:400});}
+function pill(x,y,w,h,fill,stroke){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2.5"/>';}
+
+function threeEl(){
+  var s='';
+  s+=bil(260,38,'三种变数','Three kinds of variables',26,{c:CUR});
+  var rows=[
+    ['操纵性变数','manipulated','我们故意改变的东西','what we change on purpose','#eef7fd',CUR],
+    ['反应性变数','responding','我们测量或观察的结果','the result we measure or observe','#fff6ee','#b45309'],
+    ['固定性变数','constant','保持不变的东西，让实验公平','what we keep the same so the test is fair','#eef8f1',GRN]
+  ];
+  rows.forEach(function(r,i){
+    var y=74+i*118;
+    s+=pill(18,y,484,110,r[4],r[5]);
+    s+=txt(260,y+30,r[0],24,{c:r[5]});
+    s+=txt(260,y+52,r[1],15,{c:'#4a5563',w:400});
+    s+=txt(260,y+76,r[2],16);
+    s+=txt(260,y+98,r[3],13,{c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+function shadowSetup(dist, shadow, label){
+  var s='';
+  var lampX=70, blockX=70+dist, screenX=430;
+  s+='<rect x="36" y="150" width="46" height="28" rx="4" fill="#f6d365" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<polygon points="82,150 108,138 108,190 82,178" fill="#ffe08a" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(70,214,'光源',16);
+  s+=txt(70,234,'lamp',13,{c:'#4a5563',w:400});
+  s+='<rect x="'+f1(blockX)+'" y="132" width="28" height="64" fill="#c4a574" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(blockX+14,214,'木块',16);
+  s+=txt(blockX+14,234,'block',13,{c:'#4a5563',w:400});
+  s+='<rect x="'+screenX+'" y="78" width="14" height="150" fill="#e8eef4" stroke="'+INK+'" stroke-width="2"/>';
+  var sh=shadow;
+  s+='<rect x="'+f1(screenX-2)+'" y="'+f1(153-sh/2)+'" width="18" height="'+f1(sh)+'" fill="#4b5563" opacity="0.85"/>';
+  s+=txt(462,150,'屏幕',16,{anchor:'start'});
+  s+=txt(462,170,'screen',13,{anchor:'start',c:'#4a5563',w:400});
+  s+='<line x1="82" y1="196" x2="'+f1(blockX)+'" y2="196" stroke="'+CUR+'" stroke-width="2" stroke-dasharray="5 4"/>';
+  s+=txt((82+blockX)/2,188,label,14,{c:CUR});
+  return s;
+}
+
+function expEl(){
+  var s='';
+  s+=bil(260,36,'影子实验','The shadow experiment',26,{c:CUR});
+  s+=txt(260,94,'问题：物体与光源的距离如何影响影子的大小？',16);
+  s+=txt(260,116,'How does the distance from the object to the light affect the shadow?',13,{c:'#4a5563',w:400});
+  s+='<g transform="translate(0,68)">'+shadowSetup(78, 78, '8 cm')+'</g>';
+  s+=pill(36,312,448,108,'#eef7fd',CUR);
+  s+=txt(260,340,'器材：手电筒、木块、屏幕',18);
+  s+=txt(260,362,'apparatus: torch, wooden block, screen',14,{c:'#4a5563',w:400});
+  s+=txt(260,388,'8 cm → 影子 10 cm　　16 cm → 影子 4 cm',18,{c:CUR});
+  s+=txt(260,408,'8 cm → shadow 10 cm; 16 cm → shadow 4 cm',14,{c:'#4a5563',w:400});
+  return s;
+}
+
+function manEl(){
+  var s='';
+  s+=bil(260,36,'操纵性变数','Manipulated variable',26,{c:CUR});
+  s+=txt(260,94,'我们故意改变的：木块与光源的距离',18,{c:CUR});
+  s+=txt(260,116,'What we change on purpose: distance from block to lamp',14,{c:'#4a5563',w:400});
+  // two positions
+  s+=pill(16,120,488,130,'#eef7fd',CUR);
+  s+='<rect x="40" y="168" width="40" height="24" rx="4" fill="#f6d365" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="150" y="150" width="24" height="56" fill="#c4a574" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="300" y="132" width="10" height="106" fill="#dbe3ea" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="298" y="146" width="14" height="70" fill="#4b5563"/>';
+  s+=txt(116,214,'8 cm',16,{c:CUR});
+  s+=txt(360,150,'影子 10 cm',16);
+  s+=txt(400,214,'近：影子较大',15,{c:CUR});
+
+  s+=pill(16,264,488,130,'#f7fafc','#74808e');
+  s+='<rect x="40" y="312" width="40" height="24" rx="4" fill="#f6d365" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="210" y="294" width="24" height="56" fill="#c4a574" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="300" y="276" width="10" height="106" fill="#dbe3ea" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="298" y="306" width="14" height="36" fill="#4b5563"/>';
+  s+=txt(146,358,'16 cm',16,{c:CUR});
+  s+=txt(360,300,'影子 4 cm',16);
+  s+=txt(410,358,'远：影子较小',15,{c:CUR});
+  s+=txt(260,424,'只改变距离，其他保持不变',18,{c:GRN});
+  return s;
+}
+
+function respEl(){
+  var s='';
+  s+=bil(260,36,'反应性变数和固定性变数','Responding and constant variables',24,{c:CUR});
+  s+=pill(16,74,488,150,'#fff6ee','#b45309');
+  s+=txt(260,106,'📏 反应性变数：影子的长度',22,{c:'#b45309'});
+  s+=txt(260,130,'responding: length of the shadow',15,{c:'#4a5563',w:400});
+  s+=txt(260,160,'用钢卷尺测量屏幕上影子的长度，单位是厘米 (cm)',16);
+  s+=txt(260,184,'Measure the shadow on the screen with a steel tape, in cm',13,{c:'#4a5563',w:400});
+  s+=txt(260,208,'8 cm → 10 cm　　16 cm → 4 cm',18);
+
+  s+=pill(16,240,488,150,'#eef8f1',GRN);
+  s+=txt(260,272,'🔒 固定性变数：木块大小、光源位置',22,{c:GRN});
+  s+=txt(260,296,'constant: block size, lamp position',15,{c:'#4a5563',w:400});
+  s+=txt(260,326,'同一个木块，光源不移动，屏幕也不换',16);
+  s+=txt(260,350,'the same block, the lamp does not move, the same screen',13,{c:'#4a5563',w:400});
+  s+=txt(260,374,'保持不变，实验才公平',16,{c:GRN});
+  s+=txt(260,422,'物体越靠近光源，影子越大',18,{c:CUR});
+  return s;
+}
+
+function unfairEl(){
+  var s='';
+  s+=bil(260,34,'公平测试','A fair test',26,{c:CUR});
+  s+=pill(16,70,488,140,'#eef8f1',GRN);
+  s+=txt(260,100,'✅ 公平：只改变一样',22,{c:GRN});
+  s+=txt(260,124,'fair: change only one thing',15,{c:'#4a5563',w:400});
+  s+=txt(260,154,'只改变木块与光源的距离',18);
+  s+=txt(260,178,'木块大小和光源位置保持不变',16);
+  s+=txt(260,200,'only the distance changes; block and lamp stay the same',13,{c:'#4a5563',w:400});
+
+  s+=pill(16,224,488,150,'#fff4d6','#9a6a00');
+  s+=txt(260,254,'❌ 不公平：同时改变两样',22,{c:AMB});
+  s+=txt(260,278,'unfair: change two things at once',15,{c:'#4a5563',w:400});
+  s+=txt(260,308,'如果距离和木块大小都改变，',18);
+  s+=txt(260,332,'就不知道是哪一样造成影子变化',18);
+  s+=txt(260,358,'if both change, you cannot tell which caused the result',13,{c:'#4a5563',w:400});
+  s+=txt(260,412,'公平测试 = 只改变一个变数',20,{c:GRN});
+  return s;
+}
+
+function recapEl(){
+  var s='';
+  s+=pill(16,14,488,64,'#e8f6ec',GRN);
+  s+=txt(260,40,'只改变一样，测量一样，其余保持不变',20,{c:GRN});
+  s+=txt(260,64,'Change one thing, measure one thing, keep the rest the same',14,{c:'#4a5563',w:400});
+  var rows=[
+    ['操纵性变数','manipulated','木块与光源的距离','distance from block to lamp','#eef7fd',CUR],
+    ['反应性变数','responding','影子的长度','length of the shadow','#fff6ee','#b45309'],
+    ['固定性变数','constant','木块大小、光源位置','block size, lamp position','#eef8f1',GRN],
+    ['公平测试','fair test','只有一个操纵性变数','only one manipulated variable','#f4f0ff',PUR],
+    ['结果','result','8 cm → 影子 10 cm；16 cm → 影子 4 cm','closer to the light, bigger shadow','#f7fafc',CUR]
+  ];
+  rows.forEach(function(r,i){
+    var y=92+i*66;
+    s+=pill(16,y,488,58,r[4],r[5]);
+    s+=txt(110,y+26,r[0],18,{c:r[5]});
+    s+=txt(110,y+46,r[1],13,{c:'#4a5563',w:400});
+    s+=txt(200,y+26,r[2],16,{anchor:'start'});
+    s+=txt(200,y+46,r[3],13,{anchor:'start',c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+chapter('变数和公平测试 Variables and fair tests');
+
+step(7,{zh:'三种变数：操纵性变数是我们故意改变的东西；反应性变数是我们测量或观察的结果；固定性变数是保持不变的东西，让实验公平。',
+ en:'Three kinds of variables: the manipulated variable is what we change on purpose; the responding variable is the result we measure or observe; constant variables are kept the same so the test is fair.',
+ src:'📗 本单元第 2 课 · 课本 S6 p.2-6'},function(S,u){
+  add(S,seg(u,0,.3),'three',{type:'three'});
+});
+
+step(7,{zh:'影子实验：问题是“物体与光源的距离如何影响影子的大小？”。把木块放在离手电筒 8 cm 的位置，测量屏幕上影子的长度；再把木块移到 16 cm 的位置，重复测量。',
+ en:'Shadow experiment: the question is “How does the distance between the object and the light affect the size of the shadow?” Place the block 8 cm from the torch and measure the shadow on the screen; then move the block to 16 cm and measure again.',
+ src:'📗 练习 S1 p.7 · 本单元影子实验'},function(S,u){
+  del(S,seg(u,0,.2),'three');
+  add(S,seg(u,.15,.45),'exp',{type:'exp'});
+});
+
+step(8,{zh:'操纵性变数是木块与光源的距离。我们故意把距离从 8 cm 改成 16 cm。8 cm 时影子长 10 cm；16 cm 时影子长 4 cm。',
+ en:'The manipulated variable is the distance between the block and the light. We change it on purpose from 8 cm to 16 cm. At 8 cm the shadow is 10 cm; at 16 cm the shadow is 4 cm.',
+ src:'📗 练习 S1 p.7 · 本单元第 2 课'},function(S,u){
+  del(S,seg(u,0,.2),'exp');
+  add(S,seg(u,.15,.45),'man',{type:'man'});
+});
+
+step(8,{zh:'反应性变数是影子的长度，用钢卷尺以厘米测量。固定性变数是木块大小和光源位置：同一个木块，光源不移动。保持不变，实验才公平。结论：物体越靠近光源，影子越大。',
+ en:'The responding variable is the length of the shadow, measured in centimetres with a steel tape. Constant variables are the block size and the lamp position: the same block, and the lamp does not move. Kept the same, the test is fair. Conclusion: the closer the object is to the light, the bigger the shadow.',
+ src:'📗 练习 S1 p.7 · 本单元第 2 课'},function(S,u){
+  del(S,seg(u,0,.2),'man');
+  add(S,seg(u,.15,.45),'resp',{type:'resp'});
+});
+
+step(8,{zh:'别误会：同时改变两样东西，不能更快得到答案。如果距离和木块大小都改变，就不知道是哪一样造成影子的变化。公平测试只有一个操纵性变数，其他变数都保持不变。',
+ en:'Don’t be fooled: changing two things at once does not get the answer faster. If both the distance and the block size change, you cannot tell which one caused the shadow to change. A fair test has only one manipulated variable, and all the others are kept the same.',
+ src:'📗 本单元第 3 课 · 公平测试'},function(S,u){
+  del(S,seg(u,0,.2),'resp');
+  add(S,seg(u,.15,.4),'unfair',{type:'unfair'});
+  add(S,seg(u,.5,.75),'misc',{type:'flag'});
+});
+
+step(6,{zh:'影子实验里，操纵性变数是木块与光源的距离，反应性变数是影子的长度，固定性变数是木块大小和光源位置。只改变一样，测量一样，其余保持不变。现在轮到你自己试试！',
+ en:'In the shadow experiment, the manipulated variable is the distance from block to lamp, the responding variable is the shadow length, and the constant variables are the block size and lamp position. Change one thing, measure one thing, keep the rest the same. Now try it yourself!',
+ src:'📗 练习 S1 p.7 · 本单元第 2-3 课'},function(S,u){
+  del(S,seg(u,0,.2),'unfair'); del(S,seg(u,0,.2),'misc');
+  add(S,seg(u,.2,.5),'rc',{type:'recap'});
+});
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+function render(S){
+  var ids=Object.keys(S);
+  var out='', miscOn=false;
+  ids.forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='three') g+=threeEl();
+    else if(it.type==='exp') g+=expEl();
+    else if(it.type==='man') g+=manEl();
+    else if(it.type==='resp') g+=respEl();
+    else if(it.type==='unfair') g+=unfairEl();
+    else if(it.type==='recap') g+=recapEl();
+    else if(it.type==='flag'){ miscOn=true; }
+    g+='</g>';
+    out+=g;
+  });
+  dyn.innerHTML=out;
+  document.getElementById('vwl-misc').hidden=!miscOn;
+}
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-cz').textContent=b.cap.zh; $('vwl-ce').textContent=b.cap.en; $('vwl-src').textContent=b.cap.src;
+  $('vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-back').disabled=(i===0);
+  $('vwl-next').disabled=(i===BEATS.length-1);
+  $('vwl-try').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="shadow"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>

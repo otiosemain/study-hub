@@ -394,7 +394,52 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis .vdsb.vno{border-color:#e53935;animation:vdshk .3s}@keyframes vdshk{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
 .lvis .vdst .zh,.lvis .vdst .en{display:block}.lvis .vdst .en{font-size:13px;color:var(--en)}
 @media(prefers-reduced-motion:reduce){.lvis .vdsb.vno{animation:none}}
-:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}</style></head>
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}nav button:focus-visible,button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}/* ===== Phase 3: Unit 10 guided walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--color-primary,#1f5fa8);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px)}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-cur{background:var(--color-primary,#1f5fa8)}
+.vwl .vwl-legend .lg-glow{background:#ffd84d;border:2px solid #b8860b;box-sizing:border-box}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+@media (max-width:420px){.vwl .vwl-legend{flex-direction:column;gap:4px}.vwl .vwl-legend span{flex-wrap:wrap}.vwl .vwl-legend .en{flex-basis:100%;padding-left:20px}}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:var(--color-on-accent,#fff)}
+.vwl .vwl-ctl .vwl-next:hover{background:var(--color-primary-hover,#184c87)}
+/* Next step: keep every child (incl. the English span, which .lsec .en colours teal) crisp white, enabled and disabled */
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled{opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+.vwl .vwl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+figure.lvis[data-vis=combo].vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+@media (max-width:420px){.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}.vwl{padding:8px 4px;margin-left:-19px;margin-right:0}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head{margin-left:4px;margin-right:4px}}
+</style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit10-machines/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 首页 Home</a></p><h1><span class="uic">⚙️</span>单元 10：机械<small>Unit 10: Machines</small></h1>
 <p>这一单元学习我们周围的<mark>工具</mark>是由哪些<mark>简单机械</mark>组成的，以及怎样制造<mark>可永续使用</mark>的工具。<br><span class="en">This unit covers which <mark>simple machines</mark> make up the <mark>tools</mark> around us, and how to make tools that can be <mark>used sustainably</mark>.</span></p>
@@ -437,7 +482,18 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ab129" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag129" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao129" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="10" y="10" width="800" height="230" rx="16" fill="#fff" stroke="#b9a6dc" stroke-width="2"/><text x="410" y="40" text-anchor="middle" font-size="15" fill="#25303b" font-weight="700" >✏️ 手摇削笔机 = 几种简单机械组合  Pencil sharpener = simple machines combined</text><g transform="translate(60,55) scale(0.62)"><circle cx="100" cy="85" r="55" fill="#fff" stroke="#555" stroke-width="5"/><circle cx="100" cy="85" r="14" fill="#8a8f98" stroke="#555" stroke-width="3"/><line x1="114" y1="85" x2="152" y2="85" stroke="#555" stroke-width="3"/><line x1="107" y1="97" x2="126" y2="130" stroke="#555" stroke-width="3"/><line x1="93" y1="97" x2="74" y2="130" stroke="#555" stroke-width="3"/><line x1="86" y1="85" x2="48" y2="85" stroke="#555" stroke-width="3"/><line x1="93" y1="73" x2="74" y2="40" stroke="#555" stroke-width="3"/><line x1="107" y1="73" x2="126" y2="40" stroke="#555" stroke-width="3"/></g><text x="225" y="110" text-anchor="middle" font-size="16" fill="#25303b" font-weight="700">轮轴</text><text x="225" y="124.5" text-anchor="middle" font-size="11.5" fill="#1a6f8f">Wheel and axle</text><text x="185" y="200" text-anchor="middle" font-size="12" fill="#1a6f8f" >曲柄转动，带动齿轮 crank turns gears</text><text x="295" y="120" text-anchor="middle" font-size="30" fill="#8e44ad" font-weight="700" >+</text><g transform="translate(320,55) scale(0.62)"><polygon points="115.7,79.7 115.7,90.3 107.3,91.9 104.6,100.2 110.5,106.4 104.2,115.0 96.5,111.4 89.5,116.5 90.5,124.9 80.5,128.2 76.3,120.7 67.7,120.7 63.5,128.2 53.5,124.9 54.5,116.5 47.5,111.4 39.8,115.0 33.5,106.4 39.4,100.2 36.7,91.9 28.3,90.3 28.3,79.7 36.7,78.1 39.4,69.8 33.5,63.6 39.8,55.0 47.5,58.6 54.5,53.5 53.5,45.1 63.5,41.8 67.7,49.3 76.3,49.3 80.5,41.8 90.5,45.1 89.5,53.5 96.5,58.6 104.2,55.0 110.5,63.6 104.6,69.8 107.3,78.1" fill="#f9c74f" stroke="#555" stroke-width="2"/><circle cx="72" cy="85" r="6" fill="#fff" stroke="#555"/><polygon points="172.7,94.0 167.8,104.2 159.7,101.6 153.0,106.9 153.8,115.4 142.7,118.0 139.7,110.0 131.3,108.1 125.2,114.0 116.3,106.9 120.7,99.6 116.9,91.8 108.5,90.7 108.5,79.3 116.9,78.2 120.7,70.4 116.3,63.1 125.2,56.0 131.3,61.9 139.7,60.0 142.7,52.0 153.8,54.6 153.0,63.1 159.7,68.4 167.8,65.8 172.7,76.0 165.6,80.7 165.6,89.3" fill="#90be6d" stroke="#555" stroke-width="2"/><circle cx="141" cy="85" r="6" fill="#fff" stroke="#555"/></g><text x="485" y="110" text-anchor="middle" font-size="16" fill="#25303b" font-weight="700">齿轮</text><text x="485" y="124.5" text-anchor="middle" font-size="11.5" fill="#1a6f8f">Gears</text><text x="445" y="200" text-anchor="middle" font-size="12" fill="#1a6f8f" >让滚刀围着铅笔转 turn the cutter</text><text x="555" y="120" text-anchor="middle" font-size="30" fill="#8e44ad" font-weight="700" >+</text><g transform="translate(580,55) scale(0.62)"><rect x="40" y="95" width="120" height="55" rx="8" fill="#b07d4f"/><path d="M80,40 L120,40 L100,118 z" fill="#9aa3ad" stroke="#555" stroke-width="3"/><line x1="100" y1="10" x2="100" y2="36" stroke="#d9362b" stroke-width="4" marker-end="url(#ar129)"/></g><text x="745" y="110" text-anchor="middle" font-size="16" fill="#25303b" font-weight="700">尖劈</text><text x="745" y="124.5" text-anchor="middle" font-size="11.5" fill="#1a6f8f">Wedge</text><text x="705" y="200" text-anchor="middle" font-size="12" fill="#1a6f8f" >锋利的滚刀削尖铅笔 sharp cutter</text></svg></div></div><figcaption>🖼️ 手摇削笔机里的简单机械 <span class="en">Simple machines in a pencil sharpener</span></figcaption></figure><figure class="lvis vsort" data-vis="combo" data-hz="再想一想：这个部件做什么工作？是转动、咬合、切开、撬动、拉动，还是嵌合零件？" data-he="Think again: what does this part do? Does it turn, mesh, cut, pivot, pull, or hold parts together?">
+</defs><rect x="10" y="10" width="800" height="230" rx="16" fill="#fff" stroke="#b9a6dc" stroke-width="2"/><text x="410" y="40" text-anchor="middle" font-size="15" fill="#25303b" font-weight="700" >✏️ 手摇削笔机 = 几种简单机械组合  Pencil sharpener = simple machines combined</text><g transform="translate(60,55) scale(0.62)"><circle cx="100" cy="85" r="55" fill="#fff" stroke="#555" stroke-width="5"/><circle cx="100" cy="85" r="14" fill="#8a8f98" stroke="#555" stroke-width="3"/><line x1="114" y1="85" x2="152" y2="85" stroke="#555" stroke-width="3"/><line x1="107" y1="97" x2="126" y2="130" stroke="#555" stroke-width="3"/><line x1="93" y1="97" x2="74" y2="130" stroke="#555" stroke-width="3"/><line x1="86" y1="85" x2="48" y2="85" stroke="#555" stroke-width="3"/><line x1="93" y1="73" x2="74" y2="40" stroke="#555" stroke-width="3"/><line x1="107" y1="73" x2="126" y2="40" stroke="#555" stroke-width="3"/></g><text x="225" y="110" text-anchor="middle" font-size="16" fill="#25303b" font-weight="700">轮轴</text><text x="225" y="124.5" text-anchor="middle" font-size="11.5" fill="#1a6f8f">Wheel and axle</text><text x="185" y="200" text-anchor="middle" font-size="12" fill="#1a6f8f" >曲柄转动，带动齿轮 crank turns gears</text><text x="295" y="120" text-anchor="middle" font-size="30" fill="#8e44ad" font-weight="700" >+</text><g transform="translate(320,55) scale(0.62)"><polygon points="115.7,79.7 115.7,90.3 107.3,91.9 104.6,100.2 110.5,106.4 104.2,115.0 96.5,111.4 89.5,116.5 90.5,124.9 80.5,128.2 76.3,120.7 67.7,120.7 63.5,128.2 53.5,124.9 54.5,116.5 47.5,111.4 39.8,115.0 33.5,106.4 39.4,100.2 36.7,91.9 28.3,90.3 28.3,79.7 36.7,78.1 39.4,69.8 33.5,63.6 39.8,55.0 47.5,58.6 54.5,53.5 53.5,45.1 63.5,41.8 67.7,49.3 76.3,49.3 80.5,41.8 90.5,45.1 89.5,53.5 96.5,58.6 104.2,55.0 110.5,63.6 104.6,69.8 107.3,78.1" fill="#f9c74f" stroke="#555" stroke-width="2"/><circle cx="72" cy="85" r="6" fill="#fff" stroke="#555"/><polygon points="172.7,94.0 167.8,104.2 159.7,101.6 153.0,106.9 153.8,115.4 142.7,118.0 139.7,110.0 131.3,108.1 125.2,114.0 116.3,106.9 120.7,99.6 116.9,91.8 108.5,90.7 108.5,79.3 116.9,78.2 120.7,70.4 116.3,63.1 125.2,56.0 131.3,61.9 139.7,60.0 142.7,52.0 153.8,54.6 153.0,63.1 159.7,68.4 167.8,65.8 172.7,76.0 165.6,80.7 165.6,89.3" fill="#90be6d" stroke="#555" stroke-width="2"/><circle cx="141" cy="85" r="6" fill="#fff" stroke="#555"/></g><text x="485" y="110" text-anchor="middle" font-size="16" fill="#25303b" font-weight="700">齿轮</text><text x="485" y="124.5" text-anchor="middle" font-size="11.5" fill="#1a6f8f">Gears</text><text x="445" y="200" text-anchor="middle" font-size="12" fill="#1a6f8f" >让滚刀围着铅笔转 turn the cutter</text><text x="555" y="120" text-anchor="middle" font-size="30" fill="#8e44ad" font-weight="700" >+</text><g transform="translate(580,55) scale(0.62)"><rect x="40" y="95" width="120" height="55" rx="8" fill="#b07d4f"/><path d="M80,40 L120,40 L100,118 z" fill="#9aa3ad" stroke="#555" stroke-width="3"/><line x1="100" y1="10" x2="100" y2="36" stroke="#d9362b" stroke-width="4" marker-end="url(#ar129)"/></g><text x="745" y="110" text-anchor="middle" font-size="16" fill="#25303b" font-weight="700">尖劈</text><text x="745" y="124.5" text-anchor="middle" font-size="11.5" fill="#1a6f8f">Wedge</text><text x="705" y="200" text-anchor="middle" font-size="12" fill="#1a6f8f" >锋利的滚刀削尖铅笔 sharp cutter</text></svg></div></div><figcaption>🖼️ 手摇削笔机里的简单机械 <span class="en">Simple machines in a pencil sharpener</span></figcaption></figure><figure class="vwl" id="vwl-u10" data-vwl="u10-combinations">
+<div class="vwl-head"><b>👀 一步一步看：简单机械的组合</b> <span class="en">Watch step by step: combining simple machines</span></div>
+<svg class="vwl-svg" id="vwl-svg" viewBox="0 0 520 450" role="img" aria-label="简单机械组合的分步图 Step-by-step picture of combined simple machines" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-cz"></div><div class="en" id="vwl-ce"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-src"></span><span class="vwl-hint" id="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-misc" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>常见的工具只是一种简单机械</s></span><span class="en">Wrong idea: <s>A common tool is only one simple machine</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：许多工具由两种或两种以上的简单机械组合而成</span><span class="en">Right: Many tools combine two or more simple machines</span></div></div>
+<div class="vwl-pos" id="vwl-pos"></div>
+<div class="vwl-dots" id="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<button type="button" class="vwl-try" id="vwl-try" hidden>自己试试 Try it yourself ↓</button>
+</figure>
+<figure class="lvis vsort" data-vis="combo" data-hz="再想一想：这个部件做什么工作？是转动、咬合、切开、撬动、拉动，还是嵌合零件？" data-he="Think again: what does this part do? Does it turn, mesh, cut, pivot, pull, or hold parts together?">
 <figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption>
 <div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">课本里的三样工具：削笔机 ✏️、手表 ⌚、剪枝器 🌳。点一个部件，选出它是哪一种简单机械。</div><div class="en">Three tools from the textbook: the sharpener ✏️, the watch ⌚ and the tree pruner 🌳. Tap a part and choose which simple machine it is.</div></span></div>
 <div class="vroles vgo3"><button type="button" class="vobj" data-f="s1" aria-pressed="false"><span class="vri">✏️</span><span class="vrt"><b class="zh">削笔机的曲柄和轴</b><span class="en">the sharpener's crank and axle</span></span></button><button type="button" class="vobj" data-f="s2" aria-pressed="false"><span class="vri">✏️</span><span class="vrt"><b class="zh">削笔机的齿轮</b><span class="en">the sharpener's gears</span></span></button><button type="button" class="vobj" data-f="s3" aria-pressed="false"><span class="vri">✏️</span><span class="vrt"><b class="zh">削笔机的滚刀</b><span class="en">the sharpener's cutter</span></span></button><button type="button" class="vobj" data-f="w1" aria-pressed="false"><span class="vri">⌚</span><span class="vrt"><b class="zh">手表的柄轴</b><span class="en">the watch's crown and stem</span></span></button><button type="button" class="vobj" data-f="w2" aria-pressed="false"><span class="vri">⌚</span><span class="vrt"><b class="zh">手表的齿轮</b><span class="en">the watch's gears</span></span></button><button type="button" class="vobj" data-f="w3" aria-pressed="false"><span class="vri">⌚</span><span class="vrt"><b class="zh">手表里的小螺丝</b><span class="en">the tiny screws in the watch</span></span></button><button type="button" class="vobj" data-f="p1" aria-pressed="false"><span class="vri">🌳</span><span class="vrt"><b class="zh">剪枝器的长把手</b><span class="en">the pruner's long handles</span></span></button><button type="button" class="vobj" data-f="p2" aria-pressed="false"><span class="vri">🌳</span><span class="vrt"><b class="zh">剪枝器的刀刃</b><span class="en">the pruner's blades</span></span></button><button type="button" class="vobj" data-f="p3" aria-pressed="false"><span class="vri">🌳</span><span class="vrt"><b class="zh">剪枝器的滑轮组</b><span class="en">the pruner's pulleys</span></span></button></div><div class="vask" data-f="s1" data-a="wheel" hidden><div class="vq"><span class="zh">✏️ 削笔机的曲柄和轴是哪一种简单机械？</span><span class="en">Which simple machine is the sharpener's crank and axle?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">曲柄转动时，轴带动齿轮和滚刀一起旋转。</div><div class="en">When the crank turns, the axle turns the gears and cutter with it.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="s2" data-a="gear" hidden><div class="vq"><span class="zh">✏️ 削笔机的齿轮是哪一种简单机械？</span><span class="en">Which simple machine is the sharpener's gears?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">齿轮系统让滚刀围绕铅笔旋转。</div><div class="en">The gear system spins the cutter round the pencil.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="s3" data-a="wedge" hidden><div class="vq"><span class="zh">✏️ 削笔机的滚刀是哪一种简单机械？</span><span class="en">Which simple machine is the sharpener's cutter?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">用锋利的滚刀将铅笔头削尖。</div><div class="en">The sharp cutter sharpens the pencil tip.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="w1" data-a="wheel" hidden><div class="vq"><span class="zh">⌚ 手表的柄轴是哪一种简单机械？</span><span class="en">Which simple machine is the watch's crown and stem?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">表把的柄轴带动齿轮转动表针。</div><div class="en">The crown's stem turns the gears that move the hands.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="w2" data-a="gear" hidden><div class="vq"><span class="zh">⌚ 手表的齿轮是哪一种简单机械？</span><span class="en">Which simple machine is the watch's gears?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">齿轮系统控制表针转动。</div><div class="en">The gear system controls how the hands turn.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="w3" data-a="screw" hidden><div class="vq"><span class="zh">⌚ 手表里的小螺丝是哪一种简单机械？</span><span class="en">Which simple machine is the tiny screws in the watch?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">螺旋嵌合手表内的零件。</div><div class="en">Screws hold the parts inside the watch together.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="p1" data-a="lever" hidden><div class="vq"><span class="zh">🌳 剪枝器的长把手是哪一种简单机械？</span><span class="en">Which simple machine is the pruner's long handles?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">杠杆减少修剪树枝所需的力。</div><div class="en">The lever reduces the force needed to cut branches.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="p2" data-a="wedge" hidden><div class="vq"><span class="zh">🌳 剪枝器的刀刃是哪一种简单机械？</span><span class="en">Which simple machine is the pruner's blades?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">用交错的刀刃修剪树枝。</div><div class="en">The crossing blades cut the branches.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div><div class="vask" data-f="p3" data-a="pulley" hidden><div class="vq"><span class="zh">🌳 剪枝器的滑轮组是哪一种简单机械？</span><span class="en">Which simple machine is the pruner's pulleys?</span></div><div class="vroles vgo3"><button type="button" class="vobj vopt" data-p="lever"><span class="vri">⚖️</span><span class="vrt"><b class="zh">杠杆</b><span class="en">lever</span></span></button><button type="button" class="vobj vopt" data-p="pulley"><span class="vri">🛞</span><span class="vrt"><b class="zh">滑轮</b><span class="en">pulley</span></span></button><button type="button" class="vobj vopt" data-p="wheel"><span class="vri">☸️</span><span class="vrt"><b class="zh">轮轴</b><span class="en">wheel and axle</span></span></button><button type="button" class="vobj vopt" data-p="gear"><span class="vri">⚙️</span><span class="vrt"><b class="zh">齿轮</b><span class="en">gear</span></span></button><button type="button" class="vobj vopt" data-p="wedge"><span class="vri">🔪</span><span class="vrt"><b class="zh">尖劈</b><span class="en">wedge</span></span></button><button type="button" class="vobj vopt" data-p="screw"><span class="vri">🔩</span><span class="vrt"><b class="zh">螺旋</b><span class="en">screw</span></span></button></div><div class="vfb" hidden></div><div class="vex vtb" hidden><div class="zh">滑轮组拉动弹簧，能够轻松、省力地控制刀刃开合。</div><div class="en">The pulleys pull the spring so the blades open and close easily, with less force.</div><span class="vtag bk">📗 课本 S6 p.209</span></div></div>
@@ -1241,4 +1297,306 @@ document.querySelectorAll('figure.lvis[data-vis=dsteps]').forEach(function(f){
    if(n>=6){msg('全对！这就是设计和改良工具的六个步骤。','All correct! These are the six steps to design and improve a tool.');f.querySelector('.vcon').hidden=false;}
    else msg('对！第 '+(n+1)+' 步是什么？','Right! What is step '+(n+1)+'?');}
   else{b.classList.remove('vno');void b.offsetWidth;b.classList.add('vno');msg('还不是这一步。想一想：先找出问题，再想方法、画图，然后评估、改良，最后分享。','Not this one yet. Think: find the problem first, then ideas and drawings, then evaluate and improve, and share last.');}};});});
-</script></body></html>
+</script><script>
+/* Phase 3: Unit 10 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u10'); if(!root) return;
+var svg=document.getElementById('vwl-svg'), dyn=document.getElementById('vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry (Phase 3 Unit 10) ---------- */
+var INK='#25303b', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||26)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function bil(x,y,zh,en,size,o){o=o||{}; size=size||26; return txt(x,y,zh,size,o)+txt(x,y+size*1.15,en,Math.max(14,size*0.7),{anchor:o.anchor,c:'#4a5563',w:400});}
+function pill(x,y,w,h,fill,stroke){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2.5"/>';}
+
+function sixEl(){
+  var s='';
+  s+=bil(260,38,'六种简单机械','The six simple machines',26,{c:CUR});
+  var items=[
+    ['杠杆','lever'],['滑轮','pulley'],['轮轴','wheel and axle'],
+    ['齿轮','gear'],['尖劈','wedge'],['螺旋','screw']
+  ];
+  items.forEach(function(it,i){
+    var col=i%3, row=Math.floor(i/3);
+    var x=18+col*168, y=78+row*118;
+    s+=pill(x,y,156,104,'#f4f7fb',CUR);
+    s+=txt(x+78,y+46,it[0],26,{c:CUR});
+    s+=txt(x+78,y+74,it[1],15,{c:'#4a5563',w:400});
+  });
+  s+=txt(260,340,'许多工具由两种或两种以上的简单机械组合而成',18);
+  s+=txt(260,366,'Many tools are made of two or more simple machines combined',15,{c:'#4a5563',w:400});
+  s+=txt(260,404,'简单机械组合起来，让工作更轻松',18,{c:GRN});
+  s+=txt(260,428,'Combined simple machines make work easier',14,{c:'#4a5563',w:400});
+  return s;
+}
+
+function clipEl(){
+  var s='';
+  s+=bil(260,38,'指甲钳','Nail clipper',28,{c:CUR});
+  // simple clipper drawing
+  // side view of a nail clipper: two lever handles joined at the left, cutting jaws at the right
+  s+='<path d="M118,168 C150,118 300,112 372,146 L372,164 C300,142 170,146 132,178 Z" fill="#d5dbe3" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M118,192 C150,242 300,248 372,214 L372,196 C300,218 170,214 132,182 Z" fill="#c3cad4" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<circle cx="124" cy="180" r="9" fill="#8b939c" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<path d="M372,146 L392,168 L372,164 Z" fill="#eef2f6" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<path d="M372,214 L392,192 L372,196 Z" fill="#eef2f6" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<path d="M150,150 C210,128 250,126 286,132" fill="none" stroke="#8b939c" stroke-width="3"/>';
+  s+=pill(28,268,220,120,'#fff6ee','#b45309');
+  s+=txt(138,300,'杠杆',24,{c:'#b45309'});
+  s+=txt(138,324,'lever',15,{c:'#4a5563',w:400});
+  s+=txt(138,352,'把手是杠杆',18);
+  s+=txt(138,374,'the handle is a lever',14,{c:'#4a5563',w:400});
+  s+=pill(272,268,220,120,'#fdecec','#b42318');
+  s+=txt(382,300,'尖劈',24,{c:'#b42318'});
+  s+=txt(382,324,'wedge',15,{c:'#4a5563',w:400});
+  s+=txt(382,352,'锋利的刀口是尖劈',18);
+  s+=txt(382,374,'the sharp edges are wedges',14,{c:'#4a5563',w:400});
+  s+=txt(260,422,'指甲钳 = 杠杆 + 尖劈',22,{c:GRN});
+  return s;
+}
+
+function sharpEl(){
+  var s='';
+  s+=bil(260,36,'手摇削笔机','Hand-crank pencil sharpener',26,{c:CUR});
+  s+='<rect x="196" y="78" width="128" height="86" rx="10" fill="#8ec5e8" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<circle cx="260" cy="121" r="22" fill="#e8eef4" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<path d="M324,110 L372,96 L372,146 L324,132 Z" fill="#c5ccd6" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<circle cx="372" cy="121" r="10" fill="#6b7280"/>';
+  var rows=[
+    ['轮轴','wheel and axle','曲柄转动时，轴带动齿轮和滚刀一起旋转','When the crank turns, the axle turns the gears and cutter','#eef7fd',CUR],
+    ['齿轮','gears','齿轮系统让滚刀围绕铅笔旋转','The gear system spins the cutter round the pencil','#f4f0ff','#5b3ea6'],
+    ['尖劈','wedge','用锋利的滚刀将铅笔头削尖','The sharp cutter sharpens the pencil tip','#fdecec','#b42318']
+  ];
+  rows.forEach(function(r,i){
+    var y=186+i*74;
+    s+=pill(18,y,484,66,r[4],r[5]);
+    s+=txt(78,y+30,r[0],22,{c:r[5]});
+    s+=txt(78,y+52,r[1],13,{c:'#4a5563',w:400});
+    s+=txt(140,y+28,r[2],16,{anchor:'start'});
+    s+=txt(140,y+50,r[3],13,{anchor:'start',c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+function moreEl(){
+  var s='';
+  s+=bil(260,36,'更多组合','More combinations',26,{c:CUR});
+  s+=pill(16,70,488,150,'#fff8ee','#b45309');
+  s+=txt(260,100,'手表 = 轮轴 + 齿轮 + 螺旋',22,{c:'#b45309'});
+  s+=txt(260,124,'watch = wheel and axle + gears + screws',15,{c:'#4a5563',w:400});
+  s+=txt(260,154,'柄轴带动齿轮转动表针；齿轮控制表针转动',16);
+  s+=txt(260,176,'螺旋嵌合手表内的零件',16);
+  s+=txt(260,200,'The stem turns the gears; screws hold the parts together',13,{c:'#4a5563',w:400});
+
+  s+=pill(16,234,488,150,'#eef7fd',CUR);
+  s+=txt(260,264,'剪枝器 = 杠杆 + 尖劈 + 滑轮',22,{c:CUR});
+  s+=txt(260,288,'tree pruner = lever + wedge + pulley',15,{c:'#4a5563',w:400});
+  s+=txt(260,318,'杠杆减少修剪树枝所需的力；尖劈修剪树枝',16);
+  s+=txt(260,340,'滑轮组能轻松、省力地控制刀刃开合',16);
+  s+=txt(260,364,'Lever reduces effort; wedge cuts; pulley controls the blades',13,{c:'#4a5563',w:400});
+  s+=txt(260,416,'手推车 = 杠杆 + 轮轴',20,{c:GRN});
+  s+=txt(260,438,'wheelbarrow = lever + wheel and axle',14,{c:'#4a5563',w:400});
+  return s;
+}
+
+function susEl(){
+  var s='';
+  s+=bil(260,34,'可永续使用的工具','Tools that can be used sustainably',24,{c:CUR});
+  s+=txt(260,86,'制造时需考量：',18);
+  var items=[
+    ['① 适当的材料','suitable materials'],
+    ['② 使用寿命','lifespan'],
+    ['③ 维修与保养费用','repair and maintenance cost'],
+    ['④ 制作成本','production cost'],
+    ['⑤ 环保性','eco-friendliness'],
+    ['⑥ 安全性','safety']
+  ];
+  items.forEach(function(it,i){
+    var col=i%2, row=Math.floor(i/2);
+    var x=16+col*250, y=96+row*78;
+    s+=pill(x,y,238,68,'#f4fbf6',GRN);
+    s+=txt(x+119,y+30,it[0],18,{c:GRN});
+    s+=txt(x+119,y+52,it[1],13,{c:'#4a5563',w:400});
+  });
+  s+=txt(260,348,'别误会：常见工具不只是一种简单机械',18,{c:AMB});
+  s+=txt(260,372,'Wrong idea: a common tool is only one simple machine',14,{c:'#4a5563',w:400});
+  s+=txt(260,400,'任何一种简单机械损坏，工具都无法正常操作',17);
+  s+=txt(260,424,'If any one simple machine breaks, the tool cannot work',13,{c:'#4a5563',w:400});
+  return s;
+}
+
+function recapEl(){
+  var s='';
+  s+=pill(16,14,488,64,'#e8f6ec',GRN);
+  s+=txt(260,40,'工具是简单机械组成的团队',22,{c:GRN});
+  s+=txt(260,64,'A tool is a team of simple machines',15,{c:'#4a5563',w:400});
+  var rows=[
+    ['指甲钳','nail clipper','杠杆 + 尖劈','lever + wedge'],
+    ['手摇削笔机','pencil sharpener','轮轴 + 齿轮 + 尖劈','wheel and axle + gears + wedge'],
+    ['手表','watch','轮轴 + 齿轮 + 螺旋','wheel and axle + gears + screws'],
+    ['剪枝器','tree pruner','杠杆 + 尖劈 + 滑轮','lever + wedge + pulley'],
+    ['可永续使用','sustainable','材料、寿命、费用、成本、环保、安全','materials, lifespan, cost, eco, safety']
+  ];
+  rows.forEach(function(r,i){
+    var y=92+i*66;
+    s+=pill(16,y,488,58,'#f7fafc',CUR);
+    s+=txt(110,y+26,r[0],18,{c:CUR});
+    s+=txt(110,y+46,r[1],13,{c:'#4a5563',w:400});
+    s+=txt(200,y+26,r[2],16,{anchor:'start'});
+    s+=txt(200,y+46,r[3],13,{anchor:'start',c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+chapter('简单机械的组合 Combining simple machines');
+
+step(7,{zh:'工具帮助我们完成工作。许多工具由一种或几种简单机械组成。课本的六种简单机械是：杠杆、滑轮、轮轴、齿轮、尖劈、螺旋。',
+ en:'Tools help us do work. Many tools are made of one or more simple machines. The textbook’s six simple machines are the lever, pulley, wheel and axle, gear, wedge and screw.',
+ src:'📗 课本 S6 p.206-207'},function(S,u){
+  add(S,seg(u,0,.3),'six',{type:'six'});
+});
+
+step(7,{zh:'指甲钳由杠杆和尖劈组成。把手是杠杆，锋利的刀口是尖劈。它们一起工作，就能轻松地修剪指甲。',
+ en:'A nail clipper is made of a lever and a wedge. The handle is a lever; the sharp edges are wedges. Working together, they make cutting nails easy.',
+ src:'📗 课本 S6 p.207'},function(S,u){
+  del(S,seg(u,0,.2),'six');
+  add(S,seg(u,.15,.45),'clip',{type:'clip'});
+});
+
+step(8,{zh:'手摇削笔机由三种简单机械组成：轮轴（曲柄转动时，轴带动齿轮和滚刀一起旋转）、齿轮（让滚刀围绕铅笔旋转）和尖劈（锋利的滚刀将铅笔头削尖）。',
+ en:'A hand-crank pencil sharpener combines three simple machines: wheel and axle (the crank turns the axle, gears and cutter), gears (spin the cutter round the pencil) and wedge (the sharp cutter sharpens the pencil).',
+ src:'📗 课本 S6 p.209'},function(S,u){
+  del(S,seg(u,0,.2),'clip');
+  add(S,seg(u,.15,.45),'sharp',{type:'sharp'});
+});
+
+step(8,{zh:'手表由轮轴、齿轮和螺旋组成。剪枝器由杠杆、尖劈和滑轮组成。手推车由杠杆和轮轴组成。剪刀、玩具车也由多种简单机械组成。',
+ en:'A watch combines wheel and axle, gears and screws. A tree pruner combines lever, wedge and pulley. A wheelbarrow combines lever and wheel and axle. Scissors and toy cars combine several too.',
+ src:'📗 课本 S6 p.209-210'},function(S,u){
+  del(S,seg(u,0,.2),'sharp');
+  add(S,seg(u,.15,.45),'more',{type:'more'});
+});
+
+step(8,{zh:'别误会：指甲钳、削笔机这些常见工具不只是一种简单机械，而是两种或两种以上的简单机械组合起来。每一种都有功用，缺一不可。一台机械组合里的任何一种简单机械损坏，都会使该工具无法正常操作。制造可永续使用的工具时，需考量适当的材料、使用寿命、维修与保养费用、制作成本、环保性和安全性。',
+ en:'Don’t be fooled: common tools such as a nail clipper or a sharpener are not just one simple machine. They combine two or more. Each has a job, and none can be missing. If any simple machine in the combination breaks, the tool cannot work properly. A sustainable tool considers suitable materials, lifespan, repair and maintenance cost, production cost, eco-friendliness and safety.',
+ src:'📗 课本 S6 p.210-212、p.214'},function(S,u){
+  del(S,seg(u,0,.2),'more');
+  add(S,seg(u,.15,.4),'sus',{type:'sus'});
+  add(S,seg(u,.5,.75),'misc',{type:'flag'});
+});
+
+step(6,{zh:'许多工具由两种或两种以上的简单机械组合而成。指甲钳 = 杠杆 + 尖劈；削笔机 = 轮轴 + 齿轮 + 尖劈。每种简单机械都有功用，缺一不可。可永续使用的工具要耐用、安全，也不浪费资源。现在轮到你自己试试！',
+ en:'Many tools combine two or more simple machines. Nail clipper = lever + wedge; sharpener = wheel and axle + gears + wedge. Each simple machine has a job, and none can be missing. A sustainable tool is durable, safe and does not waste resources. Now try it yourself!',
+ src:'📗 课本 S6 p.207-214'},function(S,u){
+  del(S,seg(u,0,.2),'sus'); del(S,seg(u,0,.2),'misc');
+  add(S,seg(u,.2,.5),'rc',{type:'recap'});
+});
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+function render(S){
+  var ids=Object.keys(S);
+  var out='', miscOn=false;
+  ids.forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='six') g+=sixEl();
+    else if(it.type==='clip') g+=clipEl();
+    else if(it.type==='sharp') g+=sharpEl();
+    else if(it.type==='more') g+=moreEl();
+    else if(it.type==='sus') g+=susEl();
+    else if(it.type==='recap') g+=recapEl();
+    else if(it.type==='flag'){ miscOn=true; }
+    g+='</g>';
+    out+=g;
+  });
+  dyn.innerHTML=out;
+  document.getElementById('vwl-misc').hidden=!miscOn;
+}
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-cz').textContent=b.cap.zh; $('vwl-ce').textContent=b.cap.en; $('vwl-src').textContent=b.cap.src;
+  $('vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-back').disabled=(i===0);
+  $('vwl-next').disabled=(i===BEATS.length-1);
+  $('vwl-try').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="combo"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
