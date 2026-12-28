@@ -222,6 +222,77 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis .vhq{fill:#fff;stroke:#c9d2dc;stroke-width:1;transition:fill .15s}.lvis .vhq.on{fill:#ff8a65;stroke:#d1503a}
 .lvis .vsl-row{display:flex;gap:10px;align-items:center;margin:6px 0}.lvis .vsl-row .vbtn{flex:0 0 48px;font-size:24px;font-weight:800;border-radius:50%;padding:0}
 .lvis .vrange{flex:1;min-width:0;min-height:48px;accent-color:#d1503a;touch-action:pan-y}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-math,#b23a26);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-math,#b23a26)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit02-fractions-decimals-percentages/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95;display:inline-flex;align-items:center;min-height:44px">🏠 首页 Home</a></p><h1><span class="uic">🍕</span>单元 2：分数、小数与百分比<small>Unit 2: Fractions, Decimals and Percentages</small></h1>
@@ -264,7 +335,23 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ab53" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag53" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao53" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><text x="320" y="34" text-anchor="middle" font-size="22" fill="#25303b" font-weight="700" >2/3 × 3/4 = ?</text><rect x="200" y="60" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="260" y="60" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="320" y="60" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="380" y="60" width="60" height="70" fill="#fff" stroke="#25303b" stroke-width="2"/><rect x="200" y="130" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="260" y="130" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="320" y="130" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="380" y="130" width="60" height="70" fill="#fff" stroke="#25303b" stroke-width="2"/><rect x="200" y="200" width="60" height="70" fill="#f7c9a8" stroke="#25303b" stroke-width="2"/><rect x="260" y="200" width="60" height="70" fill="#f7c9a8" stroke="#25303b" stroke-width="2"/><rect x="320" y="200" width="60" height="70" fill="#f7c9a8" stroke="#25303b" stroke-width="2"/><rect x="380" y="200" width="60" height="70" fill="#fff" stroke="#25303b" stroke-width="2"/></svg><div class="acap"><div class="zh">深色有 <b>6 格</b>，整体有 <b>12 格</b>：6/12 = <b>1/2</b>。分子×分子，分母×分母，再化简。</div><div class="en"><b>6</b> dark boxes out of <b>12</b>: 6/12 = <b>1/2</b>. Numerator × numerator, denominator × denominator, then simplify.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 4</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="lvis" data-vis="fracarea" data-st="0"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">选一题。先把第一个分数涂黄色（直的），再把第二个分数涂蓝色（横的）。两色重叠的绿色部分就是答案。</div><div class="en">Pick a question. Colour the first fraction yellow (columns), then the second blue (rows). The green overlap is the answer.</div></span></div><div class="vrow"><button type="button" class="vbtn vfac" data-i="0" aria-pressed="true"><span class="vfr"><i>3</i><i>4</i></span> × <span class="vfr"><i>3</i><i>5</i></span><span class="en">p.53</span></button><button type="button" class="vbtn vfac" data-i="1" aria-pressed="false"><span class="vfr"><i>2</i><i>3</i></span> × <span class="vfr"><i>3</i><i>4</i></span><span class="en">p.53-55</span></button></div><svg class="vsvg vfa" data-i="0" viewBox="0 0 340 178" role="img" aria-label="面积模型 area model"><rect class="vy" x="50.0" y="12" width="60.0" height="150" fill="#ffe066"/><rect class="vy" x="110.0" y="12" width="60.0" height="150" fill="#ffe066"/><rect class="vy" x="170.0" y="12" width="60.0" height="150" fill="#ffe066"/><rect class="vy" x="230.0" y="12" width="60.0" height="150" fill="none"/><rect class="vb" x="50" y="12.0" width="240" height="30.0" fill="#6fa8ff"/><rect class="vb" x="50" y="42.0" width="240" height="30.0" fill="#6fa8ff"/><rect class="vb" x="50" y="72.0" width="240" height="30.0" fill="#6fa8ff"/><rect class="vb" x="50" y="102.0" width="240" height="30.0" fill="none"/><rect class="vb" x="50" y="132.0" width="240" height="30.0" fill="none"/><rect class="vg" x="50.0" y="12.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="50.0" y="42.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="50.0" y="72.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="110.0" y="12.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="110.0" y="42.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="110.0" y="72.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="170.0" y="12.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="170.0" y="42.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="170.0" y="72.0" width="60.0" height="30.0" fill="#4caf50"/><line x1="50.0" y1="12" x2="50.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="110.0" y1="12" x2="110.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="170.0" y1="12" x2="170.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="230.0" y1="12" x2="230.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="290.0" y1="12" x2="290.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="50" y1="12.0" x2="290" y2="12.0" stroke="#25303b" stroke-width="2"/><line x1="50" y1="42.0" x2="290" y2="42.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="72.0" x2="290" y2="72.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="102.0" x2="290" y2="102.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="132.0" x2="290" y2="132.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="162.0" x2="290" y2="162.0" stroke="#25303b" stroke-width="2"/><text class="vyl" x="140.0" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#8a6500">3/4</text><text class="vbl" x="42" y="61.0" text-anchor="end" font-size="12" font-weight="700" fill="#1d4f9c">3/5</text></svg><svg class="vsvg vfa" data-i="1" viewBox="0 0 340 178" role="img" aria-label="面积模型 area model" hidden><rect class="vy" x="50.0" y="12" width="80.0" height="150" fill="#ffe066"/><rect class="vy" x="130.0" y="12" width="80.0" height="150" fill="#ffe066"/><rect class="vy" x="210.0" y="12" width="80.0" height="150" fill="none"/><rect class="vb" x="50" y="12.0" width="240" height="37.5" fill="#6fa8ff"/><rect class="vb" x="50" y="49.5" width="240" height="37.5" fill="#6fa8ff"/><rect class="vb" x="50" y="87.0" width="240" height="37.5" fill="#6fa8ff"/><rect class="vb" x="50" y="124.5" width="240" height="37.5" fill="none"/><rect class="vg" x="50.0" y="12.0" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="50.0" y="49.5" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="50.0" y="87.0" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="130.0" y="12.0" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="130.0" y="49.5" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="130.0" y="87.0" width="80.0" height="37.5" fill="#4caf50"/><line x1="50.0" y1="12" x2="50.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="130.0" y1="12" x2="130.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="210.0" y1="12" x2="210.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="290.0" y1="12" x2="290.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="50" y1="12.0" x2="290" y2="12.0" stroke="#25303b" stroke-width="2"/><line x1="50" y1="49.5" x2="290" y2="49.5" stroke="#25303b" stroke-width="1"/><line x1="50" y1="87.0" x2="290" y2="87.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="124.5" x2="290" y2="124.5" stroke="#25303b" stroke-width="1"/><line x1="50" y1="162.0" x2="290" y2="162.0" stroke="#25303b" stroke-width="2"/><text class="vyl" x="130.0" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#8a6500">2/3</text><text class="vbl" x="42" y="72.2" text-anchor="end" font-size="12" font-weight="700" fill="#1d4f9c">3/4</text></svg><div class="vrow"><button type="button" class="vbtn vfay">① 涂黄色<span class="en">Yellow</span></button><button type="button" class="vbtn vfab" disabled>② 涂蓝色<span class="en">Blue</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vfat"><span class="zh">先按 ① 涂黄色。</span><span class="en">Press ① Yellow first.</span></div></div><div class="vcon" hidden><div class="zh">分数乘分数：<b>分子乘分子，分母乘分母</b>，再约简。“的”表示乘，例如 3/4 的 3/5 = 3/4 × 3/5。</div><div class="en">Fraction × fraction: <b>top × top, bottom × bottom</b>, then simplify. “of” means ×: 3/4 of 3/5 = 3/4 × 3/5.</div></div><div class="src">📗 课本 S4 p.53-55</div></figure><div class="misc"><b>🚫 别误会！</b> <span class="en">Don't be fooled!</span><div class="mw">❌ <span class="zh">分母要相加。</span><span class="en">Add the denominators.</span></div><div class="mr">✅ <span class="zh">乘法时分母<mark>相乘</mark>；只有加减时才要通分。</span><span class="en">In multiplication the denominators are <mark>multiplied</mark>; common denominators are only for + and −.</span></div></div><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">1/2 × 6/7 = ?</div><div class="en">1/2 × 6/7 = ?</div></div><div class="lopts"><button class="lo" data-k="0">7/9<span class="en"></span></button><button class="lo" data-k="1">3/7<span class="en"></span></button><button class="lo" data-k="2">6/14<span class="en"></span></button><button class="lo" data-k="3">6/7<span class="en"></span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">6/14 约分 = 3/7（6/14 没有化简）。</div><div class="en">6/14 simplifies to 3/7.</div></div></div><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">为什么两个真分数相乘，答案会变小？</div><div class="en">Why does multiplying two proper fractions give a smaller answer?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">因为是“取一部分的一部分”：一部分（小于 1）再取一部分，当然更小。</div><div class="en">Because it&#x27;s “part of a part”: taking part of something less than 1 makes it smaller still.</div></div></div><div class="lsrc">S4 p.53-55</div></div>
+</defs><rect x="0" y="0" width="640" height="340" rx="14" fill="#ffffff"/><text x="320" y="34" text-anchor="middle" font-size="22" fill="#25303b" font-weight="700" >2/3 × 3/4 = ?</text><rect x="200" y="60" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="260" y="60" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="320" y="60" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="380" y="60" width="60" height="70" fill="#fff" stroke="#25303b" stroke-width="2"/><rect x="200" y="130" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="260" y="130" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="320" y="130" width="60" height="70" fill="#d1503a" stroke="#25303b" stroke-width="2"/><rect x="380" y="130" width="60" height="70" fill="#fff" stroke="#25303b" stroke-width="2"/><rect x="200" y="200" width="60" height="70" fill="#f7c9a8" stroke="#25303b" stroke-width="2"/><rect x="260" y="200" width="60" height="70" fill="#f7c9a8" stroke="#25303b" stroke-width="2"/><rect x="320" y="200" width="60" height="70" fill="#f7c9a8" stroke="#25303b" stroke-width="2"/><rect x="380" y="200" width="60" height="70" fill="#fff" stroke="#25303b" stroke-width="2"/></svg><div class="acap"><div class="zh">深色有 <b>6 格</b>，整体有 <b>12 格</b>：6/12 = <b>1/2</b>。分子×分子，分母×分母，再化简。</div><div class="en"><b>6</b> dark boxes out of <b>12</b>: 6/12 = <b>1/2</b>. Numerator × numerator, denominator × denominator, then simplify.</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 4</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="vwl" id="vwl-u2" data-vwl="u2">
+<div class="vwl-head"><b>👀 一步一步看：分数乘分数：3/4 × 3/5</b> <span class="en">Watch step by step: Fraction × fraction: 3/4 × 3/5</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 360" role="img" aria-label="一步一步看：用面积图，先涂 3/5，再涂 3/4，重叠的 9 格就是 9/20。Step by step: use an area model, colour 3/5, then 3/4; the 9 overlapping squares give 9/20." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">分子加分子、分母加分母：(3 + 3)/(4 + 5) = 6/9。</span><span class="en">Wrong idea: add numerators and add denominators: (3 + 3)/(4 + 5) = 6/9.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">分子乘分子、分母乘分母：(3 × 3)/(4 × 5) = 9/20。</span><span class="en">Right idea: multiply numerator by numerator and denominator by denominator: (3 × 3)/(4 × 5) = 9/20.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：3/4 × 3/5 等于多少？</div><div class="en">Think: what is 3/4 × 3/5?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">9/20</button><button type="button" class="vwl-chkb" data-ok="0">6/9</button><button type="button" class="vwl-chkb" data-ok="0">6/20</button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis" data-vis="fracarea" data-st="0"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">选一题。先把第一个分数涂黄色（直的），再把第二个分数涂蓝色（横的）。两色重叠的绿色部分就是答案。</div><div class="en">Pick a question. Colour the first fraction yellow (columns), then the second blue (rows). The green overlap is the answer.</div></span></div><div class="vrow"><button type="button" class="vbtn vfac" data-i="0" aria-pressed="true"><span class="vfr"><i>3</i><i>4</i></span> × <span class="vfr"><i>3</i><i>5</i></span><span class="en">p.53</span></button><button type="button" class="vbtn vfac" data-i="1" aria-pressed="false"><span class="vfr"><i>2</i><i>3</i></span> × <span class="vfr"><i>3</i><i>4</i></span><span class="en">p.53-55</span></button></div><svg class="vsvg vfa" data-i="0" viewBox="0 0 340 178" role="img" aria-label="面积模型 area model"><rect class="vy" x="50.0" y="12" width="60.0" height="150" fill="#ffe066"/><rect class="vy" x="110.0" y="12" width="60.0" height="150" fill="#ffe066"/><rect class="vy" x="170.0" y="12" width="60.0" height="150" fill="#ffe066"/><rect class="vy" x="230.0" y="12" width="60.0" height="150" fill="none"/><rect class="vb" x="50" y="12.0" width="240" height="30.0" fill="#6fa8ff"/><rect class="vb" x="50" y="42.0" width="240" height="30.0" fill="#6fa8ff"/><rect class="vb" x="50" y="72.0" width="240" height="30.0" fill="#6fa8ff"/><rect class="vb" x="50" y="102.0" width="240" height="30.0" fill="none"/><rect class="vb" x="50" y="132.0" width="240" height="30.0" fill="none"/><rect class="vg" x="50.0" y="12.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="50.0" y="42.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="50.0" y="72.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="110.0" y="12.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="110.0" y="42.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="110.0" y="72.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="170.0" y="12.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="170.0" y="42.0" width="60.0" height="30.0" fill="#4caf50"/><rect class="vg" x="170.0" y="72.0" width="60.0" height="30.0" fill="#4caf50"/><line x1="50.0" y1="12" x2="50.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="110.0" y1="12" x2="110.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="170.0" y1="12" x2="170.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="230.0" y1="12" x2="230.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="290.0" y1="12" x2="290.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="50" y1="12.0" x2="290" y2="12.0" stroke="#25303b" stroke-width="2"/><line x1="50" y1="42.0" x2="290" y2="42.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="72.0" x2="290" y2="72.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="102.0" x2="290" y2="102.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="132.0" x2="290" y2="132.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="162.0" x2="290" y2="162.0" stroke="#25303b" stroke-width="2"/><text class="vyl" x="140.0" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#8a6500">3/4</text><text class="vbl" x="42" y="61.0" text-anchor="end" font-size="12" font-weight="700" fill="#1d4f9c">3/5</text></svg><svg class="vsvg vfa" data-i="1" viewBox="0 0 340 178" role="img" aria-label="面积模型 area model" hidden><rect class="vy" x="50.0" y="12" width="80.0" height="150" fill="#ffe066"/><rect class="vy" x="130.0" y="12" width="80.0" height="150" fill="#ffe066"/><rect class="vy" x="210.0" y="12" width="80.0" height="150" fill="none"/><rect class="vb" x="50" y="12.0" width="240" height="37.5" fill="#6fa8ff"/><rect class="vb" x="50" y="49.5" width="240" height="37.5" fill="#6fa8ff"/><rect class="vb" x="50" y="87.0" width="240" height="37.5" fill="#6fa8ff"/><rect class="vb" x="50" y="124.5" width="240" height="37.5" fill="none"/><rect class="vg" x="50.0" y="12.0" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="50.0" y="49.5" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="50.0" y="87.0" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="130.0" y="12.0" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="130.0" y="49.5" width="80.0" height="37.5" fill="#4caf50"/><rect class="vg" x="130.0" y="87.0" width="80.0" height="37.5" fill="#4caf50"/><line x1="50.0" y1="12" x2="50.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="130.0" y1="12" x2="130.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="210.0" y1="12" x2="210.0" y2="162" stroke="#25303b" stroke-width="1"/><line x1="290.0" y1="12" x2="290.0" y2="162" stroke="#25303b" stroke-width="2"/><line x1="50" y1="12.0" x2="290" y2="12.0" stroke="#25303b" stroke-width="2"/><line x1="50" y1="49.5" x2="290" y2="49.5" stroke="#25303b" stroke-width="1"/><line x1="50" y1="87.0" x2="290" y2="87.0" stroke="#25303b" stroke-width="1"/><line x1="50" y1="124.5" x2="290" y2="124.5" stroke="#25303b" stroke-width="1"/><line x1="50" y1="162.0" x2="290" y2="162.0" stroke="#25303b" stroke-width="2"/><text class="vyl" x="130.0" y="177" text-anchor="middle" font-size="12" font-weight="700" fill="#8a6500">2/3</text><text class="vbl" x="42" y="72.2" text-anchor="end" font-size="12" font-weight="700" fill="#1d4f9c">3/4</text></svg><div class="vrow"><button type="button" class="vbtn vfay">① 涂黄色<span class="en">Yellow</span></button><button type="button" class="vbtn vfab" disabled>② 涂蓝色<span class="en">Blue</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vfat"><span class="zh">先按 ① 涂黄色。</span><span class="en">Press ① Yellow first.</span></div></div><div class="vcon" hidden><div class="zh">分数乘分数：<b>分子乘分子，分母乘分母</b>，再约简。“的”表示乘，例如 3/4 的 3/5 = 3/4 × 3/5。</div><div class="en">Fraction × fraction: <b>top × top, bottom × bottom</b>, then simplify. “of” means ×: 3/4 of 3/5 = 3/4 × 3/5.</div></div><div class="src">📗 课本 S4 p.53-55</div></figure><div class="misc"><b>🚫 别误会！</b> <span class="en">Don't be fooled!</span><div class="mw">❌ <span class="zh">分母要相加。</span><span class="en">Add the denominators.</span></div><div class="mr">✅ <span class="zh">乘法时分母<mark>相乘</mark>；只有加减时才要通分。</span><span class="en">In multiplication the denominators are <mark>multiplied</mark>; common denominators are only for + and −.</span></div></div><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">1/2 × 6/7 = ?</div><div class="en">1/2 × 6/7 = ?</div></div><div class="lopts"><button class="lo" data-k="0">7/9<span class="en"></span></button><button class="lo" data-k="1">3/7<span class="en"></span></button><button class="lo" data-k="2">6/14<span class="en"></span></button><button class="lo" data-k="3">6/7<span class="en"></span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">6/14 约分 = 3/7（6/14 没有化简）。</div><div class="en">6/14 simplifies to 3/7.</div></div></div><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">为什么两个真分数相乘，答案会变小？</div><div class="en">Why does multiplying two proper fractions give a smaller answer?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">因为是“取一部分的一部分”：一部分（小于 1）再取一部分，当然更小。</div><div class="en">Because it&#x27;s “part of a part”: taking part of something less than 1 makes it smaller still.</div></div></div><div class="lsrc">S4 p.53-55</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh">分数乘法 = <mark>取一部分</mark>：分子乘分子，分母乘分母，再约分。</div><div class="en">Multiplying fractions = <mark>taking a part</mark>: top × top, bottom × bottom, simplify.</div></div>
 <div class="xb" data-i="0" data-kw="[[&quot;一部分&quot;, &quot;a part&quot;, &quot;部分&quot;], [&quot;分子&quot;, &quot;numerator&quot;], [&quot;分母&quot;, &quot;denominator&quot;], [&quot;约分&quot;, &quot;simplify&quot;]]"><div class="bt">🗣️ 用自己的话说一说 <span class="en">Explain it back</span></div><div class="zh">说一说：为什么 2/3 × 3/4 的答案比 3/4 小？</div><div class="en">Explain why 2/3 × 3/4 is less than 3/4.</div><div class="xbw"><textarea class="xbt" placeholder="用你自己的话写（或按 🎤 说出来）。 Write it in your own words (or tap 🎤 and say it)."></textarea><div class="xbb"><button class="btn alt xbmic" hidden>🎤 说出来 Say it</button><button class="btn xbgo">✅ 对照参考答案 Compare</button></div><div class="xbr" hidden><div class="xbm"><b class="kwl">⭐ 参考答案 Model answer</b><div class="zh">因为是<mark>取 3/4 的 2/3</mark>（一部分的一部分）；<mark>分子乘分子、分母乘分母</mark>得 6/12，<mark>约分</mark>成 1/2。</div><div class="en">Because it&#x27;s <mark>2/3 of 3/4</mark> (a part of a part); <mark>top × top, bottom × bottom</mark> gives 6/12, which <mark>simplifies</mark> to 1/2.</div></div><div class="xbk"><div class="xbkh">🔑 你用到了哪些关键词？（自动打勾，你也可以自己改） <span class="en">Which keywords did you use? (ticked automatically – you can change them)</span></div><label class="xbkw"><input type="checkbox" data-k="0"> <b>一部分</b> <span class="en">a part</span></label><label class="xbkw"><input type="checkbox" data-k="1"> <b>分子</b> <span class="en">numerator</span></label><label class="xbkw"><input type="checkbox" data-k="2"> <b>分母</b> <span class="en">denominator</span></label><label class="xbkw"><input type="checkbox" data-k="3"> <b>约分</b> <span class="en">simplify</span></label><div class="xbs"></div></div></div></div></div>
 <div class="readrow"><button class="ld" data-l="0">☐ 我学会了这一课 I've learned this lesson</button></div></section>
@@ -632,4 +719,290 @@ document.querySelectorAll('figure.lvis[data-vis=ratioblk]').forEach(function(f){
  go.onclick=function(){var T=txt();if(s>=4)return;var h=[];for(var k=0;k<=s;k++)h.push(T[k]);s++;
   f.querySelector('.vpbt').innerHTML=h.map(function(x){return '<span class="zh">'+x[0]+'</span><span class="en">'+x[1]+'</span>'}).join('');
   if(s>=4){go.disabled=true;f.querySelector('.vcon').hidden=false;f.dataset.done='1'}};});
-</script></body></html>
+</script><script>
+/* Phase 1: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u2'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Unit 2: 分数 × 分数, area overlap 3/4 × 3/5 = 9/20 (textbook S4 p.53) ---------- */
+var U2_INFO = {
+  q:{zh:'剩下的班兰糯米糕有 3/4，把其中的 3/5 分给朋友。问：朋友获得几分之几？', en:'3/4 of the pandan cake is left, and 3/5 of that is given to a friend. How much of the cake does the friend get?'},
+  first:{zh:'先把 3/5 涂色：把正方形分成 5 等份，涂其中 3 份。', en:'Colour 3/5 first: split the square into 5 equal parts and colour 3 of them.'},
+  second:{zh:'再把 3/4 涂色：把正方形分成 4 等份，涂其中 3 份。', en:'Then colour 3/4: split the square into 4 equal parts and colour 3 of them.'},
+  over:{zh:'两种颜色重叠的部分就是答案：9/20。', en:'The part where the two colours overlap is the answer: 9/20.'},
+  rule:{zh:'分子乘分子，分母乘分母：3/4 × 3/5 = (3 × 3)/(4 × 5) = 9/20。', en:'Multiply numerators, multiply denominators: 3/4 × 3/5 = (3 × 3)/(4 × 5) = 9/20.'}
+};
+var GX=200, GY=78, CW=56, RH=52, NC=5, NR=4;
+function title2(s){ return txt(340,44,s,36,{c:'#b23a26'}); }
+function note2(){ return txt(340,348,'示意图，不按比例 · drawing, not to scale',34,{c:INK2,w:400}); }
+function grid2(cols, rows, overlap){
+  var s='', r, c;
+  for(r=0;r<NR;r++) for(c=0;c<NC;c++){
+    var fill='#ffffff';
+    var inC = cols && c<3, inR = rows && r<3;
+    if(overlap && inC && inR) fill='#bfe3c8';
+    else if(inC && inR) fill='#d8ecc0'; /* step 3: yellow + blue together, before the overlap is named green */
+    else if(inC) fill='#fff1a8';
+    else if(inR) fill='#cfe0f5';
+    s+='<rect x="'+(GX+c*CW)+'" y="'+(GY+r*RH)+'" width="'+CW+'" height="'+RH+'" fill="'+fill+'" stroke="'+INK+'" stroke-width="2"/>';
+  }
+  s+='<rect x="'+GX+'" y="'+GY+'" width="'+(NC*CW)+'" height="'+(NR*RH)+'" fill="none" stroke="'+INK+'" stroke-width="4"/>';
+  return s;
+}
+function u2s1(){
+  var s=title2('分数乘分数');
+  s+=box(70,78,540,100,'#fff7e0','#b23a26',16,3)+txt(340,144,'3/4 × 3/5 = ?',52,{c:'#b23a26'});
+  s+=txt(340,240,'剩下的班兰糯米糕有 3/4，',34);
+  s+=txt(340,290,'把其中的 3/5 分给朋友。',34);
+  return s+note2();
+}
+function u2s2(){
+  var s=title2('先涂 3/5');
+  s+=grid2(true,false,false);
+  s+=txt(340,GY+NR*RH+40,'3/5：5 列中的 3 列',34,{c:'#8a6500'});
+  s+=txt(100,190,'黄色',34,{c:'#8a6500'})+txt(100,230,'yellow',34,{c:INK2,w:400});
+  return s+note2();
+}
+function u2s3(){
+  var s=title2('再涂 3/4');
+  s+=grid2(true,true,false);
+  s+=txt(100,170,'蓝色',34,{c:CUR})+txt(100,210,'blue',34,{c:INK2,w:400});
+  s+=txt(580,170,'3/4',34,{c:CUR})+txt(580,212,'4 行',34,{c:CUR})+txt(580,248,'中的',34,{c:CUR})+txt(580,284,'3 行',34,{c:CUR});
+  return s+note2();
+}
+function u2s4(){
+  var s=title2('重叠的部分是答案');
+  s+=grid2(true,true,true);
+  s+=txt(96,180,'绿色',34,{c:GRN})+txt(96,220,'重叠',34,{c:GRN});
+  s+=txt(580,160,'9 格',34,{c:GRN})+txt(580,204,'共 20 格',34,{c:INK});
+  s+=txt(580,256,'= 9/20',36,{c:GRN});
+  return s+note2();
+}
+function u2s5(){
+  var s=title2('比一比：哪一个对？');
+  s+=box(16,64,318,262,'#fff4d6','#9a6a00');
+  s+=txt(175,108,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,158,'分子加分子，',34);
+  s+=txt(175,200,'分母加分母',34);
+  s+=txt(175,252,'(3+3)/(4+5) = 6/9',34,{c:AMB});
+  s+='<line x1="60" y1="242" x2="292" y2="242" stroke="'+AMB+'" stroke-width="4"/>';
+  s+=box(346,64,318,262,'#e3f6ea',GRN);
+  s+=txt(505,108,'✔ 正确',34,{c:GRN});
+  s+=txt(505,156,'分子乘分子，',34);
+  s+=txt(505,198,'分母乘分母',34);
+  s+=txt(505,250,'(3×3)/(4×5) = 9/20',34,{c:GRN});
+  s+=txt(505,296,'重叠 9 格，共 20 格',34);
+  return s;
+}
+function u2s6(){
+  var s=title2('小结：重叠的部分');
+  s+=grid2(true,true,true);
+  s+=txt(100,190,'9/20',40,{c:GRN});
+  s+=txt(340,GY+NR*RH+42,'3/4 × 3/5 = 9/20',36,{c:'#b23a26'});
+  return s;
+}
+var U2_BOX={s1:[70,78,540,100], s2:[GX,GY,3*CW,NR*RH], s3:[GX,GY,NC*CW,3*RH], s4:[GX,GY,3*CW,3*RH], s6:[GX,GY,NC*CW,NR*RH]};
+function drawU2(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=u2s1(); if(it.hl) g+=hlr(U2_BOX.s1); taps.push(['q','题目','question']); }
+    else if(it.type==='s2'){ g+=u2s2(); if(it.hl) g+=hlr(U2_BOX.s2); taps.push(['first','先涂 3/5','colour 3/5']); }
+    else if(it.type==='s3'){ g+=u2s3(); if(it.hl) g+=hlr(U2_BOX.s3); taps.push(['second','再涂 3/4','colour 3/4']); }
+    else if(it.type==='s4'){ g+=u2s4(); if(it.hl) g+=hlr(U2_BOX.s4); taps.push(['over','重叠部分','overlap'],['rule','计算方法','method']); }
+    else if(it.type==='s5'){ g+=u2s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=u2s6(); if(it.hl) g+=hlr(U2_BOX.s6); taps.push(['rule','计算方法','method']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:U2_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'课本第 53 页：剩下的班兰糯米糕有 3/4，把其中的 3/5 分给朋友。朋友获得几分之几？', en:'Textbook page 53: 3/4 of the pandan cake is left, and 3/5 of that is given to a friend. What fraction of the cake does the friend get?', src:'课本 p.53'}},
+ {dur:2.6, scene:'s2', cap:{zh:'用面积图。先涂 3/5：把正方形分成 5 列，涂其中 3 列。', en:'Use an area model. Colour 3/5 first: split the square into 5 columns and colour 3 of them.', src:'课本 p.53'}},
+ {dur:2.6, scene:'s3', cap:{zh:'再涂 3/4：把正方形分成 4 行，涂其中 3 行。', en:'Then colour 3/4: split the square into 4 rows and colour 3 of them.', src:'课本 p.53'}},
+ {dur:2.8, scene:'s4', cap:{zh:'两种颜色重叠的部分就是答案。重叠 9 格，一共 20 格，所以是 9/20。', en:'The overlap of the two colours is the answer. 9 squares overlap out of 20, so the answer is 9/20.', src:'课本 p.53'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。分数相乘不是把分子相加、分母相加，而是分子乘分子、分母乘分母。', en:'Compare the two sides. Multiplying fractions does not add the numerators and denominators; it multiplies numerator by numerator and denominator by denominator.', src:'课本 p.53'}},
+ {dur:2.6, scene:'s6', cap:{zh:'小结：3/4 × 3/5 = (3 × 3)/(4 × 5) = 9/20。重叠的部分就是答案。', en:'Recap: 3/4 × 3/5 = (3 × 3)/(4 × 5) = 9/20. The overlapping part is the answer.', src:'课本 p.53'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawU2;
+var CHK={ok:{zh:'✔ 答对了！重叠 9 格，一共 20 格，答案是 9/20。', en:'Correct! 9 squares overlap out of 20, so the answer is 9/20.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 4 步：分子乘分子，分母乘分母。', en:'Almost! Try again. Look at step 4: multiply numerator by numerator and denominator by denominator.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="fracarea"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u2']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>

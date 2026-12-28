@@ -215,6 +215,77 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis[data-vis=borrow] .vbh,.lvis[data-vis=borrow] .vbm,.lvis[data-vis=borrow] .vbx{transition:all .4s}
 
 .lvis .vtrp1,.lvis .vtrp2{transition:transform .35s}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-math,#b23a26);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-math,#b23a26)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit04-time/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95;display:inline-flex;align-items:center;min-height:44px">🏠 首页 Home</a></p><h1><span class="uic">⏰</span>单元 4：时间与时刻<small>Unit 4: Time</small></h1>
@@ -282,7 +353,23 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <div class="readrow"><button class="ld" data-l="1">☐ 我学会了这一课 I've learned this lesson</button></div></section>
 <section class="lsec" id="l3"><h3><span class="sic">🧮</span><span class="zh">第 3 课 · 4.3 时间的四则运算</span><span class="en">Lesson 3 · 4.3 Operations with time</span></h3>
 <div class="hook"><div class="bt">🤔 你有没有想过…… <span class="en">Have you ever wondered…</span></div><div class="zh">5 小时 10 分 − 2 小时 40 分，10 分不够减 40 分，怎么办？</div><div class="en">5 h 10 min − 2 h 40 min: 10 min isn&#x27;t enough to take 40. What now?</div><button class="btn alt lrv">💡 看看答案 Reveal</button><div class="lans" hidden><div class="zh">向小时<mark>借 1 = 60 分钟</mark>：70 − 40 = 30 分；4 − 2 = 2 小时 → <mark>2 小时 30 分</mark>。</div><div class="en">Borrow <mark>1 h = 60 min</mark>: 70 − 40 = 30 min; 4 − 2 = 2 h → <mark>2 h 30 min</mark>.</div></div></div>
-<div class="chunk"><div class="cnum">步骤 1 <span class="en">Step 1</span></div><h4>加法和减法 <span class="en">Adding and subtracting</span></h4><div class="cbody"><div class="zh">同单位对齐。满 60（或 24、12、10）进 1；借 1 就是 60（或 24、12、10）。</div><div class="en">Line up units. Carry at 60 (or 24, 12, 10); borrow 1 = 60 (or 24, 12, 10).</div></div><figure class="lvis" data-vis="borrow"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">第一单打用了 1 1/10 小时，第三单打用了 48 分钟。相差多少？6 分钟不够减 48 分钟，怎么办？</div><div class="en">The 1st singles took 1 1/10 h, the 3rd singles 48 min. What is the difference? 6 min is not enough to take away 48 min. What now?</div></span></div><svg class="vsvg" viewBox="0 0 340 96" role="img" aria-label="借 1 小时 borrow 1 hour"><rect class="vbh" x="20" y="26" width="240" height="34" rx="4" fill="#ffe08a" stroke="#c99a1d" stroke-width="2"/><text class="vbht" x="140" y="48" text-anchor="middle" font-size="13" font-weight="800" fill="#8a6500">1 小时 1 hour</text><g class="vbm" opacity="0"><line x1="60" y1="26" x2="60" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="100" y1="26" x2="100" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="140" y1="26" x2="140" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="180" y1="26" x2="180" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="220" y1="26" x2="220" y2="60" stroke="#c99a1d" stroke-width="1"/></g><rect x="260" y="26" width="24" height="34" rx="4" fill="#bbdefb" stroke="#1d4f9c" stroke-width="2"/><text x="272" y="48" text-anchor="middle" font-size="11" font-weight="800" fill="#1d4f9c">6</text><rect class="vbx" x="20" y="26" width="0" height="34" fill="#d1503a" fill-opacity=".35"/><text class="vbxt" x="116" y="82" text-anchor="middle" font-size="12" font-weight="800" fill="#d1503a"></text><text x="152" y="16" text-anchor="middle" font-size="11" fill="#25303b">1 1/10 小时 = 1 小时 6 分钟</text></svg><div class="vrow"><button type="button" class="vbtn vbb1">① 把 1 小时换成 60 分钟<span class="en">Change 1 h into 60 min</span></button><button type="button" class="vbtn vgo vbb2" disabled>② 减去 48 分钟<span class="en">Take away 48 min</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vbrt"><span class="zh">1 1/10 小时 − 48 分钟 = ?</span><span class="en">1 1/10 h − 48 min = ?</span></div></div><div class="vcon" hidden><div class="zh">1 1/10 小时 = 60 分钟 + 6 分钟 = 66 分钟；66 分钟 − 48 分钟 = <b>18 分钟</b>。不够减时，借 1 小时 = <b>60 分钟</b>（借 1 天 = 24 小时）。</div><div class="en">1 1/10 h = 60 min + 6 min = 66 min; 66 min − 48 min = <b>18 min</b>. When you can't subtract, borrow 1 hour = <b>60 minutes</b> (1 day = 24 hours).</div></div><div class="src">📗 课本 S4 p.122</div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">3 年 8 个月 + 2 年 7 个月 = ?</div><div class="en">3 years 8 months + 2 years 7 months = ?</div></div><div class="lopts"><button class="lo" data-k="0">6 年 3 个月<span class="en">6 years 3 months</span></button><button class="lo" data-k="1">5 年 15 个月<span class="en">5 years 15 months</span></button><button class="lo" data-k="2">6 年 5 个月<span class="en">6 years 5 months</span></button><button class="lo" data-k="3">5 年 3 个月<span class="en">5 years 3 months</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">15 个月 = 1 年 3 个月；5 + 1 = 6 年。</div><div class="en">15 months = 1 year 3 months; 6 years 3 months.</div></div></div><div class="lsrc">S4 p.122-133</div></div>
+<div class="chunk"><div class="cnum">步骤 1 <span class="en">Step 1</span></div><h4>加法和减法 <span class="en">Adding and subtracting</span></h4><div class="cbody"><div class="zh">同单位对齐。满 60（或 24、12、10）进 1；借 1 就是 60（或 24、12、10）。</div><div class="en">Line up units. Carry at 60 (or 24, 12, 10); borrow 1 = 60 (or 24, 12, 10).</div></div><figure class="vwl" id="vwl-u4" data-vwl="u4">
+<div class="vwl-head"><b>👀 一步一步看：1 1/10 小时 − 48 分钟</b> <span class="en">Watch step by step: 1 1/10 hours − 48 minutes</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 360" role="img" aria-label="一步一步看：把 1 1/10 小时换算成 66 分钟，再减 48 分钟，相差 18 分钟。Step by step: change 1 1/10 hours to 66 minutes, then subtract 48 minutes; the difference is 18 minutes." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">1 1/10 小时 = 1 小时 10 分钟 = 70 分钟。</span><span class="en">Wrong idea: 1 1/10 hours = 1 hour 10 minutes = 70 minutes.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">1/10 小时 = 6 分钟，所以 1 1/10 小时 = 66 分钟。</span><span class="en">Right idea: 1/10 hour = 6 minutes, so 1 1/10 hours = 66 minutes.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：1 1/10 小时是多少分钟？</div><div class="en">Think: how many minutes is 1 1/10 hours?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">66 分钟<span class="en">66 minutes</span></button><button type="button" class="vwl-chkb" data-ok="0">70 分钟<span class="en">70 minutes</span></button><button type="button" class="vwl-chkb" data-ok="0">110 分钟<span class="en">110 minutes</span></button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis" data-vis="borrow"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">第一单打用了 1 1/10 小时，第三单打用了 48 分钟。相差多少？6 分钟不够减 48 分钟，怎么办？</div><div class="en">The 1st singles took 1 1/10 h, the 3rd singles 48 min. What is the difference? 6 min is not enough to take away 48 min. What now?</div></span></div><svg class="vsvg" viewBox="0 0 340 96" role="img" aria-label="借 1 小时 borrow 1 hour"><rect class="vbh" x="20" y="26" width="240" height="34" rx="4" fill="#ffe08a" stroke="#c99a1d" stroke-width="2"/><text class="vbht" x="140" y="48" text-anchor="middle" font-size="13" font-weight="800" fill="#8a6500">1 小时 1 hour</text><g class="vbm" opacity="0"><line x1="60" y1="26" x2="60" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="100" y1="26" x2="100" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="140" y1="26" x2="140" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="180" y1="26" x2="180" y2="60" stroke="#c99a1d" stroke-width="1"/><line x1="220" y1="26" x2="220" y2="60" stroke="#c99a1d" stroke-width="1"/></g><rect x="260" y="26" width="24" height="34" rx="4" fill="#bbdefb" stroke="#1d4f9c" stroke-width="2"/><text x="272" y="48" text-anchor="middle" font-size="11" font-weight="800" fill="#1d4f9c">6</text><rect class="vbx" x="20" y="26" width="0" height="34" fill="#d1503a" fill-opacity=".35"/><text class="vbxt" x="116" y="82" text-anchor="middle" font-size="12" font-weight="800" fill="#d1503a"></text><text x="152" y="16" text-anchor="middle" font-size="11" fill="#25303b">1 1/10 小时 = 1 小时 6 分钟</text></svg><div class="vrow"><button type="button" class="vbtn vbb1">① 把 1 小时换成 60 分钟<span class="en">Change 1 h into 60 min</span></button><button type="button" class="vbtn vgo vbb2" disabled>② 减去 48 分钟<span class="en">Take away 48 min</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vbrt"><span class="zh">1 1/10 小时 − 48 分钟 = ?</span><span class="en">1 1/10 h − 48 min = ?</span></div></div><div class="vcon" hidden><div class="zh">1 1/10 小时 = 60 分钟 + 6 分钟 = 66 分钟；66 分钟 − 48 分钟 = <b>18 分钟</b>。不够减时，借 1 小时 = <b>60 分钟</b>（借 1 天 = 24 小时）。</div><div class="en">1 1/10 h = 60 min + 6 min = 66 min; 66 min − 48 min = <b>18 min</b>. When you can't subtract, borrow 1 hour = <b>60 minutes</b> (1 day = 24 hours).</div></div><div class="src">📗 课本 S4 p.122</div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">3 年 8 个月 + 2 年 7 个月 = ?</div><div class="en">3 years 8 months + 2 years 7 months = ?</div></div><div class="lopts"><button class="lo" data-k="0">6 年 3 个月<span class="en">6 years 3 months</span></button><button class="lo" data-k="1">5 年 15 个月<span class="en">5 years 15 months</span></button><button class="lo" data-k="2">6 年 5 个月<span class="en">6 years 5 months</span></button><button class="lo" data-k="3">5 年 3 个月<span class="en">5 years 3 months</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">15 个月 = 1 年 3 个月；5 + 1 = 6 年。</div><div class="en">15 months = 1 year 3 months; 6 years 3 months.</div></div></div><div class="lsrc">S4 p.122-133</div></div>
 <div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>乘法和除法 <span class="en">Multiplying and dividing</span></h4><div class="cbody"><div class="zh">乘：各部分乘完再进位。除：先除大单位，余下的<mark>换成小单位</mark>再除（或全部换成小单位）。</div><div class="en">×: multiply parts then carry. ÷: divide the big unit, change any leftover <mark>into the small unit</mark>, then divide (or change everything first).</div></div><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">7 年 6 个月 ÷ 5 = ?</div><div class="en">7 years 6 months ÷ 5 = ?</div></div><div class="lopts"><button class="lo" data-k="0">1 年 2 个月<span class="en">1 year 2 months</span></button><button class="lo" data-k="1">1 年 6 个月<span class="en">1 year 6 months</span></button><button class="lo" data-k="2">1 年 5 个月<span class="en">1 year 5 months</span></button><button class="lo" data-k="3">15 个月<span class="en">15 months</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">90 个月 ÷ 5 = 18 个月。</div><div class="en">90 months ÷ 5 = 18 months.</div></div></div><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">为什么 3 小时 25 分 × 4 的答案不能写成 12 小时 100 分？</div><div class="en">Why can&#x27;t 3 h 25 min × 4 be left as 12 h 100 min?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">因为 100 分钟超过 60，要进位成 1 小时 40 分，答案是 13 小时 40 分。</div><div class="en">Because 100 min is over 60; carry it to 1 h 40 min, giving 13 h 40 min.</div></div></div><div class="lsrc">S4 p.122-133</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh">时间的加减乘除就像整数，只是<mark>进位、借位的数</mark>要换成 60、24、12、10。</div><div class="en">Time arithmetic is like whole numbers, but you <mark>carry and borrow</mark> 60, 24, 12 or 10.</div></div>
 <div class="xb" data-i="2" data-kw="[[&quot;借&quot;, &quot;borrow&quot;], [&quot;60&quot;, &quot;60&quot;], [&quot;24&quot;, &quot;24&quot;], [&quot;12&quot;, &quot;12&quot;]]"><div class="bt">🗣️ 用自己的话说一说 <span class="en">Explain it back</span></div><div class="zh">说一说：时间减法不够减时怎么办？</div><div class="en">Explain what to do when time subtraction can&#x27;t be done.</div><div class="xbw"><textarea class="xbt" placeholder="用你自己的话写（或按 🎤 说出来）。 Write it in your own words (or tap 🎤 and say it)."></textarea><div class="xbb"><button class="btn alt xbmic" hidden>🎤 说出来 Say it</button><button class="btn xbgo">✅ 对照参考答案 Compare</button></div><div class="xbr" hidden><div class="xbm"><b class="kwl">⭐ 参考答案 Model answer</b><div class="zh">向大单位<mark>借 1</mark>：借 1 小时 = <mark>60 分钟</mark>，借 1 天 = <mark>24 小时</mark>，借 1 年 = <mark>12 个月</mark>。</div><div class="en"><mark>Borrow 1</mark> from the bigger unit: 1 h = <mark>60 min</mark>, 1 day = <mark>24 h</mark>, 1 year = <mark>12 months</mark>.</div></div><div class="xbk"><div class="xbkh">🔑 你用到了哪些关键词？（自动打勾，你也可以自己改） <span class="en">Which keywords did you use? (ticked automatically – you can change them)</span></div><label class="xbkw"><input type="checkbox" data-k="0"> <b>借</b> <span class="en">borrow</span></label><label class="xbkw"><input type="checkbox" data-k="1"> <b>60</b> <span class="en">60</span></label><label class="xbkw"><input type="checkbox" data-k="2"> <b>24</b> <span class="en">24</span></label><label class="xbkw"><input type="checkbox" data-k="3"> <b>12</b> <span class="en">12</span></label><div class="xbs"></div></div></div></div></div>
@@ -602,4 +689,279 @@ document.querySelectorAll('figure.lvis[data-vis=tram]').forEach(function(f){var 
  go.onclick=function(){t+=5;draw()};f.querySelector('.vtrre').onclick=reset;
  f.querySelectorAll('.vtrc').forEach(function(b){b.onclick=function(){N=+b.dataset.n;f.querySelectorAll('.vtrc').forEach(function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});reset()}});
  draw();});
-</script></body></html>
+</script><script>
+/* Phase 1: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u4'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Unit 4: 1 1/10 小时 − 48 分钟, changing hours to minutes (textbook S4 p.122) ---------- */
+var U4_INFO = {
+  q:{zh:'第一单打用了 1 1/10 小时，第三单打用了 48 分钟。两者相差多少？', en:'The first singles took 1 1/10 hours and the third singles took 48 minutes. What is the difference?'},
+  units:{zh:'两个时间的单位不同：一个是小时，一个是分钟。要先换成相同的单位。', en:'The two times use different units: one is in hours, one is in minutes. Change them to the same unit first.'},
+  conv:{zh:'把 1 1/10 小时换算为分钟：1 小时 = 60 分钟，1/10 小时 = 6 分钟，所以是 66 分钟。', en:'Change 1 1/10 hours to minutes: 1 hour = 60 minutes, and 1/10 hour = 6 minutes, so it is 66 minutes.'},
+  diff:{zh:'66 分钟 − 48 分钟 = 18 分钟。', en:'66 minutes − 48 minutes = 18 minutes.'},
+  rel:{zh:'运算时要注意时间单位之间的关系：1 小时 = 60 分钟。', en:'When calculating, remember the relationship between time units: 1 hour = 60 minutes.'}
+};
+function title4(s){ return txt(340,42,s,36,{c:'#b23a26'}); }
+function bar(x,y,w,h,fill,stroke){ return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="8" fill="'+fill+'" stroke="'+stroke+'" stroke-width="3"/>'; }
+function u4s1(){
+  var s=title4('羽毛球团体赛');
+  s+=box(40,74,290,150,'#eaf3fb',CUR)+txt(185,124,'第一单打',34,{c:CUR})+txt(185,180,'1 1/10 小时',38);
+  s+=box(350,74,290,150,'#fff7e0','#9a6a00')+txt(495,124,'第三单打',34,{c:AMB})+txt(495,180,'48 分钟',38);
+  s+=txt(340,280,'第一单打与第三单打',34);
+  s+=txt(340,326,'所用的时间相差多少？',34);
+  return s;
+}
+function u4s2(){
+  var s=title4('单位不同，不能直接减');
+  s+=box(50,80,580,90,'#eaf3fb',CUR)+txt(340,138,'1 1/10 小时 − 48 分钟 = ?',42,{c:CUR});
+  s+=txt(340,230,'一个是小时，一个是分钟。',34);
+  s+=txt(340,282,'先把 1 1/10 小时换算为分钟。',34,{c:'#b23a26'});
+  s+=txt(340,334,'1 小时 = 60 分钟',34,{c:INK2});
+  return s;
+}
+function u4s3(){
+  var s=title4('换算为分钟');
+  s+=bar(40,80,400,64,'#eaf3fb',CUR)+txt(240,123,'1 小时 = 60 分钟',34,{c:CUR});
+  s+=bar(450,80,80,64,'#eaf6ee',GRN)+txt(490,123,'6',34,{c:GRN});
+  s+=txt(490,176,'1/10 小时',34,{c:GRN});
+  s+=txt(340,226,'1/10 × 60 = 6 分钟',34,{c:GRN});
+  s+=box(90,250,500,70,'#fff7e0','#b23a26')+txt(340,297,'60 + 6 = 66 分钟',40,{c:'#b23a26'});
+  return s;
+}
+function u4s4(){
+  var s=title4('相同单位，再相减');
+  s+=bar(60,80,520,62,'#eaf3fb',CUR)+txt(320,122,'66 分钟',36,{c:CUR});
+  s+=bar(60,156,378,62,'#fff7e0','#9a6a00')+txt(249,198,'48 分钟',36,{c:AMB});
+  s+=bar(438,156,142,62,'#eaf6ee',GRN)+txt(509,198,'18',36,{c:GRN});
+  s+=box(90,250,500,70,'#eaf6ee',GRN)+txt(340,297,'66 − 48 = 18 分钟',40,{c:GRN});
+  return s;
+}
+function u4s5(){
+  var s=title4('比一比：哪一个对？');
+  s+=box(16,62,318,270,'#fff4d6','#9a6a00');
+  s+=txt(175,106,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,154,'1 1/10 小时',34);
+  s+=txt(175,196,'= 1 小时 10 分钟',34);
+  s+=txt(175,244,'= 70 分钟',34,{c:AMB});
+  s+='<line x1="80" y1="234" x2="270" y2="234" stroke="'+AMB+'" stroke-width="4"/>';
+  s+=box(346,62,318,270,'#e3f6ea',GRN);
+  s+=txt(505,106,'✔ 正确',34,{c:GRN});
+  s+=txt(505,154,'1/10 小时',34);
+  s+=txt(505,196,'= 6 分钟',34,{c:GRN});
+  s+=txt(505,246,'60 + 6 = 66 分钟',34,{c:GRN});
+  s+=txt(505,294,'66 − 48 = 18 分钟',34,{c:GRN});
+  return s;
+}
+function u4s6(){
+  var s=title4('小结：先换成相同单位');
+  s+=box(40,74,600,70,'#eaf3fb',CUR)+txt(340,120,'1 1/10 小时 = 66 分钟',38,{c:CUR});
+  s+=box(40,160,600,70,'#eaf6ee',GRN)+txt(340,206,'66 分钟 − 48 分钟 = 18 分钟',36,{c:GRN});
+  s+=box(40,246,600,70,'#fff7e0','#b23a26')+txt(340,292,'相差 18 分钟',38,{c:'#b23a26'});
+  return s;
+}
+var U4_BOX={s1:[40,74,600,150], s2:[50,80,580,90], s3:[90,250,500,70], s4:[90,250,500,70], s6:[40,246,600,70]};
+function drawU4(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=u4s1(); if(it.hl) g+=hlr(U4_BOX.s1); taps.push(['q','题目','question']); }
+    else if(it.type==='s2'){ g+=u4s2(); if(it.hl) g+=hlr(U4_BOX.s2); taps.push(['units','单位不同','different units'],['rel','1 小时 = 60 分钟','1 hour = 60 min']); }
+    else if(it.type==='s3'){ g+=u4s3(); if(it.hl) g+=hlr(U4_BOX.s3); taps.push(['conv','怎样换算','conversion']); }
+    else if(it.type==='s4'){ g+=u4s4(); if(it.hl) g+=hlr(U4_BOX.s4); taps.push(['diff','相差多少','difference']); }
+    else if(it.type==='s5'){ g+=u4s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=u4s6(); if(it.hl) g+=hlr(U4_BOX.s6); taps.push(['rel','时间单位','time units']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:U4_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'课本第 122 页：第一单打用了 1 1/10 小时，第三单打用了 48 分钟。两者相差多少？', en:'Textbook page 122: the first singles took 1 1/10 hours, and the third singles took 48 minutes. What is the difference?', src:'课本 p.122'}},
+ {dur:2.6, scene:'s2', cap:{zh:'一个时间用小时，一个时间用分钟。单位不同，要先把 1 1/10 小时换算为分钟。', en:'One time is in hours and the other is in minutes. The units are different, so first change 1 1/10 hours into minutes.', src:'课本 p.122'}},
+ {dur:2.8, scene:'s3', cap:{zh:'1 小时 = 60 分钟。1/10 小时 = 6 分钟。所以 1 1/10 小时 = 60 + 6 = 66 分钟。', en:'1 hour = 60 minutes. 1/10 hour = 6 minutes. So 1 1/10 hours = 60 + 6 = 66 minutes.', src:'课本 p.122'}},
+ {dur:2.6, scene:'s4', cap:{zh:'现在单位相同了：66 分钟 − 48 分钟 = 18 分钟。', en:'Now the units are the same: 66 minutes − 48 minutes = 18 minutes.', src:'课本 p.122'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。1/10 小时不是 10 分钟，而是 6 分钟。', en:'Compare the two sides. 1/10 hour is not 10 minutes; it is 6 minutes.', src:'课本 p.122'}},
+ {dur:2.6, scene:'s6', cap:{zh:'小结：先把小时换算为分钟，再相减。相差 18 分钟。', en:'Recap: change the hours into minutes first, then subtract. The difference is 18 minutes.', src:'课本 p.122'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawU4;
+var CHK={ok:{zh:'✔ 答对了！1 1/10 小时 = 66 分钟，66 − 48 = 18 分钟。', en:'Correct! 1 1/10 hours = 66 minutes, and 66 − 48 = 18 minutes.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 3 步：1/10 小时 = 6 分钟。', en:'Almost! Try again. Look at step 3: 1/10 hour = 6 minutes.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="borrow"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u4']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
