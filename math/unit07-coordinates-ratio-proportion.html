@@ -220,6 +220,77 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 .lvis .vbkw{margin:6px 0}.lvis .vbkr{display:flex;align-items:center;gap:3px;margin:4px 0;flex-wrap:wrap}.lvis .vbkl{flex:0 0 68px;font-size:13px;line-height:1.15}.lvis .vbkl .en{display:block;font-size:13px;color:var(--en)}
 .lvis .vbk{width:30px;height:30px;border-radius:5px;border:2px solid #555;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;background:#fff;color:#25303b}
 .lvis .vbk.b{background:#bbdefb}.lvis .vbk.g{background:#f8bbd0}.lvis .vbk.a{background:#e0e0e0}.lvis .vbk.c{background:#fff59d}.lvis .vbk.hi{outline:3px solid #e0a800}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-math,#b23a26);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-math,#b23a26)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit07-coordinates-ratio-proportion/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95;display:inline-flex;align-items:center;min-height:44px">🏠 首页 Home</a></p><h1><span class="uic">🗺️</span>单元 7：坐标、比与比例<small>Unit 7: Coordinates, Ratio and Proportion</small></h1>
@@ -237,7 +308,23 @@ textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px
 <marker id="ab23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><line x1="40" y1="344" x2="40" y2="20" stroke="#d5dde6"/><line x1="40" y1="344" x2="364" y2="344" stroke="#d5dde6"/><text x="40" y="364" text-anchor="middle" font-size="13" fill="#25303b" >0</text><text x="26" y="349" text-anchor="middle" font-size="13" fill="#25303b" >0</text><line x1="76" y1="344" x2="76" y2="20" stroke="#d5dde6"/><line x1="40" y1="308" x2="364" y2="308" stroke="#d5dde6"/><text x="76" y="364" text-anchor="middle" font-size="13" fill="#25303b" >1</text><text x="26" y="313" text-anchor="middle" font-size="13" fill="#25303b" >1</text><line x1="112" y1="344" x2="112" y2="20" stroke="#d5dde6"/><line x1="40" y1="272" x2="364" y2="272" stroke="#d5dde6"/><text x="112" y="364" text-anchor="middle" font-size="13" fill="#25303b" >2</text><text x="26" y="277" text-anchor="middle" font-size="13" fill="#25303b" >2</text><line x1="148" y1="344" x2="148" y2="20" stroke="#d5dde6"/><line x1="40" y1="236" x2="364" y2="236" stroke="#d5dde6"/><text x="148" y="364" text-anchor="middle" font-size="13" fill="#25303b" >3</text><text x="26" y="241" text-anchor="middle" font-size="13" fill="#25303b" >3</text><line x1="184" y1="344" x2="184" y2="20" stroke="#d5dde6"/><line x1="40" y1="200" x2="364" y2="200" stroke="#d5dde6"/><text x="184" y="364" text-anchor="middle" font-size="13" fill="#25303b" >4</text><text x="26" y="205" text-anchor="middle" font-size="13" fill="#25303b" >4</text><line x1="220" y1="344" x2="220" y2="20" stroke="#d5dde6"/><line x1="40" y1="164" x2="364" y2="164" stroke="#d5dde6"/><text x="220" y="364" text-anchor="middle" font-size="13" fill="#25303b" >5</text><text x="26" y="169" text-anchor="middle" font-size="13" fill="#25303b" >5</text><line x1="256" y1="344" x2="256" y2="20" stroke="#d5dde6"/><line x1="40" y1="128" x2="364" y2="128" stroke="#d5dde6"/><text x="256" y="364" text-anchor="middle" font-size="13" fill="#25303b" >6</text><text x="26" y="133" text-anchor="middle" font-size="13" fill="#25303b" >6</text><line x1="292" y1="344" x2="292" y2="20" stroke="#d5dde6"/><line x1="40" y1="92" x2="364" y2="92" stroke="#d5dde6"/><text x="292" y="364" text-anchor="middle" font-size="13" fill="#25303b" >7</text><text x="26" y="97" text-anchor="middle" font-size="13" fill="#25303b" >7</text><line x1="328" y1="344" x2="328" y2="20" stroke="#d5dde6"/><line x1="40" y1="56" x2="364" y2="56" stroke="#d5dde6"/><text x="328" y="364" text-anchor="middle" font-size="13" fill="#25303b" >8</text><text x="26" y="61" text-anchor="middle" font-size="13" fill="#25303b" >8</text><line x1="364" y1="344" x2="364" y2="20" stroke="#d5dde6"/><line x1="40" y1="20" x2="364" y2="20" stroke="#d5dde6"/><text x="364" y="364" text-anchor="middle" font-size="13" fill="#25303b" >9</text><text x="26" y="25" text-anchor="middle" font-size="13" fill="#25303b" >9</text><line x1="40" y1="344" x2="374" y2="344" stroke="#25303b" stroke-width="2.5"/><line x1="40" y1="344" x2="40" y2="10" stroke="#25303b" stroke-width="2.5"/><line x1="184" y1="236" x2="328" y2="236" stroke="#2f7fd1" stroke-width="4" stroke-dasharray="7 5"/><line x1="328" y1="236" x2="328" y2="164" stroke="#d1503a" stroke-width="4" stroke-dasharray="7 5"/><circle cx="184" cy="236" r="7" fill="#d1503a"/><text x="198" y="226" text-anchor="middle" font-size="16" fill="#d1503a" font-weight="700" >诊所 (4,3)</text><circle cx="328" cy="164" r="7" fill="#d1503a"/><text x="342" y="154" text-anchor="middle" font-size="16" fill="#d1503a" font-weight="700" >书店 (8,5)</text><circle cx="328" cy="272" r="7" fill="#d1503a"/><text x="342" y="262" text-anchor="middle" font-size="16" fill="#d1503a" font-weight="700" >再迪 (8,2)</text></svg></div></div><figcaption>🖼️ 诊所到书店：横向 4 单位（蓝），直向 2 单位（红） <span class="en">Clinic to bookshop: 4 units across (blue), 2 units up (red)</span></figcaption></figure><figure class="lvis" data-vis="coord"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">书店在 (8, 5)，诊所在 (4, 3)。两个距离都按一按。</div><div class="en">Bookshop (书店) is at (8, 5), clinic (诊所) at (4, 3). Press both distances.</div></span></div><svg class="vsvg" viewBox="0 0 340 206" role="img" aria-label="笛卡尔平面 Cartesian plane"><g stroke="#e3e7ec" stroke-width="1"><line x1="24" y1="186" x2="24" y2="18"/><line x1="52" y1="186" x2="52" y2="18"/><line x1="80" y1="186" x2="80" y2="18"/><line x1="108" y1="186" x2="108" y2="18"/><line x1="136" y1="186" x2="136" y2="18"/><line x1="164" y1="186" x2="164" y2="18"/><line x1="192" y1="186" x2="192" y2="18"/><line x1="220" y1="186" x2="220" y2="18"/><line x1="248" y1="186" x2="248" y2="18"/><line x1="276" y1="186" x2="276" y2="18"/><line x1="304" y1="186" x2="304" y2="18"/><line x1="24" y1="186" x2="304" y2="186"/><line x1="24" y1="158" x2="304" y2="158"/><line x1="24" y1="130" x2="304" y2="130"/><line x1="24" y1="102" x2="304" y2="102"/><line x1="24" y1="74" x2="304" y2="74"/><line x1="24" y1="46" x2="304" y2="46"/><line x1="24" y1="18" x2="304" y2="18"/></g><g stroke="#556" stroke-width="2"><line x1="24" y1="186" x2="310" y2="186"/><line x1="24" y1="186" x2="24" y2="12"/></g><g font-size="10" fill="#667" text-anchor="middle"><text x="24" y="199">0</text><text x="52" y="199">1</text><text x="80" y="199">2</text><text x="108" y="199">3</text><text x="136" y="199">4</text><text x="164" y="199">5</text><text x="192" y="199">6</text><text x="220" y="199">7</text><text x="248" y="199">8</text><text x="276" y="199">9</text><text x="304" y="199">10</text><text x="16" y="162">1</text><text x="16" y="134">2</text><text x="16" y="106">3</text><text x="16" y="78">4</text><text x="16" y="50">5</text><text x="16" y="22">6</text></g><g class="vleg vcoh"><line x1="136" y1="102" x2="248" y2="102" stroke="#2f6fd1" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="169.6" y="118" font-size="12" font-weight="800" fill="#2f6fd1">8 − 4 = 4</text></g><g class="vleg vcov"><line x1="248" y1="102" x2="248" y2="46" stroke="#2e7d32" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="254" y="78" font-size="12" font-weight="800" fill="#2e7d32">5 − 3 = 2</text></g><g class=""><circle cx="248" cy="46" r="5.5" fill="#8a3b00"/><text x="218" y="37" font-size="11.5" font-weight="800" fill="#8a3b00">书店 (8, 5)</text></g><g class=""><circle cx="136" cy="102" r="5.5" fill="#c2407a"/><text x="110" y="93" font-size="11.5" font-weight="800" fill="#c2407a">诊所 (4, 3)</text></g></svg><div class="vrow"><button type="button" class="vbtn vcob" data-t="h">↔ 横向距离<span class="en">horizontal distance</span></button><button type="button" class="vbtn vcob" data-t="v">↕ 直向距离<span class="en">vertical distance</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vcot"><span class="zh">选一个距离。</span><span class="en">Pick a distance.</span></div></div><div class="vcon" hidden><div class="zh">书店和诊所：横向 <b>4 单位</b>（x 坐标的差 8 − 4），直向 <b>2 单位</b>（y 坐标的差 5 − 3）。也可以数格子。</div><div class="en">Bookshop to clinic: <b>4 units</b> across (difference in x, 8 − 4) and <b>2 units</b> up (difference in y, 5 − 3). Counting squares works too.</div></div><div class="src">📗 课本 S4 p.214</div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">书店 (8, 5) 和诊所 (4, 3) 的直向距离？</div><div class="en">Vertical distance between the bookshop (8, 5) and the clinic (4, 3)?</div></div><div class="lopts"><button class="lo" data-k="0">2 单位<span class="en"></span></button><button class="lo" data-k="1">4 单位<span class="en"></span></button><button class="lo" data-k="2">8 单位<span class="en"></span></button><button class="lo" data-k="3">3 单位<span class="en"></span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">5 − 3 = 2。</div><div class="en">5 − 3 = 2.</div></div></div><div class="lsrc">S4 p.214</div></div>
+</defs><line x1="40" y1="344" x2="40" y2="20" stroke="#d5dde6"/><line x1="40" y1="344" x2="364" y2="344" stroke="#d5dde6"/><text x="40" y="364" text-anchor="middle" font-size="13" fill="#25303b" >0</text><text x="26" y="349" text-anchor="middle" font-size="13" fill="#25303b" >0</text><line x1="76" y1="344" x2="76" y2="20" stroke="#d5dde6"/><line x1="40" y1="308" x2="364" y2="308" stroke="#d5dde6"/><text x="76" y="364" text-anchor="middle" font-size="13" fill="#25303b" >1</text><text x="26" y="313" text-anchor="middle" font-size="13" fill="#25303b" >1</text><line x1="112" y1="344" x2="112" y2="20" stroke="#d5dde6"/><line x1="40" y1="272" x2="364" y2="272" stroke="#d5dde6"/><text x="112" y="364" text-anchor="middle" font-size="13" fill="#25303b" >2</text><text x="26" y="277" text-anchor="middle" font-size="13" fill="#25303b" >2</text><line x1="148" y1="344" x2="148" y2="20" stroke="#d5dde6"/><line x1="40" y1="236" x2="364" y2="236" stroke="#d5dde6"/><text x="148" y="364" text-anchor="middle" font-size="13" fill="#25303b" >3</text><text x="26" y="241" text-anchor="middle" font-size="13" fill="#25303b" >3</text><line x1="184" y1="344" x2="184" y2="20" stroke="#d5dde6"/><line x1="40" y1="200" x2="364" y2="200" stroke="#d5dde6"/><text x="184" y="364" text-anchor="middle" font-size="13" fill="#25303b" >4</text><text x="26" y="205" text-anchor="middle" font-size="13" fill="#25303b" >4</text><line x1="220" y1="344" x2="220" y2="20" stroke="#d5dde6"/><line x1="40" y1="164" x2="364" y2="164" stroke="#d5dde6"/><text x="220" y="364" text-anchor="middle" font-size="13" fill="#25303b" >5</text><text x="26" y="169" text-anchor="middle" font-size="13" fill="#25303b" >5</text><line x1="256" y1="344" x2="256" y2="20" stroke="#d5dde6"/><line x1="40" y1="128" x2="364" y2="128" stroke="#d5dde6"/><text x="256" y="364" text-anchor="middle" font-size="13" fill="#25303b" >6</text><text x="26" y="133" text-anchor="middle" font-size="13" fill="#25303b" >6</text><line x1="292" y1="344" x2="292" y2="20" stroke="#d5dde6"/><line x1="40" y1="92" x2="364" y2="92" stroke="#d5dde6"/><text x="292" y="364" text-anchor="middle" font-size="13" fill="#25303b" >7</text><text x="26" y="97" text-anchor="middle" font-size="13" fill="#25303b" >7</text><line x1="328" y1="344" x2="328" y2="20" stroke="#d5dde6"/><line x1="40" y1="56" x2="364" y2="56" stroke="#d5dde6"/><text x="328" y="364" text-anchor="middle" font-size="13" fill="#25303b" >8</text><text x="26" y="61" text-anchor="middle" font-size="13" fill="#25303b" >8</text><line x1="364" y1="344" x2="364" y2="20" stroke="#d5dde6"/><line x1="40" y1="20" x2="364" y2="20" stroke="#d5dde6"/><text x="364" y="364" text-anchor="middle" font-size="13" fill="#25303b" >9</text><text x="26" y="25" text-anchor="middle" font-size="13" fill="#25303b" >9</text><line x1="40" y1="344" x2="374" y2="344" stroke="#25303b" stroke-width="2.5"/><line x1="40" y1="344" x2="40" y2="10" stroke="#25303b" stroke-width="2.5"/><line x1="184" y1="236" x2="328" y2="236" stroke="#2f7fd1" stroke-width="4" stroke-dasharray="7 5"/><line x1="328" y1="236" x2="328" y2="164" stroke="#d1503a" stroke-width="4" stroke-dasharray="7 5"/><circle cx="184" cy="236" r="7" fill="#d1503a"/><text x="198" y="226" text-anchor="middle" font-size="16" fill="#d1503a" font-weight="700" >诊所 (4,3)</text><circle cx="328" cy="164" r="7" fill="#d1503a"/><text x="342" y="154" text-anchor="middle" font-size="16" fill="#d1503a" font-weight="700" >书店 (8,5)</text><circle cx="328" cy="272" r="7" fill="#d1503a"/><text x="342" y="262" text-anchor="middle" font-size="16" fill="#d1503a" font-weight="700" >再迪 (8,2)</text></svg></div></div><figcaption>🖼️ 诊所到书店：横向 4 单位（蓝），直向 2 单位（红） <span class="en">Clinic to bookshop: 4 units across (blue), 2 units up (red)</span></figcaption></figure><figure class="vwl" id="vwl-u7" data-vwl="u7">
+<div class="vwl-head"><b>👀 一步一步看：书店和诊所的距离</b> <span class="en">Watch step by step: Distance between the bookshop and the clinic</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 360" role="img" aria-label="一步一步看：书店 (8, 5) 和诊所 (4, 3)，横向距离是 x 坐标的差 4 单位，直向距离是 y 坐标的差 2 单位。Step by step: bookshop (8, 5) and clinic (4, 3); the horizontal distance is the difference of the x-coordinates, 4 units, and the vertical distance is the difference of the y-coordinates, 2 units." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">横向用 y 坐标的差 5 − 3 = 2，直向用 x 坐标的差 8 − 4 = 4，把 x 和 y 对调了。</span><span class="en">Wrong idea: use the y-difference 5 − 3 = 2 for across and the x-difference 8 − 4 = 4 for up, swapping x and y.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">横向距离是 x 坐标的差：8 − 4 = 4 单位；直向距离是 y 坐标的差：5 − 3 = 2 单位。</span><span class="en">Right idea: horizontal distance is the x-difference: 8 − 4 = 4 units; vertical distance is the y-difference: 5 − 3 = 2 units.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：书店 (8, 5) 和诊所 (4, 3) 的横向距离是多少？</div><div class="en">Think: what is the horizontal distance between (8, 5) and (4, 3)?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">4 单位<span class="en">4 units</span></button><button type="button" class="vwl-chkb" data-ok="0">2 单位<span class="en">2 units</span></button><button type="button" class="vwl-chkb" data-ok="0">5 单位<span class="en">5 units</span></button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis" data-vis="coord"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">书店在 (8, 5)，诊所在 (4, 3)。两个距离都按一按。</div><div class="en">Bookshop (书店) is at (8, 5), clinic (诊所) at (4, 3). Press both distances.</div></span></div><svg class="vsvg" viewBox="0 0 340 206" role="img" aria-label="笛卡尔平面 Cartesian plane"><g stroke="#e3e7ec" stroke-width="1"><line x1="24" y1="186" x2="24" y2="18"/><line x1="52" y1="186" x2="52" y2="18"/><line x1="80" y1="186" x2="80" y2="18"/><line x1="108" y1="186" x2="108" y2="18"/><line x1="136" y1="186" x2="136" y2="18"/><line x1="164" y1="186" x2="164" y2="18"/><line x1="192" y1="186" x2="192" y2="18"/><line x1="220" y1="186" x2="220" y2="18"/><line x1="248" y1="186" x2="248" y2="18"/><line x1="276" y1="186" x2="276" y2="18"/><line x1="304" y1="186" x2="304" y2="18"/><line x1="24" y1="186" x2="304" y2="186"/><line x1="24" y1="158" x2="304" y2="158"/><line x1="24" y1="130" x2="304" y2="130"/><line x1="24" y1="102" x2="304" y2="102"/><line x1="24" y1="74" x2="304" y2="74"/><line x1="24" y1="46" x2="304" y2="46"/><line x1="24" y1="18" x2="304" y2="18"/></g><g stroke="#556" stroke-width="2"><line x1="24" y1="186" x2="310" y2="186"/><line x1="24" y1="186" x2="24" y2="12"/></g><g font-size="10" fill="#667" text-anchor="middle"><text x="24" y="199">0</text><text x="52" y="199">1</text><text x="80" y="199">2</text><text x="108" y="199">3</text><text x="136" y="199">4</text><text x="164" y="199">5</text><text x="192" y="199">6</text><text x="220" y="199">7</text><text x="248" y="199">8</text><text x="276" y="199">9</text><text x="304" y="199">10</text><text x="16" y="162">1</text><text x="16" y="134">2</text><text x="16" y="106">3</text><text x="16" y="78">4</text><text x="16" y="50">5</text><text x="16" y="22">6</text></g><g class="vleg vcoh"><line x1="136" y1="102" x2="248" y2="102" stroke="#2f6fd1" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="169.6" y="118" font-size="12" font-weight="800" fill="#2f6fd1">8 − 4 = 4</text></g><g class="vleg vcov"><line x1="248" y1="102" x2="248" y2="46" stroke="#2e7d32" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="254" y="78" font-size="12" font-weight="800" fill="#2e7d32">5 − 3 = 2</text></g><g class=""><circle cx="248" cy="46" r="5.5" fill="#8a3b00"/><text x="218" y="37" font-size="11.5" font-weight="800" fill="#8a3b00">书店 (8, 5)</text></g><g class=""><circle cx="136" cy="102" r="5.5" fill="#c2407a"/><text x="110" y="93" font-size="11.5" font-weight="800" fill="#c2407a">诊所 (4, 3)</text></g></svg><div class="vrow"><button type="button" class="vbtn vcob" data-t="h">↔ 横向距离<span class="en">horizontal distance</span></button><button type="button" class="vbtn vcob" data-t="v">↕ 直向距离<span class="en">vertical distance</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vcot"><span class="zh">选一个距离。</span><span class="en">Pick a distance.</span></div></div><div class="vcon" hidden><div class="zh">书店和诊所：横向 <b>4 单位</b>（x 坐标的差 8 − 4），直向 <b>2 单位</b>（y 坐标的差 5 − 3）。也可以数格子。</div><div class="en">Bookshop to clinic: <b>4 units</b> across (difference in x, 8 − 4) and <b>2 units</b> up (difference in y, 5 − 3). Counting squares works too.</div></div><div class="src">📗 课本 S4 p.214</div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">书店 (8, 5) 和诊所 (4, 3) 的直向距离？</div><div class="en">Vertical distance between the bookshop (8, 5) and the clinic (4, 3)?</div></div><div class="lopts"><button class="lo" data-k="0">2 单位<span class="en"></span></button><button class="lo" data-k="1">4 单位<span class="en"></span></button><button class="lo" data-k="2">8 单位<span class="en"></span></button><button class="lo" data-k="3">3 单位<span class="en"></span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">5 − 3 = 2。</div><div class="en">5 − 3 = 2.</div></div></div><div class="lsrc">S4 p.214</div></div>
 <div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>从距离找坐标 <span class="en">Coordinates from distance</span></h4><div class="cbody"><div class="zh">P 和 Q 横向 5 单位、直向 3 单位：P (2, 3)、Q (7, 6) 符合（7 − 2 = 5，6 − 3 = 3）。</div><div class="en">P and Q are 5 across and 3 up: P (2, 3), Q (7, 6) fits (7 − 2 = 5, 6 − 3 = 3).</div></div><figure class="lvis" data-vis="pq"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">P 和 Q 的横向距离是 5 单位，直向距离是 3 单位。哪一组坐标对？点来看看。</div><div class="en">P and Q are 5 units apart across and 3 units up/down. Which pair of coordinates fits? Tap to check.</div></span></div><div class="vrow"><button type="button" class="vbtn vpqc" data-i="0">P (2, 3)　Q (5, 8)</button><button type="button" class="vbtn vpqc" data-i="1">P (2, 3)　Q (7, 6)</button></div><svg class="vsvg" viewBox="0 0 340 226" role="img" aria-label="P 和 Q points P and Q"><g stroke="#e3e7ec" stroke-width="1"><line x1="24" y1="206" x2="24" y2="17"/><line x1="45" y1="206" x2="45" y2="17"/><line x1="66" y1="206" x2="66" y2="17"/><line x1="87" y1="206" x2="87" y2="17"/><line x1="108" y1="206" x2="108" y2="17"/><line x1="129" y1="206" x2="129" y2="17"/><line x1="150" y1="206" x2="150" y2="17"/><line x1="171" y1="206" x2="171" y2="17"/><line x1="192" y1="206" x2="192" y2="17"/><line x1="213" y1="206" x2="213" y2="17"/><line x1="234" y1="206" x2="234" y2="17"/><line x1="24" y1="206" x2="234" y2="206"/><line x1="24" y1="185" x2="234" y2="185"/><line x1="24" y1="164" x2="234" y2="164"/><line x1="24" y1="143" x2="234" y2="143"/><line x1="24" y1="122" x2="234" y2="122"/><line x1="24" y1="101" x2="234" y2="101"/><line x1="24" y1="80" x2="234" y2="80"/><line x1="24" y1="59" x2="234" y2="59"/><line x1="24" y1="38" x2="234" y2="38"/><line x1="24" y1="17" x2="234" y2="17"/></g><g stroke="#556" stroke-width="2"><line x1="24" y1="206" x2="240" y2="206"/><line x1="24" y1="206" x2="24" y2="11"/></g><g font-size="10" fill="#667" text-anchor="middle"><text x="24" y="219">0</text><text x="45" y="219">1</text><text x="66" y="219">2</text><text x="87" y="219">3</text><text x="108" y="219">4</text><text x="129" y="219">5</text><text x="150" y="219">6</text><text x="171" y="219">7</text><text x="192" y="219">8</text><text x="213" y="219">9</text><text x="234" y="219">10</text><text x="16" y="189">1</text><text x="16" y="168">2</text><text x="16" y="147">3</text><text x="16" y="126">4</text><text x="16" y="105">5</text><text x="16" y="84">6</text><text x="16" y="63">7</text><text x="16" y="42">8</text><text x="16" y="21">9</text></g><g class="vpqg" data-i="0" hidden><g class=""><line x1="66" y1="143" x2="129" y2="143" stroke="#2f6fd1" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="77.5" y="159" font-size="12" font-weight="800" fill="#2f6fd1">5 − 2 = 3</text></g><g class=""><line x1="129" y1="143" x2="129" y2="38" stroke="#2e7d32" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="135" y="94.5" font-size="12" font-weight="800" fill="#2e7d32">8 − 3 = 5</text></g><g class=""><circle cx="66" cy="143" r="5.5" fill="#c2407a"/><text x="44" y="134" font-size="11.5" font-weight="800" fill="#c2407a">P (2, 3)</text></g><g class=""><circle cx="129" cy="38" r="5.5" fill="#8a3b00"/><text x="109" y="29" font-size="11.5" font-weight="800" fill="#8a3b00">Q (5, 8)</text></g></g><g class="vpqg" data-i="1" hidden><g class=""><line x1="66" y1="143" x2="171" y2="143" stroke="#2f6fd1" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="98.5" y="159" font-size="12" font-weight="800" fill="#2f6fd1">7 − 2 = 5</text></g><g class=""><line x1="171" y1="143" x2="171" y2="80" stroke="#2e7d32" stroke-width="4" stroke-dasharray="7 4" stroke-linecap="round"/><text x="177" y="115.5" font-size="12" font-weight="800" fill="#2e7d32">6 − 3 = 3</text></g><g class=""><circle cx="66" cy="143" r="5.5" fill="#c2407a"/><text x="44" y="134" font-size="11.5" font-weight="800" fill="#c2407a">P (2, 3)</text></g><g class=""><circle cx="171" cy="80" r="5.5" fill="#8a3b00"/><text x="151" y="71" font-size="11.5" font-weight="800" fill="#8a3b00">Q (7, 6)</text></g></g></svg><div class="vstep"><span class="vn">2</span><span class="vtx"><div class="zh">横向距离是 15 km。直向距离是多少 km？</div><div class="en">The horizontal distance is 15 km. How many km is the vertical distance?</div></span></div><div class="vrow"><button type="button" class="vbtn vgo vpqgo" disabled>▶ 算 km<span class="en">Work out km</span></button></div><div class="vread" aria-live="polite"><div class="vr1 vpqt"><span class="zh">先选一组坐标。</span><span class="en">Pick a pair first.</span></div></div><div class="vcon" hidden><div class="zh">P (2, 3)、Q (7, 6)：7 − 2 = 5，6 − 3 = 3 ✓。横向 : 直向 = 5 : 3。5 单位 → 15 km，1 单位 → 3 km，3 单位 → <b>9 km</b>。</div><div class="en">P (2, 3), Q (7, 6): 7 − 2 = 5, 6 − 3 = 3 ✓. Across : up = 5 : 3. 5 units → 15 km, 1 unit → 3 km, 3 units → <b>9 km</b>.</div></div><div class="src">📗 课本 S4 p.226</div></figure><div class="misc"><b>🚫 别误会！</b> <span class="en">Don't be fooled!</span><div class="mw">❌ <span class="zh">(2, 3) 中 3 是横向的位置。</span><span class="en">In (2, 3), 3 is the across position.</span></div><div class="mr">✅ <span class="zh">(x, y)：<mark>先横后直</mark>，3 是直向（y）。</span><span class="en">(x, y): <mark>across first, then up</mark> – 3 is the y.</span></div></div><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">哪一对点的横向距离是 5、直向距离是 3？</div><div class="en">Which pair is 5 across and 3 up apart?</div></div><div class="lopts"><button class="lo" data-k="0">P(2,3) Q(5,8)<span class="en">P(2,3) Q(5,8)</span></button><button class="lo" data-k="1">P(2,3) Q(7,6)<span class="en">P(2,3) Q(7,6)</span></button><button class="lo" data-k="2">P(1,1) Q(4,6)<span class="en">P(1,1) Q(4,6)</span></button><button class="lo" data-k="3">P(3,2) Q(6,7)<span class="en">P(3,2) Q(6,7)</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">7 − 2 = 5；6 − 3 = 3。</div><div class="en">7 − 2 = 5; 6 − 3 = 3.</div></div></div><div class="lsrc">S4 p.226</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh"><mark>横看 x，直看 y</mark>，距离就是坐标的差。</div><div class="en"><mark>Across → x, up → y</mark>; distance is the difference.</div></div>
 <div class="xb" data-i="0" data-kw="[[&quot;x&quot;, &quot;x&quot;], [&quot;y&quot;, &quot;y&quot;], [&quot;差&quot;, &quot;difference&quot;, &quot;减&quot;]]"><div class="bt">🗣️ 用自己的话说一说 <span class="en">Explain it back</span></div><div class="zh">说一说：怎样求两点的横向距离和直向距离？</div><div class="en">Explain how to find horizontal and vertical distance.</div><div class="xbw"><textarea class="xbt" placeholder="用你自己的话写（或按 🎤 说出来）。 Write it in your own words (or tap 🎤 and say it)."></textarea><div class="xbb"><button class="btn alt xbmic" hidden>🎤 说出来 Say it</button><button class="btn xbgo">✅ 对照参考答案 Compare</button></div><div class="xbr" hidden><div class="xbm"><b class="kwl">⭐ 参考答案 Model answer</b><div class="zh">横向距离是两点 <mark>x 坐标</mark>的差，直向距离是 <mark>y 坐标</mark>的差，都用<mark>大减小</mark>。</div><div class="en">Horizontal = difference of the <mark>x</mark>-coordinates; vertical = difference of the <mark>y</mark>-coordinates; <mark>bigger minus smaller</mark>.</div></div><div class="xbk"><div class="xbkh">🔑 你用到了哪些关键词？（自动打勾，你也可以自己改） <span class="en">Which keywords did you use? (ticked automatically – you can change them)</span></div><label class="xbkw"><input type="checkbox" data-k="0"> <b>x</b> <span class="en">x</span></label><label class="xbkw"><input type="checkbox" data-k="1"> <b>y</b> <span class="en">y</span></label><label class="xbkw"><input type="checkbox" data-k="2"> <b>差</b> <span class="en">difference</span></label><div class="xbs"></div></div></div></div></div>
@@ -616,4 +703,311 @@ document.querySelectorAll('figure.lvis[data-vis=mapkm]').forEach(function(f){var
  go.onclick=function(){if(s>=4)return;if(s===0)f.querySelectorAll('.vmk1').forEach(function(g){g.classList.add('on')});if(s===2)f.querySelectorAll('.vmk2').forEach(function(g){g.classList.add('on')});
   var h=T.slice(0,s+1);s++;f.querySelector('.vmkt').innerHTML=h.map(function(x){return '<span class="zh">'+x[0]+'</span><span class="en">'+x[1]+'</span>'}).join('');
   if(s>=4){go.disabled=true;f.querySelector('.vcon').hidden=false;f.dataset.done='1'}};});
-</script></body></html>
+</script><script>
+/* Phase 1 engine, reused unchanged for Phase 2: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u7'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Unit 7: horizontal and vertical distance, bookshop (8, 5) and clinic (4, 3), textbook S4 p.214 ---------- */
+var U7_INFO = {
+  q:{zh:'课本第 214 页：书店 = (8, 5)，诊所 = (4, 3)。求书店和诊所的距离。', en:'Textbook page 214: bookshop = (8, 5), clinic = (4, 3). Find the distance between the bookshop and the clinic.'},
+  xy:{zh:'坐标 (x, y)：第一个数是 x 坐标，第二个数是 y 坐标。', en:'In (x, y), the first number is the x-coordinate and the second is the y-coordinate.'},
+  hor:{zh:'横向距离：两个地点的 x 坐标的差。8 − 4 = 4，所以是 4 单位。', en:'Horizontal distance: the difference of the two x-coordinates. 8 − 4 = 4, so it is 4 units.'},
+  ver:{zh:'直向距离：两个地点的 y 坐标的差。5 − 3 = 2，所以是 2 单位。', en:'Vertical distance: the difference of the two y-coordinates. 5 − 3 = 2, so it is 2 units.'},
+  count:{zh:'也可以数格子：横向数 4 格，直向数 2 格。', en:'You can also count squares: 4 squares across and 2 squares up.'}
+};
+function title7(s){ return txt(340,40,s,36,{c:'#b23a26'}); }
+/* grid: x 0..8, y 0..5. origin (gx, gy) bottom-left, cell c */
+function grid7(gx, gy, c, opt){
+  opt=opt||{};
+  var s='', i;
+  for(i=0;i<=8;i++){ s+='<line x1="'+(gx+i*c)+'" y1="'+gy+'" x2="'+(gx+i*c)+'" y2="'+(gy-5*c)+'" stroke="#c5d0dc" stroke-width="2"/>'; }
+  for(i=0;i<=5;i++){ s+='<line x1="'+gx+'" y1="'+(gy-i*c)+'" x2="'+(gx+8*c)+'" y2="'+(gy-i*c)+'" stroke="#c5d0dc" stroke-width="2"/>'; }
+  s+=arrow(gx,gy,gx+8*c+26,gy,INK,3);
+  s+=arrow(gx,gy,gx,gy-5*c-22,INK,3);
+  s+=txt(gx+8*c+40, gy+12, 'x', 34, {c:INK});
+  s+=txt(gx-6, gy-5*c-30, 'y', 34, {c:INK});
+  s+=txt(gx-16, gy+30, 'O', 34, {c:INK2});
+  function px(x){return gx+x*c;} function py(y){return gy-y*c;}
+  if(opt.path){
+    s+='<line x1="'+px(4)+'" y1="'+py(3)+'" x2="'+px(8)+'" y2="'+py(3)+'" stroke="'+CUR+'" stroke-width="7" stroke-linecap="round"/>';
+    s+='<line x1="'+px(8)+'" y1="'+py(3)+'" x2="'+px(8)+'" y2="'+py(5)+'" stroke="#b23a26" stroke-width="7" stroke-linecap="round"/>';
+  }
+  if(opt.hor){
+    s+='<line x1="'+px(4)+'" y1="'+py(3)+'" x2="'+px(8)+'" y2="'+py(3)+'" stroke="'+CUR+'" stroke-width="7" stroke-linecap="round"/>';
+  }
+  if(opt.ver){
+    s+='<line x1="'+px(8)+'" y1="'+py(3)+'" x2="'+px(8)+'" y2="'+py(5)+'" stroke="#b23a26" stroke-width="7" stroke-linecap="round"/>';
+  }
+  s+='<circle cx="'+px(8)+'" cy="'+py(5)+'" r="9" fill="'+CUR+'" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<circle cx="'+px(4)+'" cy="'+py(3)+'" r="9" fill="#b23a26" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(px(8), py(5)-16, '书店', 34, {c:CUR});
+  s+=txt(px(4)-8, py(3)+36, '诊所', 34, {c:'#b23a26', anchor:'end'});
+  return s;
+}
+function u7s1(){
+  var s=title7('书店和诊所的距离');
+  s+=grid7(70, 320, 36, {});
+  s+=box(430,80,230,70,'#eaf3fb',CUR,12,3)+txt(545,126,'书店 (8, 5)',34,{c:CUR});
+  s+=box(430,170,230,70,'#fdecea','#b23a26',12,3)+txt(545,216,'诊所 (4, 3)',34,{c:'#b23a26'});
+  s+=txt(545,290,'距离是多少？',34);
+  return s;
+}
+function u7s2(){
+  var s=title7('先看坐标');
+  s+=box(40,70,600,80,'#eaf3fb',CUR,12,3)+txt(340,122,'书店 (8, 5)：x = 8，y = 5',36,{c:CUR});
+  s+=box(40,166,600,80,'#fdecea','#b23a26',12,3)+txt(340,218,'诊所 (4, 3)：x = 4，y = 3',36,{c:'#b23a26'});
+  s+=txt(340,300,'横向距离看 x 坐标。',36,{c:CUR});
+  s+=txt(340,344,'直向距离看 y 坐标。',36,{c:'#b23a26'});
+  return s;
+}
+function u7s3(){
+  var s=title7('横向距离：x 坐标的差');
+  s+=grid7(60, 318, 34, {hor:true});
+  s+=txt(500,120,'横向距离',36,{c:CUR});
+  s+=txt(500,170,'= x 坐标的差',34,{c:CUR});
+  s+=box(400,196,260,70,'#eaf3fb',CUR,12,3)+txt(530,243,'8 − 4 = 4',38,{c:CUR});
+  s+=txt(530,310,'4 单位',38,{c:CUR});
+  return s;
+}
+function u7s4(){
+  var s=title7('直向距离：y 坐标的差');
+  s+=grid7(60, 318, 34, {path:true});
+  s+=txt(500,116,'直向距离',36,{c:'#b23a26'});
+  s+=txt(500,164,'= y 坐标的差',34,{c:'#b23a26'});
+  s+=box(400,188,260,70,'#fdecea','#b23a26',12,3)+txt(530,235,'5 − 3 = 2',38,{c:'#b23a26'});
+  s+=txt(530,300,'2 单位',38,{c:'#b23a26'});
+  s+=txt(500,346,'横向 4，直向 2',34,{c:INK});
+  return s;
+}
+function u7s5(){
+  var s=title7('比一比：哪一个对？');
+  s+=box(16,58,318,286,'#fff4d6','#9a6a00');
+  s+=txt(175,100,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,144,'横向用 y 的差',34);
+  s+=txt(175,186,'5 − 3 = 2',36,{c:AMB});
+  s+='<line x1="80" y1="176" x2="270" y2="176" stroke="'+AMB+'" stroke-width="4"/>';
+  s+=txt(175,234,'直向用 x 的差',34);
+  s+=txt(175,276,'8 − 4 = 4',36,{c:AMB});
+  s+=txt(175,322,'x 和 y 对调了',34,{c:AMB});
+  s+=box(346,58,318,286,'#e3f6ea',GRN);
+  s+=txt(505,100,'✔ 正确',34,{c:GRN});
+  s+=txt(505,144,'横向：x 的差',34,{c:GRN});
+  s+=txt(505,186,'8 − 4 = 4 单位',34,{c:GRN});
+  s+=txt(505,236,'直向：y 的差',34,{c:GRN});
+  s+=txt(505,278,'5 − 3 = 2 单位',34,{c:GRN});
+  s+=txt(505,322,'先 x，后 y',34);
+  return s;
+}
+function u7s6(){
+  var s=title7('小结：横向看 x，直向看 y');
+  s+=box(50,74,580,70,'#eaf3fb',CUR,12,3)+txt(340,120,'横向距离：8 − 4 = 4 单位',36,{c:CUR});
+  s+=box(50,160,580,70,'#fdecea','#b23a26',12,3)+txt(340,206,'直向距离：5 − 3 = 2 单位',36,{c:'#b23a26'});
+  s+=box(50,246,580,70,'#eaf6ee',GRN,12,3)+txt(340,292,'书店到诊所：横向 4，直向 2',34,{c:GRN});
+  return s;
+}
+var U7_BOX={s1:[430,80,230,160], s2:[40,70,600,176], s3:[400,196,260,70], s4:[400,188,260,70], s6:[50,74,580,242]};
+function drawU7(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=u7s1(); if(it.hl) g+=hlr(U7_BOX.s1); taps.push(['q','题目','question'],['xy','坐标 (x, y)','coordinates (x, y)']); }
+    else if(it.type==='s2'){ g+=u7s2(); if(it.hl) g+=hlr(U7_BOX.s2); taps.push(['xy','x 和 y','x and y']); }
+    else if(it.type==='s3'){ g+=u7s3(); if(it.hl) g+=hlr(U7_BOX.s3); taps.push(['hor','横向距离','horizontal distance'],['count','数格子','counting squares']); }
+    else if(it.type==='s4'){ g+=u7s4(); if(it.hl) g+=hlr(U7_BOX.s4); taps.push(['ver','直向距离','vertical distance']); }
+    else if(it.type==='s5'){ g+=u7s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=u7s6(); if(it.hl) g+=hlr(U7_BOX.s6); taps.push(['hor','横向','horizontal'],['ver','直向','vertical']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:U7_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'课本第 214 页：书店在 (8, 5)，诊所在 (4, 3)。书店和诊所的横向距离和直向距离是多少？', en:'Textbook page 214: the bookshop is at (8, 5) and the clinic is at (4, 3). What are the horizontal and vertical distances between them?', src:'课本 p.214'}},
+ {dur:2.6, scene:'s2', cap:{zh:'坐标 (x, y) 的第一个数是 x 坐标，第二个数是 y 坐标。书店：x = 8，y = 5。诊所：x = 4，y = 3。', en:'In (x, y), the first number is the x-coordinate and the second is the y-coordinate. Bookshop: x = 8, y = 5. Clinic: x = 4, y = 3.', src:'课本 p.214'}},
+ {dur:2.8, scene:'s3', cap:{zh:'横向距离是两个地点的 x 坐标的差：8 − 4 = 4，所以是 4 单位。', en:'The horizontal distance is the difference of the two x-coordinates: 8 − 4 = 4, so it is 4 units.', src:'课本 p.214'}},
+ {dur:2.6, scene:'s4', cap:{zh:'直向距离是两个地点的 y 坐标的差：5 − 3 = 2，所以是 2 单位。', en:'The vertical distance is the difference of the two y-coordinates: 5 − 3 = 2, so it is 2 units.', src:'课本 p.214'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。不要把 x 和 y 对调：横向看 x，直向看 y。', en:'Compare the two sides. Do not swap x and y: horizontal uses x, vertical uses y.', src:'课本 p.214'}},
+ {dur:2.6, scene:'s6', cap:{zh:'小结：横向距离 = x 坐标的差 = 4 单位。直向距离 = y 坐标的差 = 2 单位。', en:'Recap: horizontal distance = difference of x-coordinates = 4 units. Vertical distance = difference of y-coordinates = 2 units.', src:'课本 p.214'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawU7;
+var CHK={ok:{zh:'✔ 答对了！横向距离是 x 坐标的差：8 − 4 = 4 单位。', en:'Correct! The horizontal distance is the difference of the x-coordinates: 8 − 4 = 4 units.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 3 步：横向距离看 x 坐标。', en:'Almost! Try again. Look at step 3: horizontal distance uses the x-coordinates.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="coord"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u7']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
