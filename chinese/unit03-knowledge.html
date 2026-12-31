@@ -271,6 +271,80 @@ svg a {font-size:14px}
 /* style-guide chinese summary and voice line */
 summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
 .kv-mode button,.kv-g button{line-height:1.4!important}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-chinese,#b03060);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-chinese,#b03060)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
+
+/* Chinese: at 360px six 44px step dots + gaps (294px) are wider than the dots row; let them use the figure padding so nothing spills */
+@media (max-width:380px){.vwl .vwl-dots{margin-left:-4px;margin-right:-4px;gap:4px}}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit03-knowledge/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">🧭</span>单元 3：知性之旅<small>Unit 3: A Journey of Knowledge</small></h1>
@@ -377,7 +451,23 @@ summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;pa
 <marker id="ab181" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag181" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao181" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="720" height="300" rx="14" fill="#ffffff"/><rect x="20" y="20" width="680" height="260" rx="18" fill="#fffaf0" stroke="#b03060" stroke-width="3"/><text x="360.0" y="58" text-anchor="middle" font-size="20" fill="#b03060" font-weight="700" >第 5 步 Step 5</text><text x="360.0" y="108" text-anchor="middle" font-size="24" fill="#25303b" font-weight="700" >……最后，把面糊倒进平底锅，煎到两面金黄，香喷喷的松</text><text x="360.0" y="142" text-anchor="middle" font-size="24" fill="#25303b" font-weight="700" >饼就做好了！</text><text x="360.0" y="210" text-anchor="middle" font-size="14" fill="#1a6f8f" >…finally, fry until golden — pancakes are ready!</text><text x="360.0" y="266" text-anchor="middle" font-size="15" fill="#2e9e5b" font-weight="700" >＋ 最后</text></svg><div class="acap"><div class="zh">用“<b>最后</b>”收尾——过程清清楚楚。</div><div class="en">Finish with 最后 — clear!</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 5</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="lvis lv-explore" data-vis="three" data-kind="explore" data-n="3"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">怎样把事物说明白？点一点三种写法，看课本的例子。</div><div class="en">How do you explain a thing clearly? Tap the three ways and see the textbook's examples.</div></span></div><div class="vpaper"><div class="vseg " data-k="whole"><span class="zh">A 按事物的整体与部分写特征<br>整体：小花猫浑身浅褐色细毛夹带深褐斑，远远看起来像一只小老虎……<br>部分：它的脑袋圆圆的，顶着一对尖尖的耳朵，一双大大的眼睛瞪得像两盏小绿灯……</span></div><div class="vseg " data-k="space"><span class="zh">B 按事物的空间位置<br>马来屋的厨房一般设在最末端；屋里有一个让空气流通的部分，叫衔接走廊，是家里妇女聚在一起闲聊的地方，也是衔接母屋和厨房这两个独立建筑的部分……</span></div><div class="vseg " data-k="time"><span class="zh">C 按事物的发展时间<br>松饼的制作方法很简单。首先，我将两个鸡蛋敲入碗中，用手动打蛋器打散。接着，加入牛奶和白砂糖搅拌均匀……</span></div></div><div class="vtabs"><button type="button" class="vtab" data-k="whole" aria-pressed="false"><span class="vri">🐱</span><span class="vrt"><b class="zh">整体与部分</b><span class="en">whole and parts</span></span></button><button type="button" class="vtab" data-k="space" aria-pressed="false"><span class="vri">🏠</span><span class="vrt"><b class="zh">空间位置</b><span class="en">position in space</span></span></button><button type="button" class="vtab" data-k="time" aria-pressed="false"><span class="vri">🥞</span><span class="vrt"><b class="zh">发展时间</b><span class="en">order in time</span></span></button></div><div class="vpn" data-k="whole" hidden><div class="vchips"><span class="vchip"><b class="zh">毛色：褐色</b><span class="en">fur: brown</span></span><span class="vchip"><b class="zh">体型：圆滚滚</b><span class="en">shape: round and plump</span></span><span class="vchip"><b class="zh">脑袋：圆圆</b><span class="en">head: round</span></span><span class="vchip"><b class="zh">耳朵：尖尖</b><span class="en">ears: pointed</span></span><span class="vchip"><b class="zh">眼睛：大又绿</b><span class="en">eyes: big and green</span></span><span class="vchip"><b class="zh">胡须：白又长</b><span class="en">whiskers: white and long</span></span><span class="vchip"><b class="zh">尾巴：长</b><span class="en">tail: long</span></span></div><div class="vnote"><div class="zh">先写整体（毛色、体型），再写部分（脑袋、耳朵、眼睛……）。课本问：“你能按整体、部分的外形，说一说其他事物的特征吗？”</div><div class="en">First the whole (fur, shape), then the parts (head, ears, eyes …). The textbook asks: “Can you describe other things by whole and parts?”</div></div><div class="vpg">📖 S9 p.114</div></div><div class="vpn" data-k="space" hidden><div class="vchips"><span class="vchip"><b class="zh">厨房：最末端</b><span class="en">kitchen: at the far end</span></span><span class="vchip"><b class="zh">衔接走廊：中间</b><span class="en">linking corridor: in between</span></span><span class="vchip"><b class="zh">母屋</b><span class="en">main house</span></span></div><div class="vnote"><div class="zh">按位置写：厨房在最末端，衔接走廊连着母屋和厨房。课本练习：“站在课室门口，仔细观察课室，按空间结构说一说。”（图中标出厨房、衔接走廊、母屋）</div><div class="en">Write by position: the kitchen is at the far end; the corridor links the main house and the kitchen. Textbook practice: “Stand at the classroom door, look carefully and describe the room by its spatial layout.” (The picture labels kitchen, corridor and main house.)</div></div><div class="vpg">📖 S9 p.115</div></div><div class="vpn" data-k="time" hidden><div class="vchips"><span class="vchip"><b class="zh">首先</b><span class="en">first</span></span><span class="vchip"><b class="zh">接着</b><span class="en">next</span></span><span class="vchip"><b class="zh">然后</b><span class="en">then</span></span><span class="vchip"><b class="zh">再</b><span class="en">again</span></span><span class="vchip"><b class="zh">继续</b><span class="en">keep on</span></span></div><div class="vnote"><div class="zh">按事情发展的先后写。课本边注：“‘首先、接着、然后、再、继续’起着说明时间顺序的作用。”</div><div class="en">Write in the order things happen. Side note: “‘first, next, then, again, keep on’ show the order in time.”</div></div><div class="vpg">📖 S9 p.115</div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">3</b></span><span class="en">ways seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">写说明文，先想：这样东西最适合哪一种顺序？整体与部分、空间位置，还是发展时间。（p.114–115）</div><div class="en">To write an explanation, first ask which order suits the thing best: whole and parts, position in space, or order in time. (pp.114–115)</div></div></div><div class="vsrc"><b>📗 课本 p.114–115</b> <span class="en">Textbook p.114–115</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">介绍“怎样包粽子”最适合用哪一种顺序？</div><div class="en">Best order for “how to wrap a rice dumpling”?</div></div><div class="lopts"><button class="lo" data-k="0">空间位置<span class="en">spatial order</span></button><button class="lo" data-k="1">发展时间<span class="en">time order</span></button><button class="lo" data-k="2">整体与部分<span class="en">whole and parts</span></button><button class="lo" data-k="3">随便写<span class="en">any order</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">做一件东西有先后步骤，用时间顺序。</div><div class="en">Making something has steps — time order.</div></div></div><div class="lsrc">S9 p.114-115</div></div>
+</defs><rect x="0" y="0" width="720" height="300" rx="14" fill="#ffffff"/><rect x="20" y="20" width="680" height="260" rx="18" fill="#fffaf0" stroke="#b03060" stroke-width="3"/><text x="360.0" y="58" text-anchor="middle" font-size="20" fill="#b03060" font-weight="700" >第 5 步 Step 5</text><text x="360.0" y="108" text-anchor="middle" font-size="24" fill="#25303b" font-weight="700" >……最后，把面糊倒进平底锅，煎到两面金黄，香喷喷的松</text><text x="360.0" y="142" text-anchor="middle" font-size="24" fill="#25303b" font-weight="700" >饼就做好了！</text><text x="360.0" y="210" text-anchor="middle" font-size="14" fill="#1a6f8f" >…finally, fry until golden — pancakes are ready!</text><text x="360.0" y="266" text-anchor="middle" font-size="15" fill="#2e9e5b" font-weight="700" >＋ 最后</text></svg><div class="acap"><div class="zh">用“<b>最后</b>”收尾——过程清清楚楚。</div><div class="en">Finish with 最后 — clear!</div></div></div><div class="actl"><button class="btn alt ap">⬅ 上一步</button><span class="apos">1 / 5</span><button class="btn alt an">下一步 ➡</button><button class="btn alt aplay">▶ 播放 Play</button></div></div><figure class="vwl" id="vwl-u3" data-vwl="u3">
+<div class="vwl-head"><b>👀 一步一步看：把事物说明白：三种写作顺序</b> <span class="en">Watch step by step: Explaining things: three writing orders</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 406" role="img" aria-label="一步一步看：说明事物的三种写作顺序——整体与部分、空间位置、发展时间。Step by step: three orders for explaining a thing — whole and parts, position in space, order in time." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">说明制作过程时，步骤想到哪里就写到哪里，不用顺序词。</span><span class="en">Wrong idea: when explaining how something is made, write the steps in any order, without order words.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">按事情发展的先后写，用“首先、接着、然后、再、继续”把步骤连起来。</span><span class="en">Right idea: write in the order things happen, joining the steps with first, next, then, again, keep on.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：说明松饼的制作过程，适合按什么顺序写？</div><div class="en">Think: to explain how pancakes are made, which order fits?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">按发展时间<span class="en">order in time</span></button><button type="button" class="vwl-chkb" data-ok="0">按空间位置<span class="en">position in space</span></button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis lv-explore" data-vis="three" data-kind="explore" data-n="3"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">怎样把事物说明白？点一点三种写法，看课本的例子。</div><div class="en">How do you explain a thing clearly? Tap the three ways and see the textbook's examples.</div></span></div><div class="vpaper"><div class="vseg " data-k="whole"><span class="zh">A 按事物的整体与部分写特征<br>整体：小花猫浑身浅褐色细毛夹带深褐斑，远远看起来像一只小老虎……<br>部分：它的脑袋圆圆的，顶着一对尖尖的耳朵，一双大大的眼睛瞪得像两盏小绿灯……</span></div><div class="vseg " data-k="space"><span class="zh">B 按事物的空间位置<br>马来屋的厨房一般设在最末端；屋里有一个让空气流通的部分，叫衔接走廊，是家里妇女聚在一起闲聊的地方，也是衔接母屋和厨房这两个独立建筑的部分……</span></div><div class="vseg " data-k="time"><span class="zh">C 按事物的发展时间<br>松饼的制作方法很简单。首先，我将两个鸡蛋敲入碗中，用手动打蛋器打散。接着，加入牛奶和白砂糖搅拌均匀……</span></div></div><div class="vtabs"><button type="button" class="vtab" data-k="whole" aria-pressed="false"><span class="vri">🐱</span><span class="vrt"><b class="zh">整体与部分</b><span class="en">whole and parts</span></span></button><button type="button" class="vtab" data-k="space" aria-pressed="false"><span class="vri">🏠</span><span class="vrt"><b class="zh">空间位置</b><span class="en">position in space</span></span></button><button type="button" class="vtab" data-k="time" aria-pressed="false"><span class="vri">🥞</span><span class="vrt"><b class="zh">发展时间</b><span class="en">order in time</span></span></button></div><div class="vpn" data-k="whole" hidden><div class="vchips"><span class="vchip"><b class="zh">毛色：褐色</b><span class="en">fur: brown</span></span><span class="vchip"><b class="zh">体型：圆滚滚</b><span class="en">shape: round and plump</span></span><span class="vchip"><b class="zh">脑袋：圆圆</b><span class="en">head: round</span></span><span class="vchip"><b class="zh">耳朵：尖尖</b><span class="en">ears: pointed</span></span><span class="vchip"><b class="zh">眼睛：大又绿</b><span class="en">eyes: big and green</span></span><span class="vchip"><b class="zh">胡须：白又长</b><span class="en">whiskers: white and long</span></span><span class="vchip"><b class="zh">尾巴：长</b><span class="en">tail: long</span></span></div><div class="vnote"><div class="zh">先写整体（毛色、体型），再写部分（脑袋、耳朵、眼睛……）。课本问：“你能按整体、部分的外形，说一说其他事物的特征吗？”</div><div class="en">First the whole (fur, shape), then the parts (head, ears, eyes …). The textbook asks: “Can you describe other things by whole and parts?”</div></div><div class="vpg">📖 S9 p.114</div></div><div class="vpn" data-k="space" hidden><div class="vchips"><span class="vchip"><b class="zh">厨房：最末端</b><span class="en">kitchen: at the far end</span></span><span class="vchip"><b class="zh">衔接走廊：中间</b><span class="en">linking corridor: in between</span></span><span class="vchip"><b class="zh">母屋</b><span class="en">main house</span></span></div><div class="vnote"><div class="zh">按位置写：厨房在最末端，衔接走廊连着母屋和厨房。课本练习：“站在课室门口，仔细观察课室，按空间结构说一说。”（图中标出厨房、衔接走廊、母屋）</div><div class="en">Write by position: the kitchen is at the far end; the corridor links the main house and the kitchen. Textbook practice: “Stand at the classroom door, look carefully and describe the room by its spatial layout.” (The picture labels kitchen, corridor and main house.)</div></div><div class="vpg">📖 S9 p.115</div></div><div class="vpn" data-k="time" hidden><div class="vchips"><span class="vchip"><b class="zh">首先</b><span class="en">first</span></span><span class="vchip"><b class="zh">接着</b><span class="en">next</span></span><span class="vchip"><b class="zh">然后</b><span class="en">then</span></span><span class="vchip"><b class="zh">再</b><span class="en">again</span></span><span class="vchip"><b class="zh">继续</b><span class="en">keep on</span></span></div><div class="vnote"><div class="zh">按事情发展的先后写。课本边注：“‘首先、接着、然后、再、继续’起着说明时间顺序的作用。”</div><div class="en">Write in the order things happen. Side note: “‘first, next, then, again, keep on’ show the order in time.”</div></div><div class="vpg">📖 S9 p.115</div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">3</b></span><span class="en">ways seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">写说明文，先想：这样东西最适合哪一种顺序？整体与部分、空间位置，还是发展时间。（p.114–115）</div><div class="en">To write an explanation, first ask which order suits the thing best: whole and parts, position in space, or order in time. (pp.114–115)</div></div></div><div class="vsrc"><b>📗 课本 p.114–115</b> <span class="en">Textbook p.114–115</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">介绍“怎样包粽子”最适合用哪一种顺序？</div><div class="en">Best order for “how to wrap a rice dumpling”?</div></div><div class="lopts"><button class="lo" data-k="0">空间位置<span class="en">spatial order</span></button><button class="lo" data-k="1">发展时间<span class="en">time order</span></button><button class="lo" data-k="2">整体与部分<span class="en">whole and parts</span></button><button class="lo" data-k="3">随便写<span class="en">any order</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">做一件东西有先后步骤，用时间顺序。</div><div class="en">Making something has steps — time order.</div></div></div><div class="lsrc">S9 p.114-115</div></div>
 <div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>用顺序词串起来 <span class="en">Link with order words</span></h4><div class="cbody"><div class="zh">时间：首先、接着、然后、再、最后。空间：门口、左边、右边、前面、后面、中央。整体部分：远远看起来……它的脑袋……</div><div class="en">Time: 首先/接着/然后/最后. Space: 左边/右边/前面/中央. Whole/parts: from afar… its head…</div></div><div class="misc"><b>🚫 别误会！</b> <span class="en">Don't be fooled!</span><div class="mw">❌ <span class="zh">说明文要多写自己的感受。</span><span class="en">Explanations should be full of feelings.</span></div><div class="mr">✅ <span class="zh">说明文重在<mark>把事物讲清楚</mark>，顺序清楚、内容准确；感受可以少写。</span><span class="en">An explanation must be <mark>clear and accurate</mark>; feelings are secondary.</span></div></div><figure class="lvis lv-stepper" data-vis="pancake" data-kind="stepper" data-n="4"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">松饼是怎样做成的？拖动滑块，看课文怎样用顺序词把步骤连起来。</div><div class="en">How are pancakes made? Drag the slider and see how the text joins the steps with order words.</div></span></div><div class="vnodes" style="grid-template-columns:repeat(4,1fr)"><button type="button" class="vnode" data-i="1" aria-pressed="false" aria-label="1. 首先"><span class="vri">🥚</span><b class="zh">首先</b></button><button type="button" class="vnode" data-i="2" aria-pressed="false" aria-label="2. 接着"><span class="vri">🥛</span><b class="zh">接着</b></button><button type="button" class="vnode" data-i="3" aria-pressed="false" aria-label="3. 然后"><span class="vri">🌾</span><b class="zh">然后</b></button><button type="button" class="vnode" data-i="4" aria-pressed="false" aria-label="4. 再、继续"><span class="vri">🛢️</span><b class="zh">再、继续</b></button></div><div class="vsl-row"><button type="button" class="vstepb" data-s="-1" aria-label="上一步 previous">−</button><input class="vrange" type="range" min="1" max="4" step="1" value="1" aria-label="第几步 Step"><button type="button" class="vstepb" data-s="1" aria-label="下一步 next">+</button></div><div class="vpn vstage" data-i="1" hidden><div class="vsh"><span class="vbig">🥚</span><span class="vsht"><b class="zh">第 1 步：首先</b><span class="en">Step 1: first</span></span></div><div class="vquote"><span class="zh">首先，我将两个鸡蛋敲入碗中，用手动打蛋器打散。</span><span class="en">First, I crack two eggs into a bowl and beat them with a hand whisk.</span><span class="vqp">📖 S9 p.115</span></div></div><div class="vpn vstage" data-i="2" hidden><div class="vsh"><span class="vbig">🥛</span><span class="vsht"><b class="zh">第 2 步：接着</b><span class="en">Step 2: next</span></span></div><div class="vquote"><span class="zh">接着，加入牛奶和白砂糖搅拌均匀。</span><span class="en">Next, add milk and white sugar and stir evenly.</span><span class="vqp">📖 S9 p.115</span></div></div><div class="vpn vstage" data-i="3" hidden><div class="vsh"><span class="vbig">🌾</span><span class="vsht"><b class="zh">第 3 步：然后</b><span class="en">Step 3: then</span></span></div><div class="vquote"><span class="zh">然后，筛入面粉搅拌均匀，</span><span class="en">Then, sift in flour and stir evenly,</span><span class="vqp">📖 S9 p.115</span></div></div><div class="vpn vstage" data-i="4" hidden><div class="vsh"><span class="vbig">🛢️</span><span class="vsht"><b class="zh">第 4 步：再、继续</b><span class="en">Step 4: again, keep on</span></span></div><div class="vquote"><span class="zh">再加入一勺玉米油，继续搅拌至无颗粒状……</span><span class="en">then add a spoon of corn oil and keep stirring until no lumps remain …</span><span class="vqp">📖 S9 p.115</span></div><div class="vnote"><div class="zh">课本边注：“‘首先、接着、然后、再、继续’起着说明时间顺序的作用。”</div><div class="en">Side note: “‘first, next, then, again, keep on’ show the order in time.”</div></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">4</b></span><span class="en">steps seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">顺序词把每一步连起来，读的人一步一步照着做。课本还问：“你能按照事情的发展，说一说其他事物的制作过程吗？”（p.115）</div><div class="en">Order words join the steps so a reader can follow one by one. The textbook also asks: “Can you describe how other things are made, in the order things happen?” (p.115)</div></div></div><div class="vsrc"><b>📗 课本 p.115</b> <span class="en">Textbook p.115</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">站在课室门口，按空间顺序说一说你的课室。</div><div class="en">From the door, describe your classroom in spatial order.</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">例：一走进课室，<mark>前面</mark>是白板和老师的桌子；<mark>中央</mark>整齐地排着二十多张课桌；<mark>左边</mark>的窗户……；<mark>后面</mark>是壁报板。</div><div class="en">e.g. At the front is the whiteboard; in the middle the desks; on the left the windows; at the back the notice board.</div></div></div><div class="lsrc">S9 p.114-115</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh">按合理的顺序写，就能把事物说明白。</div><div class="en">A sensible order makes any explanation clear.</div></div>
 <div class="xb" data-i="5" data-kw="[[&quot;整体&quot;, &quot;whole&quot;, &quot;部分&quot;], [&quot;空间&quot;, &quot;space&quot;, &quot;位置&quot;], [&quot;时间&quot;, &quot;time&quot;, &quot;首先&quot;], [&quot;顺序&quot;, &quot;order&quot;]]"><div class="bt">🗣️ 用自己的话说一说 <span class="en">Explain it back</span></div><div class="zh">说明文有哪三种顺序？各举一个例子。</div><div class="en">Name the three explanatory orders, with an example each.</div><div class="xbw"><textarea class="xbt" placeholder="用你自己的话写（或按 🎤 说出来）。 Write it in your own words (or tap 🎤 and say it)."></textarea><div class="xbb"><button class="btn alt xbmic" hidden>🎤 说出来 Say it</button><button class="btn xbgo">✅ 对照参考答案 Compare</button></div><div class="xbr" hidden><div class="xbm"><b class="kwl">⭐ 参考答案 Model answer</b><div class="zh"><mark>整体与部分</mark>（小花猫：先写毛色，再写脑袋、尾巴）；<mark>空间位置</mark>（马来屋：一处一处写）；<mark>发展时间</mark>（做松饼：首先、接着、最后）。</div><div class="en"><mark>Whole and parts</mark> (a kitten: coat, then head and tail); <mark>space</mark> (a Malay house, place by place); <mark>time</mark> (pancakes: first, next, finally).</div></div><div class="xbk"><div class="xbkh">🔑 你用到了哪些关键词？（自动打勾，你也可以自己改） <span class="en">Which keywords did you use? (ticked automatically – you can change them)</span></div><label class="xbkw"><input type="checkbox" data-k="0"> <b>整体</b> <span class="en">whole</span></label><label class="xbkw"><input type="checkbox" data-k="1"> <b>空间</b> <span class="en">space</span></label><label class="xbkw"><input type="checkbox" data-k="2"> <b>时间</b> <span class="en">time</span></label><label class="xbkw"><input type="checkbox" data-k="3"> <b>顺序</b> <span class="en">order</span></label><div class="xbs"></div></div></div></div></div>
@@ -711,4 +801,289 @@ document.querySelectorAll('figure.lvis[data-kind]').forEach(function(f){
    else{o.classList.remove('vno');void o.offsetWidth;o.classList.add('vno');q.querySelector('.vwr').hidden=false;}};});});
  }
 });
-</script></body></html>
+</script><script>
+/* Phase 1: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u3'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Chinese Unit 3: 妙笔写作三 把事物说明白——三种写作顺序 (textbook S9 p.114-115) ---------- */
+var C3_INFO = {
+  goal:{zh:'课本：“如何写好说明事物的作文？按照合理的写作顺序，就能把事物说明白。”（p.114）', en:'Textbook: “How do you write a good essay explaining a thing? Follow a sensible order, and you can explain it clearly.” (p.114)'},
+  whole:{zh:'A 按事物的整体与部分写特征：先写整体（毛色：褐色；体型：圆滚滚），再写部分（脑袋、耳朵、眼睛、胡须、尾巴）。（p.114）', en:'A By whole and parts: first the whole (fur: brown; shape: round and plump), then the parts (head, ears, eyes, whiskers, tail). (p.114)'},
+  space:{zh:'B 按事物的空间位置：马来屋的厨房一般设在最末端；衔接走廊是衔接母屋和厨房这两个独立建筑的部分。（p.115）', en:'B By position in space: the Malay house kitchen is usually at the far end; the linking corridor joins the main house and the kitchen, two separate buildings. (p.115)'},
+  time:{zh:'C 按事物的发展时间：首先、接着、然后、再、继续。边注：“‘首先、接着、然后、再、继续’起着说明时间顺序的作用。”（p.115）', en:'C By order in time: first, next, then, again, keep on. Side note: these words show the order in time. (p.115)'},
+  pick:{zh:'说明一只小动物的外形，可以按整体与部分；说明一座房子，可以按空间位置；说明制作过程，可以按发展时间。（我们的读法）', en:'For an animal’s looks, use whole and parts; for a house, position in space; for how something is made, order in time. (Our reading.)'}
+};
+var RED='#b03060', BLU='#1f5fa8', PUR='#5b34b8';
+function ctitle(s){ return txt(340,46,s,38,{c:RED}); }
+function cnote(){ return txt(340,384,'方框是示意图',34,{c:INK2,w:400}); }
+function card3(x,y,w,h,letter,zh,col,fill,on){
+  var s=box(x,y,w,h,on?fill:'#f3f6fa',on?col:'#b8c2cc',14,on?3.5:2.5);
+  s+='<circle cx="'+(x+40)+'" cy="'+(y+40)+'" r="26" fill="'+(on?col:'#b8c2cc')+'"/>'+txt(x+40,y+52,letter,34,{c:'#fff'});
+  s+=txt(x+w/2+22,y+52,zh,34,{c:on?col:INK2});
+  return s;
+}
+function c3s1(){
+  var s=ctitle('把事物说明白');
+  s+=txt(340,98,'按照合理的写作顺序，就能把事物说明白。',36);
+  s+=card3(30,130,620,66,'A','按事物的整体与部分写特征',RED,'#fdeef4',1);
+  s+=card3(30,208,620,66,'B','按事物的空间位置',BLU,'#eaf3fb',1);
+  s+=card3(30,286,620,66,'C','按事物的发展时间',PUR,'#f3edfb',1);
+  return s+cnote();
+}
+function c3s2(){
+  var s=ctitle('A 按整体与部分写特征');
+  s+=box(30,72,620,110,'#fdeef4',RED,14,3)+txt(90,116,'整体',36,{c:RED})+txt(380,116,'毛色：褐色',34)+txt(380,160,'体型：圆滚滚',34);
+  s+=arrow(340,186,340,214,INK,5);
+  s+=box(30,218,620,140,'#fff','#b8c2cc',14,3)+txt(90,262,'部分',36,{c:RED});
+  var P=['脑袋：圆圆','耳朵：尖尖','眼睛：大又绿','胡须：白又长','尾巴：长'];
+  P.forEach(function(t,i){ var col=i<3?0:1, x=170+col*240, y=262+(i<3?i:i-3)*44; s+=txt(x,y,t,34,{c:INK,anchor:'start'}); });
+  return s+cnote();
+}
+function c3s3(){
+  var s=ctitle('B 按空间位置');
+  var B=[['母屋','main'],['衔接走廊','link'],['厨房','kitchen']];
+  s+=box(40,110,180,120,'#eaf3fb',BLU,12,3)+txt(130,180,'母屋',38,{c:BLU});
+  s+=box(250,130,180,80,'#fff4d6','#9a6a00',12,3)+txt(340,180,'衔接走廊',36,{c:'#9a6a00'});
+  s+=box(460,110,180,120,'#eaf3fb',BLU,12,3)+txt(550,180,'厨房',38,{c:BLU});
+  s+=txt(340,280,'衔接走廊：衔接母屋和厨房',36);
+  s+=txt(340,330,'厨房一般设在最末端',36,{c:BLU});
+  return s+cnote();
+}
+function c3s4(){
+  var s=ctitle('C 按发展时间：做松饼');
+  var T=[['首先','两个鸡蛋敲入碗中，打散'],['接着','加入牛奶和白砂糖，搅拌均匀'],['然后','筛入面粉，搅拌均匀'],['再、继续','加入玉米油，搅拌至无颗粒状']];
+  T.forEach(function(r,i){ var y=66+i*76;
+    s+=box(20,y,170,64,'#f3edfb',PUR,12,3)+txt(105,y+43,r[0],36,{c:PUR});
+    s+=arrow(196,y+32,222,y+32,INK,4);
+    s+=box(228,y,432,64,'#fff','#b8c2cc',12,2.5)+txt(444,y+43,r[1],34);
+  });
+  return s+cnote();
+}
+function c3s5(){
+  var s=ctitle('比一比：哪一个对？');
+  s+=box(16,66,648,60,'#fff','#b8c2cc',12,2.5)+txt(340,107,'说明松饼是怎样做成的',36);
+  s+=box(16,142,318,226,'#fff4d6','#9a6a00');
+  s+=txt(175,186,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,236,'步骤想到哪里',34);
+  s+=txt(175,280,'就写到哪里',34);
+  s+=txt(175,330,'不用顺序词',34,{c:AMB});
+  s+=box(346,142,318,226,'#e3f6ea',GRN);
+  s+=txt(505,186,'✔ 正确',34,{c:GRN});
+  s+=txt(505,236,'按发展时间，',34,{c:GRN});
+  s+=txt(505,280,'用首先、接着、',34);
+  s+=txt(505,324,'然后、再、继续',34,{c:GRN});
+  return s;
+}
+function c3s6(){
+  var s=ctitle('小结：选合理的写作顺序');
+  s+=card3(30,80,620,76,'A','整体与部分：小花猫的外形',RED,'#fdeef4',1);
+  s+=card3(30,170,620,76,'B','空间位置：马来屋',BLU,'#eaf3fb',1);
+  s+=card3(30,260,620,76,'C','发展时间：做松饼',PUR,'#f3edfb',1);
+  return s+cnote();
+}
+var C3_BOX={s1:[24,124,632,234], s2:[30,72,620,110], s3:[244,124,192,92], s4:[14,60,652,294], s6:[24,74,632,268]};
+function drawC3(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=c3s1(); if(it.hl) g+=hlr(C3_BOX.s1); taps.push(['goal','课本的话','textbook words']); }
+    else if(it.type==='s2'){ g+=c3s2(); if(it.hl) g+=hlr(C3_BOX.s2); taps.push(['whole','整体与部分','whole and parts']); }
+    else if(it.type==='s3'){ g+=c3s3(); if(it.hl) g+=hlr(C3_BOX.s3); taps.push(['space','空间位置','position in space']); }
+    else if(it.type==='s4'){ g+=c3s4(); if(it.hl) g+=hlr(C3_BOX.s4); taps.push(['time','发展时间','order in time']); }
+    else if(it.type==='s5'){ g+=c3s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=c3s6(); if(it.hl) g+=hlr(C3_BOX.s6); taps.push(['pick','怎样选顺序','choosing an order']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:C3_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'课本：“按照合理的写作顺序，就能把事物说明白。”说明事物有三种写作顺序。', en:'Textbook: “Follow a sensible order, and you can explain a thing clearly.” There are three orders for explaining things.', src:'课本 p.114'}},
+ {dur:2.6, scene:'s2', cap:{zh:'A 按整体与部分写特征：先写小花猫的整体（毛色、体型），再写部分（脑袋、耳朵、眼睛、胡须、尾巴）。', en:'A By whole and parts: first the kitten’s whole (fur, shape), then the parts (head, ears, eyes, whiskers, tail).', src:'课本 p.114'}},
+ {dur:2.6, scene:'s3', cap:{zh:'B 按空间位置：马来屋的厨房一般设在最末端，衔接走廊衔接母屋和厨房。', en:'B By position in space: the Malay house kitchen is usually at the far end, and the linking corridor joins the main house and the kitchen.', src:'课本 p.115'}},
+ {dur:2.8, scene:'s4', cap:{zh:'C 按发展时间：做松饼用“首先、接着、然后、再、继续”，这些词说明时间顺序。', en:'C By order in time: making pancakes uses “first, next, then, again, keep on”; these words show the order in time.', src:'课本 p.115'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。说明制作过程要按事情发展的先后，用顺序词把步骤连起来。', en:'Compare the two sides. To explain how something is made, follow the order things happen and join the steps with order words.', src:'课本 p.115'}},
+ {dur:2.6, scene:'s6', cap:{zh:'小结：按照合理的写作顺序——整体与部分、空间位置或发展时间，就能把事物说明白。', en:'Recap: follow a sensible order — whole and parts, position in space, or order in time — and you can explain a thing clearly.', src:'课本 p.114–115'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawC3;
+var CHK={ok:{zh:'✔ 答对了！说明制作过程，按发展时间写，用顺序词连起来。', en:'Correct! To explain how something is made, write in order of time and join the steps with order words.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 4 步：首先、接着、然后、再、继续。', en:'Almost! Try again. Look at step 4: first, next, then, again, keep on.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="three"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u3']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>

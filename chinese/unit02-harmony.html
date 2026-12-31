@@ -271,6 +271,80 @@ svg a {font-size:14px}
 /* style-guide chinese summary and voice line */
 summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
 .kv-mode button,.kv-g button{line-height:1.4!important}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-chinese,#b03060);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-chinese,#b03060)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
+
+/* Chinese: at 360px six 44px step dots + gaps (294px) are wider than the dots row; let them use the figure padding so nothing spills */
+@media (max-width:380px){.vwl .vwl-dots{margin-left:-4px;margin-right:-4px;gap:4px}}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit02-harmony/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">🤝</span>单元 2：和谐之旅<small>Unit 2: A Journey of Harmony</small></h1>
@@ -323,7 +397,23 @@ summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;pa
 <section class="lsec" id="l5"><h3><span class="sic">🎶</span><span class="zh">5. 第10课 无声合唱团</span><span class="en">L10 The Silent Choir</span></h3>
 <div class="hook"><div class="bt">🤔 你有没有想过…… <span class="en">Have you ever wondered…</span></div><div class="zh">听不见声音的孩子，能唱歌吗？</div><div class="en">Can children who can&#x27;t hear sing?</div><button class="btn alt lrv">💡 看看答案 Reveal</button><div class="lans" hidden><div class="zh">能！二十一个聋哑儿童在国油爱乐音乐厅唱出了“天籁之音”——<mark>只要努力不放弃，任何人都能得到肯定</mark>。</div><div class="en">Yes! 21 deaf children sang at Petronas hall — <mark>keep trying and anyone can shine</mark>.</div></div></div>
 <div class="chunk"><div class="cnum">步骤 1 <span class="en">Step 1</span></div><h4>看观众的反应 <span class="en">Watch the audience&#x27;s reactions</span></h4><div class="cbody"><div class="zh">开唱时观众<mark>特别安静</mark>；结束时<mark>掌声如雷</mark>、站起来竖起大拇指——说明演出<mark>非常成功、打动人心</mark>。</div><div class="en">The audience fell <mark>silent</mark> at the start; at the end came <mark>thunderous applause</mark> and thumbs-up — the show was a moving success.</div></div><figure class="lvis lv-stepper" data-vis="audience" data-kind="stepper" data-n="3"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">课本问：为什么观众有这样的反应？拖动滑块，按顺序看观众的反应。</div><div class="en">The textbook asks: why did the audience react like this? Drag the slider and follow the audience's reactions in order.</div></span></div><div class="vnodes" style="grid-template-columns:repeat(3,1fr)"><button type="button" class="vnode" data-i="1" aria-pressed="false" aria-label="1. 特别安静"><span class="vri">🤫</span><b class="zh">特别安静</b></button><button type="button" class="vnode" data-i="2" aria-pressed="false" aria-label="2. 掌声如雷"><span class="vri">👏</span><b class="zh">掌声如雷</b></button><button type="button" class="vnode" data-i="3" aria-pressed="false" aria-label="3. 圆满落幕"><span class="vri">🌟</span><b class="zh">圆满落幕</b></button></div><div class="vsl-row"><button type="button" class="vstepb" data-s="-1" aria-label="上一步 previous">−</button><input class="vrange" type="range" min="1" max="3" step="1" value="1" aria-label="第几步 Step"><button type="button" class="vstepb" data-s="1" aria-label="下一步 next">+</button></div><div class="vpn vstage" data-i="1" hidden><div class="vsh"><span class="vbig">🤫</span><span class="vsht"><b class="zh">第 1 步：特别安静</b><span class="en">Step 1: very quiet</span></span></div><div class="vquote"><span class="zh">二十一名合唱团成员有序地排列在表演台上。当他们开口唱歌时，观众席上<b>特别安静</b>。</span><span class="en">The twenty-one choir members stood in order on the stage. When they began to sing, the audience was <b>especially quiet</b>.</span><span class="vqp">📖 S9 p.71</span></div><div class="vnote"><div class="zh">课本在旁边问：“为什么观众有这样的反应？”</div><div class="en">The side question in the textbook: “Why did the audience react like this?”</div></div></div><div class="vpn vstage" data-i="2" hidden><div class="vsh"><span class="vbig">👏</span><span class="vsht"><b class="zh">第 2 步：掌声如雷</b><span class="en">Step 2: thunderous applause</span></span></div><div class="vquote"><span class="zh">直到演唱会结束，观众们<b>掌声如雷</b>，纷纷站起来朝舞台<b>竖起大拇指</b>，目送小孩们有序地退场。</span><span class="en">When the concert ended, the audience gave <b>thunderous applause</b>, stood up and gave the stage a <b>thumbs-up</b>, watching the children leave in order.</span><span class="vqp">📖 S9 p.72</span></div></div><div class="vpn vstage" data-i="3" hidden><div class="vsh"><span class="vbig">🌟</span><span class="vsht"><b class="zh">第 3 步：圆满落幕</b><span class="en">Step 3: a successful finish</span></span></div><div class="vquote"><span class="zh">演唱会<b>圆满落幕</b>，印证了“天生我才必有用”，只要努力不放弃，任何人都能得到肯定。</span><span class="en">The concert <b>ended successfully</b>, proving “everyone is born with a use”: anyone who works hard and does not give up can be recognised.</span><span class="vqp">📖 S9 p.73</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">3</b></span><span class="en">steps seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">从“特别安静”到“掌声如雷”，再到“圆满落幕”：观众的反应说明演出很成功。课后精华：认识自己的价值所在，克服一切困难，让自己的生活过得有意义。（p.73）</div><div class="en">From “very quiet” to “thunderous applause” to “a successful finish”: the audience's reactions show the performance was a success. Lesson message: know your own worth, overcome every difficulty and make your life meaningful. (p.73)</div></div></div><div class="vsrc"><b>📗 课本 p.71–73</b> <span class="en">Textbook p.71–73</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="2"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">观众“纷纷站起来朝舞台竖起大拇指”，说明了什么？</div><div class="en">What do the thumbs-up show?</div></div><div class="lopts"><button class="lo" data-k="0">观众看不见<span class="en">they couldn&#x27;t see</span></button><button class="lo" data-k="1">观众想离开<span class="en">the audience wanted to leave</span></button><button class="lo" data-k="2">合唱团的表演很精彩，得到肯定<span class="en">the choir was great and recognised</span></button><button class="lo" data-k="3">演出太长<span class="en">the show was too long</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">竖大拇指表示称赞。</div><div class="en">Thumbs-up means praise.</div></div></div><div class="lsrc">S9 p.71-72</div></div>
-<div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>比喻：明喻和暗喻 <span class="en">Similes and metaphors</span></h4><div class="cbody"><div class="zh"><mark>明喻</mark>用“像、仿佛、如”；<mark>暗喻</mark>用“是、就是、成了、变成”：“每一张嘴<mark>就是</mark>钢琴要按下的某一个键。”</div><div class="en"><mark>Simile</mark>: 像/仿佛/如; <mark>metaphor</mark>: 是/就是/成了/变成.</div></div><div class="tryit"><b>🏠 自己试试</b> <span class="en">Try it yourself</span><div class="zh">用“……成了……”造一个暗喻句，例如：雨后的操场成了一面镜子。</div><div class="en">Make a metaphor with 成了, e.g. the field after rain became a mirror.</div></div><figure class="lvis lv-pick" data-vis="metaphor" data-kind="pick" data-n="4"><figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">认识比喻修辞手法：看句子里的比喻词，这是明喻还是暗喻？</div><div class="en">Getting to know similes and metaphors: look at the comparing word — is each sentence a simile or a metaphor?</div></span></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">a</span><span class="vpt"><div class="zh">每一张嘴<b>就是</b>钢琴要按下的某一个键。（p.75）</div><div class="en">Every mouth <b>is</b> a key the piano has to press. (p.75)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“就是”：直接说“嘴是键”，是暗喻。</div><div class="en">The comparing word 就是 says directly “the mouth is a key”: a metaphor.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">b</span><span class="vpt"><div class="zh">每一个风筝<b>成了</b>天空中飞翔的鸟儿。（p.75）</div><div class="en">Every kite <b>became</b> a bird flying in the sky. (p.75)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“成了”：暗喻。</div><div class="en">The comparing word 成了: a metaphor.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">c</span><span class="vpt"><div class="zh">每一句叮咛<b>变成</b>无限的关爱。（p.75）</div><div class="en">Every word of advice <b>turned into</b> endless care. (p.75)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“变成”：暗喻。</div><div class="en">The comparing word 变成: a metaphor.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">d</span><span class="vpt"><div class="zh">诚信……<b>仿佛</b>是山峦峭壁上的一朵白云。（第1单元 p.24）</div><div class="en">Honesty … is <b>as if</b> a white cloud on a mountain cliff. (Unit 1, p.24)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“仿佛”：明喻。</div><div class="en">The comparing word 仿佛: a simile.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">4</b></span><span class="en">answered</span></div><div class="vcon" hidden><div class="vct"><div class="zh">明喻用“像、仿佛、如”；暗喻用“是、就是、成了、变成”。（课本只列出了三个暗喻句；明喻和暗喻的名称依本站笔记。）</div><div class="en">Similes use 像, 仿佛, 如; metaphors use 是, 就是, 成了, 变成. (The textbook lists the three metaphor sentences; the names simile/metaphor follow this site's notes.)</div></div></div><div class="vsrc"><b>📗 课本 p.75 第8题，p.24</b> <span class="en">Textbook p.75 第8题，p.24</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">为什么把孩子们的嘴比作钢琴键？</div><div class="en">Why compare their mouths to piano keys?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">每个键只发一个标准音，按顺序串起来就成了乐曲——写出孩子们在老师指挥下<mark>整齐配合</mark>唱出美妙的声音。</div><div class="en">Each key gives one note; together they make music — showing how the children sing in perfect coordination.</div></div></div><div class="lsrc">S9 p.72,75</div></div>
+<div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>比喻：明喻和暗喻 <span class="en">Similes and metaphors</span></h4><div class="cbody"><div class="zh"><mark>明喻</mark>用“像、仿佛、如”；<mark>暗喻</mark>用“是、就是、成了、变成”：“每一张嘴<mark>就是</mark>钢琴要按下的某一个键。”</div><div class="en"><mark>Simile</mark>: 像/仿佛/如; <mark>metaphor</mark>: 是/就是/成了/变成.</div></div><div class="tryit"><b>🏠 自己试试</b> <span class="en">Try it yourself</span><div class="zh">用“……成了……”造一个暗喻句，例如：雨后的操场成了一面镜子。</div><div class="en">Make a metaphor with 成了, e.g. the field after rain became a mirror.</div></div><figure class="vwl" id="vwl-u2" data-vwl="u2">
+<div class="vwl-head"><b>👀 一步一步看：比喻：明喻和暗喻</b> <span class="en">Watch step by step: Comparisons: similes and metaphors</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 406" role="img" aria-label="一步一步看：把比喻句拆成三部分，再看比喻词，分辨明喻和暗喻。Step by step: split a comparison sentence into three parts, then look at the comparing word to tell a simile from a metaphor." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">比喻一定要有“像”或“仿佛”，所以“每一张嘴就是……”不是比喻。</span><span class="en">Wrong idea: a comparison must have 像 or 仿佛, so “每一张嘴就是……” is not a comparison.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">用“就是”也是比喻：嘴被比作钢琴键，这是暗喻。</span><span class="en">Right idea: using 就是 is also a comparison: the mouth is compared to a piano key, a metaphor.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：“每一个风筝成了天空中飞翔的鸟儿。”是明喻还是暗喻？</div><div class="en">Think: is “每一个风筝成了天空中飞翔的鸟儿。” a simile or a metaphor?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">暗喻（比喻词“成了”）<span class="en">metaphor (comparing word 成了)</span></button><button type="button" class="vwl-chkb" data-ok="0">明喻（比喻词“成了”）<span class="en">simile</span></button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis lv-pick" data-vis="metaphor" data-kind="pick" data-n="4"><figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">认识比喻修辞手法：看句子里的比喻词，这是明喻还是暗喻？</div><div class="en">Getting to know similes and metaphors: look at the comparing word — is each sentence a simile or a metaphor?</div></span></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">a</span><span class="vpt"><div class="zh">每一张嘴<b>就是</b>钢琴要按下的某一个键。（p.75）</div><div class="en">Every mouth <b>is</b> a key the piano has to press. (p.75)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“就是”：直接说“嘴是键”，是暗喻。</div><div class="en">The comparing word 就是 says directly “the mouth is a key”: a metaphor.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">b</span><span class="vpt"><div class="zh">每一个风筝<b>成了</b>天空中飞翔的鸟儿。（p.75）</div><div class="en">Every kite <b>became</b> a bird flying in the sky. (p.75)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“成了”：暗喻。</div><div class="en">The comparing word 成了: a metaphor.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">c</span><span class="vpt"><div class="zh">每一句叮咛<b>变成</b>无限的关爱。（p.75）</div><div class="en">Every word of advice <b>turned into</b> endless care. (p.75)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“变成”：暗喻。</div><div class="en">The comparing word 变成: a metaphor.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">d</span><span class="vpt"><div class="zh">诚信……<b>仿佛</b>是山峦峭壁上的一朵白云。（第1单元 p.24）</div><div class="en">Honesty … is <b>as if</b> a white cloud on a mountain cliff. (Unit 1, p.24)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">明喻（像、仿佛、如）</b><span class="en">simile (like, as if)</span></button><button type="button" class="vpo" data-i="1"><b class="zh">暗喻（是、就是、成了、变成）</b><span class="en">metaphor (is, just is, became, turned into)</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">比喻词“仿佛”：明喻。</div><div class="en">The comparing word 仿佛: a simile.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">4</b></span><span class="en">answered</span></div><div class="vcon" hidden><div class="vct"><div class="zh">明喻用“像、仿佛、如”；暗喻用“是、就是、成了、变成”。（课本只列出了三个暗喻句；明喻和暗喻的名称依本站笔记。）</div><div class="en">Similes use 像, 仿佛, 如; metaphors use 是, 就是, 成了, 变成. (The textbook lists the three metaphor sentences; the names simile/metaphor follow this site's notes.)</div></div></div><div class="vsrc"><b>📗 课本 p.75 第8题，p.24</b> <span class="en">Textbook p.75 第8题，p.24</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">为什么把孩子们的嘴比作钢琴键？</div><div class="en">Why compare their mouths to piano keys?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">每个键只发一个标准音，按顺序串起来就成了乐曲——写出孩子们在老师指挥下<mark>整齐配合</mark>唱出美妙的声音。</div><div class="en">Each key gives one note; together they make music — showing how the children sing in perfect coordination.</div></div></div><div class="lsrc">S9 p.72,75</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh">认识自己的价值，克服困难，生活就有意义；对身障人士要尊重和关怀。</div><div class="en">Know your worth and overcome difficulties; respect and care for people with disabilities.</div></div>
 <div class="xb" data-i="4" data-kw="[[&quot;安静&quot;, &quot;silent&quot;], [&quot;掌声如雷&quot;, &quot;thunderous applause&quot;, &quot;掌声&quot;], [&quot;大拇指&quot;, &quot;thumbs up&quot;], [&quot;成功&quot;, &quot;success&quot;], [&quot;感动&quot;, &quot;moved&quot;, &quot;打动&quot;]]"><div class="bt">🗣️ 用自己的话说一说 <span class="en">Explain it back</span></div><div class="zh">从观众的反应，说说无声合唱团的演出怎么样。</div><div class="en">From the audience&#x27;s reaction, how did the choir do?</div><div class="xbw"><textarea class="xbt" placeholder="用你自己的话写（或按 🎤 说出来）。 Write it in your own words (or tap 🎤 and say it)."></textarea><div class="xbb"><button class="btn alt xbmic" hidden>🎤 说出来 Say it</button><button class="btn xbgo">✅ 对照参考答案 Compare</button></div><div class="xbr" hidden><div class="xbm"><b class="kwl">⭐ 参考答案 Model answer</b><div class="zh">开唱时观众<mark>特别安静</mark>；结束时<mark>掌声如雷</mark>，大家站起来<mark>竖起大拇指</mark>，说明演出<mark>非常成功</mark>，<mark>打动人心</mark>。</div><div class="en">The audience was <mark>silent</mark> at first and gave <mark>thunderous applause</mark> and a <mark>thumbs-up</mark> at the end – the show was a <mark>great success</mark> that <mark>moved</mark> people.</div></div><div class="xbk"><div class="xbkh">🔑 你用到了哪些关键词？（自动打勾，你也可以自己改） <span class="en">Which keywords did you use? (ticked automatically – you can change them)</span></div><label class="xbkw"><input type="checkbox" data-k="0"> <b>安静</b> <span class="en">silent</span></label><label class="xbkw"><input type="checkbox" data-k="1"> <b>掌声如雷</b> <span class="en">thunderous applause</span></label><label class="xbkw"><input type="checkbox" data-k="2"> <b>大拇指</b> <span class="en">thumbs up</span></label><label class="xbkw"><input type="checkbox" data-k="3"> <b>成功</b> <span class="en">success</span></label><label class="xbkw"><input type="checkbox" data-k="4"> <b>感动</b> <span class="en">moved</span></label><div class="xbs"></div></div></div></div></div>
 <div class="readrow"><button class="ld" data-l="4">☐ 我学会了这一课 I've learned this lesson</button></div></section>
@@ -685,4 +775,309 @@ document.querySelectorAll('figure.lvis[data-kind]').forEach(function(f){
    else{o.classList.remove('vno');void o.offsetWidth;o.classList.add('vno');q.querySelector('.vwr').hidden=false;}};});});
  }
 });
-</script></body></html>
+</script><script>
+/* Phase 1: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u2'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Chinese Unit 2: 比喻——明喻和暗喻 (textbook S9 p.75 Q8; simile from S9 p.24) ---------- */
+var C2_INFO = {
+  what:{zh:'比喻：用一种事物来比另一种事物。句子里有被比的事物、比喻词和用来作比的事物。', en:'A comparison (比喻): one thing is compared to another. The sentence has the thing being compared, a comparing word, and the thing it is compared to.'},
+  parts:{zh:'“每一张嘴就是钢琴要按下的某一个键。”被比的是“嘴”，比喻词是“就是”，用来作比的是“钢琴键”。（拆句是我们的读法）', en:'“Every mouth is a key the piano has to press.” The mouth is compared, 就是 is the comparing word, and the piano key is what it is compared to. (Our reading of the sentence.)'},
+  dark:{zh:'课本第 75 页第 8 题的三个比喻句，比喻词是“就是”“成了”“变成”。本站笔记把这类叫暗喻。', en:'The three comparison sentences in textbook p.75 Q8 use 就是, 成了 and 变成. This site’s notes call this kind 暗喻 (metaphor).'},
+  ming:{zh:'“诚信……仿佛是山峦峭壁上的一朵白云。”比喻词是“仿佛”。本站笔记把用“像、仿佛、如”的叫明喻。（p.24）', en:'“Honesty … is like (仿佛) a white cloud on a steep cliff.” The comparing word is 仿佛. This site’s notes call comparisons with 像, 仿佛, 如 明喻 (simile). (p.24)'},
+  note:{zh:'课本第 75 页只列出三个比喻句；“明喻”“暗喻”这两个名称依本站笔记。', en:'Textbook p.75 only lists the three comparison sentences; the names 明喻 and 暗喻 follow this site’s notes.'}
+};
+var RED='#b03060', BLU='#1f5fa8', PUR='#5b34b8';
+function ctitle(s){ return txt(340,46,s,38,{c:RED}); }
+function cnote(){ return txt(340,384,'方框是示意图 · 名称依本站笔记',34,{c:INK2,w:400}); }
+function sent(y,a,w,b,h,hlw){
+  /* three-part sentence: thing compared | comparing word | compared to */
+  var s='', x=24, gap=8;
+  var parts=[[a,'#fdeef4',RED],[w,'#fff4d6','#9a6a00'],[b,'#eaf3fb',BLU]];
+  var ws=[parts[0][0].length, parts[1][0].length, parts[2][0].length];
+  var tot=ws[0]+ws[1]+ws[2], avail=632-2*gap;
+  var widths=ws.map(function(n){return Math.max(96, avail*n/tot);});
+  var sum=widths[0]+widths[1]+widths[2]; widths=widths.map(function(v){return v*avail/sum;});
+  for(var i=0;i<3;i++){
+    s+=box(x,y,widths[i],h,parts[i][1],parts[i][2],12,3);
+    s+=txt(x+widths[i]/2,y+h/2+13,parts[i][0],36,{c:parts[i][2]});
+    x+=widths[i]+gap;
+  }
+  return s;
+}
+function legend2(y){
+  var s='', L=[['被比的事物',RED,'#fdeef4'],['比喻词','#9a6a00','#fff4d6'],['用来作比的事物',BLU,'#eaf3fb']];
+  var W=200, G=12, x0=(680-(3*W+2*G))/2;
+  for(var i=0;i<3;i++){ var x=x0+i*(W+G); s+=box(x,y,W,50,L[i][2],L[i][1],10,2.5)+txt(x+W/2,y+35,L[i][0],34,{c:L[i][1]}); }
+  return s;
+}
+function c2s1(){
+  var s=ctitle('认识比喻');
+  s+=txt(340,104,'比喻：用一种事物来比另一种事物',36);
+  s+=box(30,140,620,96,'#fff','#b8c2cc',14,3)+txt(340,200,'每一张嘴就是钢琴要按下的某一个键。',38,{c:INK});
+  s+=txt(340,300,'哪一个是被比的？用什么来比？',36,{c:RED});
+  return s+cnote();
+}
+function c2s2(){
+  var s=ctitle('把句子拆成三部分');
+  s+=sent(100,'每一张嘴','就是','钢琴要按下的某一个键',96);
+  s+=legend2(222);
+  s+=txt(340,330,'“嘴”被比作“钢琴键”',36,{c:INK});
+  return s+cnote();
+}
+function row3(y,a,w,b,tag,col,fill){
+  var s=box(16,y,520,64,'#fff','#d9e0e8',12,2);
+  s+=txt(36,y+43,a,34,{c:INK,anchor:'start'});
+  var xa=36+a.length*34+8;
+  s+=txt(xa,y+43,w,36,{c:'#9a6a00',anchor:'start'});
+  s+=txt(xa+w.length*36+8,y+43,b,34,{c:INK,anchor:'start'});
+  s+=box(548,y,116,64,fill,col,12,3)+txt(606,y+43,tag,34,{c:col});
+  return s;
+}
+function c2s3(){
+  var s=ctitle('课本的三个比喻句');
+  s+=row3(70,'每一张嘴','就是','钢琴要按下的某一个键','暗喻',PUR,'#f3edfb');
+  s+=row3(146,'每一个风筝','成了','天空中飞翔的鸟儿','暗喻',PUR,'#f3edfb');
+  s+=row3(222,'每一句叮咛','变成','无限的关爱','暗喻',PUR,'#f3edfb');
+  s+=txt(340,330,'比喻词：就是、成了、变成',36,{c:PUR});
+  return s+cnote();
+}
+function c2s4(){
+  var s=ctitle('比一比：明喻和暗喻');
+  s+=box(16,70,648,116,'#eaf6ee',GRN,14,3);
+  s+=txt(340,112,'明喻：像、仿佛、如',36,{c:GRN});
+  s+=txt(340,162,'“诚信……仿佛是山峦峭壁上的一朵白云”',34,{c:INK});
+  s+=box(16,204,648,116,'#f3edfb',PUR,14,3);
+  s+=txt(340,246,'暗喻：是、就是、成了、变成',36,{c:PUR});
+  s+=txt(340,296,'“每一张嘴就是钢琴要按下的某一个键”',34,{c:INK});
+  return s+cnote();
+}
+function c2s5(){
+  var s=ctitle('比一比：哪一个对？');
+  s+=box(16,66,648,60,'#fff','#b8c2cc',12,2.5)+txt(340,107,'每一张嘴就是钢琴要按下的某一个键。',36);
+  s+=box(16,142,318,226,'#fff4d6','#9a6a00');
+  s+=txt(175,186,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,236,'比喻一定要有',34);
+  s+=txt(175,280,'“像”或“仿佛”',34);
+  s+=txt(175,330,'所以这句不是比喻',34,{c:AMB});
+  s+=box(346,142,318,226,'#e3f6ea',GRN);
+  s+=txt(505,186,'✔ 正确',34,{c:GRN});
+  s+=txt(505,236,'用“就是”也是比喻',34,{c:GRN});
+  s+=txt(505,284,'嘴被比作钢琴键',34);
+  s+=txt(505,330,'这是暗喻',34,{c:GRN});
+  return s;
+}
+function c2s6(){
+  var s=ctitle('小结：看比喻词');
+  s+=sent(76,'每一张嘴','就是','钢琴要按下的某一个键',84);
+  s+=box(40,182,290,100,'#eaf6ee',GRN,12,3)+txt(185,224,'明喻',36,{c:GRN})+txt(185,266,'像、仿佛、如',34,{c:GRN});
+  s+=box(350,182,290,100,'#f3edfb',PUR,12,3)+txt(495,224,'暗喻',36,{c:PUR})+txt(495,266,'是、就是、成了、变成',34,{c:PUR});
+  s+=txt(340,330,'先找比喻词，再判断是明喻还是暗喻',36,{c:RED});
+  return s+cnote();
+}
+var C2_BOX={s1:[30,140,620,96], s2:[24,100,632,96], s3:[548,70,116,216], s4:[16,70,648,116], s6:[30,176,620,112]};
+function drawC2(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=c2s1(); if(it.hl) g+=hlr(C2_BOX.s1); taps.push(['what','什么是比喻','what is a comparison']); }
+    else if(it.type==='s2'){ g+=c2s2(); if(it.hl) g+=hlr(C2_BOX.s2); taps.push(['parts','三部分','three parts']); }
+    else if(it.type==='s3'){ g+=c2s3(); if(it.hl) g+=hlr(C2_BOX.s3); taps.push(['dark','暗喻','metaphor']); }
+    else if(it.type==='s4'){ g+=c2s4(); if(it.hl) g+=hlr(C2_BOX.s4); taps.push(['ming','明喻','simile'],['note','名称说明','about the names']); }
+    else if(it.type==='s5'){ g+=c2s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=c2s6(); if(it.hl) g+=hlr(C2_BOX.s6); taps.push(['note','名称说明','about the names']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:C2_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'课本第 75 页第 8 题：认识比喻修辞手法。“每一张嘴就是钢琴要按下的某一个键。”', en:'Textbook p.75 Q8: getting to know comparisons. “Every mouth is a key the piano has to press.”', src:'课本 p.75'}},
+ {dur:2.6, scene:'s2', cap:{zh:'把句子拆成三部分：被比的“嘴”，比喻词“就是”，用来作比的“钢琴键”。（拆句是我们的读法）', en:'Split the sentence into three parts: the mouth being compared, the comparing word 就是, and the piano key it is compared to. (Our reading.)', src:'课本 p.75'}},
+ {dur:2.8, scene:'s3', cap:{zh:'课本的三个比喻句用“就是”“成了”“变成”。本站笔记把这类比喻叫暗喻。', en:'The textbook’s three sentences use 就是, 成了 and 变成. This site’s notes call this kind 暗喻 (metaphor).', src:'课本 p.75'}},
+ {dur:2.6, scene:'s4', cap:{zh:'比一比：明喻用“像、仿佛、如”，例如“仿佛是山峦峭壁上的一朵白云”；暗喻用“是、就是、成了、变成”。', en:'Compare: similes (明喻) use 像, 仿佛, 如, e.g. “like a white cloud on a steep cliff”; metaphors (暗喻) use 是, 就是, 成了, 变成.', src:'课本 p.75、p.24'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。比喻不一定要有“像”；用“就是”把嘴比作钢琴键，也是比喻。', en:'Compare the two sides. A comparison does not need 像; using 就是 to compare the mouth to a piano key is also a comparison.', src:'课本 p.75'}},
+ {dur:2.6, scene:'s6', cap:{zh:'小结：先找比喻词。像、仿佛、如是明喻；是、就是、成了、变成是暗喻。', en:'Recap: find the comparing word first. 像, 仿佛, 如 make a simile; 是, 就是, 成了, 变成 make a metaphor.', src:'课本 p.75、p.24'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawC2;
+var CHK={ok:{zh:'✔ 答对了！比喻词“成了”，这是暗喻。', en:'Correct! The comparing word is 成了, so it is a metaphor.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 6 步：成了、变成是暗喻的比喻词。', en:'Almost! Try again. Look at step 6: 成了 and 变成 are metaphor comparing words.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="metaphor"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u2']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>

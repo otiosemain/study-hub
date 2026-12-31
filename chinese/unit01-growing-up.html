@@ -271,6 +271,80 @@ svg a {font-size:14px}
 /* style-guide chinese summary and voice line */
 summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
 .kv-mode button,.kv-g button{line-height:1.4!important}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-chinese,#b03060);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-chinese,#b03060)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
+
+/* Chinese: at 360px six 44px step dots + gaps (294px) are wider than the dots row; let them use the figure padding so nothing spills */
+@media (max-width:380px){.vwl .vwl-dots{margin-left:-4px;margin-right:-4px;gap:4px}}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit01-growing-up/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">🦋</span>单元 1：蜕变之旅<small>Unit 1: A Journey of Growing Up</small></h1>
@@ -315,7 +389,23 @@ summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;pa
 <marker id="ab133" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag133" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao133" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="720" height="360" rx="14" fill="#ffffff"/><text x="360.0" y="28" text-anchor="middle" font-size="18" fill="#25303b" font-weight="700">议论文的结构</text><text x="360.0" y="43" text-anchor="middle" font-size="12" fill="#1a6f8f">How an argument essay is built</text><rect x="20" y="44" width="120" height="52" rx="12" fill="#e8505b" stroke="#e8505b" stroke-width="2"/><text x="80" y="66" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">观点</text><text x="80" y="80" text-anchor="middle" font-size="11" fill="#fff">claim</text><rect x="150" y="44" width="550" height="52" rx="12" fill="#fff" stroke="#e8505b" stroke-width="2"/><text x="162" y="66" text-anchor="start" font-size="15" fill="#25303b" >诚信是做人的根本</text><text x="162" y="84" text-anchor="start" font-size="11.5" fill="#1a6f8f" >Honesty is the root of being a person</text><rect x="20" y="106" width="120" height="52" rx="12" fill="#f9a825" stroke="#f9a825" stroke-width="2"/><text x="80" y="128" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">比喻</text><text x="80" y="142" text-anchor="middle" font-size="11" fill="#fff">image</text><rect x="150" y="106" width="550" height="52" rx="12" fill="#fff" stroke="#f9a825" stroke-width="2"/><text x="162" y="128" text-anchor="start" font-size="15" fill="#25303b" >像峭壁上的白云：纯洁高尚</text><text x="162" y="146" text-anchor="start" font-size="11.5" fill="#1a6f8f" >Like a white cloud on a cliff</text><rect x="20" y="168" width="120" height="52" rx="12" fill="#2e9e5b" stroke="#2e9e5b" stroke-width="2"/><text x="80" y="190" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">事例</text><text x="80" y="204" text-anchor="middle" font-size="11" fill="#fff">example</text><rect x="150" y="168" width="550" height="52" rx="12" fill="#fff" stroke="#2e9e5b" stroke-width="2"/><text x="162" y="190" text-anchor="start" font-size="15" fill="#25303b" >老师冒雨守约，我以她为榜样</text><text x="162" y="208" text-anchor="start" font-size="11.5" fill="#1a6f8f" >The teacher kept her word in the rain</text><rect x="20" y="230" width="120" height="52" rx="12" fill="#2f7fd1" stroke="#2f7fd1" stroke-width="2"/><text x="80" y="252" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">反面</text><text x="80" y="266" text-anchor="middle" font-size="11" fill="#fff">the opposite</text><rect x="150" y="230" width="550" height="52" rx="12" fill="#fff" stroke="#2f7fd1" stroke-width="2"/><text x="162" y="252" text-anchor="start" font-size="15" fill="#25303b" >作弊、抄袭：吃亏的是自己</text><text x="162" y="270" text-anchor="start" font-size="11.5" fill="#1a6f8f" >Cheating only hurts yourself</text><rect x="20" y="292" width="120" height="52" rx="12" fill="#8e44ad" stroke="#8e44ad" stroke-width="2"/><text x="80" y="314" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">号召</text><text x="80" y="328" text-anchor="middle" font-size="11" fill="#fff">call</text><rect x="150" y="292" width="550" height="52" rx="12" fill="#fff" stroke="#8e44ad" stroke-width="2"/><text x="162" y="314" text-anchor="start" font-size="15" fill="#25303b" >从今天起做个有诚信的人</text><text x="162" y="332" text-anchor="start" font-size="11.5" fill="#1a6f8f" >From today, be trustworthy</text></svg></div></div><figcaption>🖼️ 议论文：观点→论据（比喻、事例、名言）→号召 <span class="en">Argument essay: claim → support (image, example, quote) → call to action</span></figcaption></figure><figure class="lvis lv-explore" data-vis="essay" data-kind="explore" data-n="6"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">《我诚实我守信》是议论文。点一点各个部分，看作者怎样一步一步说服读者。</div><div class="en">“I Am Honest, I Keep My Word” is an argument essay. Tap each part to see how the writer persuades the reader step by step.</div></span></div><div class="vpaper"><div class="vseg " data-k="claim"><span class="zh">……诚信是个人的立身处世之本、民族的生死存亡之根。</span></div><div class="vseg " data-k="simile"><span class="zh">诚信……仿佛是山峦峭壁上的一朵白云，纯洁高尚。</span></div><div class="vseg " data-k="story"><span class="zh">……老师……决定冒雨回校。……我决定要以老师为榜样。</span></div><div class="vseg " data-k="neg"><span class="zh">有些同学……甘愿作弊、抄袭，甚至瞒骗父母……欺人易，欺己难……</span></div><div class="vseg " data-k="quote"><span class="zh">大文豪莎士比亚说过“对自己忠诚，才不会对别人欺诈”。</span></div><div class="vseg " data-k="call"><span class="zh">让我们从今天起，立誓做一个有诚信的人吧！</span></div></div><div class="vtabs"><button type="button" class="vtab" data-k="claim" aria-pressed="false"><span class="vri">📌</span><span class="vrt"><b class="zh">观点</b><span class="en">claim</span></span></button><button type="button" class="vtab" data-k="simile" aria-pressed="false"><span class="vri">☁️</span><span class="vrt"><b class="zh">比喻</b><span class="en">simile</span></span></button><button type="button" class="vtab" data-k="story" aria-pressed="false"><span class="vri">🌧️</span><span class="vrt"><b class="zh">事例</b><span class="en">example</span></span></button><button type="button" class="vtab" data-k="neg" aria-pressed="false"><span class="vri">🚫</span><span class="vrt"><b class="zh">反面</b><span class="en">the opposite</span></span></button><button type="button" class="vtab" data-k="quote" aria-pressed="false"><span class="vri">💬</span><span class="vrt"><b class="zh">名言</b><span class="en">quotation</span></span></button><button type="button" class="vtab" data-k="call" aria-pressed="false"><span class="vri">📣</span><span class="vrt"><b class="zh">号召</b><span class="en">call to act</span></span></button></div><div class="vpn" data-k="claim" hidden><div class="vnote"><div class="zh">先亮出看法：诚信是个人的立身处世之本。</div><div class="en">States the view first: honesty is the foundation of how a person lives.</div></div><div class="vpg">📖 S9 p.23</div></div><div class="vpn" data-k="simile" hidden><div class="vnote"><div class="zh">“仿佛”是比喻词：把诚信比作峭壁上的一朵白云。课本问：这种修辞手法的关键词是什么？</div><div class="en">“仿佛” (as if) is the simile word: honesty is compared to a white cloud on a cliff. The textbook asks for the keyword of this device.</div></div><div class="vpg">📖 S9 p.24</div></div><div class="vpn" data-k="story" hidden><div class="vnote"><div class="zh">用一件事证明：学生因大雨爽约，老师却冒雨回校（说到做到，言出必行）。</div><div class="en">Proof by an event: the pupils skipped because of the downpour, but the teacher came back in the rain (does what she says).</div></div><div class="vpg">📖 S9 p.24–25</div></div><div class="vpn" data-k="neg" hidden><div class="vnote"><div class="zh">从反面说：作弊、抄袭、瞒骗父母，到头来吃亏的还是自己。</div><div class="en">From the other side: cheating, copying and lying to parents only hurt yourself in the end.</div></div><div class="vpg">📖 S9 p.26</div></div><div class="vpn" data-k="quote" hidden><div class="vnote"><div class="zh">引用莎士比亚的话来加强说服力。课本旁边提醒：要懂得分辨谚语与格言。</div><div class="en">A quotation from Shakespeare adds weight. The textbook's side note: learn to tell proverbs from maxims.</div></div><div class="vpg">📖 S9 p.26</div></div><div class="vpn" data-k="call" hidden><div class="vnote"><div class="zh">最后号召读者：从今天起做一个有诚信的人。</div><div class="en">It ends by calling on the reader: from today, be a person of honesty.</div></div><div class="vpg">📖 S9 p.26</div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">6</b></span><span class="en">parts seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">议论文：先提出观点，再用比喻、事例、反面和名言来证明，最后号召读者行动。</div><div class="en">An argument essay: state the view, prove it with a simile, an example, the opposite case and a quotation, then call on the reader to act.</div></div></div><div class="vsrc"><b>📗 课本 p.23–26</b> <span class="en">Textbook p.23–26</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">“老师冒雨回校守约”在文中有什么作用？</div><div class="en">What job does the story of the teacher do?</div></div><div class="lopts"><button class="lo" data-k="0">作为事例证明诚信的重要<span class="en">an example proving the claim</span></button><button class="lo" data-k="1">描写下雨的景色<span class="en">describing rain</span></button><button class="lo" data-k="2">介绍图书馆<span class="en">introducing the library</span></button><button class="lo" data-k="3">说明老师很忙<span class="en">showing she is busy</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">议论文用真实事例来证明观点。</div><div class="en">Argument essays use real examples as proof.</div></div></div><div class="lsrc">S9 p.23-26</div></div>
+</defs><rect x="0" y="0" width="720" height="360" rx="14" fill="#ffffff"/><text x="360.0" y="28" text-anchor="middle" font-size="18" fill="#25303b" font-weight="700">议论文的结构</text><text x="360.0" y="43" text-anchor="middle" font-size="12" fill="#1a6f8f">How an argument essay is built</text><rect x="20" y="44" width="120" height="52" rx="12" fill="#e8505b" stroke="#e8505b" stroke-width="2"/><text x="80" y="66" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">观点</text><text x="80" y="80" text-anchor="middle" font-size="11" fill="#fff">claim</text><rect x="150" y="44" width="550" height="52" rx="12" fill="#fff" stroke="#e8505b" stroke-width="2"/><text x="162" y="66" text-anchor="start" font-size="15" fill="#25303b" >诚信是做人的根本</text><text x="162" y="84" text-anchor="start" font-size="11.5" fill="#1a6f8f" >Honesty is the root of being a person</text><rect x="20" y="106" width="120" height="52" rx="12" fill="#f9a825" stroke="#f9a825" stroke-width="2"/><text x="80" y="128" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">比喻</text><text x="80" y="142" text-anchor="middle" font-size="11" fill="#fff">image</text><rect x="150" y="106" width="550" height="52" rx="12" fill="#fff" stroke="#f9a825" stroke-width="2"/><text x="162" y="128" text-anchor="start" font-size="15" fill="#25303b" >像峭壁上的白云：纯洁高尚</text><text x="162" y="146" text-anchor="start" font-size="11.5" fill="#1a6f8f" >Like a white cloud on a cliff</text><rect x="20" y="168" width="120" height="52" rx="12" fill="#2e9e5b" stroke="#2e9e5b" stroke-width="2"/><text x="80" y="190" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">事例</text><text x="80" y="204" text-anchor="middle" font-size="11" fill="#fff">example</text><rect x="150" y="168" width="550" height="52" rx="12" fill="#fff" stroke="#2e9e5b" stroke-width="2"/><text x="162" y="190" text-anchor="start" font-size="15" fill="#25303b" >老师冒雨守约，我以她为榜样</text><text x="162" y="208" text-anchor="start" font-size="11.5" fill="#1a6f8f" >The teacher kept her word in the rain</text><rect x="20" y="230" width="120" height="52" rx="12" fill="#2f7fd1" stroke="#2f7fd1" stroke-width="2"/><text x="80" y="252" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">反面</text><text x="80" y="266" text-anchor="middle" font-size="11" fill="#fff">the opposite</text><rect x="150" y="230" width="550" height="52" rx="12" fill="#fff" stroke="#2f7fd1" stroke-width="2"/><text x="162" y="252" text-anchor="start" font-size="15" fill="#25303b" >作弊、抄袭：吃亏的是自己</text><text x="162" y="270" text-anchor="start" font-size="11.5" fill="#1a6f8f" >Cheating only hurts yourself</text><rect x="20" y="292" width="120" height="52" rx="12" fill="#8e44ad" stroke="#8e44ad" stroke-width="2"/><text x="80" y="314" text-anchor="middle" font-size="17" fill="#fff" font-weight="700">号召</text><text x="80" y="328" text-anchor="middle" font-size="11" fill="#fff">call</text><rect x="150" y="292" width="550" height="52" rx="12" fill="#fff" stroke="#8e44ad" stroke-width="2"/><text x="162" y="314" text-anchor="start" font-size="15" fill="#25303b" >从今天起做个有诚信的人</text><text x="162" y="332" text-anchor="start" font-size="11.5" fill="#1a6f8f" >From today, be trustworthy</text></svg></div></div><figcaption>🖼️ 议论文：观点→论据（比喻、事例、名言）→号召 <span class="en">Argument essay: claim → support (image, example, quote) → call to action</span></figcaption></figure><figure class="vwl" id="vwl-u1" data-vwl="u1">
+<div class="vwl-head"><b>👀 一步一步看：议论文的结构：《我诚实我守信》</b> <span class="en">Watch step by step: Structure of an argument essay</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 406" role="img" aria-label="一步一步看：《我诚实我守信》先提出观点，再用比喻、事例、反面和名言作论据，最后号召读者。Step by step: the essay states its view, supports it with a simile, an example, the other side and a quotation, then calls on the reader." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">老师冒雨回校只是在讲一个故事，和观点没有关系。</span><span class="en">Wrong idea: the teacher coming back in the rain is just a story, unrelated to the view.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">这是事例：老师说到做到，证明诚信的重要。</span><span class="en">Right idea: it is an example: the teacher does what she says, proving that honesty matters.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：“老师冒雨回校”在文中是什么？</div><div class="en">Think: what is the story of the teacher in the rain?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">证明观点的事例<span class="en">an example that proves the view</span></button><button type="button" class="vwl-chkb" data-ok="0">只是讲一个故事<span class="en">just a story</span></button><button type="button" class="vwl-chkb" data-ok="0">文章的号召<span class="en">the call to act</span></button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis lv-explore" data-vis="essay" data-kind="explore" data-n="6"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">《我诚实我守信》是议论文。点一点各个部分，看作者怎样一步一步说服读者。</div><div class="en">“I Am Honest, I Keep My Word” is an argument essay. Tap each part to see how the writer persuades the reader step by step.</div></span></div><div class="vpaper"><div class="vseg " data-k="claim"><span class="zh">……诚信是个人的立身处世之本、民族的生死存亡之根。</span></div><div class="vseg " data-k="simile"><span class="zh">诚信……仿佛是山峦峭壁上的一朵白云，纯洁高尚。</span></div><div class="vseg " data-k="story"><span class="zh">……老师……决定冒雨回校。……我决定要以老师为榜样。</span></div><div class="vseg " data-k="neg"><span class="zh">有些同学……甘愿作弊、抄袭，甚至瞒骗父母……欺人易，欺己难……</span></div><div class="vseg " data-k="quote"><span class="zh">大文豪莎士比亚说过“对自己忠诚，才不会对别人欺诈”。</span></div><div class="vseg " data-k="call"><span class="zh">让我们从今天起，立誓做一个有诚信的人吧！</span></div></div><div class="vtabs"><button type="button" class="vtab" data-k="claim" aria-pressed="false"><span class="vri">📌</span><span class="vrt"><b class="zh">观点</b><span class="en">claim</span></span></button><button type="button" class="vtab" data-k="simile" aria-pressed="false"><span class="vri">☁️</span><span class="vrt"><b class="zh">比喻</b><span class="en">simile</span></span></button><button type="button" class="vtab" data-k="story" aria-pressed="false"><span class="vri">🌧️</span><span class="vrt"><b class="zh">事例</b><span class="en">example</span></span></button><button type="button" class="vtab" data-k="neg" aria-pressed="false"><span class="vri">🚫</span><span class="vrt"><b class="zh">反面</b><span class="en">the opposite</span></span></button><button type="button" class="vtab" data-k="quote" aria-pressed="false"><span class="vri">💬</span><span class="vrt"><b class="zh">名言</b><span class="en">quotation</span></span></button><button type="button" class="vtab" data-k="call" aria-pressed="false"><span class="vri">📣</span><span class="vrt"><b class="zh">号召</b><span class="en">call to act</span></span></button></div><div class="vpn" data-k="claim" hidden><div class="vnote"><div class="zh">先亮出看法：诚信是个人的立身处世之本。</div><div class="en">States the view first: honesty is the foundation of how a person lives.</div></div><div class="vpg">📖 S9 p.23</div></div><div class="vpn" data-k="simile" hidden><div class="vnote"><div class="zh">“仿佛”是比喻词：把诚信比作峭壁上的一朵白云。课本问：这种修辞手法的关键词是什么？</div><div class="en">“仿佛” (as if) is the simile word: honesty is compared to a white cloud on a cliff. The textbook asks for the keyword of this device.</div></div><div class="vpg">📖 S9 p.24</div></div><div class="vpn" data-k="story" hidden><div class="vnote"><div class="zh">用一件事证明：学生因大雨爽约，老师却冒雨回校（说到做到，言出必行）。</div><div class="en">Proof by an event: the pupils skipped because of the downpour, but the teacher came back in the rain (does what she says).</div></div><div class="vpg">📖 S9 p.24–25</div></div><div class="vpn" data-k="neg" hidden><div class="vnote"><div class="zh">从反面说：作弊、抄袭、瞒骗父母，到头来吃亏的还是自己。</div><div class="en">From the other side: cheating, copying and lying to parents only hurt yourself in the end.</div></div><div class="vpg">📖 S9 p.26</div></div><div class="vpn" data-k="quote" hidden><div class="vnote"><div class="zh">引用莎士比亚的话来加强说服力。课本旁边提醒：要懂得分辨谚语与格言。</div><div class="en">A quotation from Shakespeare adds weight. The textbook's side note: learn to tell proverbs from maxims.</div></div><div class="vpg">📖 S9 p.26</div></div><div class="vpn" data-k="call" hidden><div class="vnote"><div class="zh">最后号召读者：从今天起做一个有诚信的人。</div><div class="en">It ends by calling on the reader: from today, be a person of honesty.</div></div><div class="vpg">📖 S9 p.26</div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">6</b></span><span class="en">parts seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">议论文：先提出观点，再用比喻、事例、反面和名言来证明，最后号召读者行动。</div><div class="en">An argument essay: state the view, prove it with a simile, an example, the opposite case and a quotation, then call on the reader to act.</div></div></div><div class="vsrc"><b>📗 课本 p.23–26</b> <span class="en">Textbook p.23–26</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">“老师冒雨回校守约”在文中有什么作用？</div><div class="en">What job does the story of the teacher do?</div></div><div class="lopts"><button class="lo" data-k="0">作为事例证明诚信的重要<span class="en">an example proving the claim</span></button><button class="lo" data-k="1">描写下雨的景色<span class="en">describing rain</span></button><button class="lo" data-k="2">介绍图书馆<span class="en">introducing the library</span></button><button class="lo" data-k="3">说明老师很忙<span class="en">showing she is busy</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">议论文用真实事例来证明观点。</div><div class="en">Argument essays use real examples as proof.</div></div></div><div class="lsrc">S9 p.23-26</div></div>
 <div class="chunk"><div class="cnum">步骤 2 <span class="en">Step 2</span></div><h4>分辨谚语和格言 <span class="en">Proverb or maxim?</span></h4><div class="cbody"><div class="zh"><mark>谚语</mark>是民间流传的通俗话（如“种瓜得瓜”）；<mark>格言</mark>是名人说的、有教育意义的话（如莎士比亚的话）。</div><div class="en">A <mark>proverb</mark> is a folk saying; a <mark>maxim</mark> is a wise saying by a famous person.</div></div><div class="tryit"><b>🏠 自己试试</b> <span class="en">Try it yourself</span><div class="zh">想一想你守过的一个承诺，用“只要答应了别人，就得……”说一句话。</div><div class="en">Think of a promise you kept and say a sentence with “once I promise, I must…”</div></div><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">为什么作者引用莎士比亚的话？</div><div class="en">Why quote Shakespeare?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">名人的话有分量，能<mark>增强说服力</mark>，让读者更相信诚信的重要。</div><div class="en">A famous person&#x27;s words carry weight and <mark>make the argument more convincing</mark>.</div></div></div><div class="lsrc">S9 p.26</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh">诚信是做人的根本；议论文＝观点＋论据＋号召。</div><div class="en">Honesty is the root of being a person; argument essay = claim + support + call to action.</div></div>
 <div class="xb" data-i="3" data-kw="[[&quot;观点&quot;, &quot;view&quot;, &quot;论点&quot;], [&quot;事例&quot;, &quot;example&quot;, &quot;例子&quot;], [&quot;名言&quot;, &quot;quotation&quot;, &quot;格言&quot;], [&quot;号召&quot;, &quot;call to act&quot;, &quot;呼吁&quot;], [&quot;诚信&quot;, &quot;honesty&quot;]]"><div class="bt">🗣️ 用自己的话说一说 <span class="en">Explain it back</span></div><div class="zh">议论文怎样说服人？用诚信做例子说一说。</div><div class="en">How does an argument persuade? Use honesty as the example.</div><div class="xbw"><textarea class="xbt" placeholder="用你自己的话写（或按 🎤 说出来）。 Write it in your own words (or tap 🎤 and say it)."></textarea><div class="xbb"><button class="btn alt xbmic" hidden>🎤 说出来 Say it</button><button class="btn xbgo">✅ 对照参考答案 Compare</button></div><div class="xbr" hidden><div class="xbm"><b class="kwl">⭐ 参考答案 Model answer</b><div class="zh">先提出<mark>观点</mark>：诚信是立身之本；再用<mark>事例</mark>（老师冒雨守约）和<mark>名言</mark>来证明；最后<mark>号召</mark>大家做个有诚信的人。</div><div class="en">State the <mark>view</mark> (honesty is the root of character), prove it with <mark>examples</mark> (the teacher keeps a promise in the rain) and <mark>quotations</mark>, then <mark>call on</mark> everyone to be honest.</div></div><div class="xbk"><div class="xbkh">🔑 你用到了哪些关键词？（自动打勾，你也可以自己改） <span class="en">Which keywords did you use? (ticked automatically – you can change them)</span></div><label class="xbkw"><input type="checkbox" data-k="0"> <b>观点</b> <span class="en">view</span></label><label class="xbkw"><input type="checkbox" data-k="1"> <b>事例</b> <span class="en">example</span></label><label class="xbkw"><input type="checkbox" data-k="2"> <b>名言</b> <span class="en">quotation</span></label><label class="xbkw"><input type="checkbox" data-k="3"> <b>号召</b> <span class="en">call to act</span></label><label class="xbkw"><input type="checkbox" data-k="4"> <b>诚信</b> <span class="en">honesty</span></label><div class="xbs"></div></div></div></div></div>
@@ -692,4 +782,306 @@ document.querySelectorAll('figure.lvis[data-kind]').forEach(function(f){
    else{o.classList.remove('vno');void o.offsetWidth;o.classList.add('vno');q.querySelector('.vwr').hidden=false;}};});});
  }
 });
-</script></body></html>
+</script><script>
+/* Phase 1: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u1'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Chinese Unit 1: 议论文的结构 《我诚实我守信》 (textbook S9 p.23-26) ---------- */
+var C1_INFO = {
+  plan:{zh:'议论文一步一步说服读者：先提出观点，再用论据证明，最后号召读者。', en:'An argument essay persuades step by step: state the view, prove it with support, then call on the reader.'},
+  view:{zh:'观点：“诚信是个人的立身处世之本、民族的生死存亡之根。”（p.23）', en:'The view: “Honesty is the foundation of how a person lives, and the root of a nation’s survival.” (p.23)'},
+  sim:{zh:'比喻：“诚信……仿佛是山峦峭壁上的一朵白云，纯洁高尚。”（p.24）', en:'Simile: “Honesty … is like a white cloud on a steep cliff, pure and noble.” (p.24)'},
+  ex:{zh:'事例：大雨天，老师还是冒雨回校赴约。“原来老师说到做到，言出必行”。（p.24–25）', en:'Example: on a rainy day the teacher still came back to school in the rain to keep the appointment. “The teacher does what she says.” (p.24–25)'},
+  opp:{zh:'从反面说：有些同学作弊、抄袭、瞒骗父母，“到头来吃亏的还是自己”。（p.26）', en:'From the other side: some pupils cheat, copy and lie to their parents; “in the end it is you who suffers.” (p.26)'},
+  quo:{zh:'名言：大文豪莎士比亚说过“对自己忠诚，才不会对别人欺诈”。（p.26）', en:'Quotation: Shakespeare said, “Be true to yourself, and you will not deceive others.” (p.26)'},
+  call:{zh:'号召：“让我们从今天起，立誓做一个有诚信的人吧！”（p.26）', en:'Call to act: “From today, let us vow to be people of honesty!” (p.26)'}
+};
+var RED='#b03060', BLU='#1f5fa8', PUR='#5b34b8';
+function ctitle(s){ return txt(340,44,s,36,{c:RED}); }
+function cnote(s){ return txt(340,394,s||'方框是示意图',34,{c:INK2,w:400}); }
+function stage(x,y,w,h,zh,en,fill,stroke,on){
+  var s=box(x,y,w,h,on?fill:'#f3f6fa',on?stroke:'#b8c2cc',14,on?3.5:2.5);
+  s+=txt(x+w/2,y+h/2+13,zh,38,{c:on?stroke:INK2});
+  return s;
+}
+function chip(x,y,w,h,zh,en,fill,stroke){
+  return box(x,y,w,h,fill,stroke,12,3)+txt(x+w/2,y+h/2+13,zh,38,{c:stroke});
+}
+function flow3(on){ /* 观点 → 论据 → 号召 */
+  var s='', W=180, H=110, xs=[30,250,470], lab=[['观点','view'],['论据','support'],['号召','call to act']];
+  for(var i=0;i<3;i++){
+    s+=stage(xs[i],120,W,H,lab[i][0],lab[i][1],'#fdeef4',RED,on[i]);
+    if(i<2) s+=arrow(xs[i]+W+6,175,xs[i+1]-6,175,on[i+1]?INK:'#b8c2cc',5);
+  }
+  return s;
+}
+function c1s1(){
+  var s=ctitle('《我诚实我守信》是议论文');
+  s+=txt(340,96,'作者怎样一步一步说服读者？',34,{c:INK});
+  s+=flow3([1,1,1]);
+  s+=txt(340,290,'观点 → 论据 → 号召',36,{c:RED});
+  return s+cnote();
+}
+function c1s2(){
+  var s=ctitle('第一步：提出观点');
+  s+=flow3([1,0,0]);
+  s+=box(40,256,600,72,'#fdeef4',RED,12,3);
+  s+=txt(340,302,'“诚信是个人的立身处世之本……”',34,{c:RED});
+  return s+cnote();
+}
+function supports(on,y){
+  y=y||196;
+  var s='', L=[['比喻','simile'],['事例','example'],['反面','the other side'],['名言','quotation']];
+  var W=146, G=14, x0=(680-(4*W+3*G))/2;
+  for(var i=0;i<4;i++){ var x=x0+i*(W+G);
+    s+=chip(x,y,W,80,L[i][0],L[i][1],on?'#eaf3fb':'#f3f6fa',on?BLU:'#b8c2cc');
+  }
+  return s;
+}
+function c1s3(){
+  var s=ctitle('第二步：用论据证明');
+  s+=stage(30,70,180,90,'观点','view','#fdeef4',RED,1)+arrow(216,115,244,115,INK,5);
+  s+=stage(250,70,180,90,'论据','support','#eaf3fb',BLU,1)+arrow(436,115,464,115,'#b8c2cc',5);
+  s+=stage(470,70,180,90,'号召','call to act','#f3f6fa','#b8c2cc',0);
+  s+=supports(1);
+  s+=box(40,292,600,44,'#fff','#d9e0e8',10,2)+txt(340,323,'比喻：“……仿佛是山峦峭壁上的一朵白云”',34,{c:BLU});
+  return s+cnote();
+}
+function c1s4(){
+  var s=ctitle('事例、反面和名言');
+  var rows=[['事例','example','老师冒雨回校，说到做到'],['反面','the other side','作弊、抄袭，吃亏的是自己'],['名言','quotation','莎士比亚：“对自己忠诚……”']];
+  rows.forEach(function(r,i){ var y=66+i*92;
+    s+=box(20,y,170,78,'#eaf3fb',BLU,12,3)+txt(105,y+50,r[0],38,{c:BLU});
+    s+=arrow(196,y+39,222,y+39,INK,4);
+    s+=box(228,y,432,78,'#fff',BLU,12,2.5)+txt(444,y+48,r[2],34,{c:INK});
+  });
+  return s+cnote();
+}
+function c1s5(){
+  var s=ctitle('比一比：哪一个对？');
+  s+=box(16,64,318,270,'#fff4d6','#9a6a00');
+  s+=txt(175,106,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,156,'老师冒雨回校，',34);
+  s+=txt(175,198,'只是在讲一个故事',34);
+  s+=txt(175,252,'和观点没有关系',34,{c:AMB});
+  s+=box(346,64,318,270,'#e3f6ea',GRN);
+  s+=txt(505,106,'✔ 正确',34,{c:GRN});
+  s+=txt(505,156,'这是“事例”：',34,{c:GRN});
+  s+=txt(505,198,'老师说到做到，',34);
+  s+=txt(505,240,'证明诚信的重要',34,{c:GRN});
+  s+=txt(505,292,'论据支持观点',34);
+  return s;
+}
+function c1s6(){
+  var s=ctitle('小结：观点 → 论据 → 号召');
+  s+=flow3([1,1,1]);
+  s+=supports(1,238);
+  s+=box(40,324,600,46,'#f3edfb',PUR,10,2.5)+txt(340,356,'“让我们从今天起，立誓做一个有诚信的人吧！”',34,{c:PUR});
+  return s+cnote();
+}
+var C1_BOX={s1:[24,112,632,126], s2:[24,112,192,126], s3:[244,62,192,106], s4:[14,60,652,276], s6:[470,120,180,110]};
+function drawC1(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=c1s1(); if(it.hl) g+=hlr(C1_BOX.s1); taps.push(['plan','议论文的三步','three steps']); }
+    else if(it.type==='s2'){ g+=c1s2(); if(it.hl) g+=hlr(C1_BOX.s2); taps.push(['view','观点','view']); }
+    else if(it.type==='s3'){ g+=c1s3(); if(it.hl) g+=hlr(C1_BOX.s3); taps.push(['sim','比喻','simile']); }
+    else if(it.type==='s4'){ g+=c1s4(); if(it.hl) g+=hlr(C1_BOX.s4); taps.push(['ex','事例','example'],['opp','反面','other side'],['quo','名言','quotation']); }
+    else if(it.type==='s5'){ g+=c1s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=c1s6(); if(it.hl) g+=hlr(C1_BOX.s6); taps.push(['call','号召','call to act']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:C1_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'《我诚实我守信》是一篇议论文。作者按“观点 → 论据 → 号召”一步一步说服读者。', en:'“I Am Honest, I Keep My Word” is an argument essay. The writer persuades step by step: view → support → call to act.', src:'课本 p.23–26'}},
+ {dur:2.6, scene:'s2', cap:{zh:'第一步，先提出观点：“诚信是个人的立身处世之本、民族的生死存亡之根。”', en:'Step one: state the view first: “Honesty is the foundation of how a person lives, and the root of a nation’s survival.”', src:'课本 p.23'}},
+ {dur:2.6, scene:'s3', cap:{zh:'第二步，用论据证明观点。先用比喻：“诚信……仿佛是山峦峭壁上的一朵白云，纯洁高尚。”', en:'Step two: prove the view with support. First a simile: “Honesty … is like a white cloud on a steep cliff, pure and noble.”', src:'课本 p.24'}},
+ {dur:2.8, scene:'s4', cap:{zh:'接着用事例：老师冒雨回校，说到做到。再从反面说作弊、抄袭的害处，又引用莎士比亚的名言。', en:'Then an example: the teacher came back in the rain and kept her word. Then the other side, the harm of cheating and copying, and a quotation from Shakespeare.', src:'课本 p.24–26'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。老师冒雨回校不只是一个故事，它是证明观点的事例。', en:'Compare the two sides. The teacher coming back in the rain is not just a story; it is an example that proves the view.', src:'课本 p.24–25'}},
+ {dur:2.6, scene:'s6', cap:{zh:'第三步，最后号召读者：“让我们从今天起，立誓做一个有诚信的人吧！”小结：观点 → 论据 → 号召。', en:'Step three: end by calling on the reader: “From today, let us vow to be people of honesty!” Recap: view → support → call to act.', src:'课本 p.26'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawC1;
+var CHK={ok:{zh:'✔ 答对了！老师冒雨回校是事例，用来证明诚信的重要。', en:'Correct! The teacher coming back in the rain is an example that proves honesty matters.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 5 步：这件事是证明观点的事例。', en:'Almost! Try again. Look at step 5: this event is an example that proves the view.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="essay"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u1']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
