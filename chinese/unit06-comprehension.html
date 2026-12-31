@@ -271,6 +271,80 @@ svg a {font-size:14px}
 /* style-guide chinese summary and voice line */
 summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
 .kv-mode button,.kv-g button{line-height:1.4!important}
+
+/* ===== Phase 1: guided visual walkthrough (presentation only; writes no progress) ===== */
+.vwl{margin:16px 0;background:var(--color-surface,#fff);border:3px solid var(--subject-chinese,#b03060);border-radius:var(--radius-lg,16px);padding:12px;color:var(--color-ink,#25303b);line-height:var(--leading-body,1.6)}
+.vwl .vwl-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;margin:0 0 8px;font-size:var(--text-lg,19px);color:var(--subject-chinese,#b03060)}
+.vwl .vwl-head .en{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:400}
+.vwl .vwl-svg{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);font-family:inherit}
+.vwl .vwl-legend{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-legend span{display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap}
+.vwl .vwl-legend i{display:inline-block;width:16px;height:16px;border-radius:50%;flex:0 0 16px}
+.vwl .vwl-legend .lg-hl{border-radius:4px;border:3px solid var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);box-sizing:border-box}
+.vwl .vwl-legend .lg-tap{border-radius:4px;border:2px dashed var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);box-sizing:border-box}
+.vwl .vwl-taps{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0 0}
+.vwl .vwl-taps .vwl-taplbl{font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563);font-weight:700}
+.vwl .vwl-taps .vwl-taplbl .en{display:block;font-weight:400}
+.vwl .vwl-tap{min-height:44px;min-width:44px;border-radius:var(--radius-pill,999px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-surface,#fff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:4px 14px;cursor:pointer;line-height:1.3}
+.vwl .vwl-tap .en{font-weight:400;font-size:var(--text-sm,14px)}
+.vwl .vwl-tap[aria-pressed=true]{background:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-tap[aria-pressed=true] .en{color:#fff}
+.vwl .vwl-info{margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);padding:8px 12px}
+.vwl .vwl-info .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-info .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-misc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}
+.vwl .vwl-misc>div{border-radius:var(--radius-md,12px);padding:8px 12px}
+.vwl .vwl-misc .zh{display:block;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-misc .en{display:block;font-size:var(--text-sm,14px)}
+.vwl .vwl-mw{background:var(--color-fix-bg,#fff4d6);border:2px solid var(--color-fix-border,#9a6a00);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-mw s{text-decoration-thickness:2px}
+.vwl .vwl-mr{background:var(--color-success-bg,#e3f6ea);border:2px solid var(--color-success,#1d6b3c);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-cap{margin:8px 0 0;background:var(--color-surface-2,#f3f6fa);border-radius:var(--radius-md,12px);padding:8px 12px;min-height:96px}
+.vwl .vwl-cap .zh{font-size:var(--text-base,17px);font-weight:700}
+.vwl .vwl-cap .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-meta{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin-top:4px}
+.vwl .vwl-src{display:inline-block;font-size:var(--text-xs,13px);color:var(--color-muted,#5b6673)}
+.vwl .vwl-hint{display:inline-block;font-size:var(--text-sm,14px);font-weight:700;color:var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);border-radius:var(--radius-sm,8px);padding:0 8px}
+.vwl .vwl-say{min-height:44px;margin-top:6px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:15px;font-weight:700;padding:4px 12px;cursor:pointer}
+.vwl .vwl-say .en{font-weight:400}
+.vwl .vwl-chk{margin:8px 0 0;border:2px solid var(--color-border,#d9e0e8);border-radius:var(--radius-md,12px);padding:8px 12px;background:#fff}
+.vwl .vwl-chk .vwl-chkq .zh{font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-chk .vwl-chkq .en{font-size:15px;color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chko{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.vwl .vwl-chkb{flex:1 1 200px;min-height:48px;border-radius:var(--radius-md,12px);border:2px solid var(--color-border-strong,#74808e);background:#fff;color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:700;padding:6px 12px;cursor:pointer;text-align:left}
+.vwl .vwl-chkb .en{display:block;font-weight:400;font-size:var(--text-sm,14px);color:var(--color-ink-2,#4a5563)}
+.vwl .vwl-chkb.right{border-color:var(--color-success,#1d6b3c);background:var(--color-success-bg,#e3f6ea)}
+.vwl .vwl-chkb.again{border-color:var(--color-fix-border,#9a6a00);background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkb.again .en{color:var(--color-fix,#8a4b00)}
+.vwl .vwl-chkfb{margin-top:8px;border-radius:var(--radius-sm,8px);padding:6px 10px}
+.vwl .vwl-chkfb.ok{background:var(--color-success-bg,#e3f6ea);color:var(--color-success,#1d6b3c)}
+.vwl .vwl-chkfb.fix{background:var(--color-fix-bg,#fff4d6);color:var(--color-fix,#8a4b00);border-left:6px solid var(--color-fix-border,#9a6a00)}
+.vwl .vwl-chkfb .en{display:block;font-size:15px}
+.vwl .vwl-pos{margin:8px 0 0;text-align:center;font-weight:700;font-size:var(--text-md,16px)}
+.vwl .vwl-pos span{white-space:nowrap;display:inline-block}
+.vwl .vwl-dots{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:4px 0 0}
+.vwl .vwl-dot{width:48px;height:48px;min-width:48px;border-radius:50%;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer}
+.vwl .vwl-dot.seen{background:var(--color-primary-soft,#edf5ff);border-color:var(--color-primary,#1f5fa8)}
+.vwl .vwl-dot[aria-current=step]{background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 0}
+.vwl .vwl-ctl button{flex:1 1 140px;min-height:48px;border-radius:var(--radius-md,12px);font:inherit;font-size:var(--text-md,16px);font-weight:700;line-height:var(--leading-ui,1.4);padding:8px 12px;cursor:pointer;border:2px solid var(--color-border-strong,#74808e);background:var(--color-surface,#fff);color:var(--color-ink,#25303b)}
+.vwl .vwl-ctl button .en,.vwl .vwl-try .en{font-weight:400}
+.vwl .vwl-ctl .vwl-next{flex:1.4 1 160px;background:var(--color-primary,#1f5fa8);border-color:var(--color-primary,#1f5fa8);color:#fff}
+.vwl .vwl-ctl .vwl-next,.vwl .vwl-ctl .vwl-next *,.vwl .vwl-ctl .vwl-next .en,.vwl .vwl-ctl .vwl-next:disabled,.vwl .vwl-ctl .vwl-next:disabled *,.vwl .vwl-ctl .vwl-next:disabled .en{color:#fff}
+.vwl .vwl-ctl .vwl-next:disabled{opacity:1;background:var(--color-primary,#1f5fa8);border-color:#ffffff;border-style:dashed;cursor:default}
+.vwl .vwl-ctl button:disabled:not(.vwl-next){opacity:.45;cursor:default}
+.vwl .vwl-try{display:block;width:100%;min-height:48px;margin:8px 0 0;border-radius:var(--radius-md,12px);border:2px solid var(--color-primary,#1f5fa8);background:var(--color-primary-soft,#edf5ff);color:var(--color-primary,#1f5fa8);font:inherit;font-size:var(--text-md,16px);font-weight:800;cursor:pointer;padding:8px 12px}
+.vwl [hidden]{display:none !important}
+figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline-offset:4px}
+.vwl svg .vwl-hs{cursor:pointer}
+.vwl svg .vwl-hs:focus{outline:none}
+.vwl svg .vwl-hs:focus-visible rect.vwl-hsbox,.vwl svg .vwl-hs:focus rect.vwl-hsbox{stroke:var(--color-focus,#1f5fa8);stroke-width:5}
+@media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
+.vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
+.vwl svg text{font-family:inherit}
+
+/* Chinese: at 360px six 44px step dots + gaps (294px) are wider than the dots row; let them use the figure padding so nothing spills */
+@media (max-width:380px){.vwl .vwl-dots{margin-left:-4px;margin-right:-4px;gap:4px}}
 </style></head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit06-comprehension/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">🔎</span>单元 6：理解与语文知识<small>Unit 6: Comprehension and Language Knowledge</small></h1>
@@ -406,7 +480,23 @@ summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;pa
 <marker id="ab152" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2a6fdb"/></marker>
 <marker id="ag152" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2e9e5b"/></marker>
 <marker id="ao152" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e08a00"/></marker>
-</defs><rect x="0" y="0" width="720" height="330" rx="14" fill="#ffffff"/><text x="360.0" y="24" text-anchor="middle" font-size="17" fill="#25303b" font-weight="700">“青”家族：读音像 qīng，部首分意思</text><text x="360.0" y="39" text-anchor="middle" font-size="12" fill="#1a6f8f">The 青 family: sounds like qīng, the radical tells the meaning</text><line x1="360.0" y1="170" x2="360.0" y2="65.0" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="282.0" y="31.0" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="316.0" y="79.0" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >清</text><text x="344.0" y="59.0" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >氵 水</text><text x="344.0" y="81.0" text-anchor="start" font-size="13" fill="#334" >清晰 p.123</text><line x1="360.0" y1="170" x2="580.8364779650318" y2="117.5" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="502.8364779650318" y="83.5" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="536.8364779650318" y="131.5" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >情</text><text x="564.8364779650318" y="111.5" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >忄 心情</text><text x="564.8364779650318" y="133.5" text-anchor="start" font-size="13" fill="#334" >情绪 p.34</text><line x1="360.0" y1="170" x2="580.8364779650319" y2="222.5" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="502.8364779650319" y="188.5" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="536.8364779650319" y="236.5" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >请</text><text x="564.8364779650319" y="216.5" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >讠 说话</text><text x="564.8364779650319" y="238.5" text-anchor="start" font-size="13" fill="#334" >聘请 p.142</text><line x1="360.0" y1="170" x2="360.0" y2="275.0" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="282.0" y="241.0" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="316.0" y="289.0" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >晴</text><text x="344.0" y="269.0" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >日 太阳</text><text x="344.0" y="291.0" text-anchor="start" font-size="13" fill="#334" >晴天霹雳 p.148</text><line x1="360.0" y1="170" x2="139.1635220349682" y2="222.50000000000003" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="61.163522034968196" y="188.50000000000003" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="95.1635220349682" y="236.50000000000003" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >睛</text><text x="123.1635220349682" y="216.50000000000003" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >目 眼睛</text><text x="123.1635220349682" y="238.50000000000003" text-anchor="start" font-size="13" fill="#334" >眼睛 p.40</text><line x1="360.0" y1="170" x2="139.16352203496817" y2="117.49999999999999" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="61.16352203496817" y="83.49999999999999" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="95.16352203496817" y="131.5" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >精</text><text x="123.16352203496817" y="111.49999999999999" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >米 米粮</text><text x="123.16352203496817" y="133.5" text-anchor="start" font-size="13" fill="#334" >精华 extra</text><circle cx="360.0" cy="170" r="48" fill="#b03060"/><text x="360.0" y="176" text-anchor="middle" font-size="40" fill="#fff" font-weight="700" >青</text><text x="360.0" y="200" text-anchor="middle" font-size="13" fill="#fff" >qīng</text></svg></div></div><figcaption>🖼️ 形声字家族：青 <span class="en">A sound-part family: 青</span></figcaption></figure><div class="misc"><b>🚫 别误会！</b> <span class="en">Don't be fooled!</span><div class="mw">❌ <span class="zh">声旁一定和整个字读音一模一样。</span><span class="en">The sound part always sounds exactly the same.</span></div><div class="mr">✅ <span class="zh">只是<mark>相同或相近</mark>：睛读 jīng，不是 qīng；有时完全不一样，要查字典。</span><span class="en">Only <mark>same or similar</mark>: 睛 is jīng, not qīng; check the dictionary when unsure.</span></div></div><figure class="lvis lv-explore" data-vis="c6_qing" data-kind="explore" data-n="5"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">形声字一半管意思，一半管读音。看“青”家族：点一点五个字。</div><div class="en">In a 形声字 one part gives meaning and one part gives sound. See the 青 family: tap five characters.</div></span></div><div class="vtabs"><button type="button" class="vtab" data-k="1" aria-pressed="false"><span class="vri">🌿</span><span class="vrt"><b class="zh">青</b><span class="en">青 itself</span></span></button><button type="button" class="vtab" data-k="2" aria-pressed="false"><span class="vri">💗</span><span class="vrt"><b class="zh">情</b><span class="en">情</span></span></button><button type="button" class="vtab" data-k="3" aria-pressed="false"><span class="vri">💧</span><span class="vrt"><b class="zh">清</b><span class="en">清</span></span></button><button type="button" class="vtab" data-k="4" aria-pressed="false"><span class="vri">🗣️</span><span class="vrt"><b class="zh">请</b><span class="en">请</span></span></button><button type="button" class="vtab" data-k="5" aria-pressed="false"><span class="vri">☀️</span><span class="vrt"><b class="zh">晴</b><span class="en">晴</span></span></button></div><div class="vpn" data-k="1" hidden><div class="vchips"><span class="vchip"><b class="zh">青 qīng ← 青葱 p.142</b><span class="en">青 qīng ← 青葱 p.142</span></span></div><div class="vnote"><div class="zh">“青”读 qīng，下面几个字都把它当声旁。（本站部首表）</div><div class="en">青 is read qīng and is the sound part of the characters below. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.142 读读写写</div></div><div class="vpn" data-k="2" hidden><div class="vchips"><span class="vchip"><b class="zh">忄 心情</b><span class="en">忄 feelings</span></span><span class="vchip"><b class="zh">青 qīng → qíng</b><span class="en">青 qīng → qíng</span></span></div><div class="vnote"><div class="zh">情 qíng（情绪 p.34）：忄给意思（心情），青给读音。（本站部首表）</div><div class="en">情 qíng (情绪, p.34): 忄 gives the meaning (feelings), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.34 读读写写</div></div><div class="vpn" data-k="3" hidden><div class="vchips"><span class="vchip"><b class="zh">氵 水</b><span class="en">氵 water</span></span><span class="vchip"><b class="zh">青 qīng → qīng</b><span class="en">青 qīng → qīng</span></span></div><div class="vnote"><div class="zh">清 qīng（清纯 p.86）：氵给意思（水），青给读音。（本站部首表）</div><div class="en">清 qīng (清纯, p.86): 氵 gives the meaning (water), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.86 读读写写</div></div><div class="vpn" data-k="4" hidden><div class="vchips"><span class="vchip"><b class="zh">讠 说话</b><span class="en">讠 speech</span></span><span class="vchip"><b class="zh">青 qīng → qǐng</b><span class="en">青 qīng → qǐng</span></span></div><div class="vnote"><div class="zh">请 qǐng（聘请 p.142）：讠给意思（说话），青给读音。（本站部首表）</div><div class="en">请 qǐng (聘请, p.142): 讠 gives the meaning (speech), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.142 读读写写</div></div><div class="vpn" data-k="5" hidden><div class="vchips"><span class="vchip"><b class="zh">日 太阳</b><span class="en">日 sun</span></span><span class="vchip"><b class="zh">青 qīng → qíng</b><span class="en">青 qīng → qíng</span></span></div><div class="vnote"><div class="zh">晴 qíng（晴天霹雳 p.148）：日给意思（太阳、天气），青给读音。（本站部首表）</div><div class="en">晴 qíng (晴天霹雳, p.148): 日 gives the meaning (sun, weather), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.148 读读写写</div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">5</b></span><span class="en">characters seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">声旁相同、读音相近，部首不同、意思不同：情、清、请、晴。词语和页码是课本印的；拆字依本站部首表。</div><div class="en">Same sound part, similar sounds; different radical, different meaning: 情, 清, 请, 晴. The words and pages are the textbook's; the breakdown follows this site's table.</div></div></div><div class="vsrc"><b>📗🧩 课本词语＋本站部首表 S9 读读写写 p.34、86、142、148</b> <span class="en">Textbook words + this site's radical table S9 读读写写 p.34、86、142、148</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><figure class="lvis lv-pick" data-vis="c6_xs" data-kind="pick" data-n="3"><figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">做几道形声字的小题。答案依本站部首表。</div><div class="en">Try a few questions on 形声字. Answers follow this site's radical table.</div></span></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">a</span><span class="vpt"><div class="zh">情、清、请、晴 都有同一个声旁，读音和 qīng 很像。它是哪一个？</div><div class="en">情, 清, 请, 晴 share one sound part and sound like qīng. Which one is it?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">青</b><span class="en">青</span></button><button type="button" class="vpo" data-i="1"><b class="zh">日</b><span class="en">日</span></button><button type="button" class="vpo" data-i="2"><b class="zh">氵</b><span class="en">氵</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">四个字右边都是“青”。（本站部首表）</div><div class="en">All four have 青 on the right. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">b</span><span class="vpt"><div class="zh">晴天霹雳（p.148）的“晴”用“日”旁，和什么有关？</div><div class="en">In 晴天霹雳 (p.148), 晴 has the 日 radical. What is it related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">太阳、天气</b><span class="en">sun, weather</span></button><button type="button" class="vpo" data-i="1"><b class="zh">水</b><span class="en">water</span></button><button type="button" class="vpo" data-i="2"><b class="zh">说话</b><span class="en">speech</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">日和太阳、天气有关。（本站部首表）</div><div class="en">日 relates to the sun and weather. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">c</span><span class="vpt"><div class="zh">聘请（p.142）的“请”用“讠”旁，和什么有关？</div><div class="en">In 聘请 (p.142), 请 has the 讠 radical. What is it related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">说话</b><span class="en">speech</span></button><button type="button" class="vpo" data-i="1"><b class="zh">水</b><span class="en">water</span></button><button type="button" class="vpo" data-i="2"><b class="zh">手</b><span class="en">hand</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">讠和说话有关。（本站部首表）</div><div class="en">讠 relates to speech. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">3</b></span><span class="en">answered</span></div><div class="vcon" hidden><div class="vct"><div class="zh">部首看意思，声旁看读音。词语和页码是课本印的；答案依本站部首表。</div><div class="en">The radical hints at meaning; the other part hints at sound. The words and pages are the textbook's; the answers follow this site's table.</div></div></div><div class="vsrc"><b>📗🧩 课本词语＋本站部首表 S9 读读写写 p.142、148</b> <span class="en">Textbook words + this site's radical table S9 读读写写 p.142、148</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="3"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">“晴”和“情”读音差不多，因为它们都有……</div><div class="en">晴 and 情 sound alike because both have…</div></div><div class="lopts"><button class="lo" data-k="0">同一个意思<span class="en">the same meaning</span></button><button class="lo" data-k="1">部首“日”<span class="en">the radical 日</span></button><button class="lo" data-k="2">部首“忄”<span class="en">the radical 忄</span></button><button class="lo" data-k="3">声旁“青”<span class="en">the sound part 青</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">声旁“青”管读音；部首“日”“忄”管意思。</div><div class="en">青 gives the sound; 日/忄 give the meaning.</div></div></div><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">“花苞”的“苞”为什么有“艹”，又有“包”？</div><div class="en">Why does 苞 (bud) have both 艹 and 包?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">艹 表示植物（意思），包 表示读音 bāo；花苞就像花瓣把花包起来。</div><div class="en">艹 = plant (meaning), 包 = sound bāo; a bud wraps the flower up.</div></div></div><div class="lsrc">S9 p.34,40,59,86,123,142,148</div></div>
+</defs><rect x="0" y="0" width="720" height="330" rx="14" fill="#ffffff"/><text x="360.0" y="24" text-anchor="middle" font-size="17" fill="#25303b" font-weight="700">“青”家族：读音像 qīng，部首分意思</text><text x="360.0" y="39" text-anchor="middle" font-size="12" fill="#1a6f8f">The 青 family: sounds like qīng, the radical tells the meaning</text><line x1="360.0" y1="170" x2="360.0" y2="65.0" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="282.0" y="31.0" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="316.0" y="79.0" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >清</text><text x="344.0" y="59.0" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >氵 水</text><text x="344.0" y="81.0" text-anchor="start" font-size="13" fill="#334" >清晰 p.123</text><line x1="360.0" y1="170" x2="580.8364779650318" y2="117.5" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="502.8364779650318" y="83.5" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="536.8364779650318" y="131.5" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >情</text><text x="564.8364779650318" y="111.5" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >忄 心情</text><text x="564.8364779650318" y="133.5" text-anchor="start" font-size="13" fill="#334" >情绪 p.34</text><line x1="360.0" y1="170" x2="580.8364779650319" y2="222.5" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="502.8364779650319" y="188.5" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="536.8364779650319" y="236.5" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >请</text><text x="564.8364779650319" y="216.5" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >讠 说话</text><text x="564.8364779650319" y="238.5" text-anchor="start" font-size="13" fill="#334" >聘请 p.142</text><line x1="360.0" y1="170" x2="360.0" y2="275.0" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="282.0" y="241.0" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="316.0" y="289.0" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >晴</text><text x="344.0" y="269.0" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >日 太阳</text><text x="344.0" y="291.0" text-anchor="start" font-size="13" fill="#334" >晴天霹雳 p.148</text><line x1="360.0" y1="170" x2="139.1635220349682" y2="222.50000000000003" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="61.163522034968196" y="188.50000000000003" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="95.1635220349682" y="236.50000000000003" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >睛</text><text x="123.1635220349682" y="216.50000000000003" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >目 眼睛</text><text x="123.1635220349682" y="238.50000000000003" text-anchor="start" font-size="13" fill="#334" >眼睛 p.40</text><line x1="360.0" y1="170" x2="139.16352203496817" y2="117.49999999999999" stroke="#b03060" stroke-width="3" stroke-dasharray="6 4"/><rect x="61.16352203496817" y="83.49999999999999" width="156" height="68" rx="14" fill="#fffaf0" stroke="#b03060" stroke-width="2"/><text x="95.16352203496817" y="131.5" text-anchor="middle" font-size="36" fill="#25303b" font-weight="700" >精</text><text x="123.16352203496817" y="111.49999999999999" text-anchor="start" font-size="12.5" fill="#2e9e5b" font-weight="700" >米 米粮</text><text x="123.16352203496817" y="133.5" text-anchor="start" font-size="13" fill="#334" >精华 extra</text><circle cx="360.0" cy="170" r="48" fill="#b03060"/><text x="360.0" y="176" text-anchor="middle" font-size="40" fill="#fff" font-weight="700" >青</text><text x="360.0" y="200" text-anchor="middle" font-size="13" fill="#fff" >qīng</text></svg></div></div><figcaption>🖼️ 形声字家族：青 <span class="en">A sound-part family: 青</span></figcaption></figure><div class="misc"><b>🚫 别误会！</b> <span class="en">Don't be fooled!</span><div class="mw">❌ <span class="zh">声旁一定和整个字读音一模一样。</span><span class="en">The sound part always sounds exactly the same.</span></div><div class="mr">✅ <span class="zh">只是<mark>相同或相近</mark>：睛读 jīng，不是 qīng；有时完全不一样，要查字典。</span><span class="en">Only <mark>same or similar</mark>: 睛 is jīng, not qīng; check the dictionary when unsure.</span></div></div><figure class="vwl" id="vwl-u6" data-vwl="u6">
+<div class="vwl-head"><b>👀 一步一步看：字的秘密：形声字“青”家族</b> <span class="en">Watch step by step: Secrets of characters: the 青 family</span></div>
+<svg class="vwl-svg" viewBox="0 0 680 440" role="img" aria-label="一步一步看：情、清、请、晴都有声旁“青”，部首不同，意思不同。Step by step: 情, 清, 请 and 晴 share the sound part 青, but different radicals give different meanings." xmlns="http://www.w3.org/2000/svg"><g class="vwl-dyn"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span><i class="lg-hl"></i>琥珀框 = 这一步的重点 <span class="en">amber outline = focus of this step</span></span><span><i class="lg-tap"></i>点下面的按钮看说明 <span class="en">tap a button below for more</span></span></div>
+<div class="vwl-taps" role="group" aria-label="点一点，看说明 Tap to learn more"></div>
+<div class="vwl-info" role="status" aria-live="polite" hidden></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh vwl-cz"></div><div class="en vwl-ce"></div><div class="vwl-meta"><span class="vwl-src"></span><span class="vwl-hint" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<button type="button" class="vwl-say">🔊 听这一步 <span class="en">Listen</span></button>
+<div class="vwl-misc" hidden><div class="vwl-mw"><span class="zh mw-h">✘ 错误的想法</span><span class="zh">有“青”的字，意思都和“青”一样。</span><span class="en">Wrong idea: characters with 青 all mean the same as 青.</span></div><div class="vwl-mr"><span class="zh mr-h">✔ 正确的想法</span><span class="zh">“青”提示读音；部首提示意思：忄心情、氵水、讠说话、日太阳。</span><span class="en">Right idea: 青 hints at the sound; the radical hints at the meaning: 忄 feelings, 氵 water, 讠 speech, 日 sun.</span></div></div>
+<div class="vwl-pos"></div>
+<div class="vwl-dots" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next">▶ 下一步 <span class="en">Next step</span></button></div>
+<div class="vwl-chk" hidden><div class="vwl-chkq"><div class="zh">想一想：氵 + 青 是哪一个字？</div><div class="en">Think: 氵 + 青 makes which character?</div></div><div class="vwl-chko"><button type="button" class="vwl-chkb" data-ok="1">清<span class="en">qīng, water</span></button><button type="button" class="vwl-chkb" data-ok="0">情<span class="en">qíng, feelings</span></button><button type="button" class="vwl-chkb" data-ok="0">晴<span class="en">qíng, sun</span></button></div><div class="vwl-chkfb" role="status" aria-live="polite" hidden></div></div>
+<button type="button" class="vwl-try" hidden>自己试试 · Try it yourself ↓</button>
+</figure>
+
+<figure class="lvis lv-explore" data-vis="c6_qing" data-kind="explore" data-n="5"><figcaption class="vcap"><b>🎛️ 动手玩一玩</b> <span class="en">Play with it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">形声字一半管意思，一半管读音。看“青”家族：点一点五个字。</div><div class="en">In a 形声字 one part gives meaning and one part gives sound. See the 青 family: tap five characters.</div></span></div><div class="vtabs"><button type="button" class="vtab" data-k="1" aria-pressed="false"><span class="vri">🌿</span><span class="vrt"><b class="zh">青</b><span class="en">青 itself</span></span></button><button type="button" class="vtab" data-k="2" aria-pressed="false"><span class="vri">💗</span><span class="vrt"><b class="zh">情</b><span class="en">情</span></span></button><button type="button" class="vtab" data-k="3" aria-pressed="false"><span class="vri">💧</span><span class="vrt"><b class="zh">清</b><span class="en">清</span></span></button><button type="button" class="vtab" data-k="4" aria-pressed="false"><span class="vri">🗣️</span><span class="vrt"><b class="zh">请</b><span class="en">请</span></span></button><button type="button" class="vtab" data-k="5" aria-pressed="false"><span class="vri">☀️</span><span class="vrt"><b class="zh">晴</b><span class="en">晴</span></span></button></div><div class="vpn" data-k="1" hidden><div class="vchips"><span class="vchip"><b class="zh">青 qīng ← 青葱 p.142</b><span class="en">青 qīng ← 青葱 p.142</span></span></div><div class="vnote"><div class="zh">“青”读 qīng，下面几个字都把它当声旁。（本站部首表）</div><div class="en">青 is read qīng and is the sound part of the characters below. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.142 读读写写</div></div><div class="vpn" data-k="2" hidden><div class="vchips"><span class="vchip"><b class="zh">忄 心情</b><span class="en">忄 feelings</span></span><span class="vchip"><b class="zh">青 qīng → qíng</b><span class="en">青 qīng → qíng</span></span></div><div class="vnote"><div class="zh">情 qíng（情绪 p.34）：忄给意思（心情），青给读音。（本站部首表）</div><div class="en">情 qíng (情绪, p.34): 忄 gives the meaning (feelings), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.34 读读写写</div></div><div class="vpn" data-k="3" hidden><div class="vchips"><span class="vchip"><b class="zh">氵 水</b><span class="en">氵 water</span></span><span class="vchip"><b class="zh">青 qīng → qīng</b><span class="en">青 qīng → qīng</span></span></div><div class="vnote"><div class="zh">清 qīng（清纯 p.86）：氵给意思（水），青给读音。（本站部首表）</div><div class="en">清 qīng (清纯, p.86): 氵 gives the meaning (water), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.86 读读写写</div></div><div class="vpn" data-k="4" hidden><div class="vchips"><span class="vchip"><b class="zh">讠 说话</b><span class="en">讠 speech</span></span><span class="vchip"><b class="zh">青 qīng → qǐng</b><span class="en">青 qīng → qǐng</span></span></div><div class="vnote"><div class="zh">请 qǐng（聘请 p.142）：讠给意思（说话），青给读音。（本站部首表）</div><div class="en">请 qǐng (聘请, p.142): 讠 gives the meaning (speech), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.142 读读写写</div></div><div class="vpn" data-k="5" hidden><div class="vchips"><span class="vchip"><b class="zh">日 太阳</b><span class="en">日 sun</span></span><span class="vchip"><b class="zh">青 qīng → qíng</b><span class="en">青 qīng → qíng</span></span></div><div class="vnote"><div class="zh">晴 qíng（晴天霹雳 p.148）：日给意思（太阳、天气），青给读音。（本站部首表）</div><div class="en">晴 qíng (晴天霹雳, p.148): 日 gives the meaning (sun, weather), 青 gives the sound. (This site's radical table.)</div></div><div class="vpg">📖 S9 p.148 读读写写</div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">5</b></span><span class="en">characters seen</span></div><div class="vcon" hidden><div class="vct"><div class="zh">声旁相同、读音相近，部首不同、意思不同：情、清、请、晴。词语和页码是课本印的；拆字依本站部首表。</div><div class="en">Same sound part, similar sounds; different radical, different meaning: 情, 清, 请, 晴. The words and pages are the textbook's; the breakdown follows this site's table.</div></div></div><div class="vsrc"><b>📗🧩 课本词语＋本站部首表 S9 读读写写 p.34、86、142、148</b> <span class="en">Textbook words + this site's radical table S9 读读写写 p.34、86、142、148</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><figure class="lvis lv-pick" data-vis="c6_xs" data-kind="pick" data-n="3"><figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">做几道形声字的小题。答案依本站部首表。</div><div class="en">Try a few questions on 形声字. Answers follow this site's radical table.</div></span></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">a</span><span class="vpt"><div class="zh">情、清、请、晴 都有同一个声旁，读音和 qīng 很像。它是哪一个？</div><div class="en">情, 清, 请, 晴 share one sound part and sound like qīng. Which one is it?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">青</b><span class="en">青</span></button><button type="button" class="vpo" data-i="1"><b class="zh">日</b><span class="en">日</span></button><button type="button" class="vpo" data-i="2"><b class="zh">氵</b><span class="en">氵</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">四个字右边都是“青”。（本站部首表）</div><div class="en">All four have 青 on the right. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">b</span><span class="vpt"><div class="zh">晴天霹雳（p.148）的“晴”用“日”旁，和什么有关？</div><div class="en">In 晴天霹雳 (p.148), 晴 has the 日 radical. What is it related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">太阳、天气</b><span class="en">sun, weather</span></button><button type="button" class="vpo" data-i="1"><b class="zh">水</b><span class="en">water</span></button><button type="button" class="vpo" data-i="2"><b class="zh">说话</b><span class="en">speech</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">日和太阳、天气有关。（本站部首表）</div><div class="en">日 relates to the sun and weather. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">c</span><span class="vpt"><div class="zh">聘请（p.142）的“请”用“讠”旁，和什么有关？</div><div class="en">In 聘请 (p.142), 请 has the 讠 radical. What is it related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">说话</b><span class="en">speech</span></button><button type="button" class="vpo" data-i="1"><b class="zh">水</b><span class="en">water</span></button><button type="button" class="vpo" data-i="2"><b class="zh">手</b><span class="en">hand</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">讠和说话有关。（本站部首表）</div><div class="en">讠 relates to speech. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">3</b></span><span class="en">answered</span></div><div class="vcon" hidden><div class="vct"><div class="zh">部首看意思，声旁看读音。词语和页码是课本印的；答案依本站部首表。</div><div class="en">The radical hints at meaning; the other part hints at sound. The words and pages are the textbook's; the answers follow this site's table.</div></div></div><div class="vsrc"><b>📗🧩 课本词语＋本站部首表 S9 读读写写 p.142、148</b> <span class="en">Textbook words + this site's radical table S9 读读写写 p.142、148</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="3"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">“晴”和“情”读音差不多，因为它们都有……</div><div class="en">晴 and 情 sound alike because both have…</div></div><div class="lopts"><button class="lo" data-k="0">同一个意思<span class="en">the same meaning</span></button><button class="lo" data-k="1">部首“日”<span class="en">the radical 日</span></button><button class="lo" data-k="2">部首“忄”<span class="en">the radical 忄</span></button><button class="lo" data-k="3">声旁“青”<span class="en">the sound part 青</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">声旁“青”管读音；部首“日”“忄”管意思。</div><div class="en">青 gives the sound; 日/忄 give the meaning.</div></div></div><div class="lq why"><div class="lqq">🧠 为什么？ · Why?</div><div class="lqt"><div class="zh">“花苞”的“苞”为什么有“艹”，又有“包”？</div><div class="en">Why does 苞 (bud) have both 艹 and 包?</div></div><button class="btn alt lrv">👆 先想一想，再点我看答案 Think, then tap to reveal</button><div class="lans" hidden><div class="zh">艹 表示植物（意思），包 表示读音 bāo；花苞就像花瓣把花包起来。</div><div class="en">艹 = plant (meaning), 包 = sound bāo; a bud wraps the flower up.</div></div></div><div class="lsrc">S9 p.34,40,59,86,123,142,148</div></div>
 <div class="chunk"><div class="cnum">步骤 5 <span class="en">Step 5</span></div><h4>用部首猜生词 <span class="en">Guess new words with radicals</span></h4><div class="cbody"><div class="zh">理解文里遇到不认识的字，先看部首猜意思，再看上下文：“瘟疫”有<mark>疒</mark>→和生病有关；“咀嚼”有<mark>口</mark>→嘴巴的动作；“霹雳”有<mark>雨</mark>→打雷；“狡猾”有<mark>犭</mark>→像狐狸一样聪明又坏。</div><div class="en">In comprehension, meet an unknown character? Radical first, then the context.</div></div><div class="tryit"><b>🏠 自己试试</b> <span class="en">Try it yourself</span><div class="zh">在下一篇理解文里，圈出三个生字，先写部首猜意思，再查字典看看猜对了没有。</div><div class="en">In your next comprehension passage, circle three new characters, guess from the radical, then check a dictionary.</div></div><figure class="lvis lv-pick" data-vis="c6_guess" data-kind="pick" data-n="4"><figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">遇到生词，先看部首猜意思。选一选。答案依本站部首表。</div><div class="en">When you meet a new word, guess from the radical first. Choose. Answers follow this site's radical table.</div></span></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">a</span><span class="vpt"><div class="zh">瘟疫（p.148）有“疒”。它最可能和什么有关？</div><div class="en">瘟疫 (p.148) has 疒. What is it most likely related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">生病</b><span class="en">illness</span></button><button type="button" class="vpo" data-i="1"><b class="zh">打雷</b><span class="en">thunder</span></button><button type="button" class="vpo" data-i="2"><b class="zh">吃东西</b><span class="en">eating</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">疒和生病有关。（本站部首表）</div><div class="en">疒 relates to illness. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">b</span><span class="vpt"><div class="zh">咀嚼（p.98）有“口”。它最可能是什么动作？</div><div class="en">咀嚼 (p.98) has 口. What action is it most likely?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">嘴巴的动作</b><span class="en">a mouth action</span></button><button type="button" class="vpo" data-i="1"><b class="zh">手的动作</b><span class="en">a hand action</span></button><button type="button" class="vpo" data-i="2"><b class="zh">走路</b><span class="en">walking</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">口和嘴巴有关。（本站部首表）</div><div class="en">口 relates to the mouth. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">c</span><span class="vpt"><div class="zh">霹雳（p.148）有“雨”。它最可能和什么有关？</div><div class="en">霹雳 (p.148) has 雨. What is it most likely related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">天气，打雷</b><span class="en">weather, thunder</span></button><button type="button" class="vpo" data-i="1"><b class="zh">植物</b><span class="en">plants</span></button><button type="button" class="vpo" data-i="2"><b class="zh">金属</b><span class="en">metal</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">雨和天气有关。（本站部首表）</div><div class="en">雨 relates to weather. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">d</span><span class="vpt"><div class="zh">狡猾（p.111）有“犭”。它最可能和什么有关？</div><div class="en">狡猾 (p.111) has 犭. What is it most likely related to?</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">动物</b><span class="en">animals</span></button><button type="button" class="vpo" data-i="1"><b class="zh">水</b><span class="en">water</span></button><button type="button" class="vpo" data-i="2"><b class="zh">心情</b><span class="en">feelings</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">犭和动物有关。（本站部首表）</div><div class="en">犭 relates to animals. (This site's radical table.)</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">4</b></span><span class="en">answered</span></div><div class="vcon" hidden><div class="vct"><div class="zh">先看部首猜一猜，再看上下文确认。词语和页码是课本印的；部首的意思依本站部首表。</div><div class="en">Guess from the radical first, then confirm from context. The words and pages are the textbook's; the radical meanings follow this site's table.</div></div></div><div class="vsrc"><b>📗🧩 课本词语＋本站部首表 S9 读读写写 p.98、111、148</b> <span class="en">Textbook words + this site's radical table S9 读读写写 p.98、111、148</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="0"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">“伍医生忙着对付可怕的瘟疫。”“瘟疫”最可能是……</div><div class="en">瘟疫 is most likely…</div></div><div class="lopts"><button class="lo" data-k="0">一种传染病<span class="en">an infectious disease</span></button><button class="lo" data-k="1">一种食物<span class="en">a food</span></button><button class="lo" data-k="2">一种天气<span class="en">a kind of weather</span></button><button class="lo" data-k="3">一种动物<span class="en">an animal</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">两个字都有“疒”，和生病有关。</div><div class="en">Both have 疒 = illness.</div></div></div><div class="lq" data-a="1"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">“羊群在山坡上咀嚼青草。”“咀嚼”是……</div><div class="en">咀嚼 means…</div></div><div class="lopts"><button class="lo" data-k="0">用手拔<span class="en">pulling by hand</span></button><button class="lo" data-k="1">用嘴慢慢嚼<span class="en">chewing slowly</span></button><button class="lo" data-k="2">用脚踩<span class="en">stepping on</span></button><button class="lo" data-k="3">用眼看<span class="en">looking at</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">两个字都有“口”，是嘴巴的动作。</div><div class="en">Both have 口 = mouth.</div></div></div><div class="lsrc">S9 p.98,111,148</div></div>
 <div class="chunk"><div class="cnum">步骤 6 <span class="en">Step 6</span></div><h4>部首防错别字 <span class="en">Radicals stop wrong characters</span></h4><div class="cbody"><div class="zh">很多错别字是<mark>部首写错了</mark>。写字前先问：这个字的意思和什么有关？心情→忄；天气→日；说话→讠；水→氵；手→扌；脚→⻊。</div><div class="en">Many wrong characters are the wrong radical. Ask: what is the meaning about?</div></div><div class="mist"><div class="bt">⚠️ 常见错误 <span class="en">Common mistakes</span></div><ol><li>❌ <b>眼晴</b> → ✅ <b>眼睛</b><div class="zh">眼睛和眼有关，用“目”旁。</div><div class="en">Eyes → 目.</div></li><li>❌ <b>清问</b> → ✅ <b>请问</b><div class="zh">请问是说话，用“讠”旁。</div><div class="en">Asking is speech → 讠.</div></li><li>❌ <b>烦燥</b> → ✅ <b>烦躁</b><div class="zh">烦躁是坐立不安，脚动个不停，用“⻊”旁（第11课）。</div><div class="en">Restless feet → ⻊ (L11).</div></li><li>❌ <b>枯躁</b> → ✅ <b>枯燥</b><div class="zh">枯燥是干巴巴，用“火”旁（第3课）。</div><div class="en">Dry → 火 (L3).</div></li><li>❌ <b>分辩是非</b> → ✅ <b>分辨是非</b><div class="zh">分辨是把东西分开看清楚，用“刂”（刀）；辩驳才是说话（第1、6课）。</div><div class="en">Telling apart uses 刂 (knife); arguing 辩 has 讠 (L1, L6).</div></li><li>❌ <b>催毁</b> → ✅ <b>摧毁</b><div class="zh">摧毁要用力打坏，用“扌”；催促才用“亻”（第18、19课）。</div><div class="en">Destroying by force → 扌; urging 催 → 亻 (L18, L19).</div></li><li>❌ <b>抄袭 写成 炒袭</b> → ✅ <b>抄袭</b><div class="zh">抄写用手（扌）；炒菜才用火（第4课）。</div><div class="en">Copying by hand 扌; frying 炒 uses 火 (L4).</div></li><li>❌ <b>毒夜</b> → ✅ <b>毒液</b><div class="zh">毒液是液体，用“氵”；夜晚的“夜”没有水（第1课）。</div><div class="en">Liquid → 氵 (L1).</div></li></ol></div><div class="rem"><div class="bt">📌 记住！ <span class="en">Remember!</span></div><div class="ri"><div class="zh">意思决定部首：<mark>心</mark>情、天<mark>晴</mark>、<mark>请</mark>问、眼<mark>睛</mark>、<mark>清</mark>水。</div><div class="en">The meaning picks the radical: 情, 晴, 请, 睛, 清.</div></div><div class="ri"><div class="zh">烦<mark>躁</mark>坐不住（⻊脚）；枯<mark>燥</mark>没水分（火）。</div><div class="en">躁 restless feet (⻊); 燥 dry (火).</div></div></div><figure class="lvis lv-pick" data-vis="c6_pickchar" data-kind="pick" data-n="3"><figcaption class="vcap"><b>🎛️ 考考你</b> <span class="en">Try it</span></figcaption><div class="vstep"><span class="vn">1</span><span class="vtx"><div class="zh">选对的字，别写错别字。想一想部首表示什么。</div><div class="en">Choose the right character and avoid wrong characters. Think what the radical means.</div></span></div><div class="vpq" data-a="0"><div class="vpp"><span class="vpl">a</span><span class="vpt"><div class="zh">____天霹雳（和天气、太阳有关）</div><div class="en">____天霹雳 (to do with weather and the sun)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">晴</b><span class="en">晴</span></button><button type="button" class="vpo" data-i="1"><b class="zh">情</b><span class="en">情</span></button><button type="button" class="vpo" data-i="2"><b class="zh">清</b><span class="en">清</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">晴天霹雳，课本 p.148。日旁和天气有关。</div><div class="en">晴天霹雳, textbook p.148. The 日 radical relates to weather.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="1"><div class="vpp"><span class="vpl">b</span><span class="vpt"><div class="zh">____绪（和心情有关）</div><div class="en">____绪 (to do with feelings)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">晴</b><span class="en">晴</span></button><button type="button" class="vpo" data-i="1"><b class="zh">情</b><span class="en">情</span></button><button type="button" class="vpo" data-i="2"><b class="zh">清</b><span class="en">清</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">情绪，课本 p.34。忄旁和心情有关。</div><div class="en">情绪, textbook p.34. The 忄 radical relates to feelings.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vpq" data-a="2"><div class="vpp"><span class="vpl">c</span><span class="vpt"><div class="zh">____纯（和水有关）</div><div class="en">____纯 (to do with water)</div></span></div><div class="vpos"><button type="button" class="vpo" data-i="0"><b class="zh">晴</b><span class="en">晴</span></button><button type="button" class="vpo" data-i="1"><b class="zh">情</b><span class="en">情</span></button><button type="button" class="vpo" data-i="2"><b class="zh">清</b><span class="en">清</span></button></div><div class="vpf" hidden><b class="zh">✅ 对了！</b><span class="en">Right!</span><div class="zh">清纯，课本 p.86。氵旁和水有关。</div><div class="en">清纯, textbook p.86. The 氵 radical relates to water.</div></div><div class="vwr" hidden><span class="zh">↻ 差一点，再试一次！</span><span class="en">Almost! Try again.</span></div></div><div class="vread"><span class="zh">已经看过 <b class="vseen">0</b> / <b class="vtot">3</b></span><span class="en">answered</span></div><div class="vcon" hidden><div class="vct"><div class="zh">写字前先问：这个字的意思和什么有关？词语和页码是课本印的；部首的意思依本站部首表。</div><div class="en">Before you write, ask what the character's meaning relates to. The words and pages are the textbook's; the radical meanings follow this site's table.</div></div></div><div class="vsrc"><b>📗🧩 课本词语＋本站部首表 S9 读读写写 p.34、86、148</b> <span class="en">Textbook words + this site's radical table S9 读读写写 p.34、86、148</span><span class="zh">表情符号只是示意；英文为自译。</span><span class="en">Emoji are only illustrations; the English is our own translation.</span></div></figure><div class="lq" data-a="2"><div class="lqq">❓ 想一想 · Check</div><div class="lqt"><div class="zh">哪一个词语<mark>没有</mark>错别字？</div><div class="en">Which has NO wrong character?</div></div><div class="lopts"><button class="lo" data-k="0">清问老师<span class="en">清问老师</span></button><button class="lo" data-k="1">眼晴明亮<span class="en">眼晴明亮</span></button><button class="lo" data-k="2">心情愉快<span class="en">心情愉快</span></button><button class="lo" data-k="3">天气情朗<span class="en">天气情朗</span></button></div><div class="lfb" hidden><div class="lres"></div><div class="zh">眼睛（目）、请问（讠）、晴朗（日）。</div><div class="en">眼睛, 请问, 晴朗 are correct.</div></div></div><div class="lsrc">S9 p.7,20,27,45,86,136,142</div></div>
 <div class="big"><b>⭐ 大道理</b> <span class="en">Big idea</span><div class="zh">部首告诉你意思，声旁提示读音——看懂字的秘密，就能猜生词、少写错别字。</div><div class="en">The radical tells the meaning and the sound part hints at the sound: crack the code to guess new words and avoid wrong characters.</div></div>
@@ -718,4 +808,295 @@ document.querySelectorAll('figure.lvis[data-kind]').forEach(function(f){
    else{o.classList.remove('vno');void o.offsetWidth;o.classList.add('vno');q.querySelector('.vwr').hidden=false;}};});});
  }
 });
-</script></body></html>
+</script><script>
+/* Phase 1: guided visual walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u6'); if(!root) return;
+var svg=root.querySelector('.vwl-svg'), dyn=root.querySelector('.vwl-dyn');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- drawing helpers ---------- */
+var INK='#25303b', INK2='#4a5563', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', BRN='#7a4e22';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||32)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function box(x,y,w,h,fill,stroke,rx,sw){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="'+(rx==null?14:rx)+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+(sw||3)+'"/>';}
+function hlr(b){ if(!b) return ''; return '<rect class="vwl-hlr" x="'+f1(b[0]-7)+'" y="'+f1(b[1]-7)+'" width="'+f1(b[2]+14)+'" height="'+f1(b[3]+14)+'" rx="18" fill="none" stroke="#9a6a00" stroke-width="6"/>'; }
+function arrow(x1,y1,x2,y2,c,sw){ /* straight arrow with head */
+  var a=Math.atan2(y2-y1,x2-x1), L=16, w=10;
+  var bx=x2-L*Math.cos(a), by=y2-L*Math.sin(a);
+  var p1=[bx+w*Math.sin(a), by-w*Math.cos(a)], p2=[bx-w*Math.sin(a), by+w*Math.cos(a)];
+  return '<line x1="'+f1(x1)+'" y1="'+f1(y1)+'" x2="'+f1(bx)+'" y2="'+f1(by)+'" stroke="'+(c||INK)+'" stroke-width="'+(sw||5)+'" stroke-linecap="round"/>'+
+    '<polygon points="'+f1(x2)+','+f1(y2)+' '+f1(p1[0])+','+f1(p1[1])+' '+f1(p2[0])+','+f1(p2[1])+'" fill="'+(c||INK)+'"/>';
+}
+function person(x,y,robe,hat){ /* flat figure, feet at y, ~120 tall */
+  var s='<circle cx="'+f1(x)+'" cy="'+f1(y-98)+'" r="20" fill="#f6d2b0" stroke="'+INK+'" stroke-width="2.5"/>';
+  s+='<path d="M'+f1(x-34)+','+f1(y)+' L'+f1(x-28)+','+f1(y-70)+' Q'+f1(x)+','+f1(y-86)+' '+f1(x+28)+','+f1(y-70)+' L'+f1(x+34)+','+f1(y)+' Z" fill="'+robe+'" stroke="'+INK+'" stroke-width="2.5"/>';
+  if(hat==='crown') s+='<polygon points="'+f1(x-22)+','+f1(y-112)+' '+f1(x-22)+','+f1(y-132)+' '+f1(x-11)+','+f1(y-122)+' '+f1(x)+','+f1(y-140)+' '+f1(x+11)+','+f1(y-122)+' '+f1(x+22)+','+f1(y-132)+' '+f1(x+22)+','+f1(y-112)+'" fill="#f2c230" stroke="'+INK+'" stroke-width="2.5"/>';
+  else if(hat==='songkok') s+='<rect x="'+f1(x-19)+'" y="'+f1(y-132)+'" width="38" height="20" rx="4" fill="#2b2b2b"/>';
+  return s;
+}
+function stone(x,y,w,h){ /* inscribed stone */
+  var s='<path d="M'+f1(x)+','+f1(y+h)+' L'+f1(x)+','+f1(y+18)+' Q'+f1(x)+','+f1(y)+' '+f1(x+18)+','+f1(y)+' L'+f1(x+w-18)+','+f1(y)+' Q'+f1(x+w)+','+f1(y)+' '+f1(x+w)+','+f1(y+18)+' L'+f1(x+w)+','+f1(y+h)+' Z" fill="#8d8f86" stroke="#3d3f3a" stroke-width="3"/>';
+  for(var i=0;i<4;i++){ var yy=y+30+i*18; if(yy<y+h-8) s+='<line x1="'+f1(x+14)+'" y1="'+f1(yy)+'" x2="'+f1(x+w-14-(i%2)*16)+'" y2="'+f1(yy)+'" stroke="#e8e6dc" stroke-width="4" stroke-linecap="round"/>'; }
+  return s;
+}
+
+/* ---------- Chinese Unit 6: 字的秘密——形声字“青”家族 (textbook S9 读读写写 p.34, 86, 142, 148; breakdown follows this site's radical table) ---------- */
+var C6_INFO = {
+  xs:{zh:'形声字一半管意思，一半管读音。以“青”为声旁的字，读音和 qīng 相近。（拆字依本站部首表）', en:'In a 形声字 (pictophonetic character), one part gives the meaning and one part gives the sound. Characters with 青 as the sound part sound close to qīng. (Breakdown follows this site’s radical table.)'},
+  qing:{zh:'情 qíng（情绪，p.34）：忄给意思（心情），青给读音。', en:'情 qíng (情绪, p.34): 忄 gives the meaning (feelings); 青 gives the sound.'},
+  qing2:{zh:'清 qīng（清纯，p.86）：氵给意思（水），青给读音。', en:'清 qīng (清纯, p.86): 氵 gives the meaning (water); 青 gives the sound.'},
+  qing3:{zh:'请 qǐng（聘请，p.142）：讠给意思（说话），青给读音。', en:'请 qǐng (聘请, p.142): 讠 gives the meaning (speech); 青 gives the sound.'},
+  qing4:{zh:'晴 qíng（晴天霹雳，p.148）：日给意思（太阳、天气），青给读音。', en:'晴 qíng (晴天霹雳, p.148): 日 gives the meaning (sun, weather); 青 gives the sound.'}
+};
+var RED='#b03060', BLU='#1f5fa8', PUR='#5b34b8';
+function ctitle(s){ return txt(340,46,s,38,{c:RED}); }
+function cnote(){ return txt(340,392,'拆字依本站部首表',34,{c:INK2,w:400}); }
+function ch(x,y,rad,chr,py,col,fill){
+  /* radical box + 青 box = character */
+  var s=box(x,y,90,100,fill,col,12,3)+txt(x+45,y+68,rad,60,{c:col});
+  s+=txt(x+112,y+66,'+',44);
+  s+=box(x+134,y,90,100,'#fff4d6','#9a6a00',12,3)+txt(x+179,y+68,'青',60,{c:'#9a6a00'});
+  s+=txt(x+246,y+66,'=',44);
+  s+=box(x+268,y,100,100,'#fff',INK,12,3)+txt(x+318,y+70,chr,64,{c:INK});
+  s+=txt(x+386,y+62,py,34,{c:INK2,anchor:'start'});
+  return s;
+}
+function c6s1(){
+  var s=ctitle('形声字：一半管意思，一半管读音');
+  s+=box(250,90,180,170,'#fff4d6','#9a6a00',16,4)+txt(340,200,'青',110,{c:'#9a6a00'});
+  s+=txt(340,300,'qīng',40,{c:'#9a6a00'});
+  s+=txt(340,348,'“青”家族：情、清、请、晴',38,{c:RED});
+  return s+txt(340,396,'拆字依本站部首表',34,{c:INK2,w:400});
+}
+function c6s2(){
+  var s=ctitle('情：忄 + 青');
+  s+=ch(150,90,'忄','情','qíng',RED,'#fdeef4');
+  s+=txt(195,246,'忄：心情',36,{c:RED});
+  s+=txt(329,286,'青：读音',36,{c:'#9a6a00'});
+  s+=txt(340,338,'情绪（p.34）',36);
+  return s+cnote();
+}
+function c6s3(){
+  var s=ctitle('清：氵 + 青');
+  s+=ch(150,90,'氵','清','qīng',BLU,'#eaf3fb');
+  s+=txt(195,246,'氵：水',36,{c:BLU});
+  s+=txt(329,286,'青：读音',36,{c:'#9a6a00'});
+  s+=txt(340,338,'清纯（p.86）',36);
+  return s+cnote();
+}
+function c6s4(){
+  var s=ctitle('请 和 晴');
+  s+=ch(90,66,'讠','请','qǐng',PUR,'#f3edfb');
+  s+=txt(340,222,'讠：说话 · 聘请（p.142）',36,{c:PUR});
+  s+=ch(90,250,'日','晴','qíng','#9a6a00','#fff4d6');
+  s+=txt(340,406,'日：太阳、天气 · 晴天霹雳（p.148）',36,{c:'#9a6a00'});
+  return s;
+}
+function c6s5(){
+  var s=ctitle('比一比：哪一个对？');
+  s+=box(16,80,318,280,'#fff4d6','#9a6a00');
+  s+=txt(175,124,'✘ 错误的想法',34,{c:AMB});
+  s+=txt(175,180,'有“青”的字，',34);
+  s+=txt(175,226,'意思都和',34);
+  s+=txt(175,272,'“青”一样',34,{c:AMB});
+  s+=box(346,80,318,280,'#e3f6ea',GRN);
+  s+=txt(505,124,'✔ 正确',34,{c:GRN});
+  s+=txt(505,176,'“青”提示读音；',34,{c:GRN});
+  s+=txt(505,222,'部首提示意思：',34);
+  s+=txt(505,268,'忄心情、氵水、',34);
+  s+=txt(505,314,'讠说话、日太阳',34,{c:GRN});
+  return s;
+}
+function c6s6(){
+  var s=ctitle('小结：“青”家族');
+  var R=[['忄','情','qíng','心情','情绪 p.34'],['氵','清','qīng','水','清纯 p.86'],['讠','请','qǐng','说话','聘请 p.142'],['日','晴','qíng','太阳','晴天霹雳 p.148']];
+  R.forEach(function(r,i){ var y=64+i*82;
+    s+=box(16,y,64,62,'#fdeef4',RED,12,3)+txt(48,y+44,r[0],40,{c:RED});
+    s+=txt(92,y+44,'+',34);
+    s+=box(104,y,60,62,'#fff4d6','#9a6a00',12,3)+txt(134,y+44,'青',40,{c:'#9a6a00'});
+    s+=txt(176,y+44,'=',34);
+    s+=box(188,y,68,62,'#fff',INK,12,3)+txt(222,y+44,r[1],40);
+    s+=txt(266,y+44,r[2],34,{c:INK2,anchor:'start'});
+    s+=txt(348,y+44,r[3],34,{c:BLU,anchor:'start'});
+    s+=txt(664,y+44,r[4],34,{c:INK2,anchor:'end'});
+  });
+  return s+txt(340,424,'拆字依本站部首表',34,{c:INK2,w:400});
+}
+var C6_BOX={s1:[250,90,180,170], s2:[150,90,90,100], s3:[150,90,90,100], s4:[90,66,90,100], s6:[10,58,660,322]};
+function drawC6(S){
+  var out='', miscOn=false, taps=[];
+  Object.keys(S).forEach(function(id){
+    var it=S[id], op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    var g='<g opacity="'+f1(op)+'">';
+    if(it.type==='s1'){ g+=c6s1(); if(it.hl) g+=hlr(C6_BOX.s1); taps.push(['xs','形声字','pictophonetic']); }
+    else if(it.type==='s2'){ g+=c6s2(); if(it.hl) g+=hlr(C6_BOX.s2); taps.push(['qing','情','qíng']); }
+    else if(it.type==='s3'){ g+=c6s3(); if(it.hl) g+=hlr(C6_BOX.s3); taps.push(['qing2','清','qīng']); }
+    else if(it.type==='s4'){ g+=c6s4(); if(it.hl) g+=hlr(C6_BOX.s4); taps.push(['qing3','请','qǐng'],['qing4','晴','qíng']); }
+    else if(it.type==='s5'){ g+=c6s5(); miscOn=true; }
+    else if(it.type==='s6'){ g+=c6s6(); if(it.hl) g+=hlr(C6_BOX.s6); taps.push(['xs','形声字','pictophonetic']); }
+    g+='</g>'; out+=g;
+  });
+  return {out:out, misc:miscOn, taps:taps, info:C6_INFO};
+}
+var BEATS=[
+ {dur:2.4, scene:'s1', cap:{zh:'形声字一半管意思，一半管读音。看“青”家族：情、清、请、晴。', en:'In a pictophonetic character, one part gives the meaning and one part gives the sound. Look at the 青 family: 情, 清, 请, 晴.', src:'课本 p.34、86、142、148'}},
+ {dur:2.6, scene:'s2', cap:{zh:'情 = 忄 + 青。忄给意思（心情），青给读音：qíng。情绪（p.34）。', en:'情 = 忄 + 青. 忄 gives the meaning (feelings); 青 gives the sound: qíng. 情绪 (p.34).', src:'课本 p.34 读读写写'}},
+ {dur:2.6, scene:'s3', cap:{zh:'清 = 氵 + 青。氵给意思（水），青给读音：qīng。清纯（p.86）。', en:'清 = 氵 + 青. 氵 gives the meaning (water); 青 gives the sound: qīng. 清纯 (p.86).', src:'课本 p.86 读读写写'}},
+ {dur:2.8, scene:'s4', cap:{zh:'请 = 讠 + 青，讠给意思（说话），读 qǐng，聘请（p.142）。晴 = 日 + 青，日给意思（太阳、天气），读 qíng，晴天霹雳（p.148）。', en:'请 = 讠 + 青; 讠 gives the meaning (speech); read qǐng; 聘请 (p.142). 晴 = 日 + 青; 日 gives the meaning (sun, weather); read qíng; 晴天霹雳 (p.148).', src:'课本 p.142、148 读读写写'}},
+ {dur:2.6, scene:'s5', misc:true, cap:{zh:'比一比左右两边。声旁相同、读音相近，但部首不同、意思不同：情、清、请、晴。', en:'Compare the two sides. Same sound part and similar sounds, but different radicals and different meanings: 情, 清, 请, 晴.', src:'课本 p.34、86、142、148'}},
+ {dur:2.6, scene:'s6', cap:{zh:'小结：部首提示意思，青提示读音。遇到生字，可以先看部首猜意思。', en:'Recap: the radical hints at the meaning, and 青 hints at the sound. When you meet a new character, look at the radical first to guess the meaning.', src:'课本 p.34、86、142、148'}}
+];
+BEATS.forEach(function(b){ b.fn=function(S,u){ add(S,u,b.scene,{type:b.scene}); hl(S,u,b.scene); }; });
+BEATS.forEach(function(b,i){ if(i>0){ var prev=BEATS[i-1].scene; var f=b.fn; b.fn=function(S,u){ del(S, seg(u,0,.35), prev); f(S, seg(u,.3,1)); }; } });
+var DRAW=drawC6;
+var CHK={ok:{zh:'✔ 答对了！氵提示意思和水有关，所以是“清”。', en:'Correct! 氵 hints that the meaning is about water, so it is 清.'},
+  no:{zh:'↻ 差一点，再试一次！看看第 3 步：氵是水。', en:'Almost! Try again. Look at step 3: 氵 means water.'}};
+
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+var TAPS=[], INFO={};
+function render(S){
+  var d=DRAW(S);
+  dyn.innerHTML=d.out;
+  TAPS=d.taps; INFO=d.info;
+  root.querySelector('.vwl-misc').hidden=!d.misc;
+  paintTaps();
+}
+
+/* ---------- tap-to-reveal info (memory only) ---------- */
+var tapBox=root.querySelector('.vwl-taps'), infoBox=root.querySelector('.vwl-info'), tapKey=null, tapSig='';
+function showInfo(k){
+  tapKey = (tapKey===k) ? null : k;
+  if(tapKey && INFO[tapKey]){ infoBox.hidden=false; infoBox.innerHTML='<div class="zh">'+esc(INFO[tapKey].zh)+'</div><div class="en">'+esc(INFO[tapKey].en)+'</div>'; }
+  else { tapKey=null; infoBox.hidden=true; infoBox.innerHTML=''; }
+  [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.setAttribute('aria-pressed', b.getAttribute('data-k')===tapKey?'true':'false'); });
+  [].forEach.call(dyn.querySelectorAll('.vwl-hs'), function(g){ g.setAttribute('aria-pressed', g.getAttribute('data-k')===tapKey?'true':'false'); });
+}
+function paintTaps(){
+  var sig=TAPS.map(function(t){return t[0];}).join('|');
+  if(sig!==tapSig){
+    tapSig=sig; tapKey=null; infoBox.hidden=true; infoBox.innerHTML='';
+    var h=TAPS.length?'<span class="vwl-taplbl">👆 点一点，看说明<span class="en">Tap to learn more</span></span>':'';
+    TAPS.forEach(function(t){ h+='<button type="button" class="vwl-tap" data-k="'+esc(t[0])+'" aria-pressed="false">'+esc(t[1])+' <span class="en">'+esc(t[2])+'</span></button>'; });
+    tapBox.innerHTML=h; tapBox.hidden=!TAPS.length;
+    [].forEach.call(tapBox.querySelectorAll('.vwl-tap'), function(b){ b.onclick=function(){ showInfo(b.getAttribute('data-k')); }; });
+  }
+}
+dyn.addEventListener('click', function(e){ var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g) showInfo(g.getAttribute('data-k')); });
+dyn.addEventListener('keydown', function(e){ if(e.key!=='Enter'&&e.key!==' ') return; var g=e.target.closest?e.target.closest('.vwl-hs'):null; if(g){ e.preventDefault(); showInfo(g.getAttribute('data-k')); } });
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null;
+var $=function(sel){return root.querySelector(sel);};
+var dots=$('.vwl-dots');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+var chk=$('.vwl-chk');
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('.vwl-cz').textContent=b.cap.zh; $('.vwl-ce').textContent=b.cap.en; $('.vwl-src').textContent=b.cap.src;
+  $('.vwl-hint').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('.vwl-pos').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('.vwl-back').disabled=(i===0);
+  $('.vwl-next').disabled=(i===BEATS.length-1);
+  $('.vwl-try').hidden=!(i===BEATS.length-1);
+  if(chk) chk.hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('.vwl-next').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('.vwl-back').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('.vwl-replay').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+$('.vwl-try').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="c6_qing"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+
+/* ---------- listen: device voice (speech synthesis), does not touch recorded clips ---------- */
+var say=$('.vwl-say');
+if(say){
+  if(!window.speechSynthesis){ say.hidden=true; }
+  say.onclick=function(){
+    try{
+      var ss=window.speechSynthesis; ss.cancel();
+      var i=beatAt(t), c=BEATS[i].cap;
+      var mode=''; try{ mode=localStorage.getItem('ks:_voice-mode')||''; }catch(e){}
+      var list = mode==='en' ? [[c.en,'en-GB']] : mode==='zh' ? [[c.zh,'zh-CN']] : [[c.zh,'zh-CN'],[c.en,'en-GB']];
+      list.forEach(function(p){ var u=new SpeechSynthesisUtterance(p[0]); u.lang=p[1]; u.rate=.95; ss.speak(u); });
+    }catch(e){}
+  };
+}
+
+/* ---------- recap check: .vwl-chk is NOT counted by the lesson check index; never writes progress ---------- */
+if(chk && typeof CHK!=='undefined'){
+  var fb=chk.querySelector('.vwl-chkfb');
+  [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(b){
+    b.onclick=function(){
+      var ok=b.getAttribute('data-ok')==='1';
+      if(ok){ b.classList.add('right'); fb.className='vwl-chkfb ok'; fb.innerHTML='<b>'+esc(CHK.ok.zh)+'</b><span class="en">'+esc(CHK.ok.en)+'</span>';
+        [].forEach.call(chk.querySelectorAll('.vwl-chkb'), function(x){ x.disabled=true; }); }
+      else { b.classList.add('again'); b.disabled=true; fb.className='vwl-chkfb fix'; fb.innerHTML='<b>'+esc(CHK.no.zh)+'</b><span class="en">'+esc(CHK.no.en)+'</span>'; }
+      fb.hidden=false;
+    };
+  });
+}
+window.__vwl=window.__vwl||{};
+window.__vwl['u6']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
+
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+</body></html>
