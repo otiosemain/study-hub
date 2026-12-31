@@ -265,6 +265,44 @@
     if (/^s\d+:a\d+$/.test(sub)) return speakMergeAnswer(lv, lt, cv, ct);
     return null;                                    // -read maps (days, badges) and runs-quiz use the general union rules below
   }
+  // ---- answer log ks:<subject>:ready (union merge; records are only ever added) ----
+  // {v:1, s:<log start ms>, b:{id:1 missed before start}, w:{unit:[quiz index]} unresolved wrong-list positions,
+  //  f:{id:[ok, t, src, exposure]} first logged attempt (earliest wins), e:{eventId:[id, ok, t, src]} later attempts}
+  function readyNorm(x) {
+    if (!x || typeof x !== 'object' || Array.isArray(x)) x = {};
+    var o = { v: 1, s: +x.s || 0, b: {}, w: {}, f: {}, e: {} }, k;
+    if (x.b && typeof x.b === 'object') for (k in x.b) if (x.b[k]) o.b[k] = 1;
+    if (x.w && typeof x.w === 'object') for (k in x.w) if (Array.isArray(x.w[k])) o.w[k] = x.w[k].map(Number).filter(function (n) { return n >= 0 && n === Math.floor(n); });
+    if (x.f && typeof x.f === 'object') for (k in x.f) if (Array.isArray(x.f[k])) o.f[k] = x.f[k];
+    if (x.e && typeof x.e === 'object') for (k in x.e) if (Array.isArray(x.e[k])) o.e[k] = x.e[k];
+    return o;
+  }
+  var READY_EXP = { a: 4, r: 3, u: 2, n: 1 };       // when two copies disagree, keep the more cautious label
+  function mergeReady(lv, cv) {
+    var A = readyNorm(J(lv, null)), B = readyNorm(J(cv, null)), o = { v: 1, s: 0, b: {}, w: {}, f: {}, e: {} }, k;
+    o.s = !A.s ? B.s : !B.s ? A.s : Math.min(A.s, B.s);
+    [A, B].forEach(function (X) {
+      for (k in X.b) o.b[k] = 1;
+      for (k in X.w) {
+        var cur = o.w[k] || [];
+        X.w[k].forEach(function (n) { if (cur.indexOf(n) < 0) cur.push(n); });
+        cur.sort(function (x, y) { return x - y; });
+        o.w[k] = cur;
+      }
+      for (k in X.e) if (!(k in o.e)) o.e[k] = X.e[k];
+      for (k in X.f) {
+        var x = X.f[k], y = o.f[k];
+        if (!y) { o.f[k] = x.slice(); continue; }
+        var tx = +x[1] || 0, ty = +y[1] || 0, pick = y;
+        if (tx < ty || (tx === ty && JSON.stringify(x) < JSON.stringify(y))) pick = x;
+        var ex = (READY_EXP[x[3]] || 0) >= (READY_EXP[y[3]] || 0) ? x[3] : y[3];
+        o.f[k] = [pick[0], pick[1], pick[2], ex || pick[3]];
+      }
+    });
+    return JSON.stringify(o);
+  }
+  KS._mergeReady = mergeReady;
+
   // returns merged string value (or null if both missing)
   function mergeValue(key, lv, lt, cv, ct) {
     if (lv == null) return cv; if (cv == null) return lv; if (lv === cv) return lv;
@@ -300,6 +338,7 @@
       var w1 = J(lv, []), w2 = J(cv, []);
       if (Array.isArray(w1) && Array.isArray(w2)) { var wo = w1.slice(); w2.forEach(function (x) { if (wo.indexOf(x) < 0) wo.push(x); }); return JSON.stringify(wo); }
     }
+    if (sub === 'ready') return mergeReady(lv, cv); // answer log (first attempts + repeat events): union, nothing dropped
     return newerLocal ? lv : cv;                   // totals (tot-*), anything else: newest wins
   }
   KS._mergeValue = mergeValue;                   // exposed for tests
@@ -625,6 +664,143 @@
       else setUI('out');
     });
   }
+  // ---- shared answer log: ks:<subject>:ready (additive; never changes existing keys or KSM behaviour) ----
+  // Records the first logged attempt on each question id and later attempts as separate events.
+  // Exposure of a first logged attempt: "a" ambiguous (id shared by different questions), "r" repeat (missed before
+  // logging began), "n" new (only if the page marks the id in window.KS_READY_NEW), otherwise "u" unknown.
+  // An "unknown" first logged attempt is NOT a known first-ever try.
+  (function () {
+    var AMBIG = {
+      science: { q0rpuvy3: 1, q17k69bk: 1 },
+      math: { q0oin42o: 1, q059bihn: 1, q1s1y2wx: 1 },
+      chinese: { q0gz8c0k: 1 },
+      sejarah: { q04fmeyq: 1 }
+    };
+    var subj = window.KS_SUBJECT;
+    if (!subj || subj === 'hub' || subj === 'log' || subj.charAt(0) === '_' || isForeign(subj)) return;
+    var RK = PFX + subj + ':ready';
+    var seq = 0, evSeq = 0;
+    var LOG_NONCE = Date.now().toString(36) + '-' + (window.performance && performance.now ? Math.floor(performance.now() * 1000) : 0).toString(36);
+
+    function readReady() { var v = LS.getItem(RK); return v == null ? null : readyNorm(J(v, null)); }
+    function unitQuizIds() {                     // ids by quiz position, only if this page carries its own unit quiz data
+      try {
+        var el = document.getElementById('data'); if (!el) return null;
+        var d = JSON.parse(el.textContent); if (!d || !d.id || !Array.isArray(d.quiz)) return null;
+        return { unit: String(d.id), ids: d.quiz.map(function (q) { return q && q.id; }) };
+      } catch (e) { return null; }
+    }
+    function resolveWrong(o) {                   // turn stored wrong-list positions into ids when this unit's data is here
+      var uq = unitQuizIds(); if (!uq || !o.w[uq.unit]) return;
+      o.w[uq.unit].forEach(function (i) {
+        var id = uq.ids[i]; if (!id) return;
+        o.b[id] = 1;
+        var fr = o.f[id]; if (fr && fr[3] === 'u') fr[3] = 'r';   // earlier miss found: first logged attempt was a repeat
+      });
+      delete o.w[uq.unit];
+    }
+    function snapshot(o) {                       // ids missed before logging began: mistakes list + unit wrong lists
+      var pfx = PFX + subj + ':', uq = unitQuizIds();
+      var m = J(LS.getItem(pfx + 'mistakes'), {});
+      if (m && typeof m === 'object') Object.keys(m).forEach(function (id) { if (m[id]) o.b[id] = 1; });
+      for (var i = 0; i < LS.length; i++) {
+        var k = LS.key(i); if (!k || k.indexOf(pfx + 'unit-') !== 0 || !/-wrong$/.test(k)) continue;
+        var unit = k.slice((pfx + 'unit-').length, -'-wrong'.length);
+        var arr = J(LS.getItem(k), []); if (!Array.isArray(arr)) continue;
+        arr.forEach(function (n) {
+          n = Number(n); if (!(n >= 0 && n === Math.floor(n))) return;
+          if (uq && uq.unit === unit) { if (uq.ids[n]) o.b[uq.ids[n]] = 1; }
+          else { var cur = o.w[unit] || (o.w[unit] = []); if (cur.indexOf(n) < 0) cur.push(n); }
+        });
+      }
+    }
+    function save(o) {
+      var cur = LS.getItem(RK), curW = cur == null ? {} : readyNorm(J(cur, null)).w;
+      var merged = cur == null ? JSON.stringify(o) : mergeReady(cur, JSON.stringify(o));   // never drop what another tab wrote
+      if (merged !== cur) {
+        var mo = readyNorm(J(merged, null)), drop = false;
+        Object.keys(mo.w).forEach(function (u) { if (!(u in o.w) && (u in curW)) { delete mo.w[u]; drop = true; } });   // unit resolved here: do not bring its positions back
+        LS.setItem(RK, drop ? JSON.stringify(mo) : merged);
+      }
+    }
+    function initLog() {
+      var o = readReady();
+      if (o && o.s) { if (Object.keys(o.w).length) { resolveWrong(o); save(o); } return; }
+      o = o || readyNorm(null);
+      o.s = Date.now();
+      snapshot(o);
+      resolveWrong(o);
+      save(o);
+    }
+    function exposure(o, id, src) {
+      if (AMBIG[subj] && AMBIG[subj][id]) return 'a';
+      if (o.b[id]) return 'r';
+      var fresh = window.KS_READY_NEW;
+      if (fresh && typeof fresh === 'object' && fresh[id]) return 'n';
+      if (typeof src === 'string' && src.indexOf('new:') === 0) return 'n';
+      return 'u';
+    }
+    // Explicit logging for answers that do not go through KSM.mark (7-day check, mini-drill top-ups, 7+ day topic reviews).
+    // kind: 'rem7' | 'drill' | 'topic7' | 'due'. first: true when this is the first try on that question in this review.
+    KS.readyLog = function (id, ok, src, kind, first, unit, gap) {
+      try {
+        if (id == null || id === '') return;
+        id = String(id);
+        var o = readReady();
+        if (!o || !o.s) { initLog(); o = readReady() || readyNorm(null); }
+        resolveWrong(o);
+        var t = Date.now(); src = src == null ? '' : String(src);
+        if (!o.f[id]) o.f[id] = [ok ? 1 : 0, t, src, exposure(o, id, src)];
+        seq++;
+        var ev = [id, ok ? 1 : 0, t, src, String(kind || ''), first ? 1 : 0];
+        if (unit != null) ev.push(+unit || 0);
+        if (gap != null) ev.push(Math.floor(+gap || 0));
+        o.e[getDevId() + '-' + t.toString(36) + '-' + seq.toString(36) + '-' + (++evSeq).toString(36) + '-' + LOG_NONCE] = ev;
+        save(o);
+      } catch (e) {}
+    };
+    KS.readyRead = function () { try { return readReady(); } catch (e) { return null; } };
+
+    function logAttempt(id, ok, src) {
+      if (id == null || id === '') return;
+      id = String(id);
+      var o = readReady();
+      if (!o || !o.s) { initLog(); o = readReady() || readyNorm(null); }
+      resolveWrong(o);
+      var t = Date.now(); src = src == null ? '' : String(src);
+      if (!o.f[id]) {
+        o.f[id] = [ok ? 1 : 0, t, src, exposure(o, id, src)];
+      } else {
+        seq++;
+        o.e[getDevId() + '-' + t.toString(36) + '-' + seq.toString(36) + '-' + (++evSeq).toString(36) + '-' + LOG_NONCE] = [id, ok ? 1 : 0, t, src];   // no Math.random: must not disturb page shuffles
+      }
+      save(o);
+    }
+
+    // Other tabs: if another tab wrote this key, keep the union of the old and new copies.
+    window.addEventListener('storage', function (ev) {
+      try {
+        if (!ev || ev.key !== RK || ev.newValue == null) return;
+        var u = mergeReady(ev.oldValue, ev.newValue);
+        if (u !== LS.getItem(RK)) LS.setItem(RK, u);
+      } catch (e) {}
+    });
+
+    try { initLog(); } catch (e) {}
+
+    // Wrap KSM.mark once, after the page has defined KSM (deferred script runs after page parsing).
+    var ksm = window.KSM;
+    if (!ksm || typeof ksm.mark !== 'function' || ksm.mark.__ksReady) return;
+    var orig = ksm.mark;
+    var wrapped = function () {
+      var ret = orig.apply(this, arguments);
+      try { logAttempt(arguments[0], arguments[1], arguments[2]); } catch (e) {}
+      return ret;
+    };
+    wrapped.__ksReady = 1;
+    ksm.mark = wrapped;
+  })();
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
 

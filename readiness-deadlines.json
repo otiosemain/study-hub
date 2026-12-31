@@ -1,0 +1,30 @@
+{
+  "note": "Editable readiness deadlines. Leave exact exam dates and mid-term topics empty until confirmed; empty values show as 'to be confirmed'.",
+  "targets": { "firstTryNewPct": 95, "review7Pct": 95 },
+  "exams": [
+    {
+      "id": "midterm-2027",
+      "nameZh": "年中考试",
+      "nameEn": "Mid-year exam",
+      "examMonth": "May 2027",
+      "examDate": "",
+      "topics": [],
+      "milestones": [
+        { "date": "2027-04-03", "zh": "完成考试范围的单元", "en": "Topics in scope finished" },
+        { "date": "2027-04-17", "zh": "两项达到 95%", "en": "Both 95% targets reached" }
+      ]
+    },
+    {
+      "id": "final-2027",
+      "nameZh": "年终考试",
+      "nameEn": "Year-end exam",
+      "examMonth": "October 2027",
+      "examDate": "",
+      "topics": [],
+      "milestones": [
+        { "date": "2027-09-03", "zh": "完成全部单元", "en": "Full syllabus finished" },
+        { "date": "2027-09-17", "zh": "两项达到 95%", "en": "Both 95% targets reached" }
+      ]
+    }
+  ]
+}

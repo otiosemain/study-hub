@@ -214,6 +214,83 @@ th{font-size:12px;color:var(--muted);font-weight:700;background:#f8fafc}
       </div>
       <div id="srs-suggest" class="srs-suggest" data-readonly="1" style="border-top:1px solid var(--line);padding-top:12px;margin-top:12px;line-height:1.55"></div>
     </section>
+
+<section class="card" id="sec-ready" data-readonly="1">
+  <h2>📈 考试准备度 <small>Exam readiness · first tries on new questions and 7+ day reviews</small></h2>
+  <p class="hint" style="font-size:12px;color:var(--muted)">只读。只统计记录开始后的作答；之前做过的题算“未知”，不算“新题”。<span class="en" style="display:block">Read-only. Counts answers since recording began; questions seen before that are "unknown", never "new".</span></p>
+  <div id="ready-grid" class="sgrid"></div>
+  <div id="ready-deadlines" style="margin-top:12px"></div>
+</section>
+<script id="ks-ready-parent">
+/* Readiness card for Parent View. Reads the selected student's map and readiness-deadlines.json only. Never writes storage or Firebase. */
+(function(){
+'use strict';
+var SUBS=[['science','科学','Science'],['math','数学','Mathematics'],['chinese','华文','Chinese'],['sejarah','历史','Sejarah']];
+var DL=null, LAST=null;
+function J(s,d){ if(s==null) return d; if(typeof s!=='string') return s; try{ var v=JSON.parse(s); return v==null?d:v; }catch(e){ return d; } }
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function pct(ok,n){ return n? Math.round(ok*1000/n)/10 : null; }
+function fmt(p){ return p==null? '—' : p+'%'; }
+function stats(r){
+  var o={newOk:0,newN:0,unk:0,amb:0,rep:0,revOk:0,revN:0,start:r&&r.s||null};
+  if(!r) return o;
+  Object.keys(r.f||{}).forEach(function(id){
+    var f=r.f[id], ex=f[3];
+    if(ex==='n'){ o.newN++; if(f[0]) o.newOk++; }
+    else if(ex==='a') o.amb++;
+    else if(ex==='r') o.rep++;
+    else o.unk++;
+  });
+  Object.keys(r.e||{}).forEach(function(k){
+    var e=r.e[k]; if(!e || e.length<6) return;
+    if((e[4]==='rem7'||e[4]==='topic7') && e[5]===1){ o.revN++; if(e[1]) o.revOk++; }
+  });
+  return o;
+}
+function daysTo(d){ var t=new Date(d+'T00:00:00'); if(isNaN(t)) return null; var n=new Date(); n.setHours(0,0,0,0); return Math.round((t-n)/864e5); }
+function renderDeadlines(){
+  var box=document.getElementById('ready-deadlines'); if(!box) return;
+  if(!DL){ box.innerHTML='<p class="hint">截止日期资料未载入。 Deadline file not loaded.</p>'; return; }
+  var tg=DL.targets||{}, a=tg.firstTryNewPct||95, b=tg.review7Pct||95;
+  var h='<h3 style="font-size:15px;margin:6px 0">🗓️ 截止日期 Deadlines <small style="font-weight:normal;color:var(--muted)">目标 target '+a+'% / '+b+'%</small></h3>';
+  (DL.exams||[]).forEach(function(x){
+    var topics=(x.topics&&x.topics.length)? esc(x.topics.join(', ')) : '待确认 to be confirmed';
+    h+='<div class="ready-exam" style="border-top:1px solid var(--line);padding:8px 0"><b>'+esc(x.nameZh)+' '+esc(x.nameEn)+'</b> · '+esc(x.examMonth||'')+
+       ' · 考试日期 Exam date: '+(x.examDate? esc(x.examDate) : '待确认 to be confirmed')+
+       '<br><span style="font-size:13px">范围 Topics: '+topics+'</span><ul style="margin:4px 0 0 18px;font-size:13px">';
+    (x.milestones||[]).forEach(function(m){ var d=daysTo(m.date);
+      h+='<li>'+esc(m.date)+' · '+esc(m.zh)+' <span class="en">'+esc(m.en)+'</span>'+(d==null?'':(d>=0?' · 还有 '+d+' 天 · '+d+' days left':' · 已过 '+(-d)+' 天 · '+(-d)+' days ago'))+'</li>'; });
+    h+='</ul></div>';
+  });
+  box.innerHTML=h;
+}
+function render(map){
+  var grid=document.getElementById('ready-grid'); if(!grid) return;
+  map=map||{};
+  grid.innerHTML=SUBS.map(function(s){
+    var r=J(map['ks:'+s[0]+':ready'],null), o=stats(r);
+    var p=pct(o.newOk,o.newN), q=pct(o.revOk,o.revN);
+    var exams=J(map['ks:'+s[0]+':exam-history'],null);
+    return '<div class="ready-sub" data-subject="'+s[0]+'" style="border:1px solid var(--line);border-radius:10px;padding:10px">'+
+      '<b>'+s[1]+' <span class="en">'+s[2]+'</span></b>'+
+      (r?'':'<div style="font-size:12px;color:var(--muted)">还没有准备度记录 No readiness records yet</div>')+
+      '<div style="font-size:13px;margin-top:6px">新题第一次答对 First try on new questions: <b>'+fmt(p)+'</b> ('+o.newOk+'/'+o.newN+')</div>'+
+      '<div style="font-size:13px">未知 Unknown: '+o.unk+' · 共用题号 Ambiguous: '+o.amb+' · 以前错过 Previously missed: '+o.rep+' <span style="color:var(--muted)">(不计入 95% not counted)</span></div>'+
+      '<div style="font-size:13px">7 天以上复习 7+ day reviews (first try): <b>'+fmt(q)+'</b> ('+o.revOk+'/'+o.revN+')</div>'+
+      '<div style="font-size:13px">自己批改 Self-marked answers: <span style="color:var(--muted)">未分开记录，不计入 not recorded separately, not counted</span></div>'+
+      '</div>';
+  }).join('');
+  renderDeadlines();
+}
+window.__KS_READY_PAINT=function(map){ LAST=map; try{ render(map); }catch(e){} };
+function paint(map){ LAST=map; try{ render(map); }catch(e){} }
+var prev=window.__KS_PARENT_RENDER;
+if(typeof prev==='function'){ window.__KS_PARENT_RENDER=function(map,opts){ var v=prev.apply(this,arguments); paint(map); return v; }; }
+fetch('readiness-deadlines.json',{cache:'no-store'}).then(function(r){ return r.ok? r.json():null; }).then(function(j){ DL=j; renderDeadlines(); if(LAST) render(LAST); }).catch(function(){ renderDeadlines(); });
+renderDeadlines();
+})();
+</script>
+
   </div>
 </main>
 
@@ -502,6 +579,7 @@ th{font-size:12px;color:var(--muted);font-weight:700;background:#f8fafc}
     renderOverall(currentState);
     renderRadar(currentState);
     try { if (window.__KS_PARENT_SRS_PAINT) window.__KS_PARENT_SRS_PAINT(map); } catch (e) {}
+    try { if (window.__KS_READY_PAINT) window.__KS_READY_PAINT(map); } catch (e) {}
   }
   window.__KS_PARENT_RENDER = renderDashboard;
   window.__KS_PARENT_KVMAP = kvToFlatMap;
