@@ -31,6 +31,7 @@ jobs:
           # hub: root html (hub index + redirect stubs for old URLs) and the shared sync layer
           cp .nojekyll *.html sync.js tokens.css _site/
           [ -e voice.js ] && cp voice.js _site/
+          [ -e readiness-deadlines.json ] && cp readiness-deadlines.json _site/ || true
           # every subject folder (science/, math/, ...) is copied as-is
           for d in */; do
             d=${d%/}
