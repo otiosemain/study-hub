@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🆕 未见过的模拟测验 · Unseen mock test</title>
+<link rel="stylesheet" href="../tokens.css"><style>
+body{font-family:system-ui,"Noto Sans SC",sans-serif;margin:0;background:#f6f8fb;color:#1f2a37}
+header{background:#4b4fa8;color:#fff;padding:14px 16px}header a{color:#fff}
+main{max-width:760px;margin:0 auto;padding:14px}
+.en{display:block;color:#4b5563;font-size:14px}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:14px;padding:14px;margin:12px 0}
+.unitbtn{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:16px;cursor:pointer}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:16px;cursor:pointer}
+.opt.right{border-color:#2e9e5b;background:#e8f7ee}.opt.wrong{border-color:#d9362b;background:#fdecea}
+.btn{padding:10px 16px;border-radius:12px;border:0;background:#4b4fa8;color:#fff;font:inherit;font-size:16px;cursor:pointer}
+.fb{margin-top:10px;padding:10px;border-radius:10px}.fb.ok{background:#e8f7ee}.fb.no{background:#fdecea}
+.q{font-size:18px;font-weight:600}
+.note{font-size:13px;color:#4b5563}
+
+.sect{font-size:20px;font-weight:700;margin:16px 0 2px;color:#4b4fa8}
+.sectsub{color:#4b5563;margin-bottom:8px}
+.opt.picked{border-color:#4b4fa8;background:#eef0ff}
+.mk,.pc,.mtb,.tk,.dt{border-collapse:collapse;width:100%;margin:8px 0}
+.mk td,.mk th,.pc td,.pc th,.mtb td,.tk td,.dt td,.dt th{border:1px solid #dde3ea;padding:6px;text-align:left}
+.mk1{text-align:right;color:#4b5563;font-size:13px}
+.nav{margin:16px 0;display:flex;gap:8px;flex-wrap:wrap}
+.btn.alt{background:#6b7280}
+textarea{width:100%;min-height:64px;font:inherit;border:1px solid #cfd8e0;border-radius:8px;padding:8px;box-sizing:border-box}
+.model{display:block;background:#f8fafc;border:1px dashed #94a3b8;border-radius:8px;padding:8px;margin-top:6px}
+.kw{margin-top:4px}
+.rlist{background:#f8fafc;padding:8px;border-radius:8px}
+.tkb{font:inherit;font-size:18px;padding:4px 10px;margin:2px;border-radius:8px;border:2px solid #cfd8e0;background:#fff}
+.tkb.picked{border-color:#4b4fa8;background:#eef0ff}
+.graph{width:100%;height:auto;background:#fff}
+.part{margin:10px 0}
+h2{font-size:20px}
+</style>
+</head><body><!--ks--><script>/*ks-core*/(function(){var S="science",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script>
+<header><a href="./">⬅ 科学首页 Science home</a><h1>🆕 未见过的模拟测验<small class="en" style="color:#e5e7eb">Unseen mock test</small></h1></header>
+<main><div id="app"></div></main>
+<script type="application/json" id="fresh-data">[["mfreshq01", "小华测量桌子的长度，写下“120”。老师说这样别人看不懂结果。他应该怎样记录？", "Xiao Hua measures a table and writes \"120\". The teacher says other people cannot understand the result. How should he record it?", "测量时要用标准单位，例如厘米（cm），并写出单位，这样别人才能看得懂结果。", "Measurements should use standard units, such as centimetres (cm), and the unit should be written so others can understand the result.", [["只写“很长”，不用写数字", "just write \"very long\", with no number"], ["120 厘米（cm），写出标准单位", "120 centimetres (cm), with the standard unit"], ["120 步，用自己的脚步来量长度", "120 steps, measured with his own footsteps as the length"], ["120，只写数字，不写单位", "120, with the number only and no unit"]], 1, 1], ["mfreshq02", "画线形图表示实验结果时，操纵性变数和反应性变数一般分别放在哪里？", "When drawing a line graph of experiment results, where do the manipulated variable and the responding variable usually go?", "一般把操纵性变数放在横轴，反应性变数放在纵轴。", "Usually the manipulated variable goes on the horizontal axis and the responding variable goes on the vertical axis.", [["操纵性变数放在纵轴，反应性变数放在横轴", "manipulated variable on the vertical axis, responding variable on the horizontal axis"], ["两个变数都放在横轴上", "both variables on the horizontal axis"], ["操纵性变数放在横轴，反应性变数放在纵轴", "manipulated variable on the horizontal axis, responding variable on the vertical axis"], ["两个变数都放在纵轴上", "both variables on the vertical axis"]], 2, 1], ["mfresh03", "脊柱除了支撑身体，还保护什么？", "Besides supporting the body, what does the backbone protect?", "脊柱包含并保护脊髓。", "The backbone contains and protects the spinal cord.", [["肺", "the lungs and the ribs"], ["心脏", "the heart"], ["脊髓", "the spinal cord"], ["脑", "the brain"]], 2, 2], ["mfreshq04", "社区举办捐血运动。成年人体内大约有多少血液？", "The community holds a blood donation drive. About how much blood does an adult have in the body?", "成年人体内约有 5 公升的血液。捐血可以拯救别人的生命。", "An adult has about 5 litres of blood. Donating blood can save other people's lives.", [["约 50 公升", "about 50 litres"], ["约 2 公升", "about 2 litres"], ["约 5 公升", "about 5 litres"], ["约 15 公升", "about 15 litres"]], 2, 2], ["mfreshq05", "蜜蜂遇到敌人时，会成群一起袭击敌人。这样做有什么好处？", "When bees meet an enemy, they attack it together as a group. How does this help?", "成群袭击敌人是保护后代、保护群体的方法之一。", "Attacking an enemy as a group is one way of protecting the young and the group.", [["一起保护蜂群和后代", "together they protect the colony and the young"], ["让蜜蜂飞得更高", "it helps the bees fly higher"], ["帮助蜜蜂采集花蜜", "it helps the bees collect nectar"], ["让敌人更容易发现蜂群", "it makes it easier for enemies to find the colony"]], 0, 3], ["mfreshq06", "在炎热的沙漠里，耳廓狐、蝎子和蛇常躲在阴凉的地洞里。这样做有什么好处？", "In the hot desert, fennec foxes, scorpions and snakes often hide in cool, shady burrows. How does this help them?", "躲在阴凉的地洞里，可以减少水分流失。", "Hiding in cool, shady burrows helps them lose less water.", [["增加身体的水分流失", "it increases water loss from the body"], ["减少水分流失", "it reduces water loss"], ["让身体变得更热", "it makes the body hotter"], ["帮助它们储存更多水分", "it helps them store more water"]], 1, 3], ["mfreshq07", "榴梿的外壳长满尖刺。这些尖刺怎样保护榴梿？", "A durian has a shell covered with sharp thorns. How do the thorns protect the durian?", "尖刺是植物的自卫方法，让动物难以靠近或取食。玫瑰、仙人掌、凤梨、榴梿都有尖刺。", "Thorns are a plant defence that make it hard for animals to get close or eat the plant. Roses, cacti, pineapples and durians have thorns.", [["让动物难以靠近或取食", "they make it hard for animals to get close or eat it"], ["帮助榴梿的果实传播到离母树较远的地方", "they help the durian fruit spread to places farther from the parent tree"], ["吸引动物来吃榴梿的果实", "they attract animals to eat the durian fruit"], ["帮助榴梿的果实储存更多水分", "they help the durian fruit store more water"]], 0, 4], ["mfreshq08", "有些植物长有扎实、露出地面的根。这些根怎样帮助植物在海边生长？", "Some plants have strong roots that grow above the ground. How do these roots help the plants grow by the sea?", "扎实、出土的根能抵抗潮水和强风。", "Strong roots above the ground help the plant resist tides and strong wind.", [["帮助植物的种子随风传播", "they help the plant's seeds spread by wind"], ["让植物的茎变得更加柔软", "they make the plant's stem more flexible"], ["帮助植物的叶子减少阻力", "they help the plant's leaves reduce wind resistance"], ["抵抗潮水和强风", "they resist tides and strong wind"]], 3, 4], ["mfresh09", "在并联电路中，每个灯泡都有自己的开关。断开其中一个开关，其他灯泡会怎样？", "In a parallel circuit, each bulb has its own switch. When one switch is opened, what happens to the other bulbs?", "并联电路中，断开一个开关，只有该开关所控制的灯泡熄灭，其他灯泡依然发亮。", "In a parallel circuit, when one switch is opened, only the bulb controlled by that switch goes out; the other bulbs stay lit.", [["所有灯泡都熄灭", "all the bulbs go out"], ["所有灯泡变得更亮", "all the bulbs become brighter"], ["其他灯泡变得更暗", "the other bulbs become dimmer"], ["其他灯泡依然发亮", "the other bulbs stay lit"]], 3, 5], ["mfreshqa10", "家里买了一台新的电器。使用之前，课本建议先做什么？", "The family buys a new appliance. What does the textbook advise doing before using it?", "使用电器前要细读安全使用手册，并按照手册安全使用。", "Before using an appliance, read the safety manual carefully and use the appliance safely as the manual says.", [["不用看手册，直接插上电源", "plug it in straight away without reading the manual"], ["先细读安全使用手册", "read the safety manual carefully first"], ["先把电器拆开看看里面", "open the appliance first to look inside"], ["先请大人把电器改装一下", "ask an adult to modify the appliance first"]], 1, 5], ["mfreshq11", "用本生灯加热装满冰块的烧杯时，火势应该怎样？为什么？", "When a Bunsen burner heats a beaker full of ice, how strong should the flame be? Why?", "加热时本生灯的火势不能太大，以免烧杯破裂。", "The Bunsen flame should not be too strong, so that the beaker does not crack.", [["火势越大越好，冰块融化得越快", "as strong as possible, so the ice melts faster"], ["火势要一直开到最大", "always at the highest setting"], ["火势不能太大，以免烧杯破裂", "not too strong, so the beaker does not crack"], ["火势大小没有关系", "the flame strength does not matter"]], 2, 6], ["mfreshq12", "把加热了3分钟的铁球放进一杯水里，水温会怎样？为什么？", "An iron ball heated for 3 minutes is put into a cup of water. What happens to the temperature of the water? Why?", "把加热了3分钟的铁球放进水里，水温上升，因为热从较热的铁球传到较冷的水。", "When an iron ball heated for 3 minutes is put into water, the water temperature rises, because heat passes from the hotter iron ball to the cooler water.", [["下降，因为铁球吸收了水的热", "it falls, because the iron ball takes heat from the water"], ["保持不变，因为铁球不会把热传给水", "it stays the same, because an iron ball does not pass heat on to the water"], ["上升，因为热从较热的铁球传到水", "it rises, because heat passes from the hotter iron ball to the water"], ["先下降，然后回到原来的温度", "it falls, then returns to its original temperature"]], 2, 6], ["mfreshq13", "自行车链条涂了油可以防锈。为什么过一段时间要再涂一次油？", "Oiling a bicycle chain helps stop it rusting. Why should the chain be oiled again after some time?", "油会慢慢被擦掉，链条要定期再涂油，才能继续隔开水和空气。", "The oil slowly rubs off, so the chain needs oiling again regularly to keep keeping water and air away.", [["油会慢慢被擦掉", "the oil slowly rubs off"], ["油会慢慢变成铁锈", "the oil slowly turns into rust"], ["油会让链条生锈得更快", "the oil makes the chain rust faster"], ["链条上的油会慢慢变成水", "the oil on the chain slowly turns into water"]], 0, 7], ["mfreshq14", "学校把生锈的铁栏杆重新油漆后，栏杆看起来又新又漂亮。这是防锈的哪一个好处？", "After the school repaints rusty iron railings, the railings look new and attractive again. Which benefit of rust prevention is this?", "防锈的好处之一是让物品保持美观。", "One benefit of preventing rust is keeping objects looking good.", [["保持美观", "keeping things looking good"], ["延长使用期", "making things last longer"], ["确保安全使用", "keeping things safe to use"], ["节省维修费和时间", "saving repair costs and time"]], 0, 7], ["mfreshq15", "水蒸气遇冷凝聚成水时，粒子会怎样变化？", "When water vapour cools and condenses into water, how do the particles change?", "气体中的粒子距离很大；散热后粒子互相靠近，变成距离较近、可以短距离移动的液体粒子。", "Particles in a gas are far apart. When the gas loses heat, the particles move closer together and become liquid particles, which are closer and can move short distances.", [["粒子互相靠近，变成液体粒子", "the particles move closer together and become liquid particles"], ["粒子之间离得更远，并且继续保持气体粒子", "the particles move farther apart and remain gas particles in the air"], ["粒子之间的距离保持不变", "the distance between the particles stays the same"], ["粒子变成固体，完全不能动", "the particles become a solid and cannot move at all"]], 0, 8], ["mfreshq16", "在“自制云和雨”活动中，把装冰块的培养皿放在装有热水和烟雾的杯口上。这个活动模拟什么？", "In the make-clouds-and-rain activity, a dish of ice is placed over a cup of hot water and smoke. What does this activity model?", "这个活动用来模拟水蒸气遇冷凝聚成水滴的云和雨的形成。", "This activity models how clouds and rain form when water vapour cools and condenses into drops.", [["云和雨的形成", "how clouds and rain form"], ["水受热后蒸发的过程", "how water evaporates when it is heated"], ["水凝固的过程", "how water freezes"], ["冰融化的过程", "how ice melts"]], 0, 8], ["mfreshq17", "回历完全依据月相制定。回历的一年有多少天？", "The Islamic calendar follows the phases of the Moon exactly. How many days are there in one year of this calendar?", "伊斯兰教的回历完全依据月相制定，一年只有354天。", "The Islamic calendar follows the Moon's phases exactly, and one year has only 354 days.", [["365 天", "365 days"], ["354 天", "354 days"], ["366 天", "366 days"], ["360 天", "360 days"]], 1, 9], ["mfreshq18", "猎户座的形状像什么？", "What does Orion look like?", "猎户座形如拿着猎物的猎人，是拥有最多明亮恒星的星座。", "Orion looks like a hunter holding prey, and it is the constellation with the most bright stars.", [["一只弯着尾巴的蝎子", "a scorpion with a curved tail"], ["一个小小的十字架", "a small cross shape"], ["一个大大的勺子", "a big spoon or ladle"], ["拿着猎物的猎人", "a hunter holding prey"]], 3, 9], ["mfreshq19", "转动手表的柄轴时，柄轴会带动里面的齿轮。柄轴属于哪一种简单机械？", "When the stem of a watch is turned, the stem turns the gears inside. Which simple machine is the stem?", "手表的柄轴是轮轴，转动时带动齿轮。", "The stem of a watch is a wheel and axle; turning it drives the gears.", [["滑轮", "a pulley system"], ["轮轴", "wheel and axle"], ["尖劈", "a wedge"], ["螺旋", "a screw"]], 1, 10], ["mfresh20", "学校想买能长久、安全使用的游乐设施。这样的可永续使用的工具应该是怎样的？", "A school wants playground equipment that can be used safely for a long time. What should such a sustainable tool be like?", "可永续使用的工具不容易坏，能长久、安全地使用，不会浪费资源。", "A sustainable tool does not break easily, can be used safely for a long time, and does not waste resources.", [["耐用、安全、不浪费资源", "durable, safe, does not waste resources"], ["容易坏，要常常更换", "breaks easily and is replaced often"], ["很便宜，但使用寿命很短", "cheap, but with a very short lifespan"], ["容易褪色，要常常重新上色", "fades easily and needs repainting often"]], 0, 10]]</script>
+<script type="application/json" id="fresh-paper">{
+  "A": [
+    "mfreshq01",
+    "mfresh03",
+    "mfreshq05",
+    "mfreshq08",
+    "mfresh09",
+    "mfreshq11",
+    "mfreshq13",
+    "mfreshq15",
+    "mfreshq17",
+    "mfreshq19"
+  ],
+  "B": [
+    {
+      "id": "mfreshstrba",
+      "k": "match",
+      "unit": 4,
+      "qz": "把植物和它保护自己、避免被动物吃掉的方法配对。",
+      "qe": "Match each plant with the way it protects itself from being eaten by animals.",
+      "cols": [
+        [
+          "植物",
+          "Plant"
+        ],
+        [
+          "方法",
+          "Way"
+        ]
+      ],
+      "opts": [
+        [
+          "P",
+          "胶乳",
+          "latex"
+        ],
+        [
+          "Q",
+          "尖刺",
+          "thorns"
+        ],
+        [
+          "R",
+          "毒素",
+          "poison"
+        ],
+        [
+          "S",
+          "细毛",
+          "fine hairs"
+        ]
+      ],
+      "rows": [
+        {
+          "id": "mfreshstrb1",
+          "zh": "玫瑰",
+          "en": "rose",
+          "ans": 1
+        },
+        {
+          "id": "mfreshstrb2",
+          "zh": "木瓜",
+          "en": "papaya",
+          "ans": 0
+        },
+        {
+          "id": "mfreshstrb3",
+          "zh": "甘蔗",
+          "en": "sugar cane",
+          "ans": 3
+        },
+        {
+          "id": "mfreshstrb4",
+          "zh": "夹竹桃",
+          "en": "oleander",
+          "ans": 2
+        }
+      ],
+      "src": "notes/unit04-plants.txt · 课本 Textbook S6 p.84-85"
+    },
+    {
+      "id": "mfreshstrbb",
+      "k": "tick",
+      "unit": 8,
+      "qz": "关于物质和粒子，正确的画 ✓，错误的画 ✗。",
+      "qe": "Tick ✓ the correct statements about matter and particles; cross ✗ the wrong ones.",
+      "rows": [
+        {
+          "id": "mfreshstrb5",
+          "zh": "只有气体可以被压缩，因为气体粒子之间的距离很大。",
+          "en": "Only a gas can be compressed, because the particles in a gas are far apart.",
+          "ans": true
+        },
+        {
+          "id": "mfreshstrb6",
+          "zh": "固体的粒子之间距离很大，所以固体可以被压缩。",
+          "en": "The particles in a solid are far apart, so a solid can be compressed.",
+          "ans": false
+        },
+        {
+          "id": "mfreshstrb7",
+          "zh": "物质有质量，也会占据空间。",
+          "en": "Matter has mass and takes up space.",
+          "ans": true
+        },
+        {
+          "id": "mfreshstrb8",
+          "zh": "液体有固定的形状，不会随容器改变。",
+          "en": "A liquid has a fixed shape and does not take the shape of its container.",
+          "ans": false
+        }
+      ],
+      "src": "notes/unit08-matter.txt · 课本 Textbook S6 p.168"
+    }
+  ],
+  "C": [
+    {
+      "id": "mfreshstrc1",
+      "unit": 1,
+      "qz": "小恩用同一根杠杆提起同一个重物，改变支点与重物之间的距离，并用弹簧秤测量所需的力。结果如下：支点与重物相距 10 cm 时，弹簧秤的读数是 2 N；相距 20 cm 时，读数是 4 N；相距 30 cm 时，读数是 6 N。",
+      "qe": "Xiao En uses the same lever to lift the same load. She changes the distance between the fulcrum and the load, and measures the force needed with a spring balance. Results: when the distance is 10 cm, the reading is 2 N; at 20 cm, the reading is 4 N; at 30 cm, the reading is 6 N.",
+      "parts": [
+        {
+          "id": "mfreshstrc1a",
+          "p": "a",
+          "m": 3,
+          "qz": "根据以上资料，绘制一个表以显示实验结果。",
+          "qe": "Using the information above, draw a table to show the results.",
+          "mz": "表要有标题或栏名，并写出单位。三行结果都要正确：10 cm — 2 N；20 cm — 4 N；30 cm — 6 N。",
+          "me": "The table needs headings and units. All three rows must be correct: 10 cm — 2 N; 20 cm — 4 N; 30 cm — 6 N.",
+          "kw": "栏名和单位 headings and units + 三行结果 three correct rows",
+          "table": [
+            [
+              "支点与重物的距离 Distance between fulcrum and load",
+              "弹簧秤的读数 Spring balance reading"
+            ],
+            [
+              "10 cm",
+              "2 N"
+            ],
+            [
+              "20 cm",
+              "4 N"
+            ],
+            [
+              "30 cm",
+              "6 N"
+            ]
+          ]
+        },
+        {
+          "id": "mfreshstrc1b",
+          "p": "b",
+          "m": 1,
+          "qz": "写出这项实验的目的。",
+          "qe": "State the aim of this experiment.",
+          "mz": "研究支点与重物的距离对提起重物所需的力的影响。",
+          "me": "To find out how the distance between the fulcrum and the load affects the force needed to lift the load.",
+          "kw": "支点与重物的距离 + 所需的力"
+        },
+        {
+          "id": "mfreshstrc1c",
+          "p": "c",
+          "m": 1,
+          "qz": "写出支点与重物的距离和所需的力之间的关系。",
+          "qe": "State the relationship between the distance from the fulcrum to the load and the force needed.",
+          "mz": "支点离重物越远，提起重物所需的力越大。",
+          "me": "The farther the fulcrum is from the load, the greater the force needed to lift the load.",
+          "kw": "距离越远 farther + 力越大 greater force"
+        },
+        {
+          "id": "mfreshstrc1d",
+          "p": "d",
+          "m": 1,
+          "qz": "预测支点与重物的距离是 40 cm 时，弹簧秤的读数。",
+          "qe": "Predict the spring balance reading when the distance between the fulcrum and the load is 40 cm.",
+          "mz": "8 N。",
+          "me": "8 N.",
+          "kw": "8 N"
+        },
+        {
+          "id": "mfreshstrc1e",
+          "p": "e",
+          "m": 1,
+          "qz": "根据 (d) 的预测，作出一个推断。",
+          "qe": "Based on the prediction in (d), make an inference.",
+          "mz": "支点离阻力点越远，越不省力，所以所需的力更大。",
+          "me": "The farther the fulcrum is from the load, the less effort is saved, so more force is needed.",
+          "kw": "越远 farther + 越不省力 less effort saved"
+        },
+        {
+          "id": "mfreshstrc1f",
+          "p": "f",
+          "m": 1,
+          "qz": "写出这项实验的操纵性变数。",
+          "qe": "State the manipulated variable in this experiment.",
+          "mz": "支点与重物的距离。",
+          "me": "The distance between the fulcrum and the load.",
+          "kw": "支点与重物的距离"
+        }
+      ],
+      "src": "notes/unit01-science-skills.txt and notes/unit10-machines.txt: lever experiment, 10 cm 2 N, 20 cm 4 N, 30 cm 6 N; the closer the fulcrum is to the load, the less effort"
+    },
+    {
+      "id": "mfreshstrc2",
+      "unit": 6,
+      "qz": "一组学生把 250 ml 热水倒入烧杯，放在室内 30 分钟，每隔一段时间测量水温。下图显示他们的结果。",
+      "qe": "A group of students pours 250 ml of hot water into a beaker and leaves it in the room for 30 minutes, measuring the temperature from time to time. The graph shows their results.",
+      "graph": true,
+      "parts": [
+        {
+          "id": "mfreshstrc2a",
+          "p": "a",
+          "m": 1,
+          "qz": "写出这项活动的目的。",
+          "qe": "State the aim of this activity.",
+          "mz": "研究热水搁置在室内时，水温怎样变化。",
+          "me": "To find out how the temperature of hot water changes when it is left in the room.",
+          "kw": "热水 hot water + 温度变化 temperature change"
+        },
+        {
+          "id": "mfreshstrc2b",
+          "p": "b",
+          "m": 2,
+          "qz": "根据图表，写出水温的变化。",
+          "qe": "From the graph, describe how the water temperature changes.",
+          "mz": "水温逐渐下降，接近室温后保持不变。",
+          "me": "The water temperature falls gradually, then stays the same when it is close to room temperature.",
+          "kw": "逐渐下降 falls gradually + 保持不变 stays the same"
+        },
+        {
+          "id": "mfreshstrc2c",
+          "p": "c",
+          "m": 1,
+          "qz": "预测再过 10 分钟，水温会怎样。",
+          "qe": "Predict what the water temperature will be after another 10 minutes.",
+          "mz": "水温保持在室温，约 26°C。",
+          "me": "The temperature stays at room temperature, about 26°C.",
+          "kw": "保持不变 / 室温 stays at room temperature"
+        },
+        {
+          "id": "mfreshstrc2d",
+          "p": "d",
+          "m": 2,
+          "qz": "作出一个推断，解释水温为什么会下降。",
+          "qe": "Make an inference to explain why the water temperature falls.",
+          "mz": "热从热水传到周围较冷的空气中，热水逐渐散热，所以水温下降。",
+          "me": "Heat flows from the hot water to the cooler air around it. The hot water gradually loses heat, so its temperature falls.",
+          "kw": "热传到较冷的空气 heat to cooler air + 散热 loses heat"
+        },
+        {
+          "id": "mfreshstrc2e",
+          "p": "e",
+          "m": 1,
+          "qz": "写出这项活动的反应性变数。",
+          "qe": "State the responding variable in this activity.",
+          "mz": "水的温度。",
+          "me": "The temperature of the water.",
+          "kw": "水的温度"
+        },
+        {
+          "id": "mfreshstrc2f",
+          "p": "f",
+          "m": 1,
+          "qz": "这项活动测量的是水温。常用的温度单位是什么？",
+          "qe": "This activity measures the temperature of the water. What is the usual unit of temperature?",
+          "mz": "摄氏度（°C）。",
+          "me": "Degree Celsius (°C).",
+          "kw": "摄氏度 °C"
+        }
+      ],
+      "src": "notes/unit06-heat.txt: Activity 3, 250 ml hot water left for 30 minutes, temperature falls to room temperature then stays; heat flows to cooler air; read with eye level with the liquid. Graph readings follow that pattern; room temperature is in the notes as usually 25°C to 27°C."
+    },
+    {
+      "id": "mfreshstrc3",
+      "unit": 7,
+      "qz": "学生把三枚相同的回形针放入装有自来水的培养皿，一个星期后观察。P 裹上塑料，Q 涂上油漆，R 保持原样。",
+      "qe": "Students put three identical paper clips into a dish of tap water and observe them after one week. P is wrapped in plastic, Q is painted, and R is left as it is.",
+      "parts": [
+        {
+          "id": "mfreshstrc3a",
+          "p": "a",
+          "m": 1,
+          "qz": "哪一枚回形针会生锈？",
+          "qe": "Which paper clip will rust?",
+          "mz": "R，保持原样的回形针。",
+          "me": "R, the paper clip that was left as it is.",
+          "kw": "R"
+        },
+        {
+          "id": "mfreshstrc3b",
+          "p": "b",
+          "m": 2,
+          "qz": "说明原因。",
+          "qe": "Explain why.",
+          "mz": "R 同时接触水和空气（氧气），所以会生锈。P 和 Q 的表面被塑料或油漆隔开，不能同时接触水和空气。",
+          "me": "R touches both water and air (oxygen), so it rusts. The plastic or paint keeps P and Q from touching both water and air.",
+          "kw": "水和空气 water and air + 隔开 kept away"
+        },
+        {
+          "id": "mfreshstrc3c",
+          "p": "c",
+          "m": 1,
+          "qz": "写出这项活动的操纵性变数。",
+          "qe": "State the manipulated variable.",
+          "mz": "回形针表面的保护方法。",
+          "me": "The way the surface of the paper clip is protected.",
+          "kw": "表面的保护方法 / 有没有包裹或涂漆"
+        },
+        {
+          "id": "mfreshstrc3d",
+          "p": "d",
+          "m": 1,
+          "qz": "写出这项活动的反应性变数。",
+          "qe": "State the responding variable.",
+          "mz": "回形针有没有生锈。",
+          "me": "Whether the paper clip rusts.",
+          "kw": "有没有生锈"
+        },
+        {
+          "id": "mfreshstrc3e",
+          "p": "e",
+          "m": 1,
+          "qz": "写出一个固定性变数。",
+          "qe": "State one fixed variable.",
+          "mz": "回形针的种类和大小，或放置的时间。",
+          "me": "The type and size of the paper clips, or the time they are left.",
+          "kw": "回形针的种类/大小 或 放置的时间"
+        },
+        {
+          "id": "mfreshstrc3f",
+          "p": "f",
+          "m": 2,
+          "qz": "塑料和油漆怎样防止回形针生锈？",
+          "qe": "How do plastic and paint stop the paper clips from rusting?",
+          "mz": "塑料和油漆使铁不接触水和空气，所以回形针不会生锈。",
+          "me": "Plastic and paint keep the iron away from water and air, so the paper clips do not rust.",
+          "kw": "不接触水和空气 away from water and air"
+        }
+      ],
+      "src": "notes/unit07-rusting.txt: Activity 4, plastic, paint and unchanged paper clips in tap water for one week; unchanged one rusts; rust prevention keeps iron away from water and air"
+    },
+    {
+      "id": "mfreshstrc4",
+      "unit": 10,
+      "qz": "下表列出手摇削笔机里的部分和它们的工作。",
+      "qe": "The table lists parts of a hand-cranked pencil sharpener and what they do.",
+      "table": [
+        [
+          "部分 Part",
+          "工作 What it does"
+        ],
+        [
+          "曲柄和轴 Crank and axle",
+          "一起转动，带动里面的零件 turn together and drive the parts inside"
+        ],
+        [
+          "有齿的轮子 Toothed wheels",
+          "互相咬合，让滚刀围绕铅笔旋转 mesh and make the cutters turn around the pencil"
+        ],
+        [
+          "锋利的滚刀 Sharp cutters",
+          "把铅笔削尖 sharpen the pencil"
+        ]
+      ],
+      "parts": [
+        {
+          "id": "mfreshstrc4a",
+          "p": "a",
+          "m": 2,
+          "qz": "写出手摇削笔机里的三种简单机械。",
+          "qe": "Name the three simple machines in a hand-cranked pencil sharpener.",
+          "mz": "轮轴、齿轮和尖劈。",
+          "me": "Wheel and axle, gear, and wedge.",
+          "kw": "轮轴 + 齿轮 + 尖劈"
+        },
+        {
+          "id": "mfreshstrc4b",
+          "p": "b",
+          "m": 1,
+          "qz": "曲柄和轴属于哪一种简单机械？",
+          "qe": "Which simple machine are the crank and axle?",
+          "mz": "轮轴。",
+          "me": "Wheel and axle.",
+          "kw": "轮轴"
+        },
+        {
+          "id": "mfreshstrc4c",
+          "p": "c",
+          "m": 1,
+          "qz": "锋利的滚刀属于哪一种简单机械？",
+          "qe": "Which simple machine are the sharp cutters?",
+          "mz": "尖劈。",
+          "me": "Wedge.",
+          "kw": "尖劈"
+        },
+        {
+          "id": "mfreshstrc4d",
+          "p": "d",
+          "m": 2,
+          "qz": "如果滚刀被卡住，削笔机还能用吗？说明原因。",
+          "qe": "If the cutters are jammed, can the sharpener still be used? Explain.",
+          "mz": "不能。三种简单机械连在一起工作，滚刀被卡住时，齿轮和轮轴也转不动。",
+          "me": "No. The three simple machines work together. When the cutters are jammed, the gears and the wheel and axle cannot turn either.",
+          "kw": "不能 no + 连在一起工作 work together"
+        },
+        {
+          "id": "mfreshstrc4e",
+          "p": "e",
+          "m": 1,
+          "qz": "写出可永续使用的工具应具备的一个特点。",
+          "qe": "State one feature of a sustainable tool.",
+          "mz": "耐用、安全，或不浪费资源。（写出其中一个）",
+          "me": "It lasts long, is safe, or does not waste resources. (Any one.)",
+          "kw": "耐用 / 安全 / 不浪费资源"
+        },
+        {
+          "id": "mfreshstrc4f",
+          "p": "f",
+          "m": 1,
+          "qz": "为什么每一种简单机械都重要？",
+          "qe": "Why is each simple machine important?",
+          "mz": "每种简单机械都有自己的功用，缺一不可。",
+          "me": "Each simple machine has its own job, and every part is needed.",
+          "kw": "自己的功用 + 缺一不可"
+        }
+      ],
+      "src": "notes/unit10-machines.txt: pencil sharpener has wheel and axle, gear and wedge; if the cutter is jammed the tool cannot work; sustainable tools last long, are safe and do not waste resources; each simple machine has its own job"
+    }
+  ]
+}</script>
+<script>
+(function(){
+'use strict';
+var DATA = JSON.parse(document.getElementById('fresh-data').textContent);
+var PAPER = JSON.parse(document.getElementById('fresh-paper').textContent);
+var byId = {};
+DATA.forEach(function(q){ byId[q[0]] = q; });
+var A = PAPER.A.map(function(id){ return byId[id]; });
+window.KS_READY_NEW = window.KS_READY_NEW || {};
+DATA.forEach(function(q){ window.KS_READY_NEW[q[0]] = 1; });
+PAPER.B.forEach(function(b){ b.rows.forEach(function(r){ window.KS_READY_NEW[r.id] = 1; }); });
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function bi(zh, en){ return '<div class="zh">' + esc(zh) + '</div><div class="en">' + esc(en) + '</div>'; }
+var app = document.getElementById('app');
+var ansA = {}, ansB = {}, submitted = false, saved = false, firstA = {}, firstB = {};
+var introZh = "这些题目以前没有出现过，也不会出现在其他练习里。自动批改的题目，第一次作答会被记录为“新题”。答错不会扣星星。C 组对照参考答案自己打分，不计入新题第一次答对的比例。";
+var introEn = "These questions have not appeared before and are not used in any other practice. For auto-marked questions, your first try is recorded as \"new\". Wrong answers never take away stars. Section C is marked by yourself with the model answers, and is not counted in the first-try score on new questions.";
+function bestLine(){
+  try {
+    var h = JSON.parse(localStorage.getItem('ks:science:exam-freshmock') || '[]');
+    if (!h.length) return '';
+    var last = h[h.length - 1];
+    return '<p class="note">上次 Last time: ' + esc(last.t) + ' / ' + esc(last.n) + '</p>';
+  } catch(e){ return ''; }
+}
+function cover(){
+  submitted = false;
+  app.innerHTML = '<div class="card cover" id="sec-cover">' +
+    '<h2>五年级 科学 (028)<span class="en">Year 5 Science</span></h2>' +
+    '<p><b>未见过的模拟测验</b><span class="en">Unseen mock test</span></p>' +
+    '<p>时间 Time: 75 分钟 minutes · 总分 Total: 50 分 marks</p>' +
+    '<p>本试卷分为 A 组、B 组和 C 组。<span class="en">This paper has Sections A, B and C.</span></p>' +
+    '<p>回答所有问题。<span class="en">Answer all questions.</span></p>' +
+    '<p>A 组每题有 A、B、C、D 四个选项，只选一个答案。<span class="en">Each Section A question has four options; choose one.</span></p>' +
+    '<p>B 组：配对或画 ✓ / ✗。<span class="en">Section B: match, or tick ✓ / cross ✗.</span></p>' +
+    '<p>C 组：把答案写在空格里，交卷后对照参考答案自己打分。<span class="en">Section C: write your answers, then mark yourself with the model answers after submitting.</span></p>' +
+    '<table class="mk"><tr><th>组 Section</th><th>题目 Questions</th><th>满分 Marks</th></tr>' +
+    '<tr><td>A</td><td>1 – 10</td><td>10</td></tr><tr><td>B</td><td>1 – 2</td><td>8</td></tr><tr><td>C</td><td>1 – 4</td><td>32</td></tr>' +
+    '<tr><th colspan="2">总分 Total</th><th>50</th></tr></table>' +
+    '<div class="pace"><b>⏱️ 时间分配 Pace guide</b><table class="pc"><tr><th>部分 Part</th><th>建议时间 Time</th></tr>' +
+    '<tr><td>A 组 Section A（10 题）</td><td>11 分钟 min</td></tr>' +
+    '<tr><td>B 组 Section B（2 题，8 分）</td><td>10 分钟 min</td></tr>' +
+    '<tr><td>C 组 Section C（4 题，32 分）</td><td>46 分钟 min</td></tr>' +
+    '<tr><td>检查 Check</td><td>8 分钟 min</td></tr></table></div>' +
+    '<p>' + esc(introZh) + '<span class="en">' + esc(introEn) + '</span></p>' +
+    bestLine() +
+    '<button class="btn" id="start-mock">开始模拟测验<span class="en">Start mock test</span></button></div>';
+  document.getElementById('start-mock').onclick = function(){ showSection('A'); };
+}
+function nav(cur){
+  var order = ['A','B','C'];
+  var i = order.indexOf(cur);
+  var h = '<div class="nav">';
+  if (i > 0) h += '<button class="btn alt" id="prev-sec">⬅ 上一组 Previous section</button> ';
+  if (i < 2) h += '<button class="btn" id="next-sec">下一组 Next section ➜</button>';
+  else h += '<button class="btn" id="submit-paper">📤 交卷 Submit</button>';
+  h += '</div>';
+  return h;
+}
+function bindNav(cur){
+  var p = document.getElementById('prev-sec');
+  var n = document.getElementById('next-sec');
+  var s = document.getElementById('submit-paper');
+  if (p) p.onclick = function(){ showSection(cur === 'C' ? 'B' : 'A'); };
+  if (n) n.onclick = function(){ showSection(cur === 'A' ? 'B' : 'C'); };
+  if (s) s.onclick = submit;
+}
+function showSection(sec){
+  if (sec === 'A') renderA();
+  else if (sec === 'B') renderB();
+  else renderC();
+  window.scrollTo(0, 0);
+}
+function renderA(){
+  var h = '<div id="sec-A"><div class="sect">A 组 BAHAGIAN A</div><div class="sectsub">【10 分 marks】回答所有问题 Answer all questions</div>';
+  A.forEach(function(q, i){
+    h += '<div class="card qa" data-qid="' + esc(q[0]) + '"><div class="q">' + (i+1) + '. ' + esc(q[1]) + '<span class="en">' + esc(q[2]) + '</span></div><div class="mk1">【1 分】</div>';
+    q[5].forEach(function(o, k){
+      var on = ansA[q[0]] === k ? ' picked' : '';
+      h += '<button type="button" class="opt' + on + '" data-q="' + esc(q[0]) + '" data-k="' + k + '"><b>' + 'ABCD'[k] + '</b> ' + esc(o[0]) + '<span class="en">' + esc(o[1]) + '</span></button>';
+    });
+    h += '</div>';
+  });
+  h += nav('A') + '</div>';
+  app.innerHTML = h;
+  app.querySelectorAll('.opt').forEach(function(b){
+    b.onclick = function(){
+      var id = b.getAttribute('data-q'), k = +b.getAttribute('data-k');
+      ansA[id] = k;
+      app.querySelectorAll('.opt[data-q="' + id + '"]').forEach(function(x){ x.classList.remove('picked'); });
+      b.classList.add('picked');
+    };
+  });
+  bindNav('A');
+}
+function renderB(){
+  var h = '<div id="sec-B"><div class="sect">B 组 BAHAGIAN B</div><div class="sectsub">【8 分 marks】回答所有问题 Answer all questions</div>';
+  PAPER.B.forEach(function(b, bi_){
+    h += '<div class="card qa" data-qid="' + esc(b.id) + '"><div class="q">' + (bi_+1) + '. ' + esc(b.qz) + '<span class="en">' + esc(b.qe) + '</span></div>';
+    if (b.k === 'match') {
+      h += '<div class="rlist"><b>方法 Way</b>';
+      b.opts.forEach(function(o){ h += '<div><b>' + esc(o[0]) + '</b> ' + esc(o[1]) + ' <span class="en">' + esc(o[2]) + '</span></div>'; });
+      h += '</div><table class="mtb"><tr><td><b>植物 Plant</b></td><td><b>答案 Answer</b></td></tr>';
+      b.rows.forEach(function(r, ri){
+        h += '<tr><td>(' + 'abcd'[ri] + ') <div class="zh">' + esc(r.zh) + '</div><div class="en">' + esc(r.en) + '</div></td><td><select class="bm" data-id="' + esc(r.id) + '"><option value="">—</option>';
+        b.opts.forEach(function(o, oi){ h += '<option value="' + oi + '"' + (ansB[r.id] === oi ? ' selected' : '') + '>' + esc(o[0]) + '</option>'; });
+        h += '</select></td></tr>';
+      });
+      h += '</table>';
+    } else {
+      h += '<table class="tk"><tr><td><b>说明 Statement</b></td><td class="c">✓ / ✗</td></tr>';
+      b.rows.forEach(function(r, ri){
+        var v = ansB[r.id];
+        h += '<tr><td>(' + 'abcd'[ri] + ') <div class="zh">' + esc(r.zh) + '</div><div class="en">' + esc(r.en) + '</div></td><td class="c">' +
+          '<button type="button" class="tkb' + (v === true ? ' picked' : '') + '" data-id="' + esc(r.id) + '" data-v="1">✓</button> ' +
+          '<button type="button" class="tkb' + (v === false ? ' picked' : '') + '" data-id="' + esc(r.id) + '" data-v="0">✗</button></td></tr>';
+      });
+      h += '</table>';
+    }
+    h += '<div class="mk1">【4 分 marks】</div></div>';
+  });
+  h += nav('B') + '</div>';
+  app.innerHTML = h;
+  app.querySelectorAll('select.bm').forEach(function(s){
+    s.onchange = function(){ ansB[s.getAttribute('data-id')] = s.value === '' ? undefined : +s.value; };
+  });
+  app.querySelectorAll('.tkb').forEach(function(b){
+    b.onclick = function(){
+      var id = b.getAttribute('data-id');
+      ansB[id] = b.getAttribute('data-v') === '1';
+      app.querySelectorAll('.tkb[data-id="' + id + '"]').forEach(function(x){ x.classList.remove('picked'); });
+      b.classList.add('picked');
+    };
+  });
+  bindNav('B');
+}
+function graphSvg(){
+  var pts = [[0,72],[5,54],[10,42],[15,34],[20,29],[25,27],[30,26]];
+  var x0 = 46, y0 = 168, w = 280, h = 140;
+  function X(m){ return x0 + m / 30 * w; }
+  function Y(t){ return y0 - (t - 20) / 60 * h; }
+  var d = pts.map(function(p, i){ return (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1); }).join(' ');
+  var s = '<svg class="graph" viewBox="0 0 360 210" role="img" aria-label="热水温度线形图 line graph of hot water temperature">';
+  s += '<line x1="' + x0 + '" y1="20" x2="' + x0 + '" y2="' + y0 + '" stroke="#334" />';
+  s += '<line x1="' + x0 + '" y1="' + y0 + '" x2="' + (x0+w) + '" y2="' + y0 + '" stroke="#334" />';
+  [20,30,40,50,60,70,80].forEach(function(t){
+    s += '<line x1="' + x0 + '" y1="' + Y(t) + '" x2="' + (x0+w) + '" y2="' + Y(t) + '" stroke="#e5e7eb" />';
+    s += '<text x="' + (x0-6) + '" y="' + (Y(t)+4) + '" text-anchor="end" font-size="10">' + t + '</text>';
+  });
+  [0,5,10,15,20,25,30].forEach(function(m){
+    s += '<text x="' + X(m) + '" y="' + (y0+14) + '" text-anchor="middle" font-size="10">' + m + '</text>';
+  });
+  s += '<path d="' + d + '" fill="none" stroke="#c2410c" stroke-width="2" />';
+  pts.forEach(function(p){ s += '<circle cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="3" fill="#c2410c" />'; });
+  s += '<text x="180" y="204" text-anchor="middle" font-size="11">时间 Time (分钟 min)</text>';
+  s += '<text x="14" y="100" text-anchor="middle" font-size="11" transform="rotate(-90 14 100)">温度 Temperature (°C)</text>';
+  s += '</svg>';
+  return s;
+}
+function tableHtml(rows){
+  if (!rows) return '';
+  var h = '<table class="dt"><thead><tr>';
+  rows[0].forEach(function(c){ h += '<th>' + esc(c) + '</th>'; });
+  h += '</tr></thead><tbody>';
+  rows.slice(1).forEach(function(r){ h += '<tr>' + r.map(function(c){ return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; });
+  return h + '</tbody></table>';
+}
+function renderC(){
+  var h = '<div id="sec-C"><div class="sect">C 组 BAHAGIAN C</div><div class="sectsub">【32 分 marks】回答所有问题 Answer all questions</div>';
+  PAPER.C.forEach(function(c, ci){
+    h += '<div class="card qa" data-qid="' + esc(c.id) + '"><div class="q">' + (ci+1) + '. ' + esc(c.qz) + '<span class="en">' + esc(c.qe) + '</span></div>';
+    if (c.graph) h += graphSvg();
+    if (c.table) h += tableHtml(c.table);
+    c.parts.forEach(function(p){
+      h += '<div class="part" data-pid="' + esc(p.id) + '"><div class="pq"><div>(' + esc(p.p) + ') ' + bi(p.qz, p.qe) + '</div><div class="mk1">【' + p.m + ' 分】</div></div>';
+      h += '<textarea placeholder="在这里写答案 Write your answer here"></textarea></div>';
+    });
+    h += '</div>';
+  });
+  h += nav('C') + '</div>';
+  app.innerHTML = h;
+  bindNav('C');
+}
+function logAuto(id, ok, unit){
+  try { if (window.KS && KS.readyLog) KS.readyLog(id, ok, 'new:mock', 'mock', true, unit); } catch(e){}
+}
+function submit(){
+  if (submitted) return;
+  submitted = true;
+  var a = 0, b = 0;
+  A.forEach(function(q){
+    var ok = ansA[q[0]] === q[6];
+    if (ok) a++;
+    logAuto(q[0], ok, q[7]);
+  });
+  PAPER.B.forEach(function(bq){
+    bq.rows.forEach(function(r){
+      var ok = ansB[r.id] === r.ans;
+      if (ok) b++;
+      logAuto(r.id, ok, bq.unit);
+    });
+  });
+  var auto = a + b;
+  var n = 18;
+  var pct = Math.round(100 * auto / n);
+  if (!saved) {
+    try {
+      var now = Date.now(), d = new Date().toISOString().slice(0, 10);
+      var hst = JSON.parse(localStorage.getItem('ks:science:exam-freshmock') || '[]');
+      if (!Array.isArray(hst)) hst = [];
+      hst.push({ d: d, t: auto, n: n, p: pct, ts: now });
+      localStorage.setItem('ks:science:exam-freshmock', JSON.stringify(hst.slice(-20)));
+      saved = true;
+    } catch(e){}
+  }
+  showResult(a, b);
+}
+function showResult(a, b){
+  var h = '<div class="card result" id="done"><h2>成绩 Result</h2>';
+  h += '<table class="mk"><tr><th>组 Section</th><th>分数 Marks</th></tr>';
+  h += '<tr><td>A 组 Section A（自动批改 auto-marked）</td><td id="score-a">' + a + ' / 10</td></tr>';
+  h += '<tr><td>B 组 Section B（自动批改 auto-marked）</td><td id="score-b">' + b + ' / 8</td></tr>';
+  h += '<tr><td>C 组 Section C（自己批改 self-marked）</td><td id="score-c">0 / 32</td></tr>';
+  h += '<tr><th>总分 Total</th><th id="score-total">' + (a+b) + ' / 50</th></tr></table>';
+  h += '<p class="hint">自动批改 Auto-marked (A + B): <b id="score-auto">' + (a+b) + ' / 18</b>。C 组请对照参考答案和评分关键词，为自己打分。自己打分不计入新题第一次答对的比例。<span class="en">Section C: compare with the model answers and marking keywords, then give yourself marks. Self-marked answers are not counted in the first-try score on new questions.</span></p>';
+  h += '<p>每一次尝试都是进步！答错不会扣星星。<span class="en">Every try is progress. Wrong answers never take away stars.</span></p>';
+  h += '<div class="sect">A 组 BAHAGIAN A</div>';
+  A.forEach(function(q, i){
+    var ok = ansA[q[0]] === q[6];
+    h += '<div class="card"><div class="q">' + (i+1) + '. ' + esc(q[1]) + '<span class="en">' + esc(q[2]) + '</span></div>';
+    q[5].forEach(function(o, k){
+      var cls = k === q[6] ? ' right' : (ansA[q[0]] === k ? ' wrong' : '');
+      h += '<div class="opt' + cls + '"><b>' + 'ABCD'[k] + '</b> ' + esc(o[0]) + '<span class="en">' + esc(o[1]) + '</span></div>';
+    });
+    h += '<p class="note">' + (ok ? '✔ 1 / 1' : '0 / 1') + ' · ' + esc(q[3]) + '<span class="en">' + esc(q[4]) + '</span></p></div>';
+  });
+  h += '<div class="sect">B 组 BAHAGIAN B</div>';
+  PAPER.B.forEach(function(bq, bi_){
+    h += '<div class="card"><div class="q">' + (bi_+1) + '. ' + esc(bq.qz) + '<span class="en">' + esc(bq.qe) + '</span></div><ul>';
+    bq.rows.forEach(function(r, ri){
+      var ok = ansB[r.id] === r.ans;
+      var ansTxt;
+      if (bq.k === 'match') ansTxt = bq.opts[r.ans][0] + ' ' + bq.opts[r.ans][1];
+      else ansTxt = r.ans ? '✓' : '✗';
+      h += '<li>(' + 'abcd'[ri] + ') ' + esc(r.zh) + ' <span class="en">' + esc(r.en) + '</span> — ' + (ok ? '✔' : '✘') + ' 答案 Answer: ' + esc(ansTxt) + '</li>';
+    });
+    h += '</ul></div>';
+  });
+  h += '<div class="sect">C 组 BAHAGIAN C</div><p class="hint">C 组：请对照每题的参考答案和评分关键词，为自己打分。分数会自动更新。<span class="en">Section C: compare with the model answers and marking keywords, then give yourself marks. The total updates automatically.</span></p>';
+  PAPER.C.forEach(function(c, ci){
+    h += '<div class="card"><div class="q">' + (ci+1) + '. ' + esc(c.qz) + '<span class="en">' + esc(c.qe) + '</span></div>';
+    if (c.graph) h += graphSvg();
+    if (c.table) h += tableHtml(c.table);
+    c.parts.forEach(function(p){
+      h += '<div class="part"><div>(' + esc(p.p) + ') ' + bi(p.qz, p.qe) + ' <span class="mk1">【' + p.m + ' 分】</span></div>';
+      h += '<div class="model"><b>参考答案 Model answer</b>' + bi(p.mz, p.me);
+      if (p.table) h += tableHtml(p.table);
+      h += '<div class="kw">🔑 评分关键词 Marking keywords: ' + esc(p.kw) + '</div>';
+      h += '<div class="self">我的分数 My marks: <select class="sm" data-m="' + p.m + '">';
+      for (var m = 0; m <= p.m; m++) h += '<option value="' + m + '">' + m + '</option>';
+      h += '</select> / ' + p.m + '</div></div></div>';
+    });
+    h += '</div>';
+  });
+  h += '<button class="btn" id="back">回到封面<span class="en">Back</span></button></div>';
+  app.innerHTML = h;
+  var base = a + b;
+  app.querySelectorAll('select.sm').forEach(function(s){
+    s.onchange = function(){
+      var c = 0;
+      app.querySelectorAll('select.sm').forEach(function(x){ c += +x.value || 0; });
+      document.getElementById('score-c').textContent = c + ' / 32';
+      document.getElementById('score-total').textContent = (base + c) + ' / 50';
+    };
+  });
+  document.getElementById('back').onclick = cover;
+  window.scrollTo(0, 0);
+}
+cover();
+})();
+</script>
+</body></html>

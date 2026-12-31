@@ -524,6 +524,7 @@ function backToList(){
 function modeTitle(){
   if(P.mode==='rem') return '🧠 7天记住了吗？ <span class="en">7-day Remember Check</span>';
   if(P.mode==='drill') return '🎯 弱项小练习 <span class="en">Weak-topic mini-drill</span>';
+  if(P.mode==='topic7') return '📅 7 天后复习 <span class="en">7+ day topic review</span>';
   return '📌 今天要复习 <span class="en">Due today review</span>';
 }
 function renderPlay(){
@@ -574,7 +575,7 @@ function renderPlay(){
 }
 /* Record through the existing marker only for OPEN tracked mistakes, and only in due-review / mini-drill. */
 function record(id, ok){
-  if(!P || P.mode==='rem') return null;
+  if(!P || P.mode==='rem' || P.mode==='topic7') return null;   // 7+ day topic review never writes mistakes
   var x=mistakes()[id];
   if(!x || x.d) return null;
   return KSM.mark(id, ok);
@@ -582,6 +583,7 @@ function record(id, ok){
 function answer(ok, q, extra){
   var id=P.ids[P.i], box=document.getElementById('rv'), fb=document.getElementById('sp-fb'), act=document.getElementById('sp-act');
   P.tries++;
+  try{ readyLogReview(id, ok); }catch(e){}
   var before = mistakes()[id] ? JSON.parse(JSON.stringify(mistakes()[id])) : null;
   var x = record(id, ok);
   var last = P.i+1>=P.ids.length;
@@ -631,7 +633,75 @@ function boot(){
     var t=document.querySelector(location.hash); if(t) setTimeout(function(){ t.scrollIntoView({block:'start'}); }, 50);
   }
 }
+
+/* Step 2: log review answers that KSM.mark does not record, and offer 7+ day topic reviews.
+   Writes ONLY the additive ks:science:ready log through KS.readyLog. Never writes mistakes, stars or other keys. */
+(function(){
+'use strict';
+var QU = window.__KS_QUNIT__ || {};
+function unitOf(id){ return QU[id] ? +QU[id] : null; }
+function isOpenMistake(id){ try{ var x = KSM.get()[id]; return !!(x && !x.d); }catch(e){ return false; } }
+window.readyLogReview = function(id, ok){
+  if(!window.KS || !KS.readyLog || !P) return;
+  var kind = null;
+  if(P.mode === 'rem') kind = 'rem7';
+  else if(P.mode === 'topic7') kind = 'topic7';
+  else if(P.mode === 'drill' && !isOpenMistake(id)) kind = 'drill';   // top-up questions; open mistakes are logged by KSM.mark
+  if(!kind) return;
+  KS.readyLog(id, ok, 'review:' + P.mode, kind, P.tries === 1, unitOf(id), P.gap && P.gap[id]);
+};
+function dayNum(ms){ var d = new Date(+ms || 0); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
+function topicPlan(){
+  var r = KS.readyRead ? KS.readyRead() : null; if(!r) return [];
+  var today = dayNum(Date.now()), units = {}, lastReview = {};
+  function touch(id, t, u){ u = u || unitOf(id); if(!u) return; if(!units[u] || t > units[u].t) units[u] = { t: t, ids: units[u] ? units[u].ids : {} }; units[u].ids[id] = 1; }
+  Object.keys(r.f || {}).forEach(function(id){ touch(id, +r.f[id][1] || 0); });
+  Object.keys(r.e || {}).forEach(function(k){
+    var e = r.e[k]; touch(e[0], +e[2] || 0, e[6]);
+    if(e[4] === 'topic7'){ var u = e[6] || unitOf(e[0]); if(u && (!lastReview[u] || e[2] > lastReview[u])) lastReview[u] = +e[2]; }
+  });
+  var out = [];
+  Object.keys(units).forEach(function(u){
+    var base = Math.max(units[u].t, lastReview[u] || 0), gap = today - dayNum(base);
+    if(gap >= 7) out.push({ u: +u, gap: gap, seen: units[u].ids });
+  });
+  return out.sort(function(a, b){ return b.gap - a.gap || a.u - b.u; });
+}
+function pickQuestions(tp){
+  var pool = [], other = [];
+  var MB = []; try{ MB = JSON.parse(document.getElementById('mdata').textContent) || []; }catch(e){}
+  MB.forEach(function(it){ if(unitOf(it.id) !== tp.u || pool.indexOf(it.id) >= 0 || other.indexOf(it.id) >= 0) return; (tp.seen[it.id] ? other : pool).push(it.id); });
+  var ids = pool.slice(0, 5);
+  if(ids.length < 3) ids = ids.concat(other.slice(0, 3 - ids.length));
+  return ids;
+}
+function renderTopic(){
+  var srs = document.getElementById('srs'); if(!srs || !window.KS || !KS.readyRead) return;
+  var box = document.getElementById('ks-topic7');
+  if(!box){ box = document.createElement('section'); box.id = 'ks-topic7'; box.className = 'srs'; srs.parentNode.insertBefore(box, srs.nextSibling); }
+  var plan = topicPlan();
+  var h = '<h2>📅 7 天后复习 <span class="en">7+ day topic review</span></h2>' +
+    '<p class="srsnote">学过的单元隔 7 天或更久，换几道同单元的题再检查一次。额外练习，不会扣星星。<span class="en">Units practised 7 or more days ago get a short check, preferably with different questions from the same unit. Extra practice: no stars are ever taken away.</span></p>';
+  if(!plan.length) h += '<p class="srs-empty">现在没有要做的 7 天后复习。<span class="en">No 7+ day topic review due right now.</span></p>';
+  else h += '<ul class="srs-list">' + plan.map(function(tp){ var n = (typeof UNITS !== 'undefined' && UNITS && UNITS[tp.u]) ? UNITS[tp.u] : ['', ''];
+    return '<li><span>单元 ' + tp.u + ' ' + n[0] + ' · ' + tp.gap + ' 天前 <span class="en">Unit ' + tp.u + ' ' + n[1] + ' · ' + tp.gap + ' days ago</span></span> <button type="button" class="btn" data-topic7="' + tp.u + '">开始复习<span class="en"> Start review</span></button></li>'; }).join('') + '</ul>';
+  box.innerHTML = h;
+  box.querySelectorAll('[data-topic7]').forEach(function(b){ b.onclick = function(){
+    var u = +b.getAttribute('data-topic7'), tp = topicPlan().filter(function(x){ return x.u === u; })[0]; if(!tp) return;
+    var ids = pickQuestions(tp); if(!ids.length) return;
+    startPlay('topic7', ids, null);
+    P.gap = {}; ids.forEach(function(id){ P.gap[id] = tp.gap; });
+  }; });
+}
+var rs = window.renderSrs;
+if(typeof rs === 'function'){ window.renderSrs = function(){ var v = rs.apply(this, arguments); try{ renderTopic(); }catch(e){} return v; }; }
+try{ renderTopic(); }catch(e){}
+if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', function(){ try{ renderTopic(); }catch(e){} }); else setTimeout(function(){ try{ renderTopic(); }catch(e){} }, 0);
+})();
+
 boot();
 addEventListener('ks-synced', refresh); addEventListener('storage', refresh);
 })();
-</script></body></html>
+</script>
+
+</body></html>
