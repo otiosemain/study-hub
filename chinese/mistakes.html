@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ks-voice" content="1"><title>我的错题本 My mistakes · Keira 华文</title><link rel="stylesheet" href="../tokens.css"><style>
+<!DOCTYPE html><html lang="zh-Hans" data-exam-zh><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ks-voice" content="1"><title>我的错题本 My mistakes · Keira 华文</title><link rel="stylesheet" href="../tokens.css"><style>
 :root{--c:#b03060;--bg:#fffaf0;--ink:#25303b;--en:#1a6f8f;--card:#fff}
 *{box-sizing:border-box}
 body{margin:0;font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei","SimHei","WenQuanYi Micro Hei",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
@@ -242,7 +242,24 @@ svg a {font-size:14px}
 /* style-guide chinese summary and voice line */
 summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
 .kv-mode button,.kv-g button{line-height:1.4!important}
-</style></head><body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/mistakes/" defer></script><header><div class="hi">🔁 错题本 <span class="en">My mistakes</span></div><h1>🔁 我的错题本<small>My mistakes review · 答对两次就毕业 Right twice in a row clears a question</small></h1>
+</style><style id="cz-exam-style">
+header h1 small.en{font-size:16px;color:inherit}
+.passage p.about.en,.mpass .about.en{font-size:14px;color:var(--en)}
+html.ks-ez-on button.op,html.ks-ez-on button.opt{min-height:44px;min-width:44px;box-sizing:border-box}
+html.ks-ez-on .ops button.op{align-items:center}
+html.ks-ez-on button.op>.zh,html.ks-ez-on button.opt>.zh,
+html.ks-ez-on button.op>.cz-answer,html.ks-ez-on button.opt>.cz-answer{display:flex;align-items:center;flex-wrap:wrap;min-height:44px;min-width:44px;box-sizing:border-box;flex:1 1 auto;overflow-wrap:anywhere}
+html.ks-ez-on table.mt{width:100%;table-layout:fixed}
+html.ks-ez-on table.mt td{overflow-wrap:anywhere}
+html.ks-ez-on table.mt td:first-child{width:42%}
+html.ks-ez-on table.mt td:nth-child(2){width:20px;padding-left:2px;padding-right:2px}
+html.ks-ez-on table.mt select{width:100%;max-width:100%;min-width:44px;min-height:44px;box-sizing:border-box}
+.cz-ph{font-size:13.5px;color:var(--en);margin-top:3px}
+.cz-match{margin:8px 0;padding:8px 10px;border:1px dashed #cfd8e0;border-radius:10px;font-size:15px}
+.cz-match .cz-match-row{margin:5px 0}
+.cz-match .en{display:block}
+</style>
+</head><body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/mistakes/" defer></script><header><div class="hi">🔁 错题本 <span class="en">My mistakes</span></div><h1>🔁 我的错题本<small>My mistakes review · 答对两次就毕业 Right twice in a row clears a question</small></h1>
 <p><a href="./" style="color:#fff">🏠 华文首页 Chinese home</a> · <a href="skills.html" style="color:#fff">📘 拿分秘诀 Exam skills</a> · <a href="exam.html" style="color:#fff">📝 考试练习 Exam practice</a></p></header>
 <main><div id="dash">
 <div class="cov sbcov"><div class="zh">在单元题库、看图读资料练习和模拟试卷甲组里答错的题，会自动来到这里。复习时<mark>连续答对两次</mark>，这题就毕业了。登录后，错题本会在每台设备同步。</div><div class="en">Questions you get wrong in the unit quizzes, the picture practice and Section 甲 of the mock papers land here automatically. Get one <mark>right twice in a row</mark> in review and it is cleared. Signed in, your list syncs across devices.</div></div>
@@ -283,13 +300,13 @@ function renderQ(){
   const box=$('#rv'); if(qi>=qs.length) return endQ();
   const it=MB[IDX[qs[qi]]], q=it.q; let body='';
   if(q.t==='match'){ const opts=shuf(q.p.map((_,k)=>k));
-    body=`<table class="mt">${q.p.map((p,r)=>`<tr><td>${two(p[0],p[1])}</td><td>➜</td><td><select data-r="${r}"><option value="">— 选择 choose —</option>${opts.map(k=>`<option value="${k}">${esc(q.p[k][2])} ${esc(q.p[k][3])}</option>`).join('')}</select></td></tr>`).join('')}</table><button class="btn" id="chk">检查答案 Check</button>`;
+    body=`<table class="mt">${q.p.map((p,r)=>`<tr><td>${two(p[0],p[1])}</td><td>➜</td><td><select data-r="${r}"><option value="">— 选择 choose —</option>${opts.map(k=>`<option value="${k}" data-cz-zh="${String(esc(q.p[k][2])).replace(/"/g,'&quot;')}" data-cz-en="${String(esc(q.p[k][3])).replace(/"/g,'&quot;')}">${esc(q.p[k][2])} ${esc(q.p[k][3])}</option>`).join('')}</select></td></tr>`).join('')}</table><button class="btn" id="chk">检查答案 Check</button>`;
   } else if(q.t==='order'){ const opts=shuf(q.it.map((_,k)=>k));
     body=`<div class="ordpick">${opts.map(k=>`<button class="opt ord" data-k="${k}">${two(q.it[k][0],q.it[k][1])}</button>`).join('')}</div><div class="hint">依次点击，排出正确的顺序。 Click the items in the correct order.</div><ol class="ordans" id="oa"></ol><button class="btn alt" id="ordr">重来 Reset</button> <button class="btn" id="chk">检查答案 Check</button>`;
   } else { let ks=q.o.map((_,k)=>k); if(q.t!=='tf') ks=shuf(ks);
     body=`<div class="opts">${ks.map(k=>`<button class="opt" data-k="${k}">${two(q.o[k][0],q.o[k][1])}</button>`).join('')}</div>`; }
   const ctx=q.cz?`<div class="ctxl">${two(q.cz,q.ce)}</div>`:'';
-  box.innerHTML = (it.pt?`<details class="mpass"><summary>📖 先读文章《${esc(it.pt)}》 Read the passage first</summary>${it.pp.map(p=>'<p>'+esc(p)+'</p>').join('')}<p class="about">${esc(it.pe)}</p></details>`:'')+`<div class="qwrap"${it.vdir?' data-vdir="'+it.vdir+'"':''}><div class="qbox q" data-qi="${IDX[qs[qi]]}"><div class="qnum">第 ${qi+1} / ${qs.length} 题 Question ${qi+1} of ${qs.length} · ${TYPE[q.t]}${q.img?' <span class="tag">🖼️ 看图题 Picture question</span>':''} <span class="tag">🔁 ${esc(it.src.zh)} ${esc(it.src.en)}</span></div>
+  box.innerHTML = (it.pt?`<details class="mpass"><summary>📖 先读文章《${esc(it.pt)}》 Read the passage first</summary>${it.pp.map(p=>'<p>'+esc(p)+'</p>').join('')}<p class="about en">${esc(it.pe)}</p></details>`:'')+`<div class="qwrap"${it.vdir?' data-vdir="'+it.vdir+'"':''}><div class="qbox q" data-qi="${IDX[qs[qi]]}"><div class="qnum">第 ${qi+1} / ${qs.length} 题 Question ${qi+1} of ${qs.length} · ${TYPE[q.t]}${q.img?' <span class="tag">🖼️ 看图题 Picture question</span>':''} <span class="tag">🔁 ${esc(it.src.zh)} ${esc(it.src.en)}</span></div>
    ${q.img?'<div class="qimg">'+q.img+'</div>':''}${ctx}<div class="zh">${esc(q.qz)}</div><div class="en">${esc(q.qe)}</div>${body}
    <div class="fb" id="fb"></div><div style="text-align:right;margin-top:10px"><button class="btn" id="nq" style="display:none">${qi+1<qs.length?'下一题 Next ➜':'看分数 See score ➜'}</button></div></div></div><div class="mstat" id="mstat"></div>`;
   if(q.t==='match'){ $('#chk').onclick=()=>{ const sel=[...box.querySelectorAll('select')]; if(sel.some(x=>x.value===''))return alert('请先完成全部配对。 Please match every item first.'); let ok=true; sel.forEach(x=>{const good=+x.value===+x.dataset.r; ok=ok&&good; x.classList.add(good?'right':'wrong'); x.disabled=true;}); $('#chk').disabled=true; finish(ok,q,'<div class="stat">'+q.p.map(p=>esc(p[0])+' ➜ '+esc(p[2])+' <span class="en">('+esc(p[1])+' ➜ '+esc(p[3])+')</span>').join('<br>')+'</div>'); }; }
@@ -523,7 +540,7 @@ function renderPlay(){
   P.tries = 0; P.answered = false; P.seq = [];
   if (q.t === 'match'){
     var opts = shuf(q.p.map(function(_, k){ return k; }));
-    body = '<table class="mt">' + q.p.map(function(p, r){ return '<tr><td>' + two(p[0], p[1]) + '</td><td>➜</td><td><select data-r="' + r + '"><option value="">— 选择 choose —</option>' + opts.map(function(k){ return '<option value="' + k + '">' + E(q.p[k][2]) + ' ' + E(q.p[k][3]) + '</option>'; }).join('') + '</select></td></tr>'; }).join('') + '</table><button type="button" class="btn" id="sp-chk">检查答案 Check</button>';
+    body = '<table class="mt">' + q.p.map(function(p, r){ return '<tr><td>' + two(p[0], p[1]) + '</td><td>➜</td><td><select data-r="' + r + '"><option value="">— 选择 choose —</option>' + opts.map(function(k){ return '<option value="' + k + '" data-cz-zh="' + String(esc(q.p[k][2])).replace(/"/g,'&quot;') + '" data-cz-en="' + String(esc(q.p[k][3])).replace(/"/g,'&quot;') + '">' + E(q.p[k][2]) + ' ' + E(q.p[k][3]) + '</option>'; }).join('') + '</select></td></tr>'; }).join('') + '</table><button type="button" class="btn" id="sp-chk">检查答案 Check</button>';
   } else if (q.t === 'order'){
     var oo = shuf(q.it.map(function(_, k){ return k; }));
     body = '<div class="ordpick">' + oo.map(function(k){ return '<button type="button" class="opt ord" data-k="' + k + '">' + two(q.it[k][0], q.it[k][1]) + '</button>'; }).join('') + '</div><div class="hint">依次点击，排出正确的顺序。 Click the items in the correct order.</div><ol class="ordans" id="sp-oa"></ol><button type="button" class="btn alt" id="sp-ordr">重来 Reset</button> <button type="button" class="btn" id="sp-chk">检查答案 Check</button>';
@@ -532,7 +549,7 @@ function renderPlay(){
     body = '<div class="opts">' + ks.map(function(k){ return '<button type="button" class="opt" data-k="' + k + '">' + two(q.o[k][0], q.o[k][1]) + '</button>'; }).join('') + '</div>';
   }
   var ctx = q.cz ? '<div class="ctxl">' + two(q.cz, q.ce) + '</div>' : '';
-  var passage = it.pt ? '<details class="mpass"><summary>📖 先读文章《' + E(it.pt) + '》 Read the passage first</summary>' + it.pp.map(function(p){ return '<p>' + E(p) + '</p>'; }).join('') + '<p class="about">' + E(it.pe) + '</p></details>' : (it.passage || '');
+  var passage = it.pt ? '<details class="mpass"><summary>📖 先读文章《' + E(it.pt) + '》 Read the passage first</summary>' + it.pp.map(function(p){ return '<p>' + E(p) + '</p>'; }).join('') + '<p class="about en">' + E(it.pe) + '</p></details>' : (it.passage || '');
   box.innerHTML = passage + '<div class="srsplay qwrap" data-mode="' + P.mode + '"' + (it.vdir ? ' data-vdir="' + it.vdir + '"' : '') + '><div class="qbox q"><div class="qnum">' + modeTitle() + ' · 第 ' + (P.i + 1) + ' / ' + P.ids.length + ' 题 Question ' + (P.i + 1) + ' of ' + P.ids.length + ' · ' + (TYPE[q.t] || '') + '</div>' +
     (q.img ? '<div class="qimg">' + q.img + '</div>' : '') + ctx + '<div class="zh">' + E(q.qz) + '</div><div class="en">' + E(q.qe) + '</div>' + body +
     '<div class="fb" id="sp-fb"></div><div class="srs-actions" id="sp-act"></div></div></div>';
@@ -629,6 +646,151 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
 addEventListener('load', refreshAll);
 addEventListener('ks-synced', refreshAll);
 addEventListener('storage', refreshAll);
+})();
+</script>
+
+<script id="cz-exam-local">
+(function(){
+ 'use strict';
+ var on=true;
+ try{on=localStorage.getItem('ks:_exam-zh')!=='0';}catch(e){}
+ var TONE=/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i;
+ var WORD=/[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+/g;
+ var NEUTRAL=/^(na|ya|nga|wa|Rumah|Ibu)$/;
+
+ // Pinyin is Chinese pronunciation, not an English translation. Keep it readable.
+ function isPinyin(w,t,p){
+   if(TONE.test(w)) return true;
+   if(NEUTRAL.test(w)){
+     if(p.closest('.zh')) return true;
+     if(p.closest('.expl,.fb') && /[\u3400-\u9fff]/.test(t)) return true;
+   }
+   return false;
+ }
+ function protectPinyin(){
+   var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),list=[],n;
+   while((n=w.nextNode())){
+     var p=n.parentElement,t=n.nodeValue;
+     if(!p || !t) continue;
+     if(p.closest('script,style,noscript,textarea,svg,.en,#ks-ez,#kv-bar,.kv-b,.ks-auth,[data-ez-skip]'))continue;
+     WORD.lastIndex=0;
+     var m,found=false;
+     while((m=WORD.exec(t))){if(isPinyin(m[0],t,p)){found=true;break;}}
+     if(found && !p.closest('.ks-ez-g'))list.push(n);
+   }
+   list.forEach(function(n){
+     var t=n.nodeValue,p=n.parentElement,frag=document.createDocumentFragment(),last=0,m;
+     WORD.lastIndex=0;
+     while((m=WORD.exec(t))){
+       if(!isPinyin(m[0],t,p))continue;
+       if(m.index>last)frag.appendChild(document.createTextNode(t.slice(last,m.index)));
+       var s=document.createElement('span');s.className='cz-pinyin';s.setAttribute('data-ez-skip','');
+       s.textContent=m[0];frag.appendChild(s);last=m.index+m[0].length;
+     }
+     if(last<t.length)frag.appendChild(document.createTextNode(t.slice(last)));
+     p.replaceChild(frag,n);
+   });
+ }
+
+ // Native select options cannot display a separately blurred part of their text.
+ function forms(){
+   document.querySelectorAll('table.mt').forEach(function(table){
+     var opts=[].slice.call(table.querySelectorAll('select option[data-cz-zh]'));
+     if(!opts.length)return;
+     opts.forEach(function(o){
+       var z=o.getAttribute('data-cz-zh'),e=o.getAttribute('data-cz-en')||'';
+       var v=on?z:(z+' '+e);
+       if(o.textContent!==v)o.textContent=v;
+     });
+     // Keep the translation list outside the narrated block so existing voice clips still match.
+     var wrap=table.closest('.qwrap')||table;
+     var help=wrap.nextElementSibling;
+     if(!help||!help.classList.contains('cz-match')){
+       help=document.createElement('div');help.className='cz-match';help.setAttribute('data-novoice','');
+       var title=document.createElement('div');title.textContent='选择的英文意思';help.appendChild(title);
+       var first=table.querySelector('select');
+       [].slice.call(first.querySelectorAll('option[data-cz-zh]')).forEach(function(o){
+         var e=o.getAttribute('data-cz-en');if(!e)return;
+         var row=document.createElement('div');row.className='cz-match-row';
+         var z=document.createElement('span');z.textContent=o.getAttribute('data-cz-zh');
+         var en=document.createElement('span');en.className='en';en.textContent=e;
+         row.appendChild(z);row.appendChild(en);help.appendChild(row);
+       });
+       wrap.parentNode.insertBefore(help,wrap.nextSibling);
+     }
+     if(help.hidden===on)help.hidden=!on;
+   });
+ }
+ function prepare(){protectPinyin();forms();}
+ prepare();
+ // Registered before the deferred shared sync.js, so new content is prepared before it is blurred.
+ new MutationObserver(prepare).observe(document.body,{childList:true,subtree:true});
+ window.addEventListener('ks-exam-zh',function(ev){
+   on=!!(ev.detail&&ev.detail.on);
+   prepare();
+ });
+ document.addEventListener('DOMContentLoaded',function(){
+   if(window.KS&&KS.examZh)on=KS.examZh.isOn();
+   prepare();
+ });
+
+ // Control buttons (start, check, next, submit, save) act on the first tap.
+ // Answer choices keep the shared behaviour: the first tap on blurred English only reveals it.
+ window.addEventListener('click',function(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest)return;
+   var e=t.closest('.ks-ez-g')||t.closest('.en');
+   if(!e||e.classList.contains('ks-ez-show'))return;
+   var b=e.closest('button');
+   if(!b||b.disabled||b.closest('#ks-ez,#kv-bar'))return;
+   if(b.matches('.op,.opt,.ord,[data-k]'))return;
+   e.classList.add('ks-ez-show');
+   var attrs=['aria-label'];
+   function restore(){
+     e.classList.remove('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文已模糊，按 Enter 显示 Blurred English, press Enter to show');
+   }
+   // The shared document listener sees a "shown" line and lets this control run.
+   window.addEventListener('click',function done(){
+     window.removeEventListener('click',done,false);
+     restore();
+   },false);
+   setTimeout(restore,0);
+ },true);
+
+ // A full paper shows every question on one page. Moving to another question re-blurs English.
+ if(document.querySelector('.qa[data-a]')){
+   var AREA='.qa,.qb,.passage,.titles,.cover,.mpic';
+   function topArea(e){
+     var a=e&&e.closest?e.closest(AREA):null;
+     while(a&&a.parentElement&&a.parentElement.closest(AREA))a=a.parentElement.closest(AREA);
+     return a;
+   }
+   function move(ev){
+     if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+     var t=ev.target;if(!t||!t.closest)return;
+     var end=ev.type==='click'&&t.closest('#submit,#start,#notimer');
+     if(end){setTimeout(function(){KS.examZh.reblur();},0);return;}
+     var a=topArea(t);if(!a)return;
+     var shown=[].slice.call(document.querySelectorAll('.ks-ez-show'));
+     var others=shown.filter(function(e){return topArea(e)!==a;});
+     if(!others.length)return;
+     var keep=shown.filter(function(e){return topArea(e)===a;});
+     KS.examZh.reblur();
+     keep.forEach(function(e){
+       e.classList.add('ks-ez-show');
+       if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文 English');
+     });
+   }
+   document.addEventListener('click',move,false);
+   document.addEventListener('focusin',move,false);
+   document.addEventListener('change',move,false);
+ }
+ document.addEventListener('click',function(ev){
+   var t=ev.target;if(!t||!t.closest)return;
+   if(t.closest('#sp-next,#skip,#nq,#next')&&window.KS&&KS.examZh&&KS.examZh.isOn())
+     setTimeout(function(){KS.examZh.reblur();},0);
+ },false);
 })();
 </script>
 </body></html>
