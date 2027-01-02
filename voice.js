@@ -102,6 +102,10 @@
   function info(el, extraSkip) { var t = extract(el, extraSkip); t.id = hash(t.zh + '\u0001' + t.en); return t; }
 
   // ---- playback ----
+  // Chinese-only exam mode (page opted in with <html data-exam-zh>, device key ks:_exam-zh = '1'): read Chinese only.
+  function examZh() {
+    try { return document.documentElement.hasAttribute('data-exam-zh') && !!LS && LS.getItem('ks:_exam-zh') !== '0'; } catch (e) { return false; }
+  }
   var mode = lget('ks:_voice-mode', 'both'), rate = parseFloat(lget('ks:_voice-rate', '1')) || 1;
   var audio = null, cur = null, queue = [], token = 0;
   function voiceFor(lang) {
@@ -152,9 +156,9 @@
   function play(btn, el, extraSkip) {
     if (cur === btn) return stop();
     stop();
-    var t = info(el, extraSkip), langs = mode === 'zh' ? ['zh'] : mode === 'en' ? ['en'] : ['zh', 'en'], base = baseFor(el);
+    var t = info(el, extraSkip), ez = examZh(), langs = ez ? ['zh'] : mode === 'zh' ? ['zh'] : mode === 'en' ? ['en'] : ['zh', 'en'], base = baseFor(el);
     var items = langs.filter(function (l) { return t[l]; }).map(function (l) { return { lang: l, text: t[l], url: base ? base + t.id + '-' + l + '.mp3' : null }; });
-    if (!items.length) items = ['zh', 'en'].filter(function (l) { return t[l]; }).map(function (l) { return { lang: l, text: t[l], url: base ? base + t.id + '-' + l + '.mp3' : null }; }).slice(0, 1);
+    if (!items.length && !ez) items = ['zh', 'en'].filter(function (l) { return t[l]; }).map(function (l) { return { lang: l, text: t[l], url: base ? base + t.id + '-' + l + '.mp3' : null }; }).slice(0, 1);
     if (!items.length) return;
     cur = btn; btn.classList.add('kv-on'); btn.textContent = '⏹'; btn.setAttribute('aria-pressed', 'true');
     queue = items; var tk = ++token; paintBar(); next(tk);
