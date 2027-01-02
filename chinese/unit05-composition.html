@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hans" data-exam-zh><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五年级华文 单元 5 写作：供料作文与命题作文 · Std 5 Chinese Unit 5 Composition: Guided and Free Writing</title><link rel="stylesheet" href="../tokens.css"><style>
 :root{--c:#e67e22;--bg:#fffaf0;--ink:#25303b;--en:#1a6f8f;--card:#fff}
 *{box-sizing:border-box}
@@ -345,7 +345,36 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
 
 /* Chinese: at 360px six 44px step dots + gaps (294px) are wider than the dots row; let them use the figure padding so nothing spills */
 @media (max-width:380px){.vwl .vwl-dots{margin-left:-4px;margin-right:-4px;gap:4px}}
-</style></head>
+</style><style id="matching-phone-layout">
+@media (max-width:600px){
+#qarea table.mt,#qarea table.mt tbody{display:block;width:100%;box-sizing:border-box;line-height:1.5}
+#qarea table.mt tr{display:block;width:100%;padding:8px 0;border-bottom:1px dashed #ddd;box-sizing:border-box}
+#qarea table.mt td{display:block;width:100%;min-width:0;padding:3px 0;border-bottom:0;box-sizing:border-box;overflow-wrap:anywhere}
+#qarea table.mt td:nth-child(2){display:none}
+#qarea table.mt select{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;box-sizing:border-box;font-size:16px;line-height:1.5}
+#qarea .q:has(> table.mt) #chk{min-width:44px;min-height:44px;max-width:100%}
+}
+</style>
+<style id="cz-exam-style">
+html.ks-ez-on [data-exam-zh-scope] button.opt{min-height:44px;min-width:44px;box-sizing:border-box}
+html.ks-ez-on [data-exam-zh-scope] button.op>.zh,
+html.ks-ez-on [data-exam-zh-scope] button.opt>.zh{display:flex;align-items:center;flex-wrap:wrap;min-height:44px;min-width:44px;max-width:100%;box-sizing:border-box;flex:1 1 auto;overflow-wrap:anywhere}
+html.ks-ez-on [data-exam-zh-scope] button.dop{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}
+html.ks-ez-on [data-exam-zh-scope] button.dop>.zh{flex:1 1 44px}
+html.ks-ez-on [data-exam-zh-scope] button.dop>.en{flex:0 0 100%}
+@media(min-width:601px){
+html.ks-ez-on #qarea table.mt{width:100%;table-layout:fixed}
+html.ks-ez-on #qarea table.mt td{overflow-wrap:anywhere}
+html.ks-ez-on #qarea table.mt td:first-child{width:42%}
+html.ks-ez-on #qarea table.mt td:nth-child(2){width:20px;padding-left:2px;padding-right:2px}
+html.ks-ez-on #qarea table.mt select{width:100%;max-width:100%;min-width:44px;min-height:44px;box-sizing:border-box}
+}
+.cz-ph{font-size:13.5px;color:var(--en);margin-top:3px}
+.cz-match{margin:8px 0;padding:8px 10px;border:1px dashed #cfd8e0;border-radius:10px;font-size:15px;overflow-wrap:anywhere}
+.cz-match .cz-match-row{margin:5px 0}
+.cz-match .en{display:block}
+</style>
+</head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit05-composition/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">✍️</span>单元 5：写作：供料作文与命题作文<small>Unit 5: Composition: Guided and Free Writing</small></h1>
 <p>这个单元专门练<mark>写作</mark>：UASA 的<mark>丙组供料作文</mark>（10分，不少于40字）和<mark>丁组命题作文</mark>（15分，二选一，不少于120-150字）。<br><span class="en">This unit is all about <mark>writing</mark>: UASA <mark>Section 丙 guided writing</mark> (10 marks, at least 40 characters) and <mark>Section 丁 composition</mark> (15 marks, choose one of two titles, at least 120–150 characters).</span></p>
@@ -567,8 +596,8 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
  <div class="deckbar" style="justify-content:center"><button class="btn bad" id="again">↻ 再练 Again</button><button class="btn good" id="got">✔ 记得 Got it</button></div>
  <p class="hint">点卡片翻转（或按空格键）。 Click the card (or press Space) to flip.</p>
 </div>
-<div id="quiz" class="pane"><div id="qarea"></div></div>
-<div id="score" class="pane"><div class="cov sbcov"><div class="covr"><span class="covb" style="--cc:#2e9e5b">🟢 年中考试 <span class="en">Mid-year exam</span></span><span class="covb" style="--cc:#c0392b">🔴 年终考试 UASA <span class="en">Year-end UASA</span></span></div><div class="zh">单元5会在<mark>年中考试</mark>和<mark>年终考试 UASA</mark> 出现。</div><div class="en">Unit 5 is tested in the <mark>mid-year exam</mark> and the <mark>year-end UASA</mark>.</div><div class="src">📗 写作技巧：每次考试的丙组（供料作文）和丁组（作文）都要用。</div></div><div class="sblk"><h3 class="sh">🌟 好词好句·答题用语 <span class="en">Model phrases &amp; answer words</span></h3><p class="hint2">黄色的词句是拿分的用语，写答案和作文时用上它们。 <span class="en">The highlighted words and phrases earn marks – use them in answers and compositions.</span></p><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>开头</mark>的好方法：一句话吸引读者</div><div class="en">Strong openings</div></div><div class="kwcs"><span class="kwc"><b class="zh">开门见山</b><span class="en">straight to the point</span></span><span class="kwc"><b class="zh">环境描写</b><span class="en">setting description</span></span><span class="kwc"><b class="zh">对话开头</b><span class="en">open with dialogue</span></span><span class="kwc"><b class="zh">倒叙</b><span class="en">flashback</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">“第三道，周凯琪！”广播一响，我的心就怦怦直跳。（<mark>对话开头</mark>）／ 在我的成长路上，有一件事令我十分感动。（<mark>开门见山</mark>）</div><div class="en">&quot;Lane three, Zhou Kaiqi!&quot; – my heart pounded. (<mark>dialogue</mark>) / On my road of growing up, one event touched me deeply. (<mark>straight in</mark>)</div></div><div class="kwsrc src">📗 S9 p.36, p.77</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>结尾</mark>的好方法：感受＋启示＋首尾呼应</div><div class="en">Strong endings</div></div><div class="kwcs"><span class="kwc"><b class="zh">首尾呼应</b><span class="en">beginning and end echo</span></span><span class="kwc"><b class="zh">点题</b><span class="en">state the theme</span></span><span class="kwc"><b class="zh">启示</b><span class="en">lesson</span></span><span class="kwc"><b class="zh">永远留在我的记忆里</b><span class="en">stays in my memory forever</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">那闪闪发亮的池水，<mark>永远留在我的记忆里</mark>。这次比赛让我明白：只要坚持，就能战胜自己。（<mark>首尾呼应</mark>＋<mark>启示</mark>）</div><div class="en">That sparkling pool <mark>will stay in my memory forever</mark>. The race taught me that persistence beats fear. (<mark>echo</mark> + <mark>lesson</mark>)</div></div><div class="kwsrc src">📗 S9 p.36, p.77</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>热闹的场面</mark>（逛菜市、夜市、商场）</div><div class="en">Phrases for busy places</div></div><div class="kwcs"><span class="kwc"><b class="zh">人山人海</b><span class="en">a sea of people</span></span><span class="kwc"><b class="zh">水泄不通</b><span class="en">packed tight</span></span><span class="kwc"><b class="zh">此起彼落</b><span class="en">rising one after another</span></span><span class="kwc"><b class="zh">琳琅满目</b><span class="en">a dazzling array</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">周末的夜市<mark>人山人海</mark>，窄窄的通道挤得<mark>水泄不通</mark>；摊子上的货品<mark>琳琅满目</mark>，小贩的叫卖声<mark>此起彼落</mark>。</div><div class="en">The weekend night market is <mark>人山人海</mark>, the lanes <mark>水泄不通</mark>; stalls are <mark>琳琅满目</mark> and hawkers&#x27; cries rise <mark>此起彼落</mark>.</div></div><div class="kwsrc src">📗 S8 p.10 (model)</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>心情</mark>：紧张、高兴、舍不得</div><div class="en">Feeling phrases</div></div><div class="kwcs"><span class="kwc"><b class="zh">忐忑不安</b><span class="en">anxious</span></span><span class="kwc"><b class="zh">欣喜若狂</b><span class="en">wild with joy</span></span><span class="kwc"><b class="zh">依依不舍</b><span class="en">reluctant to part</span></span><span class="kwc"><b class="zh">迫不及待</b><span class="en">can&#x27;t wait</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">拿到成绩单前，我<mark>忐忑不安</mark>；看到全A，我<mark>欣喜若狂</mark>，<mark>迫不及待</mark>地跑回家告诉妈妈。</div><div class="en">Before the report card I was <mark>忐忑不安</mark>; seeing straight As I was <mark>欣喜若狂</mark> and ran home <mark>迫不及待</mark> to tell Mum.</div></div><div class="kwsrc src">📗 S6 p.15 (model); S5 p.2</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>五感描写</mark>：让文章“看得见、听得到、闻得着”</div><div class="en">Five-senses description</div></div><div class="kwcs"><span class="kwc"><b class="zh">映入眼帘</b><span class="en">come into view</span></span><span class="kwc"><b class="zh">清脆</b><span class="en">clear and crisp</span></span><span class="kwc"><b class="zh">和煦</b><span class="en">warm and gentle</span></span><span class="kwc"><b class="zh">宛如</b><span class="en">just like</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">一走进公园，五颜六色的花朵便<mark>映入眼帘</mark>；<mark>和煦</mark>的阳光照在身上，树上传来<mark>清脆</mark>的鸟叫声，<mark>宛如</mark>一首交响曲。</div><div class="en">Entering the park, bright flowers <mark>映入眼帘</mark>; <mark>和煦</mark> sun on my skin, <mark>清脆</mark> birdsong above, <mark>宛如</mark> a symphony.</div></div><div class="kwsrc src">📗 S9 p.77; S8 p.10 (model)</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">丙组<mark>连接词</mark>：把资料连成段</div><div class="en">Linkers for Section 丙</div></div><div class="kwcs"><span class="kwc"><b class="zh">首先</b><span class="en">first</span></span><span class="kwc"><b class="zh">此外</b><span class="en">besides</span></span><span class="kwc"><b class="zh">因此</b><span class="en">therefore</span></span><span class="kwc"><b class="zh">总之</b><span class="en">in short</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh"><mark>首先</mark>，犀鸟是砂拉越的州鸟；<mark>此外</mark>，它爱吃果实，<mark>因此</mark>能传播种子。<mark>总之</mark>，我们要保护它。</div><div class="en"><mark>First</mark>, the hornbill is Sarawak&#x27;s bird; <mark>besides</mark>, it eats fruit, <mark>therefore</mark> spreads seeds. <mark>In short</mark>, protect it.</div></div><div class="kwsrc src">📗 S9 p.115; S6 p.10</div></div></div><div class="sblk"><h3 class="sh">✍️ 题型练习 <span class="en">Question-type drills (UASA 乙组 / 丙组 / 丁组)</span></h3><p class="hint2">先自己填模板的空格，再看参考答案对照。 <a href="skills.html">📘 每种题型怎样写 How to answer each type</a> <span class="en">Fill the template yourself first, then compare with the model answer.</span></p><div class="drill" data-t="para" data-id="r06ao47s"><div class="dhd"><span class="dtype">📝 丙组 供料作文（≥40字） <i>Section 丙: writing from material</i></span></div><div class="dctx2">📋 <div class="zh">资料：榴梿｜果王｜外壳有尖刺｜果肉香甜｜六、七月上市</div><div class="en">Material: durian | king of fruits | spiky husk | sweet flesh | in season June–July</div></div><div class="dq2">❓ <div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh"><input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>被称为“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>”。它的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。每年<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">__ is called &#x27;__&#x27;. Its __, __. Every year __, __. I __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>榴梿</mark>被称为“<mark>果王</mark>”。它的<mark>外壳长满尖刺</mark>，可是里面的<mark>果肉香甜可口</mark>。每年<mark>六、七月</mark>，榴梿<mark>大量上市</mark>，大家都抢着买。我最爱吃香喷喷的榴梿了！</div><div class="en">The <mark>durian</mark> is called the &#x27;<mark>king of fruits</mark>&#x27;. Its <mark>husk is covered in spikes</mark> but the <mark>flesh is sweet</mark>. Every <mark>June and July</mark> it <mark>floods the market</mark>. I love it!</div><div class="src">📗 S6 p.10; S8 p.7 (丙组格式); 榴梿 extra</div></div></div><div class="drill" data-t="para" data-id="r0kr7ft4"><div class="dhd"><span class="dtype">📝 丙组 供料作文（≥40字） <i>Section 丙: writing from material</i></span></div><div class="dctx2">📋 <div class="zh">资料：沙爹｜马来西亚美食｜鸡肉或牛肉串｜用炭火烤｜配花生酱</div><div class="en">Material: satay | Malaysian food | chicken or beef skewers | grilled over charcoal | with peanut sauce</div></div><div class="dq2">❓ <div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh"><input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。它是用<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>做的，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。吃的时候，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">__ is __. It is made of __, __. When eating it, __. I __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>沙爹</mark>是著名的<mark>马来西亚美食</mark>。它是用<mark>鸡肉或牛肉串</mark>成的，放在<mark>炭火</mark>上烤得香喷喷。吃的时候，蘸上浓浓的<mark>花生酱</mark>，真是美味极了！我每次去夜市都一定会买沙爹。</div><div class="en"><mark>Satay</mark> is a famous <mark>Malaysian food</mark>: <mark>chicken or beef skewers</mark> <mark>grilled over charcoal</mark>. Dip it in thick <mark>peanut sauce</mark> – delicious! I always buy it at the night market.</div><div class="src">📗 S6 p.10 (丙组格式); 沙爹 extra</div></div></div><div class="drill" data-t="narr" data-id="r07bmix0"><div class="dhd"><span class="dtype">📚 丁组 记叙文（叙事） <i>Section 丁: narrative</i></span></div><div class="dctx2">📋 <div class="zh">题目：让我感动的一件事</div><div class="en">Title: Something that touched me</div></div><div class="dq2">❓ <div class="zh">写“经过”的一段：用上<mark>一句对话</mark>和<mark>一种心情</mark>。</div><div class="en">Write the middle: include one line of dialogue and one feeling.</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">那天，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（发生了什么）。<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（人物）<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（动作），说：“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。”听了这句话，我心里<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">That day, __. __ (who) __ (action), saying, &quot;__.&quot; Hearing this, I felt __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">那天，<mark>我发高烧，躺在床上动也动不了</mark>。妈妈<mark>整夜坐在床边，用湿毛巾为我敷额头</mark>，轻轻地说：“<mark>乖孩子，睡吧，妈妈在这里。</mark>”听了这句话，我心里<mark>暖暖的，眼泪忍不住流了下来</mark>。</div><div class="en">That day <mark>I had a high fever and couldn&#x27;t move</mark>. Mum <mark>sat by my bed all night, cooling my forehead with a wet towel</mark>, whispering, &quot;<mark>Sleep, darling, Mummy&#x27;s here.</mark>&quot; I felt <mark>warm inside and tears rolled down</mark>.</div><div class="src">📗 S9 p.76-77; S6 p.10</div></div></div><div class="drill" data-t="narr" data-id="r1rxq9m2"><div class="dhd"><span class="dtype">📚 丁组 记叙文（叙事） <i>Section 丁: narrative</i></span></div><div class="dctx2">📋 <div class="zh">题目：一次难忘的比赛</div><div class="en">Title: An unforgettable competition</div></div><div class="dq2">❓ <div class="zh">写结尾一段：<mark>感受＋启示＋首尾呼应</mark>（开头写的是“池水闪闪发亮”）。</div><div class="en">Write the ending: feeling + lesson + echo of the opening (which mentioned the sparkling pool).</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这次<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>让我明白了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。那<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，永远<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">This __ taught me __. That __ will forever __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这次<mark>比赛</mark>让我明白了<mark>只要不放弃，就能战胜自己</mark>。那<mark>闪闪发亮的池水</mark>，<mark>永远留在我的记忆里</mark>。</div><div class="en">This <mark>race</mark> taught me that <mark>if I don&#x27;t give up I can beat my fears</mark>. That <mark>sparkling pool</mark> will <mark>stay in my memory forever</mark>.</div><div class="src">📗 S9 p.77</div></div></div><div class="drill" data-t="person" data-id="r0vqbt0a"><div class="dhd"><span class="dtype">🧑‍🏫 丁组 写人作文 <i>Section 丁: describing a person</i></span></div><div class="dctx2">📋 <div class="zh">题目：我的妈妈</div><div class="en">Title: My mother</div></div><div class="dq2">❓ <div class="zh">写外貌和性格的开头一段（不要写“两只眼睛一个鼻子”）。</div><div class="en">Write an opening on looks and character (no &#x27;two eyes and a nose&#x27;).</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">我的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（特别的外貌）。她是一个<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的人，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">My __, __ (distinctive looks). She is __, __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">我的<mark>妈妈</mark>个子不高，<mark>一头短发，眼角有几道笑纹</mark>，一说话就笑眯眯的。她是一个<mark>勤劳又温柔</mark>的人，<mark>每天天还没亮就起床为我们准备早餐</mark>。</div><div class="en">My <mark>mum</mark> is short, with <mark>cropped hair and laugh lines</mark>, always smiling. She is <mark>hard-working and gentle</mark>, <mark>up before dawn every day to make our breakfast</mark>.</div><div class="src">📗 S9 p.36-37</div></div></div><div class="drill" data-t="explain" data-id="r1waus9i"><div class="dhd"><span class="dtype">🧭 说明文（把事物／事理说明白） <i>Explanatory writing</i></span></div><div class="dctx2">📋 <div class="zh">题目：我的书包</div><div class="en">Title: My school bag</div></div><div class="dq2">❓ <div class="zh">用“<mark>总—分—总</mark>”写一段。</div><div class="en">Write a general–specific–general paragraph.</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh"><input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>是我的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。（总）它的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。（分）有了它，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。（总）</div><div class="en">__ is my __. (general) Its __, __, __. (specific) With it, __. (general)</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>我的书包是我的好帮手</mark>。（总）它的<mark>前袋放文具</mark>，<mark>中间放课本</mark>，<mark>侧袋放水壶</mark>。（分）有了它，<mark>我上学方便多了</mark>。（总）</div><div class="en"><mark>My bag is my great helper.</mark> (general) <mark>Front pocket: stationery; middle: books; side: water bottle.</mark> (specific) With it, <mark>school is much easier</mark>. (general)</div><div class="src">📗 S9 p.114-115</div></div></div></div><div class="sblk"><h3 class="sh">🖼️ 看图·读资料 <span class="en">Reading a picture &amp; material boxes (丙组 style)</span></h3><p class="hint2">华文 UASA 试卷没有表格、图表或告示题；最接近的是<mark>丙组的看图／供料作文</mark>（图片＋资料框）。这里只做这一种。 <span class="en">The 华文 UASA papers have no table, graph or notice questions; the closest is <mark>Section 丙&#x27;s picture / material writing</mark> (a picture with keyword boxes). Only that kind is practised here.</span></p><div class="dset" data-u="5"><div class="dtitle">🖼️ 供料作文：学校食堂 <span class="en">Writing from material: the school canteen</span></div><div class="dctx"><div class="zh">丙组的样子：中间是主题，四周是资料框。先看懂每个资料，再回答。</div><div class="en">Section 丙 style: topic in the middle, keyword boxes around it.</div></div><div class="dpic" role="img" aria-label="The school canteen"><div class="kb"><b class="zh">干净整齐</b><span class="en">clean and tidy</span></div><div class="kb"><b class="zh">食物种类多</b><span class="en">many kinds of food</span></div><div class="kc"><div class="ki">🍱</div><b class="zh">学校食堂</b><span class="en">The school canteen</span></div><div class="kb"><b class="zh">价钱公道</b><span class="en">fair prices</span></div><div class="kb"><b class="zh">排队买食物</b><span class="en">queue to buy food</span></div></div><div class="src">📗 S6 p.10; S8 p.7 (丙组格式); S9 p.114 (总—分—总) — 原创资料 original material</div><div class="dq" data-a="0" data-id="d14529ya"><div class="dqn">(a) <span class="tag2">选择 MCQ</span></div><div class="zh">写这段短文，哪一个<mark>开头</mark>最好？</div><div class="en">Which opening is best?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">我们学校的食堂又干净又整齐。</span><span class="en">Our school canteen is clean and tidy.</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">食堂。</span><span class="en">Canteen.</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">今天我很饿。</span><span class="en">Today I&#x27;m hungry.</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">食堂的价钱是什么？</span><span class="en">What&#x27;s the canteen&#x27;s price?</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">A 开门见山点出主题，还用上了第一个资料；B 不成句子，C 离题，D 问得不通顺。</div><div class="en">A states the topic and uses the first point; B isn&#x27;t a sentence, C is off-topic, D is muddled.</div></div></div><div class="dq" data-a="1" data-id="d0x0j3ml"><div class="dqn">(b) <span class="tag2">选择 MCQ</span></div><div class="zh">哪一句<mark>结尾</mark>最好？</div><div class="en">Which ending is best?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">食堂。好。</span><span class="en">Canteen. Good.</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">我很喜欢我们学校的食堂，也会好好爱护它。</span><span class="en">I love our canteen and will look after it.</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">明天会下雨。</span><span class="en">It&#x27;ll rain tomorrow.</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">食物种类多。</span><span class="en">Many kinds of food.</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">B 写出感受和行动，结尾完整；D 只是重复资料。</div><div class="en">B gives a feeling and an action; D just repeats a point.</div></div></div><div class="dq w"><div class="dqn">(c) <span class="tag2">【10 分 marks】</span></div><div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div><textarea class="dta" placeholder="写下你的答案 Write your answer"></textarea><div class="dcnt"></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">我们学校的食堂<mark>干净整齐</mark>。这里的<mark>食物种类多</mark>，有饭、面和水果，而且<mark>价钱公道</mark>。休息时，同学们都<mark>排队买食物</mark>，一点也不乱。我很喜欢我们的食堂，也会好好爱护它。</div><div class="en">Our canteen is <mark>clean and tidy</mark>. There are <mark>many kinds of food</mark> – rice, noodles, fruit – at <mark>fair prices</mark>. At break everyone <mark>queues</mark> in order. I love our canteen and will look after it.</div><div class="kwcs">🔑 <span class="kwc"><b class="zh">干净整齐</b><span class="en">clean and tidy</span></span><span class="kwc"><b class="zh">种类多</b><span class="en">many kinds</span></span><span class="kwc"><b class="zh">价钱公道</b><span class="en">fair prices</span></span><span class="kwc"><b class="zh">排队</b><span class="en">queue</span></span><span class="kwc"><b class="zh">开头＋结尾</b><span class="en">opening + closing</span></span></div></div></div></div></div><div class="slinks"><a class="btn" href="skills.html">📘 全部题型和作文模板 All question types &amp; essay templates</a> <a class="btn alt" href="mistakes.html">🔁 我的错题本 My mistakes</a> <a class="btn alt" href="exam-unit05.html">📝 单元考试练习 Unit exam practice</a></div></div>
+<div id="quiz" class="pane" data-exam-zh-scope><div id="qarea"></div></div>
+<div id="score" class="pane" data-exam-zh-scope><div class="cov sbcov"><div class="covr"><span class="covb" style="--cc:#2e9e5b">🟢 年中考试 <span class="en">Mid-year exam</span></span><span class="covb" style="--cc:#c0392b">🔴 年终考试 UASA <span class="en">Year-end UASA</span></span></div><div class="zh">单元5会在<mark>年中考试</mark>和<mark>年终考试 UASA</mark> 出现。</div><div class="en">Unit 5 is tested in the <mark>mid-year exam</mark> and the <mark>year-end UASA</mark>.</div><div class="src">📗 写作技巧：每次考试的丙组（供料作文）和丁组（作文）都要用。</div></div><div class="sblk"><h3 class="sh">🌟 好词好句·答题用语 <span class="en">Model phrases &amp; answer words</span></h3><p class="hint2">黄色的词句是拿分的用语，写答案和作文时用上它们。 <span class="en">The highlighted words and phrases earn marks – use them in answers and compositions.</span></p><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>开头</mark>的好方法：一句话吸引读者</div><div class="en">Strong openings</div></div><div class="kwcs"><span class="kwc"><b class="zh">开门见山</b><span class="en">straight to the point</span></span><span class="kwc"><b class="zh">环境描写</b><span class="en">setting description</span></span><span class="kwc"><b class="zh">对话开头</b><span class="en">open with dialogue</span></span><span class="kwc"><b class="zh">倒叙</b><span class="en">flashback</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">“第三道，周凯琪！”广播一响，我的心就怦怦直跳。（<mark>对话开头</mark>）／ 在我的成长路上，有一件事令我十分感动。（<mark>开门见山</mark>）</div><div class="en">&quot;Lane three, Zhou Kaiqi!&quot; – my heart pounded. (<mark>dialogue</mark>) / On my road of growing up, one event touched me deeply. (<mark>straight in</mark>)</div></div><div class="kwsrc src">📗 S9 p.36, p.77</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>结尾</mark>的好方法：感受＋启示＋首尾呼应</div><div class="en">Strong endings</div></div><div class="kwcs"><span class="kwc"><b class="zh">首尾呼应</b><span class="en">beginning and end echo</span></span><span class="kwc"><b class="zh">点题</b><span class="en">state the theme</span></span><span class="kwc"><b class="zh">启示</b><span class="en">lesson</span></span><span class="kwc"><b class="zh">永远留在我的记忆里</b><span class="en">stays in my memory forever</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">那闪闪发亮的池水，<mark>永远留在我的记忆里</mark>。这次比赛让我明白：只要坚持，就能战胜自己。（<mark>首尾呼应</mark>＋<mark>启示</mark>）</div><div class="en">That sparkling pool <mark>will stay in my memory forever</mark>. The race taught me that persistence beats fear. (<mark>echo</mark> + <mark>lesson</mark>)</div></div><div class="kwsrc src">📗 S9 p.36, p.77</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>热闹的场面</mark>（逛菜市、夜市、商场）</div><div class="en">Phrases for busy places</div></div><div class="kwcs"><span class="kwc"><b class="zh">人山人海</b><span class="en">a sea of people</span></span><span class="kwc"><b class="zh">水泄不通</b><span class="en">packed tight</span></span><span class="kwc"><b class="zh">此起彼落</b><span class="en">rising one after another</span></span><span class="kwc"><b class="zh">琳琅满目</b><span class="en">a dazzling array</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">周末的夜市<mark>人山人海</mark>，窄窄的通道挤得<mark>水泄不通</mark>；摊子上的货品<mark>琳琅满目</mark>，小贩的叫卖声<mark>此起彼落</mark>。</div><div class="en">The weekend night market is <mark>人山人海</mark>, the lanes <mark>水泄不通</mark>; stalls are <mark>琳琅满目</mark> and hawkers&#x27; cries rise <mark>此起彼落</mark>.</div></div><div class="kwsrc src">📗 S8 p.10 (model)</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>心情</mark>：紧张、高兴、舍不得</div><div class="en">Feeling phrases</div></div><div class="kwcs"><span class="kwc"><b class="zh">忐忑不安</b><span class="en">anxious</span></span><span class="kwc"><b class="zh">欣喜若狂</b><span class="en">wild with joy</span></span><span class="kwc"><b class="zh">依依不舍</b><span class="en">reluctant to part</span></span><span class="kwc"><b class="zh">迫不及待</b><span class="en">can&#x27;t wait</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">拿到成绩单前，我<mark>忐忑不安</mark>；看到全A，我<mark>欣喜若狂</mark>，<mark>迫不及待</mark>地跑回家告诉妈妈。</div><div class="en">Before the report card I was <mark>忐忑不安</mark>; seeing straight As I was <mark>欣喜若狂</mark> and ran home <mark>迫不及待</mark> to tell Mum.</div></div><div class="kwsrc src">📗 S6 p.15 (model); S5 p.2</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>五感描写</mark>：让文章“看得见、听得到、闻得着”</div><div class="en">Five-senses description</div></div><div class="kwcs"><span class="kwc"><b class="zh">映入眼帘</b><span class="en">come into view</span></span><span class="kwc"><b class="zh">清脆</b><span class="en">clear and crisp</span></span><span class="kwc"><b class="zh">和煦</b><span class="en">warm and gentle</span></span><span class="kwc"><b class="zh">宛如</b><span class="en">just like</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">一走进公园，五颜六色的花朵便<mark>映入眼帘</mark>；<mark>和煦</mark>的阳光照在身上，树上传来<mark>清脆</mark>的鸟叫声，<mark>宛如</mark>一首交响曲。</div><div class="en">Entering the park, bright flowers <mark>映入眼帘</mark>; <mark>和煦</mark> sun on my skin, <mark>清脆</mark> birdsong above, <mark>宛如</mark> a symphony.</div></div><div class="kwsrc src">📗 S9 p.77; S8 p.10 (model)</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">丙组<mark>连接词</mark>：把资料连成段</div><div class="en">Linkers for Section 丙</div></div><div class="kwcs"><span class="kwc"><b class="zh">首先</b><span class="en">first</span></span><span class="kwc"><b class="zh">此外</b><span class="en">besides</span></span><span class="kwc"><b class="zh">因此</b><span class="en">therefore</span></span><span class="kwc"><b class="zh">总之</b><span class="en">in short</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh"><mark>首先</mark>，犀鸟是砂拉越的州鸟；<mark>此外</mark>，它爱吃果实，<mark>因此</mark>能传播种子。<mark>总之</mark>，我们要保护它。</div><div class="en"><mark>First</mark>, the hornbill is Sarawak&#x27;s bird; <mark>besides</mark>, it eats fruit, <mark>therefore</mark> spreads seeds. <mark>In short</mark>, protect it.</div></div><div class="kwsrc src">📗 S9 p.115; S6 p.10</div></div></div><div class="sblk"><h3 class="sh">✍️ 题型练习 <span class="en">Question-type drills (UASA 乙组 / 丙组 / 丁组)</span></h3><p class="hint2">先自己填模板的空格，再看参考答案对照。 <a href="skills.html">📘 每种题型怎样写 How to answer each type</a> <span class="en">Fill the template yourself first, then compare with the model answer.</span></p><div class="drill" data-t="para" data-id="r06ao47s"><div class="dhd"><span class="dtype">📝 丙组 供料作文（≥40字） <i>Section 丙: writing from material</i></span></div><div class="dctx2">📋 <div class="zh">资料：榴梿｜果王｜外壳有尖刺｜果肉香甜｜六、七月上市</div><div class="en">Material: durian | king of fruits | spiky husk | sweet flesh | in season June–July</div></div><div class="dq2">❓ <div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh"><input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>被称为“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>”。它的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。每年<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">__ is called &#x27;__&#x27;. Its __, __. Every year __, __. I __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>榴梿</mark>被称为“<mark>果王</mark>”。它的<mark>外壳长满尖刺</mark>，可是里面的<mark>果肉香甜可口</mark>。每年<mark>六、七月</mark>，榴梿<mark>大量上市</mark>，大家都抢着买。我最爱吃香喷喷的榴梿了！</div><div class="en">The <mark>durian</mark> is called the &#x27;<mark>king of fruits</mark>&#x27;. Its <mark>husk is covered in spikes</mark> but the <mark>flesh is sweet</mark>. Every <mark>June and July</mark> it <mark>floods the market</mark>. I love it!</div><div class="src">📗 S6 p.10; S8 p.7 (丙组格式); 榴梿 extra</div></div></div><div class="drill" data-t="para" data-id="r0kr7ft4"><div class="dhd"><span class="dtype">📝 丙组 供料作文（≥40字） <i>Section 丙: writing from material</i></span></div><div class="dctx2">📋 <div class="zh">资料：沙爹｜马来西亚美食｜鸡肉或牛肉串｜用炭火烤｜配花生酱</div><div class="en">Material: satay | Malaysian food | chicken or beef skewers | grilled over charcoal | with peanut sauce</div></div><div class="dq2">❓ <div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh"><input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。它是用<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>做的，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。吃的时候，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">__ is __. It is made of __, __. When eating it, __. I __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>沙爹</mark>是著名的<mark>马来西亚美食</mark>。它是用<mark>鸡肉或牛肉串</mark>成的，放在<mark>炭火</mark>上烤得香喷喷。吃的时候，蘸上浓浓的<mark>花生酱</mark>，真是美味极了！我每次去夜市都一定会买沙爹。</div><div class="en"><mark>Satay</mark> is a famous <mark>Malaysian food</mark>: <mark>chicken or beef skewers</mark> <mark>grilled over charcoal</mark>. Dip it in thick <mark>peanut sauce</mark> – delicious! I always buy it at the night market.</div><div class="src">📗 S6 p.10 (丙组格式); 沙爹 extra</div></div></div><div class="drill" data-t="narr" data-id="r07bmix0"><div class="dhd"><span class="dtype">📚 丁组 记叙文（叙事） <i>Section 丁: narrative</i></span></div><div class="dctx2">📋 <div class="zh">题目：让我感动的一件事</div><div class="en">Title: Something that touched me</div></div><div class="dq2">❓ <div class="zh">写“经过”的一段：用上<mark>一句对话</mark>和<mark>一种心情</mark>。</div><div class="en">Write the middle: include one line of dialogue and one feeling.</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">那天，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（发生了什么）。<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（人物）<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（动作），说：“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。”听了这句话，我心里<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">That day, __. __ (who) __ (action), saying, &quot;__.&quot; Hearing this, I felt __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">那天，<mark>我发高烧，躺在床上动也动不了</mark>。妈妈<mark>整夜坐在床边，用湿毛巾为我敷额头</mark>，轻轻地说：“<mark>乖孩子，睡吧，妈妈在这里。</mark>”听了这句话，我心里<mark>暖暖的，眼泪忍不住流了下来</mark>。</div><div class="en">That day <mark>I had a high fever and couldn&#x27;t move</mark>. Mum <mark>sat by my bed all night, cooling my forehead with a wet towel</mark>, whispering, &quot;<mark>Sleep, darling, Mummy&#x27;s here.</mark>&quot; I felt <mark>warm inside and tears rolled down</mark>.</div><div class="src">📗 S9 p.76-77; S6 p.10</div></div></div><div class="drill" data-t="narr" data-id="r1rxq9m2"><div class="dhd"><span class="dtype">📚 丁组 记叙文（叙事） <i>Section 丁: narrative</i></span></div><div class="dctx2">📋 <div class="zh">题目：一次难忘的比赛</div><div class="en">Title: An unforgettable competition</div></div><div class="dq2">❓ <div class="zh">写结尾一段：<mark>感受＋启示＋首尾呼应</mark>（开头写的是“池水闪闪发亮”）。</div><div class="en">Write the ending: feeling + lesson + echo of the opening (which mentioned the sparkling pool).</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这次<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>让我明白了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。那<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，永远<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">This __ taught me __. That __ will forever __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这次<mark>比赛</mark>让我明白了<mark>只要不放弃，就能战胜自己</mark>。那<mark>闪闪发亮的池水</mark>，<mark>永远留在我的记忆里</mark>。</div><div class="en">This <mark>race</mark> taught me that <mark>if I don&#x27;t give up I can beat my fears</mark>. That <mark>sparkling pool</mark> will <mark>stay in my memory forever</mark>.</div><div class="src">📗 S9 p.77</div></div></div><div class="drill" data-t="person" data-id="r0vqbt0a"><div class="dhd"><span class="dtype">🧑‍🏫 丁组 写人作文 <i>Section 丁: describing a person</i></span></div><div class="dctx2">📋 <div class="zh">题目：我的妈妈</div><div class="en">Title: My mother</div></div><div class="dq2">❓ <div class="zh">写外貌和性格的开头一段（不要写“两只眼睛一个鼻子”）。</div><div class="en">Write an opening on looks and character (no &#x27;two eyes and a nose&#x27;).</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">我的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（特别的外貌）。她是一个<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的人，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">My __, __ (distinctive looks). She is __, __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">我的<mark>妈妈</mark>个子不高，<mark>一头短发，眼角有几道笑纹</mark>，一说话就笑眯眯的。她是一个<mark>勤劳又温柔</mark>的人，<mark>每天天还没亮就起床为我们准备早餐</mark>。</div><div class="en">My <mark>mum</mark> is short, with <mark>cropped hair and laugh lines</mark>, always smiling. She is <mark>hard-working and gentle</mark>, <mark>up before dawn every day to make our breakfast</mark>.</div><div class="src">📗 S9 p.36-37</div></div></div><div class="drill" data-t="explain" data-id="r1waus9i"><div class="dhd"><span class="dtype">🧭 说明文（把事物／事理说明白） <i>Explanatory writing</i></span></div><div class="dctx2">📋 <div class="zh">题目：我的书包</div><div class="en">Title: My school bag</div></div><div class="dq2">❓ <div class="zh">用“<mark>总—分—总</mark>”写一段。</div><div class="en">Write a general–specific–general paragraph.</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh"><input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>是我的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。（总）它的<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。（分）有了它，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。（总）</div><div class="en">__ is my __. (general) Its __, __, __. (specific) With it, __. (general)</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>我的书包是我的好帮手</mark>。（总）它的<mark>前袋放文具</mark>，<mark>中间放课本</mark>，<mark>侧袋放水壶</mark>。（分）有了它，<mark>我上学方便多了</mark>。（总）</div><div class="en"><mark>My bag is my great helper.</mark> (general) <mark>Front pocket: stationery; middle: books; side: water bottle.</mark> (specific) With it, <mark>school is much easier</mark>. (general)</div><div class="src">📗 S9 p.114-115</div></div></div></div><div class="sblk"><h3 class="sh">🖼️ 看图·读资料 <span class="en">Reading a picture &amp; material boxes (丙组 style)</span></h3><p class="hint2">华文 UASA 试卷没有表格、图表或告示题；最接近的是<mark>丙组的看图／供料作文</mark>（图片＋资料框）。这里只做这一种。 <span class="en">The 华文 UASA papers have no table, graph or notice questions; the closest is <mark>Section 丙&#x27;s picture / material writing</mark> (a picture with keyword boxes). Only that kind is practised here.</span></p><div class="dset" data-u="5"><div class="dtitle">🖼️ 供料作文：学校食堂 <span class="en">Writing from material: the school canteen</span></div><div class="dctx"><div class="zh">丙组的样子：中间是主题，四周是资料框。先看懂每个资料，再回答。</div><div class="en">Section 丙 style: topic in the middle, keyword boxes around it.</div></div><div class="dpic" role="img" aria-label="The school canteen"><div class="kb"><b class="zh">干净整齐</b><span class="en">clean and tidy</span></div><div class="kb"><b class="zh">食物种类多</b><span class="en">many kinds of food</span></div><div class="kc"><div class="ki">🍱</div><b class="zh">学校食堂</b><span class="en">The school canteen</span></div><div class="kb"><b class="zh">价钱公道</b><span class="en">fair prices</span></div><div class="kb"><b class="zh">排队买食物</b><span class="en">queue to buy food</span></div></div><div class="src">📗 S6 p.10; S8 p.7 (丙组格式); S9 p.114 (总—分—总) — 原创资料 original material</div><div class="dq" data-a="0" data-id="d14529ya"><div class="dqn">(a) <span class="tag2">选择 MCQ</span></div><div class="zh">写这段短文，哪一个<mark>开头</mark>最好？</div><div class="en">Which opening is best?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">我们学校的食堂又干净又整齐。</span><span class="en">Our school canteen is clean and tidy.</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">食堂。</span><span class="en">Canteen.</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">今天我很饿。</span><span class="en">Today I&#x27;m hungry.</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">食堂的价钱是什么？</span><span class="en">What&#x27;s the canteen&#x27;s price?</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">A 开门见山点出主题，还用上了第一个资料；B 不成句子，C 离题，D 问得不通顺。</div><div class="en">A states the topic and uses the first point; B isn&#x27;t a sentence, C is off-topic, D is muddled.</div></div></div><div class="dq" data-a="1" data-id="d0x0j3ml"><div class="dqn">(b) <span class="tag2">选择 MCQ</span></div><div class="zh">哪一句<mark>结尾</mark>最好？</div><div class="en">Which ending is best?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">食堂。好。</span><span class="en">Canteen. Good.</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">我很喜欢我们学校的食堂，也会好好爱护它。</span><span class="en">I love our canteen and will look after it.</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">明天会下雨。</span><span class="en">It&#x27;ll rain tomorrow.</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">食物种类多。</span><span class="en">Many kinds of food.</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">B 写出感受和行动，结尾完整；D 只是重复资料。</div><div class="en">B gives a feeling and an action; D just repeats a point.</div></div></div><div class="dq w"><div class="dqn">(c) <span class="tag2">【10 分 marks】</span></div><div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div><textarea class="dta" placeholder="写下你的答案 Write your answer"></textarea><div class="dcnt"></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">我们学校的食堂<mark>干净整齐</mark>。这里的<mark>食物种类多</mark>，有饭、面和水果，而且<mark>价钱公道</mark>。休息时，同学们都<mark>排队买食物</mark>，一点也不乱。我很喜欢我们的食堂，也会好好爱护它。</div><div class="en">Our canteen is <mark>clean and tidy</mark>. There are <mark>many kinds of food</mark> – rice, noodles, fruit – at <mark>fair prices</mark>. At break everyone <mark>queues</mark> in order. I love our canteen and will look after it.</div><div class="kwcs">🔑 <span class="kwc"><b class="zh">干净整齐</b><span class="en">clean and tidy</span></span><span class="kwc"><b class="zh">种类多</b><span class="en">many kinds</span></span><span class="kwc"><b class="zh">价钱公道</b><span class="en">fair prices</span></span><span class="kwc"><b class="zh">排队</b><span class="en">queue</span></span><span class="kwc"><b class="zh">开头＋结尾</b><span class="en">opening + closing</span></span></div></div></div></div></div><div class="slinks"><a class="btn" href="skills.html">📘 全部题型和作文模板 All question types &amp; essay templates</a> <a class="btn alt" href="mistakes.html">🔁 我的错题本 My mistakes</a> <a class="btn alt" href="exam-unit05.html">📝 单元考试练习 Unit exam practice</a></div></div>
 <div id="summary" class="pane"><div class="sum"><div class="sumh">📄 单元 5 总结：写作：供料作文与命题作文 <span class="en">Unit 5 one-page summary: Composition: Guided and Free Writing</span></div><div class="summm"><svg class="dg" viewBox="0 0 1340 1430" role="img" aria-label="思维导图 mind map: 写作：供料作文与命题作文" xmlns="http://www.w3.org/2000/svg"><defs>
 <marker id="ak212" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker>
 <marker id="ar212" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9362b"/></marker>
@@ -1342,6 +1371,261 @@ window.__vwl['u5b']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get
   svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
 
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+
+<script id="cz-exam-local">
+(function(){
+ 'use strict';
+ var SCOPE='[data-exam-zh-scope]';
+ var on=true;
+ try{on=localStorage.getItem('ks:_exam-zh')!=='0';}catch(e){}
+ var scopes=[].slice.call(document.querySelectorAll(SCOPE));
+ var TONE=/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i;
+ var WORD=/[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+/g;
+ var NEUTRAL=/^(na|ya|nga|wa|Rumah|Ibu)$/;
+ function scoped(e){return !!(e&&e.closest&&e.closest(SCOPE));}
+
+ // Pinyin is Chinese pronunciation, not an English translation. Keep it readable.
+ function isPinyin(w,t,p){
+   if(TONE.test(w))return true;
+   if(NEUTRAL.test(w)){
+     if(p.closest('.zh'))return true;
+     if(p.closest('.expl,.fb')&&/[\u3400-\u9fff]/.test(t))return true;
+   }
+   return false;
+ }
+ function protectPinyin(){
+   scopes.forEach(function(scope){
+     var w=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT),list=[],n;
+     while((n=w.nextNode())){
+       var p=n.parentElement,t=n.nodeValue;
+       if(!p||!t)continue;
+       if(p.closest('script,style,noscript,textarea,svg,.en,#ks-ez,#kv-bar,.kv-b,.ks-auth,[data-ez-skip],.ks-ez-g'))continue;
+       WORD.lastIndex=0;
+       var m;
+       while((m=WORD.exec(t))){if(isPinyin(m[0],t,p)){list.push(n);break;}}
+     }
+     list.forEach(function(n){
+       var t=n.nodeValue,p=n.parentElement,frag=document.createDocumentFragment(),last=0,m;
+       WORD.lastIndex=0;
+       while((m=WORD.exec(t))){
+         if(!isPinyin(m[0],t,p))continue;
+         if(m.index>last)frag.appendChild(document.createTextNode(t.slice(last,m.index)));
+         var s=document.createElement('span');s.className='cz-pinyin';s.setAttribute('data-ez-skip','');
+         s.textContent=m[0];frag.appendChild(s);last=m.index+m[0].length;
+       }
+       if(last<t.length)frag.appendChild(document.createTextNode(t.slice(last)));
+       p.replaceChild(frag,n);
+     });
+   });
+ }
+
+ // Native select options cannot display a separately blurred part of their text.
+ var data=null;
+ try{data=JSON.parse(document.getElementById('data').textContent);}catch(e){}
+ function setText(e,v){if(e.textContent!==v)e.textContent=v;}
+ function forms(){
+   document.querySelectorAll('#qarea table.mt').forEach(function(table){
+     if(!scoped(table)||!data)return;
+     var box=table.closest('.qbox');
+     var q=box&&data.quiz[+box.getAttribute('data-qi')];
+     if(!q||q.t!=='match')return;
+     table.querySelectorAll('select option').forEach(function(o){
+       var z,e;
+       if(o.value===''){z='— 选择';e='choose';}
+       else{
+         var pr=q.p[+o.value];if(!pr)return;
+         z=String(pr[2]);e=String(pr[3]==null?'':pr[3]);
+       }
+       var original=o.value===''?'— 选择 choose —':z+' '+e;
+       setText(o,on?z:original);
+     });
+     var help=box.nextElementSibling;
+     if(!help||!help.classList.contains('cz-match')){
+       help=document.createElement('div');help.className='cz-match';help.setAttribute('data-novoice','');
+       var title=document.createElement('div');title.textContent='选择的英文意思';help.appendChild(title);
+       var first=table.querySelector('select');
+       [].slice.call(first.querySelectorAll('option')).forEach(function(o){
+         if(o.value==='')return;
+         var pr=q.p[+o.value];if(!pr||!pr[3])return;
+         var row=document.createElement('div');row.className='cz-match-row';
+         var z=document.createElement('span');z.textContent=String(pr[2]);
+         var en=document.createElement('span');en.className='en';en.textContent=String(pr[3]);
+         row.appendChild(z);row.appendChild(en);help.appendChild(row);
+       });
+       box.parentNode.insertBefore(help,box.nextSibling);
+     }
+     if(help.hidden===on)help.hidden=!on;
+   });
+
+   // Textarea placeholders cannot be blurred; show their English on a separate line.
+   document.querySelectorAll('#score textarea[placeholder]').forEach(function(ta){
+     if(!ta.hasAttribute('data-cz-original')){
+       var original=ta.getAttribute('placeholder')||'';
+       var m=original.match(/^(.*?[\u3400-\u9fff])\s+([A-Za-z].*)$/);
+       if(!m)return;
+       ta.setAttribute('data-cz-original',original);
+       ta.setAttribute('data-cz-zh',m[1]);
+       var h=document.createElement('div');h.className='en cz-ph';h.setAttribute('data-novoice','');
+       h.textContent=m[2];ta.parentNode.insertBefore(h,ta.nextSibling);
+     }
+     var ph=on?ta.getAttribute('data-cz-zh'):ta.getAttribute('data-cz-original');
+     if(ta.getAttribute('placeholder')!==ph)ta.setAttribute('placeholder',ph);
+     var hint=ta.nextElementSibling;
+     if(hint&&hint.classList.contains('cz-ph')&&hint.hidden===on)hint.hidden=!on;
+   });
+ }
+ function prepare(){protectPinyin();forms();}
+ prepare();
+ // Registered before the deferred shared sync.js, so new content is prepared before it is blurred.
+ new MutationObserver(function(ms){
+   if(ms.some(function(m){return scoped(m.target.nodeType===1?m.target:m.target.parentElement);}))prepare();
+ }).observe(document.body,{childList:true,subtree:true});
+ window.addEventListener('ks-exam-zh',function(ev){on=!!(ev.detail&&ev.detail.on);prepare();});
+ document.addEventListener('DOMContentLoaded',function(){
+   if(window.KS&&KS.examZh)on=KS.examZh.isOn();
+   prepare();
+ });
+
+ // Preserve original voice text and clip IDs: shared gloss wrappers split mixed text.
+ // Restore the original text structure only for the synchronous extraction, then put the wrappers back.
+ var suspended=false;
+ function suspend(area){
+   if(suspended)return function(){};
+   suspended=true;
+   var saved=[],helpers=[];
+   var parents=[],seen=new Set();
+   (area||document).querySelectorAll(area?'.ks-ez-g,.cz-pinyin':'[data-exam-zh-scope] .ks-ez-g,[data-exam-zh-scope] .cz-pinyin').forEach(function(e){
+     if(e.hasAttribute('data-ks-ez-self'))return;
+     if(e.tagName!=='SPAN')return;
+     var p=e.parentNode;
+     if(p&&!seen.has(p)){seen.add(p);parents.push(p);}
+   });
+   function split(n){
+     return n.nodeType===1&&n.tagName==='SPAN'&&!n.hasAttribute('data-ks-ez-self')&&n.classList&&
+       (n.classList.contains('ks-ez-g')||n.classList.contains('cz-pinyin'));
+   }
+   parents.forEach(function(p){
+     var nodes=[].slice.call(p.childNodes),i=0;
+     while(i<nodes.length){
+       if(!(nodes[i].nodeType===3||split(nodes[i]))){i++;continue;}
+       var j=i,has=false,t='';
+       while(j<nodes.length&&(nodes[j].nodeType===3||split(nodes[j]))){
+         if(split(nodes[j]))has=true;
+         t+=nodes[j].textContent;j++;
+       }
+       if(has){
+         var group=nodes.slice(i,j),merged=document.createTextNode(t);
+         p.insertBefore(merged,group[0]);
+         group.forEach(function(n){p.removeChild(n);});
+         saved.push({p:p,merged:merged,group:group});
+       }
+       i=j;
+     }
+   });
+   (area||document).querySelectorAll(area?'.cz-ph,.cz-match':'[data-exam-zh-scope] .cz-ph,[data-exam-zh-scope] .cz-match').forEach(function(e){
+     helpers.push({e:e,p:e.parentNode,next:e.nextSibling});e.parentNode.removeChild(e);
+   });
+   return function resume(){
+     try{
+       // Restore the original wrappers before reinserting helper lines.
+       saved.reverse().forEach(function(x){
+         if(x.merged.parentNode!==x.p)return;
+         x.group.forEach(function(n){x.p.insertBefore(n,x.merged);});
+         x.p.removeChild(x.merged);
+       });
+       helpers.reverse().forEach(function(h){
+         var next=h.next&&h.next.parentNode===h.p?h.next:null;
+         if(!next&&h.next){
+           for(var k=0;k<saved.length;k++){
+             if(saved[k].merged===h.next&&saved[k].p===h.p){next=saved[k].group[0];break;}
+           }
+         }
+         h.p.insertBefore(h.e,next&&next.parentNode===h.p?next:null);
+       });
+     }finally{suspended=false;}
+   };
+ }
+ window.addEventListener('click',function(ev){
+   var t=ev.target,b=t&&t.closest?t.closest('.kv-b'):null;
+   if(!b||!scoped(b))return;
+   var resume=suspend(b.parentElement),done=false;
+   function finish(){if(!done){done=true;resume();}}
+   // Voice buttons stop propagation, but other listeners on the same button still run.
+   b.addEventListener('click',finish,{once:true});
+   setTimeout(function(){b.removeEventListener('click',finish);finish();},0);
+ },true);
+ function wrapVoiceAPI(){
+   if(!window.KSV||KSV.__czOriginal)return;
+   var api=KSV;
+   ['extract','info','collect','attach'].forEach(function(name){
+     var fn=api[name];if(typeof fn!=='function')return;
+     api[name]=function(){
+       var resume=suspend();
+       try{return fn.apply(api,arguments);}finally{resume();}
+     };
+   });
+   api.__czOriginal=true;
+ }
+ Object.defineProperty(window,'KSV',{configurable:true,set:function(v){
+   Object.defineProperty(window,'KSV',{configurable:true,writable:true,value:v});
+   wrapVoiceAPI();
+ }});
+ document.addEventListener('DOMContentLoaded',wrapVoiceAPI);
+ window.addEventListener('load',wrapVoiceAPI);
+
+ // Control buttons act on the first tap. Answer choices: a first tap on blurred English only reveals it.
+ window.addEventListener('click',function(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest||!KS.examZh.applies(t))return;
+   var e=t.closest('.ks-ez-g')||t.closest('.en');
+   if(!e||e.classList.contains('ks-ez-show'))return;
+   var b=e.closest('button');
+   if(!b||b.disabled||b.closest('#ks-ez,#kv-bar,.kv-b'))return;
+   if(b.matches('.op,.opt,.ord,[data-k]'))return;
+   e.classList.add('ks-ez-show');
+   function restore(){
+     e.classList.remove('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文已模糊，按 Enter 显示 Blurred English, press Enter to show');
+   }
+   window.addEventListener('click',function done(){
+     window.removeEventListener('click',done,false);
+     restore();
+   },false);
+   setTimeout(restore,0);
+ },true);
+
+ // Score drills are all on one tab. Moving to another drill re-blurs English.
+ var AREA='.drill,.dq,.dctx';
+ function topArea(e){
+   var a=e&&e.closest?e.closest(AREA):null;
+   while(a&&a.parentElement&&a.parentElement.closest(AREA))a=a.parentElement.closest(AREA);
+   return a;
+ }
+ function move(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest||!t.closest('#score'))return;
+   var a=topArea(t);if(!a)return;
+   var shown=[].slice.call(document.querySelectorAll('[data-exam-zh-scope] .ks-ez-show'));
+   var others=shown.filter(function(e){return topArea(e)!==a;});
+   if(!others.length)return;
+   var keep=shown.filter(function(e){return topArea(e)===a;});
+   KS.examZh.reblur();
+   keep.forEach(function(e){
+     e.classList.add('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文 English');
+   });
+ }
+ document.addEventListener('click',move,false);
+ document.addEventListener('focusin',move,false);
+ document.addEventListener('change',move,false);
+ document.addEventListener('click',function(ev){
+   var t=ev.target;if(!t||!t.closest)return;
+   var b=t.closest('#nq,#retry,#menu,.mode');
+   if(b&&scoped(b)&&window.KS&&KS.examZh&&KS.examZh.isOn())
+     setTimeout(function(){KS.examZh.reblur();},0);
+ },false);
 })();
 </script>
 </body></html>

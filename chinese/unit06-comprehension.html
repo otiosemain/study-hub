@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hans" data-exam-zh><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五年级华文 单元 6 理解与语文知识 · Std 5 Chinese Unit 6 Comprehension and Language Knowledge</title><link rel="stylesheet" href="../tokens.css"><style>
 :root{--c:#16a085;--bg:#fffaf0;--ink:#25303b;--en:#1a6f8f;--card:#fff}
 *{box-sizing:border-box}
@@ -345,7 +345,36 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
 
 /* Chinese: at 360px six 44px step dots + gaps (294px) are wider than the dots row; let them use the figure padding so nothing spills */
 @media (max-width:380px){.vwl .vwl-dots{margin-left:-4px;margin-right:-4px;gap:4px}}
-</style></head>
+</style><style id="matching-phone-layout">
+@media (max-width:600px){
+#qarea table.mt,#qarea table.mt tbody{display:block;width:100%;box-sizing:border-box;line-height:1.5}
+#qarea table.mt tr{display:block;width:100%;padding:8px 0;border-bottom:1px dashed #ddd;box-sizing:border-box}
+#qarea table.mt td{display:block;width:100%;min-width:0;padding:3px 0;border-bottom:0;box-sizing:border-box;overflow-wrap:anywhere}
+#qarea table.mt td:nth-child(2){display:none}
+#qarea table.mt select{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;box-sizing:border-box;font-size:16px;line-height:1.5}
+#qarea .q:has(> table.mt) #chk{min-width:44px;min-height:44px;max-width:100%}
+}
+</style>
+<style id="cz-exam-style">
+html.ks-ez-on [data-exam-zh-scope] button.opt{min-height:44px;min-width:44px;box-sizing:border-box}
+html.ks-ez-on [data-exam-zh-scope] button.op>.zh,
+html.ks-ez-on [data-exam-zh-scope] button.opt>.zh{display:flex;align-items:center;flex-wrap:wrap;min-height:44px;min-width:44px;max-width:100%;box-sizing:border-box;flex:1 1 auto;overflow-wrap:anywhere}
+html.ks-ez-on [data-exam-zh-scope] button.dop{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}
+html.ks-ez-on [data-exam-zh-scope] button.dop>.zh{flex:1 1 44px}
+html.ks-ez-on [data-exam-zh-scope] button.dop>.en{flex:0 0 100%}
+@media(min-width:601px){
+html.ks-ez-on #qarea table.mt{width:100%;table-layout:fixed}
+html.ks-ez-on #qarea table.mt td{overflow-wrap:anywhere}
+html.ks-ez-on #qarea table.mt td:first-child{width:42%}
+html.ks-ez-on #qarea table.mt td:nth-child(2){width:20px;padding-left:2px;padding-right:2px}
+html.ks-ez-on #qarea table.mt select{width:100%;max-width:100%;min-width:44px;min-height:44px;box-sizing:border-box}
+}
+.cz-ph{font-size:13.5px;color:var(--en);margin-top:3px}
+.cz-match{margin:8px 0;padding:8px 10px;border:1px dashed #cfd8e0;border-radius:10px;font-size:15px;overflow-wrap:anywhere}
+.cz-match .cz-match-row{margin:5px 0}
+.cz-match .en{display:block}
+</style>
+</head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit06-comprehension/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">🔎</span>单元 6：理解与语文知识<small>Unit 6: Comprehension and Language Knowledge</small></h1>
 <p>这个单元练<mark>甲组选择题</mark>和<mark>乙组理解文</mark>的答题方法，并总复习全年的<mark>语文知识</mark>：修辞、标点、关联词、多音字与变调、成语。<br><span class="en">This unit trains <mark>Section 甲 multiple choice</mark> and <mark>Section 乙 comprehension</mark> answers, and reviews the year&#x27;s <mark>language knowledge</mark>: figures of speech, punctuation, conjunctions, polyphones and tone changes, idioms.</span></p>
@@ -615,8 +644,8 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
  <div class="deckbar" style="justify-content:center"><button class="btn bad" id="again">↻ 再练 Again</button><button class="btn good" id="got">✔ 记得 Got it</button></div>
  <p class="hint">点卡片翻转（或按空格键）。 Click the card (or press Space) to flip.</p>
 </div>
-<div id="quiz" class="pane"><div id="qarea"></div></div>
-<div id="score" class="pane"><div class="cov sbcov"><div class="covr"><span class="covb" style="--cc:#2e9e5b">🟢 年中考试 <span class="en">Mid-year exam</span></span><span class="covb" style="--cc:#c0392b">🔴 年终考试 UASA <span class="en">Year-end UASA</span></span></div><div class="zh">单元6会在<mark>年中考试</mark>和<mark>年终考试 UASA</mark> 出现。</div><div class="en">Unit 6 is tested in the <mark>mid-year exam</mark> and the <mark>year-end UASA</mark>.</div><div class="src">📗 理解与语文知识：每次考试的甲组、乙组都要用。</div></div><div class="sblk"><h3 class="sh">🌟 好词好句·答题用语 <span class="en">Model phrases &amp; answer words</span></h3><p class="hint2">黄色的词句是拿分的用语，写答案和作文时用上它们。 <span class="en">The highlighted words and phrases earn marks – use them in answers and compositions.</span></p><div class="kwi"><div class="kwq">❓ <div class="zh">乙组<mark>找事实题</mark>的答题开头</div><div class="en">Openers for fact questions</div></div><div class="kwcs"><span class="kwc"><b class="zh">根据第……段</b><span class="en">according to paragraph …</span></span><span class="kwc"><b class="zh">用题目的话开头</b><span class="en">start with the question&#x27;s words</span></span><span class="kwc"><b class="zh">完整句子</b><span class="en">full sentence</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">问：小明为什么迟到？答：<mark>根据第二段</mark>，小明迟到<mark>是因为</mark>他在路上帮一位老婆婆过马路。</div><div class="en">Q: Why was Xiao Ming late? A: <mark>According to paragraph 2</mark>, he was late <mark>because</mark> he helped an old lady cross the road.</div></div><div class="kwsrc src">📗 S8 p.3-6; S6 p.5-9</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>看分数答题</mark>：2分、3分要几个要点？</div><div class="en">Answer by the marks</div></div><div class="kwcs"><span class="kwc"><b class="zh">因为……</b><span class="en">because …</span></span><span class="kwc"><b class="zh">而且……</b><span class="en">also …</span></span><span class="kwc"><b class="zh">此外……</b><span class="en">besides …</span></span><span class="kwc"><b class="zh">第一……第二……</b><span class="en">first … second …</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">（3分）河水变脏，<mark>因为</mark>工厂排污水；<mark>而且</mark>有人乱丢垃圾；<mark>此外</mark>，泥沙也被冲进河里。</div><div class="en">(3 marks) The river is dirty <mark>because</mark> of factory waste; <mark>also</mark> littering; <mark>besides</mark>, mud washing in.</div></div><div class="kwsrc src">📗 S8 p.3-6</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>人物性格题</mark>：性格词＋证据</div><div class="en">Character questions: trait + evidence</div></div><div class="kwcs"><span class="kwc"><b class="zh">有毅力</b><span class="en">persevering</span></span><span class="kwc"><b class="zh">乐于助人</b><span class="en">helpful</span></span><span class="kwc"><b class="zh">诚实守信</b><span class="en">honest</span></span><span class="kwc"><b class="zh">勇敢无私</b><span class="en">brave and selfless</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">他是一个<mark>有毅力</mark>的人，因为他屡次失败也不放弃，最后终于成功。</div><div class="en">He is <mark>有毅力</mark>, because he never gave up despite failing again and again, and finally succeeded.</div></div><div class="kwsrc src">📗 S9 p.146; S6 p.5-9</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>修辞作用</mark>的说法</div><div class="en">How to state a figure of speech&#x27;s effect</div></div><div class="kwcs"><span class="kwc"><b class="zh">形象生动</b><span class="en">vivid</span></span><span class="kwc"><b class="zh">亲切有趣</b><span class="en">warm and fun</span></span><span class="kwc"><b class="zh">突出特点</b><span class="en">highlights a feature</span></span><span class="kwc"><b class="zh">加强语气</b><span class="en">strengthens the tone</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">比喻：<mark>形象生动</mark>；拟人：<mark>亲切有趣</mark>；夸张：<mark>突出特点</mark>；反问：<mark>加强语气</mark>；排比：增强气势。</div><div class="en">Simile: <mark>vivid</mark>; personification: <mark>warm and fun</mark>; exaggeration: <mark>highlights a feature</mark>; rhetorical question: <mark>strengthens the tone</mark>; parallelism: adds force.</div></div><div class="kwsrc src">📗 S9 p.75, p.116</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>选成语</mark>：看对象、看褒贬</div><div class="en">Choosing an idiom</div></div><div class="kwcs"><span class="kwc"><b class="zh">脚踏实地</b><span class="en">down to earth</span></span><span class="kwc"><b class="zh">不知所措</b><span class="en">at a loss</span></span><span class="kwc"><b class="zh">真相大白</b><span class="en">truth comes out</span></span><span class="kwc"><b class="zh">德高望重</b><span class="en">highly respected</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">村长<mark>德高望重</mark>，大家都听他的话。经过调查，事情终于<mark>真相大白</mark>。</div><div class="en">The village head is <mark>德高望重</mark>, so all listen to him. After investigation the matter was <mark>真相大白</mark>.</div></div><div class="kwsrc src">📗 S5 p.2-4; S6 p.2</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>读音题</mark>：“一”“不”变调和多音字</div><div class="en">Tone changes and polyphones</div></div><div class="kwcs"><span class="kwc"><b class="zh">一定 yí</b><span class="en">yí before 4th tone</span></span><span class="kwc"><b class="zh">一天 yì</b><span class="en">yì before 1st/2nd/3rd</span></span><span class="kwc"><b class="zh">不对 bú</b><span class="en">bú before 4th tone</span></span><span class="kwc"><b class="zh">当作 dàng</b><span class="en">dàng = treat as</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh"><mark>一</mark>定（yí）、<mark>一</mark>天（yì）、第<mark>一</mark>（yī）；<mark>不</mark>对（bú）、<mark>不</mark>好（bù）；<mark>当</mark>时（dāng）、<mark>当</mark>作（dàng）。</div><div class="en"><mark>一</mark> reads yí before 4th tone, yì before others, yī alone; <mark>不</mark> reads bú before 4th tone; <mark>当</mark> is dāng (at that time) or dàng (treat as).</div></div><div class="kwsrc src">📗 S6 p.3; S9 p.68</div></div></div><div class="sblk"><h3 class="sh">✍️ 题型练习 <span class="en">Question-type drills (UASA 乙组 / 丙组 / 丁组)</span></h3><p class="hint2">先自己填模板的空格，再看参考答案对照。 <a href="skills.html">📘 每种题型怎样写 How to answer each type</a> <span class="en">Fill the template yourself first, then compare with the model answer.</span></p><div class="drill" data-t="detail" data-id="r0fcrzdo"><div class="dhd"><span class="dtype">🔍 找事实（根据文章） <i>Find the facts</i></span></div><div class="dctx2">📋 <div class="zh">短文：每逢星期六，阿伟都到老人院帮忙。他陪老人下棋，还为他们读报纸。</div><div class="en">Text: every Saturday Ah Wei helps at the old folks&#x27; home, playing chess with them and reading the newspaper aloud.</div></div><div class="dq2">❓ <div class="zh">根据短文，阿伟在老人院做了哪两件事？（2分）</div><div class="en">According to the text, what two things does Ah Wei do? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">根据短文，阿伟<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，还<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">According to the text, Ah Wei __, and also __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">根据短文，阿伟<mark>陪老人下棋</mark>，还<mark>为他们读报纸</mark>。</div><div class="en">According to the text, Ah Wei <mark>plays chess with the elderly</mark> and <mark>reads them the newspaper</mark>.</div><div class="src">📗 S8 p.3-6 (乙组格式); 原创短文</div></div></div><div class="drill" data-t="reason" data-id="r192siyq"><div class="dhd"><span class="dtype">❓ 原因题（为什么） <i>Why? (reasons)</i></span></div><div class="dctx2">📋 <div class="zh">短文：美玲本来很怕上台，可是她每天对着镜子练习，还请妈妈当观众。比赛那天，她一点也不紧张，得了第一名。</div><div class="en">Text: Mei Ling feared the stage but practised daily in front of a mirror and with Mum as audience; on the day she wasn&#x27;t nervous and won.</div></div><div class="dq2">❓ <div class="zh">为什么美玲比赛那天一点也不紧张？（2分）</div><div class="en">Why wasn&#x27;t Mei Ling nervous on the day? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">因为她<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，而且<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Because she __, and also __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">因为她<mark>每天对着镜子练习</mark>，而且<mark>请妈妈当观众，已经习惯在别人面前表演</mark>。</div><div class="en">Because she <mark>practised in front of a mirror every day</mark> and <mark>performed for Mum, so she was used to an audience</mark>.</div><div class="src">📗 S8 p.3-6; 原创短文</div></div></div><div class="drill" data-t="character" data-id="r1wdwm85"><div class="dhd"><span class="dtype">🧑 人物性格／品德 <i>Character traits</i></span></div><div class="dctx2">📋 <div class="zh">短文：小强捡到一个钱包，里面有很多钱。他没有拿走一分钱，马上交给了老师，还在雨中等失主来领。</div><div class="en">Text: Xiao Qiang finds a wallet full of money, hands it straight to the teacher and waits in the rain for the owner.</div></div><div class="dq2">❓ <div class="zh">小强是一个怎样的人？试举两个例子说明。（4分）</div><div class="en">What kind of boy is Xiao Qiang? Give two examples. (4)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">小强是一个<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的人，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。他也很<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Xiao Qiang is __, because __. He is also __, because __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">小强是一个<mark>诚实</mark>的人，因为<mark>他没有拿走钱包里的一分钱，马上交给老师</mark>。他也很<mark>有责任感</mark>，因为<mark>他还在雨中等失主来领</mark>。</div><div class="en">He is <mark>honest</mark>, because <mark>he took none of the money and handed it to the teacher at once</mark>. He is also <mark>responsible</mark>, because <mark>he waited in the rain for the owner</mark>.</div><div class="src">📗 S6 p.5-9 (乙组格式); 原创短文</div></div></div><div class="drill" data-t="rhetoric" data-id="r17m2an8"><div class="dhd"><span class="dtype">🎨 修辞作用 <i>Figures of speech</i></span></div><div class="dctx2">📋 <div class="zh">句子：难道我们可以眼睁睁地看着地球被污染吗？</div><div class="en">Sentence: Can we just stand by and watch the earth be polluted?</div></div><div class="dq2">❓ <div class="zh">这句话用了什么修辞手法？有什么作用？（2分）</div><div class="en">Which figure of speech? What effect? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这句话用了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的修辞手法，意思是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>了语气。</div><div class="en">It uses __, meaning __; it __ the tone.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这句话用了<mark>反问</mark>的修辞手法，意思是<mark>我们不可以看着地球被污染</mark>，<mark>加强</mark>了语气。</div><div class="en">It uses a <mark>rhetorical question</mark>, meaning <mark>we must not let the earth be polluted</mark>; it <mark>strengthens</mark> the tone.</div><div class="src">📗 S9 p.75, p.116</div></div></div><div class="drill" data-t="opinion" data-id="r1xs463b"><div class="dhd"><span class="dtype">🗣️ 看法／建议（你同意吗？如果你是……） <i>Opinion / suggestion</i></span></div><div class="dctx2">📋 <div class="zh">短文：有人说：“考试只要分数高，用什么方法都可以。”</div><div class="en">Someone says: &#x27;In exams only high marks matter, whatever the method.&#x27;</div></div><div class="dq2">❓ <div class="zh">你同意这个说法吗？为什么？（3分）</div><div class="en">Do you agree? Why? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>这个说法，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。而且，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">I __ this view, because __. Also, __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">我<mark>不同意</mark>这个说法，因为<mark>作弊得来的分数是假的，学不到真本领</mark>。而且，<mark>不诚实的人会失去别人的信任</mark>。</div><div class="en">I <mark>disagree</mark>, because <mark>marks from cheating are fake and teach nothing</mark>. Also, <mark>dishonest people lose others&#x27; trust</mark>.</div><div class="src">📗 S9 p.23-27 (第4课 诚信); S8 p.3-6</div></div></div><div class="drill" data-t="meaning" data-id="r0x77f3k"><div class="dhd"><span class="dtype">📖 词句解释 <i>Explain a word or sentence</i></span></div><div class="dctx2">📋 <div class="zh">句子：他一着急，答案就冲口而出。</div><div class="en">Sentence: in his hurry, the answer 冲口而出.</div></div><div class="dq2">❓ <div class="zh">“冲口而出”是什么意思？（2分）</div><div class="en">What does 冲口而出 mean? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>”的意思是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。这句话说明他<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">&quot;__&quot; means __. The sentence shows he __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">“冲口而出”的意思是<mark>没有经过思考，话一下子就说出来</mark>。这句话说明他<mark>太着急了，没想清楚就回答</mark>。</div><div class="en">冲口而出 means <mark>to blurt out without thinking</mark>. It shows he <mark>was in such a hurry that he answered without thinking</mark>.</div><div class="src">📗 S5 p.4</div></div></div></div><div class="sblk"><h3 class="sh">🖼️ 看图·读资料 <span class="en">Reading a picture &amp; material boxes (丙组 style)</span></h3><p class="hint2">华文 UASA 试卷没有表格、图表或告示题；最接近的是<mark>丙组的看图／供料作文</mark>（图片＋资料框）。这里只做这一种。 <span class="en">The 华文 UASA papers have no table, graph or notice questions; the closest is <mark>Section 丙&#x27;s picture / material writing</mark> (a picture with keyword boxes). Only that kind is practised here.</span></p><div class="dset" data-u="6"><div class="dtitle">🖼️ 供料作文：大红花 <span class="en">Writing from material: the hibiscus</span></div><div class="dctx"><div class="zh">丙组的样子：中间是主题，四周是资料框。这一题也练习<mark>读懂资料里的词语</mark>。</div><div class="en">Section 丙 style: topic in the middle, boxes around it. This one also practises <mark>reading the words in the boxes</mark>.</div></div><div class="dpic" role="img" aria-label="The hibiscus"><div class="kb"><b class="zh">马来西亚国花</b><span class="en">Malaysia&#x27;s national flower</span></div><div class="kb"><b class="zh">五片花瓣</b><span class="en">five petals</span></div><div class="kc"><div class="ki">🌺</div><b class="zh">大红花</b><span class="en">The hibiscus</span></div><div class="kb"><b class="zh">象征国家原则</b><span class="en">stands for the Rukun Negara</span></div><div class="kb"><b class="zh">红色代表勇敢</b><span class="en">red means courage</span></div></div><div class="src">📗 S6 p.10 (丙组格式); S9 p.75 (修辞) — 大红花资料 extra 补充</div><div class="dq" data-a="0" data-id="d1kfg0hj"><div class="dqn">(a) <span class="tag2">选择 MCQ</span></div><div class="zh">“象征”的意思最接近哪一个？</div><div class="en">Which is closest in meaning to 象征?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">代表</span><span class="en">stand for</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">种植</span><span class="en">plant</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">摘下</span><span class="en">pick</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">比赛</span><span class="en">compete</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">“象征”就是用一样东西来<mark>代表</mark>一个意思，例如五片花瓣代表国家原则的五条。</div><div class="en">象征 = to <mark>stand for</mark> an idea, e.g. five petals for five principles.</div></div></div><div class="dq" data-a="1" data-id="d1jmj5bx"><div class="dqn">(b) <span class="tag2">选择 MCQ</span></div><div class="zh">“大红花像一团火，在阳光下燃烧。”这句话用了什么修辞手法？</div><div class="en">&#x27;The hibiscus is like a flame burning in the sun.&#x27; Which figure of speech?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">拟人</span><span class="en">personification</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">比喻</span><span class="en">simile</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">反问</span><span class="en">rhetorical question</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">设问</span><span class="en">question-and-answer</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">有比喻词“像”，把大红花比作一团火，是<mark>比喻</mark>。</div><div class="en">It uses 像 to compare the flower to a flame – a <mark>simile</mark>.</div></div></div><div class="dq w"><div class="dqn">(c) <span class="tag2">【10 分 marks】</span></div><div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div><textarea class="dta" placeholder="写下你的答案 Write your answer"></textarea><div class="dcnt"></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>大红花</mark>是<mark>马来西亚的国花</mark>。它有<mark>五片花瓣</mark>，<mark>象征国家原则</mark>的五条。大红花的<mark>红色代表勇敢</mark>，在阳光下像一团火。看到大红花，我就想起要做一个团结爱国的好公民。</div><div class="en">The <mark>hibiscus</mark> is <mark>Malaysia&#x27;s national flower</mark>. Its <mark>five petals</mark> <mark>stand for</mark> the five Rukun Negara principles, and its <mark>red means courage</mark>, like a flame in the sun. It reminds me to be a united, patriotic citizen.</div><div class="kwcs">🔑 <span class="kwc"><b class="zh">国花</b><span class="en">national flower</span></span><span class="kwc"><b class="zh">五片花瓣</b><span class="en">five petals</span></span><span class="kwc"><b class="zh">象征</b><span class="en">stands for</span></span><span class="kwc"><b class="zh">勇敢</b><span class="en">courage</span></span><span class="kwc"><b class="zh">开头＋结尾</b><span class="en">opening + closing</span></span></div></div></div></div></div><div class="slinks"><a class="btn" href="skills.html">📘 全部题型和作文模板 All question types &amp; essay templates</a> <a class="btn alt" href="mistakes.html">🔁 我的错题本 My mistakes</a> <a class="btn alt" href="exam-unit06.html">📝 单元考试练习 Unit exam practice</a></div></div>
+<div id="quiz" class="pane" data-exam-zh-scope><div id="qarea"></div></div>
+<div id="score" class="pane" data-exam-zh-scope><div class="cov sbcov"><div class="covr"><span class="covb" style="--cc:#2e9e5b">🟢 年中考试 <span class="en">Mid-year exam</span></span><span class="covb" style="--cc:#c0392b">🔴 年终考试 UASA <span class="en">Year-end UASA</span></span></div><div class="zh">单元6会在<mark>年中考试</mark>和<mark>年终考试 UASA</mark> 出现。</div><div class="en">Unit 6 is tested in the <mark>mid-year exam</mark> and the <mark>year-end UASA</mark>.</div><div class="src">📗 理解与语文知识：每次考试的甲组、乙组都要用。</div></div><div class="sblk"><h3 class="sh">🌟 好词好句·答题用语 <span class="en">Model phrases &amp; answer words</span></h3><p class="hint2">黄色的词句是拿分的用语，写答案和作文时用上它们。 <span class="en">The highlighted words and phrases earn marks – use them in answers and compositions.</span></p><div class="kwi"><div class="kwq">❓ <div class="zh">乙组<mark>找事实题</mark>的答题开头</div><div class="en">Openers for fact questions</div></div><div class="kwcs"><span class="kwc"><b class="zh">根据第……段</b><span class="en">according to paragraph …</span></span><span class="kwc"><b class="zh">用题目的话开头</b><span class="en">start with the question&#x27;s words</span></span><span class="kwc"><b class="zh">完整句子</b><span class="en">full sentence</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">问：小明为什么迟到？答：<mark>根据第二段</mark>，小明迟到<mark>是因为</mark>他在路上帮一位老婆婆过马路。</div><div class="en">Q: Why was Xiao Ming late? A: <mark>According to paragraph 2</mark>, he was late <mark>because</mark> he helped an old lady cross the road.</div></div><div class="kwsrc src">📗 S8 p.3-6; S6 p.5-9</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>看分数答题</mark>：2分、3分要几个要点？</div><div class="en">Answer by the marks</div></div><div class="kwcs"><span class="kwc"><b class="zh">因为……</b><span class="en">because …</span></span><span class="kwc"><b class="zh">而且……</b><span class="en">also …</span></span><span class="kwc"><b class="zh">此外……</b><span class="en">besides …</span></span><span class="kwc"><b class="zh">第一……第二……</b><span class="en">first … second …</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">（3分）河水变脏，<mark>因为</mark>工厂排污水；<mark>而且</mark>有人乱丢垃圾；<mark>此外</mark>，泥沙也被冲进河里。</div><div class="en">(3 marks) The river is dirty <mark>because</mark> of factory waste; <mark>also</mark> littering; <mark>besides</mark>, mud washing in.</div></div><div class="kwsrc src">📗 S8 p.3-6</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>人物性格题</mark>：性格词＋证据</div><div class="en">Character questions: trait + evidence</div></div><div class="kwcs"><span class="kwc"><b class="zh">有毅力</b><span class="en">persevering</span></span><span class="kwc"><b class="zh">乐于助人</b><span class="en">helpful</span></span><span class="kwc"><b class="zh">诚实守信</b><span class="en">honest</span></span><span class="kwc"><b class="zh">勇敢无私</b><span class="en">brave and selfless</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">他是一个<mark>有毅力</mark>的人，因为他屡次失败也不放弃，最后终于成功。</div><div class="en">He is <mark>有毅力</mark>, because he never gave up despite failing again and again, and finally succeeded.</div></div><div class="kwsrc src">📗 S9 p.146; S6 p.5-9</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>修辞作用</mark>的说法</div><div class="en">How to state a figure of speech&#x27;s effect</div></div><div class="kwcs"><span class="kwc"><b class="zh">形象生动</b><span class="en">vivid</span></span><span class="kwc"><b class="zh">亲切有趣</b><span class="en">warm and fun</span></span><span class="kwc"><b class="zh">突出特点</b><span class="en">highlights a feature</span></span><span class="kwc"><b class="zh">加强语气</b><span class="en">strengthens the tone</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">比喻：<mark>形象生动</mark>；拟人：<mark>亲切有趣</mark>；夸张：<mark>突出特点</mark>；反问：<mark>加强语气</mark>；排比：增强气势。</div><div class="en">Simile: <mark>vivid</mark>; personification: <mark>warm and fun</mark>; exaggeration: <mark>highlights a feature</mark>; rhetorical question: <mark>strengthens the tone</mark>; parallelism: adds force.</div></div><div class="kwsrc src">📗 S9 p.75, p.116</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>选成语</mark>：看对象、看褒贬</div><div class="en">Choosing an idiom</div></div><div class="kwcs"><span class="kwc"><b class="zh">脚踏实地</b><span class="en">down to earth</span></span><span class="kwc"><b class="zh">不知所措</b><span class="en">at a loss</span></span><span class="kwc"><b class="zh">真相大白</b><span class="en">truth comes out</span></span><span class="kwc"><b class="zh">德高望重</b><span class="en">highly respected</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">村长<mark>德高望重</mark>，大家都听他的话。经过调查，事情终于<mark>真相大白</mark>。</div><div class="en">The village head is <mark>德高望重</mark>, so all listen to him. After investigation the matter was <mark>真相大白</mark>.</div></div><div class="kwsrc src">📗 S5 p.2-4; S6 p.2</div></div><div class="kwi"><div class="kwq">❓ <div class="zh"><mark>读音题</mark>：“一”“不”变调和多音字</div><div class="en">Tone changes and polyphones</div></div><div class="kwcs"><span class="kwc"><b class="zh">一定 yí</b><span class="en">yí before 4th tone</span></span><span class="kwc"><b class="zh">一天 yì</b><span class="en">yì before 1st/2nd/3rd</span></span><span class="kwc"><b class="zh">不对 bú</b><span class="en">bú before 4th tone</span></span><span class="kwc"><b class="zh">当作 dàng</b><span class="en">dàng = treat as</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh"><mark>一</mark>定（yí）、<mark>一</mark>天（yì）、第<mark>一</mark>（yī）；<mark>不</mark>对（bú）、<mark>不</mark>好（bù）；<mark>当</mark>时（dāng）、<mark>当</mark>作（dàng）。</div><div class="en"><mark>一</mark> reads yí before 4th tone, yì before others, yī alone; <mark>不</mark> reads bú before 4th tone; <mark>当</mark> is dāng (at that time) or dàng (treat as).</div></div><div class="kwsrc src">📗 S6 p.3; S9 p.68</div></div></div><div class="sblk"><h3 class="sh">✍️ 题型练习 <span class="en">Question-type drills (UASA 乙组 / 丙组 / 丁组)</span></h3><p class="hint2">先自己填模板的空格，再看参考答案对照。 <a href="skills.html">📘 每种题型怎样写 How to answer each type</a> <span class="en">Fill the template yourself first, then compare with the model answer.</span></p><div class="drill" data-t="detail" data-id="r0fcrzdo"><div class="dhd"><span class="dtype">🔍 找事实（根据文章） <i>Find the facts</i></span></div><div class="dctx2">📋 <div class="zh">短文：每逢星期六，阿伟都到老人院帮忙。他陪老人下棋，还为他们读报纸。</div><div class="en">Text: every Saturday Ah Wei helps at the old folks&#x27; home, playing chess with them and reading the newspaper aloud.</div></div><div class="dq2">❓ <div class="zh">根据短文，阿伟在老人院做了哪两件事？（2分）</div><div class="en">According to the text, what two things does Ah Wei do? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">根据短文，阿伟<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，还<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">According to the text, Ah Wei __, and also __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">根据短文，阿伟<mark>陪老人下棋</mark>，还<mark>为他们读报纸</mark>。</div><div class="en">According to the text, Ah Wei <mark>plays chess with the elderly</mark> and <mark>reads them the newspaper</mark>.</div><div class="src">📗 S8 p.3-6 (乙组格式); 原创短文</div></div></div><div class="drill" data-t="reason" data-id="r192siyq"><div class="dhd"><span class="dtype">❓ 原因题（为什么） <i>Why? (reasons)</i></span></div><div class="dctx2">📋 <div class="zh">短文：美玲本来很怕上台，可是她每天对着镜子练习，还请妈妈当观众。比赛那天，她一点也不紧张，得了第一名。</div><div class="en">Text: Mei Ling feared the stage but practised daily in front of a mirror and with Mum as audience; on the day she wasn&#x27;t nervous and won.</div></div><div class="dq2">❓ <div class="zh">为什么美玲比赛那天一点也不紧张？（2分）</div><div class="en">Why wasn&#x27;t Mei Ling nervous on the day? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">因为她<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，而且<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Because she __, and also __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">因为她<mark>每天对着镜子练习</mark>，而且<mark>请妈妈当观众，已经习惯在别人面前表演</mark>。</div><div class="en">Because she <mark>practised in front of a mirror every day</mark> and <mark>performed for Mum, so she was used to an audience</mark>.</div><div class="src">📗 S8 p.3-6; 原创短文</div></div></div><div class="drill" data-t="character" data-id="r1wdwm85"><div class="dhd"><span class="dtype">🧑 人物性格／品德 <i>Character traits</i></span></div><div class="dctx2">📋 <div class="zh">短文：小强捡到一个钱包，里面有很多钱。他没有拿走一分钱，马上交给了老师，还在雨中等失主来领。</div><div class="en">Text: Xiao Qiang finds a wallet full of money, hands it straight to the teacher and waits in the rain for the owner.</div></div><div class="dq2">❓ <div class="zh">小强是一个怎样的人？试举两个例子说明。（4分）</div><div class="en">What kind of boy is Xiao Qiang? Give two examples. (4)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">小强是一个<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的人，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。他也很<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Xiao Qiang is __, because __. He is also __, because __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">小强是一个<mark>诚实</mark>的人，因为<mark>他没有拿走钱包里的一分钱，马上交给老师</mark>。他也很<mark>有责任感</mark>，因为<mark>他还在雨中等失主来领</mark>。</div><div class="en">He is <mark>honest</mark>, because <mark>he took none of the money and handed it to the teacher at once</mark>. He is also <mark>responsible</mark>, because <mark>he waited in the rain for the owner</mark>.</div><div class="src">📗 S6 p.5-9 (乙组格式); 原创短文</div></div></div><div class="drill" data-t="rhetoric" data-id="r17m2an8"><div class="dhd"><span class="dtype">🎨 修辞作用 <i>Figures of speech</i></span></div><div class="dctx2">📋 <div class="zh">句子：难道我们可以眼睁睁地看着地球被污染吗？</div><div class="en">Sentence: Can we just stand by and watch the earth be polluted?</div></div><div class="dq2">❓ <div class="zh">这句话用了什么修辞手法？有什么作用？（2分）</div><div class="en">Which figure of speech? What effect? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这句话用了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的修辞手法，意思是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>了语气。</div><div class="en">It uses __, meaning __; it __ the tone.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这句话用了<mark>反问</mark>的修辞手法，意思是<mark>我们不可以看着地球被污染</mark>，<mark>加强</mark>了语气。</div><div class="en">It uses a <mark>rhetorical question</mark>, meaning <mark>we must not let the earth be polluted</mark>; it <mark>strengthens</mark> the tone.</div><div class="src">📗 S9 p.75, p.116</div></div></div><div class="drill" data-t="opinion" data-id="r1xs463b"><div class="dhd"><span class="dtype">🗣️ 看法／建议（你同意吗？如果你是……） <i>Opinion / suggestion</i></span></div><div class="dctx2">📋 <div class="zh">短文：有人说：“考试只要分数高，用什么方法都可以。”</div><div class="en">Someone says: &#x27;In exams only high marks matter, whatever the method.&#x27;</div></div><div class="dq2">❓ <div class="zh">你同意这个说法吗？为什么？（3分）</div><div class="en">Do you agree? Why? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>这个说法，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。而且，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">I __ this view, because __. Also, __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">我<mark>不同意</mark>这个说法，因为<mark>作弊得来的分数是假的，学不到真本领</mark>。而且，<mark>不诚实的人会失去别人的信任</mark>。</div><div class="en">I <mark>disagree</mark>, because <mark>marks from cheating are fake and teach nothing</mark>. Also, <mark>dishonest people lose others&#x27; trust</mark>.</div><div class="src">📗 S9 p.23-27 (第4课 诚信); S8 p.3-6</div></div></div><div class="drill" data-t="meaning" data-id="r0x77f3k"><div class="dhd"><span class="dtype">📖 词句解释 <i>Explain a word or sentence</i></span></div><div class="dctx2">📋 <div class="zh">句子：他一着急，答案就冲口而出。</div><div class="en">Sentence: in his hurry, the answer 冲口而出.</div></div><div class="dq2">❓ <div class="zh">“冲口而出”是什么意思？（2分）</div><div class="en">What does 冲口而出 mean? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>”的意思是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。这句话说明他<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">&quot;__&quot; means __. The sentence shows he __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">“冲口而出”的意思是<mark>没有经过思考，话一下子就说出来</mark>。这句话说明他<mark>太着急了，没想清楚就回答</mark>。</div><div class="en">冲口而出 means <mark>to blurt out without thinking</mark>. It shows he <mark>was in such a hurry that he answered without thinking</mark>.</div><div class="src">📗 S5 p.4</div></div></div></div><div class="sblk"><h3 class="sh">🖼️ 看图·读资料 <span class="en">Reading a picture &amp; material boxes (丙组 style)</span></h3><p class="hint2">华文 UASA 试卷没有表格、图表或告示题；最接近的是<mark>丙组的看图／供料作文</mark>（图片＋资料框）。这里只做这一种。 <span class="en">The 华文 UASA papers have no table, graph or notice questions; the closest is <mark>Section 丙&#x27;s picture / material writing</mark> (a picture with keyword boxes). Only that kind is practised here.</span></p><div class="dset" data-u="6"><div class="dtitle">🖼️ 供料作文：大红花 <span class="en">Writing from material: the hibiscus</span></div><div class="dctx"><div class="zh">丙组的样子：中间是主题，四周是资料框。这一题也练习<mark>读懂资料里的词语</mark>。</div><div class="en">Section 丙 style: topic in the middle, boxes around it. This one also practises <mark>reading the words in the boxes</mark>.</div></div><div class="dpic" role="img" aria-label="The hibiscus"><div class="kb"><b class="zh">马来西亚国花</b><span class="en">Malaysia&#x27;s national flower</span></div><div class="kb"><b class="zh">五片花瓣</b><span class="en">five petals</span></div><div class="kc"><div class="ki">🌺</div><b class="zh">大红花</b><span class="en">The hibiscus</span></div><div class="kb"><b class="zh">象征国家原则</b><span class="en">stands for the Rukun Negara</span></div><div class="kb"><b class="zh">红色代表勇敢</b><span class="en">red means courage</span></div></div><div class="src">📗 S6 p.10 (丙组格式); S9 p.75 (修辞) — 大红花资料 extra 补充</div><div class="dq" data-a="0" data-id="d1kfg0hj"><div class="dqn">(a) <span class="tag2">选择 MCQ</span></div><div class="zh">“象征”的意思最接近哪一个？</div><div class="en">Which is closest in meaning to 象征?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">代表</span><span class="en">stand for</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">种植</span><span class="en">plant</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">摘下</span><span class="en">pick</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">比赛</span><span class="en">compete</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">“象征”就是用一样东西来<mark>代表</mark>一个意思，例如五片花瓣代表国家原则的五条。</div><div class="en">象征 = to <mark>stand for</mark> an idea, e.g. five petals for five principles.</div></div></div><div class="dq" data-a="1" data-id="d1jmj5bx"><div class="dqn">(b) <span class="tag2">选择 MCQ</span></div><div class="zh">“大红花像一团火，在阳光下燃烧。”这句话用了什么修辞手法？</div><div class="en">&#x27;The hibiscus is like a flame burning in the sun.&#x27; Which figure of speech?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">拟人</span><span class="en">personification</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">比喻</span><span class="en">simile</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">反问</span><span class="en">rhetorical question</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">设问</span><span class="en">question-and-answer</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">有比喻词“像”，把大红花比作一团火，是<mark>比喻</mark>。</div><div class="en">It uses 像 to compare the flower to a flame – a <mark>simile</mark>.</div></div></div><div class="dq w"><div class="dqn">(c) <span class="tag2">【10 分 marks】</span></div><div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters. (10)</div><textarea class="dta" placeholder="写下你的答案 Write your answer"></textarea><div class="dcnt"></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh"><mark>大红花</mark>是<mark>马来西亚的国花</mark>。它有<mark>五片花瓣</mark>，<mark>象征国家原则</mark>的五条。大红花的<mark>红色代表勇敢</mark>，在阳光下像一团火。看到大红花，我就想起要做一个团结爱国的好公民。</div><div class="en">The <mark>hibiscus</mark> is <mark>Malaysia&#x27;s national flower</mark>. Its <mark>five petals</mark> <mark>stand for</mark> the five Rukun Negara principles, and its <mark>red means courage</mark>, like a flame in the sun. It reminds me to be a united, patriotic citizen.</div><div class="kwcs">🔑 <span class="kwc"><b class="zh">国花</b><span class="en">national flower</span></span><span class="kwc"><b class="zh">五片花瓣</b><span class="en">five petals</span></span><span class="kwc"><b class="zh">象征</b><span class="en">stands for</span></span><span class="kwc"><b class="zh">勇敢</b><span class="en">courage</span></span><span class="kwc"><b class="zh">开头＋结尾</b><span class="en">opening + closing</span></span></div></div></div></div></div><div class="slinks"><a class="btn" href="skills.html">📘 全部题型和作文模板 All question types &amp; essay templates</a> <a class="btn alt" href="mistakes.html">🔁 我的错题本 My mistakes</a> <a class="btn alt" href="exam-unit06.html">📝 单元考试练习 Unit exam practice</a></div></div>
 <div id="summary" class="pane"><div class="sum"><div class="sumh">📄 单元 6 总结：理解与语文知识 <span class="en">Unit 6 one-page summary: Comprehension and Language Knowledge</span></div><div class="summm"><svg class="dg" viewBox="0 0 1340 1430" role="img" aria-label="思维导图 mind map: 理解与语文知识" xmlns="http://www.w3.org/2000/svg"><defs>
 <marker id="ak227" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker>
 <marker id="ar227" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9362b"/></marker>
@@ -1395,6 +1424,261 @@ window.__vwl['u6b']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get
   svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
 
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+
+<script id="cz-exam-local">
+(function(){
+ 'use strict';
+ var SCOPE='[data-exam-zh-scope]';
+ var on=true;
+ try{on=localStorage.getItem('ks:_exam-zh')!=='0';}catch(e){}
+ var scopes=[].slice.call(document.querySelectorAll(SCOPE));
+ var TONE=/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i;
+ var WORD=/[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+/g;
+ var NEUTRAL=/^(na|ya|nga|wa|Rumah|Ibu)$/;
+ function scoped(e){return !!(e&&e.closest&&e.closest(SCOPE));}
+
+ // Pinyin is Chinese pronunciation, not an English translation. Keep it readable.
+ function isPinyin(w,t,p){
+   if(TONE.test(w))return true;
+   if(NEUTRAL.test(w)){
+     if(p.closest('.zh'))return true;
+     if(p.closest('.expl,.fb')&&/[\u3400-\u9fff]/.test(t))return true;
+   }
+   return false;
+ }
+ function protectPinyin(){
+   scopes.forEach(function(scope){
+     var w=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT),list=[],n;
+     while((n=w.nextNode())){
+       var p=n.parentElement,t=n.nodeValue;
+       if(!p||!t)continue;
+       if(p.closest('script,style,noscript,textarea,svg,.en,#ks-ez,#kv-bar,.kv-b,.ks-auth,[data-ez-skip],.ks-ez-g'))continue;
+       WORD.lastIndex=0;
+       var m;
+       while((m=WORD.exec(t))){if(isPinyin(m[0],t,p)){list.push(n);break;}}
+     }
+     list.forEach(function(n){
+       var t=n.nodeValue,p=n.parentElement,frag=document.createDocumentFragment(),last=0,m;
+       WORD.lastIndex=0;
+       while((m=WORD.exec(t))){
+         if(!isPinyin(m[0],t,p))continue;
+         if(m.index>last)frag.appendChild(document.createTextNode(t.slice(last,m.index)));
+         var s=document.createElement('span');s.className='cz-pinyin';s.setAttribute('data-ez-skip','');
+         s.textContent=m[0];frag.appendChild(s);last=m.index+m[0].length;
+       }
+       if(last<t.length)frag.appendChild(document.createTextNode(t.slice(last)));
+       p.replaceChild(frag,n);
+     });
+   });
+ }
+
+ // Native select options cannot display a separately blurred part of their text.
+ var data=null;
+ try{data=JSON.parse(document.getElementById('data').textContent);}catch(e){}
+ function setText(e,v){if(e.textContent!==v)e.textContent=v;}
+ function forms(){
+   document.querySelectorAll('#qarea table.mt').forEach(function(table){
+     if(!scoped(table)||!data)return;
+     var box=table.closest('.qbox');
+     var q=box&&data.quiz[+box.getAttribute('data-qi')];
+     if(!q||q.t!=='match')return;
+     table.querySelectorAll('select option').forEach(function(o){
+       var z,e;
+       if(o.value===''){z='— 选择';e='choose';}
+       else{
+         var pr=q.p[+o.value];if(!pr)return;
+         z=String(pr[2]);e=String(pr[3]==null?'':pr[3]);
+       }
+       var original=o.value===''?'— 选择 choose —':z+' '+e;
+       setText(o,on?z:original);
+     });
+     var help=box.nextElementSibling;
+     if(!help||!help.classList.contains('cz-match')){
+       help=document.createElement('div');help.className='cz-match';help.setAttribute('data-novoice','');
+       var title=document.createElement('div');title.textContent='选择的英文意思';help.appendChild(title);
+       var first=table.querySelector('select');
+       [].slice.call(first.querySelectorAll('option')).forEach(function(o){
+         if(o.value==='')return;
+         var pr=q.p[+o.value];if(!pr||!pr[3])return;
+         var row=document.createElement('div');row.className='cz-match-row';
+         var z=document.createElement('span');z.textContent=String(pr[2]);
+         var en=document.createElement('span');en.className='en';en.textContent=String(pr[3]);
+         row.appendChild(z);row.appendChild(en);help.appendChild(row);
+       });
+       box.parentNode.insertBefore(help,box.nextSibling);
+     }
+     if(help.hidden===on)help.hidden=!on;
+   });
+
+   // Textarea placeholders cannot be blurred; show their English on a separate line.
+   document.querySelectorAll('#score textarea[placeholder]').forEach(function(ta){
+     if(!ta.hasAttribute('data-cz-original')){
+       var original=ta.getAttribute('placeholder')||'';
+       var m=original.match(/^(.*?[\u3400-\u9fff])\s+([A-Za-z].*)$/);
+       if(!m)return;
+       ta.setAttribute('data-cz-original',original);
+       ta.setAttribute('data-cz-zh',m[1]);
+       var h=document.createElement('div');h.className='en cz-ph';h.setAttribute('data-novoice','');
+       h.textContent=m[2];ta.parentNode.insertBefore(h,ta.nextSibling);
+     }
+     var ph=on?ta.getAttribute('data-cz-zh'):ta.getAttribute('data-cz-original');
+     if(ta.getAttribute('placeholder')!==ph)ta.setAttribute('placeholder',ph);
+     var hint=ta.nextElementSibling;
+     if(hint&&hint.classList.contains('cz-ph')&&hint.hidden===on)hint.hidden=!on;
+   });
+ }
+ function prepare(){protectPinyin();forms();}
+ prepare();
+ // Registered before the deferred shared sync.js, so new content is prepared before it is blurred.
+ new MutationObserver(function(ms){
+   if(ms.some(function(m){return scoped(m.target.nodeType===1?m.target:m.target.parentElement);}))prepare();
+ }).observe(document.body,{childList:true,subtree:true});
+ window.addEventListener('ks-exam-zh',function(ev){on=!!(ev.detail&&ev.detail.on);prepare();});
+ document.addEventListener('DOMContentLoaded',function(){
+   if(window.KS&&KS.examZh)on=KS.examZh.isOn();
+   prepare();
+ });
+
+ // Preserve original voice text and clip IDs: shared gloss wrappers split mixed text.
+ // Restore the original text structure only for the synchronous extraction, then put the wrappers back.
+ var suspended=false;
+ function suspend(area){
+   if(suspended)return function(){};
+   suspended=true;
+   var saved=[],helpers=[];
+   var parents=[],seen=new Set();
+   (area||document).querySelectorAll(area?'.ks-ez-g,.cz-pinyin':'[data-exam-zh-scope] .ks-ez-g,[data-exam-zh-scope] .cz-pinyin').forEach(function(e){
+     if(e.hasAttribute('data-ks-ez-self'))return;
+     if(e.tagName!=='SPAN')return;
+     var p=e.parentNode;
+     if(p&&!seen.has(p)){seen.add(p);parents.push(p);}
+   });
+   function split(n){
+     return n.nodeType===1&&n.tagName==='SPAN'&&!n.hasAttribute('data-ks-ez-self')&&n.classList&&
+       (n.classList.contains('ks-ez-g')||n.classList.contains('cz-pinyin'));
+   }
+   parents.forEach(function(p){
+     var nodes=[].slice.call(p.childNodes),i=0;
+     while(i<nodes.length){
+       if(!(nodes[i].nodeType===3||split(nodes[i]))){i++;continue;}
+       var j=i,has=false,t='';
+       while(j<nodes.length&&(nodes[j].nodeType===3||split(nodes[j]))){
+         if(split(nodes[j]))has=true;
+         t+=nodes[j].textContent;j++;
+       }
+       if(has){
+         var group=nodes.slice(i,j),merged=document.createTextNode(t);
+         p.insertBefore(merged,group[0]);
+         group.forEach(function(n){p.removeChild(n);});
+         saved.push({p:p,merged:merged,group:group});
+       }
+       i=j;
+     }
+   });
+   (area||document).querySelectorAll(area?'.cz-ph,.cz-match':'[data-exam-zh-scope] .cz-ph,[data-exam-zh-scope] .cz-match').forEach(function(e){
+     helpers.push({e:e,p:e.parentNode,next:e.nextSibling});e.parentNode.removeChild(e);
+   });
+   return function resume(){
+     try{
+       // Restore the original wrappers before reinserting helper lines.
+       saved.reverse().forEach(function(x){
+         if(x.merged.parentNode!==x.p)return;
+         x.group.forEach(function(n){x.p.insertBefore(n,x.merged);});
+         x.p.removeChild(x.merged);
+       });
+       helpers.reverse().forEach(function(h){
+         var next=h.next&&h.next.parentNode===h.p?h.next:null;
+         if(!next&&h.next){
+           for(var k=0;k<saved.length;k++){
+             if(saved[k].merged===h.next&&saved[k].p===h.p){next=saved[k].group[0];break;}
+           }
+         }
+         h.p.insertBefore(h.e,next&&next.parentNode===h.p?next:null);
+       });
+     }finally{suspended=false;}
+   };
+ }
+ window.addEventListener('click',function(ev){
+   var t=ev.target,b=t&&t.closest?t.closest('.kv-b'):null;
+   if(!b||!scoped(b))return;
+   var resume=suspend(b.parentElement),done=false;
+   function finish(){if(!done){done=true;resume();}}
+   // Voice buttons stop propagation, but other listeners on the same button still run.
+   b.addEventListener('click',finish,{once:true});
+   setTimeout(function(){b.removeEventListener('click',finish);finish();},0);
+ },true);
+ function wrapVoiceAPI(){
+   if(!window.KSV||KSV.__czOriginal)return;
+   var api=KSV;
+   ['extract','info','collect','attach'].forEach(function(name){
+     var fn=api[name];if(typeof fn!=='function')return;
+     api[name]=function(){
+       var resume=suspend();
+       try{return fn.apply(api,arguments);}finally{resume();}
+     };
+   });
+   api.__czOriginal=true;
+ }
+ Object.defineProperty(window,'KSV',{configurable:true,set:function(v){
+   Object.defineProperty(window,'KSV',{configurable:true,writable:true,value:v});
+   wrapVoiceAPI();
+ }});
+ document.addEventListener('DOMContentLoaded',wrapVoiceAPI);
+ window.addEventListener('load',wrapVoiceAPI);
+
+ // Control buttons act on the first tap. Answer choices: a first tap on blurred English only reveals it.
+ window.addEventListener('click',function(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest||!KS.examZh.applies(t))return;
+   var e=t.closest('.ks-ez-g')||t.closest('.en');
+   if(!e||e.classList.contains('ks-ez-show'))return;
+   var b=e.closest('button');
+   if(!b||b.disabled||b.closest('#ks-ez,#kv-bar,.kv-b'))return;
+   if(b.matches('.op,.opt,.ord,[data-k]'))return;
+   e.classList.add('ks-ez-show');
+   function restore(){
+     e.classList.remove('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文已模糊，按 Enter 显示 Blurred English, press Enter to show');
+   }
+   window.addEventListener('click',function done(){
+     window.removeEventListener('click',done,false);
+     restore();
+   },false);
+   setTimeout(restore,0);
+ },true);
+
+ // Score drills are all on one tab. Moving to another drill re-blurs English.
+ var AREA='.drill,.dq,.dctx';
+ function topArea(e){
+   var a=e&&e.closest?e.closest(AREA):null;
+   while(a&&a.parentElement&&a.parentElement.closest(AREA))a=a.parentElement.closest(AREA);
+   return a;
+ }
+ function move(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest||!t.closest('#score'))return;
+   var a=topArea(t);if(!a)return;
+   var shown=[].slice.call(document.querySelectorAll('[data-exam-zh-scope] .ks-ez-show'));
+   var others=shown.filter(function(e){return topArea(e)!==a;});
+   if(!others.length)return;
+   var keep=shown.filter(function(e){return topArea(e)===a;});
+   KS.examZh.reblur();
+   keep.forEach(function(e){
+     e.classList.add('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文 English');
+   });
+ }
+ document.addEventListener('click',move,false);
+ document.addEventListener('focusin',move,false);
+ document.addEventListener('change',move,false);
+ document.addEventListener('click',function(ev){
+   var t=ev.target;if(!t||!t.closest)return;
+   var b=t.closest('#nq,#retry,#menu,.mode');
+   if(b&&scoped(b)&&window.KS&&KS.examZh&&KS.examZh.isOn())
+     setTimeout(function(){KS.examZh.reblur();},0);
+ },false);
 })();
 </script>
 </body></html>
