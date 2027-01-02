@@ -1,0 +1,2495 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>⌨️ 随机填空练习 · Randomized Typed Practice — 五年级数学 Std 5 Maths</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,"Noto Sans SC","PingFang SC",sans-serif;margin:0;background:var(--color-bg,#f6f8fb);color:var(--color-ink,#25303b);line-height:1.55}
+header{background:#1f5fa8;color:#fff;padding:14px 16px}
+header a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-size:15px}
+header h1{margin:4px 0 0;font-size:23px;line-height:1.25}
+header .sub{margin:6px 0 0;font-size:14px;opacity:.94}
+main{max-width:780px;margin:0 auto;padding:14px;min-width:0}
+.en{display:block;color:#3f5f80;font-size:14px;font-weight:400;margin-top:2px}
+header .en{color:#e5eef8}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:14px;padding:16px;margin:12px 0;min-width:0;overflow-wrap:break-word}
+.next-cta{display:block;width:100%;text-align:left;padding:14px 16px;border:0;border-radius:14px;background:#1f5fa8;color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer;min-height:54px;margin:8px 0 14px;box-shadow:0 2px 8px rgba(31,95,168,.22)}
+.next-cta .en{color:#dce9f9;font-size:13px;font-weight:400}
+.ugrid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:600px){.ugrid{grid-template-columns:1fr 1fr}}
+.unitbtn{display:block;width:100%;text-align:left;padding:13px 14px;border-radius:12px;border:2px solid #d5dfe9;border-left:6px solid var(--uc,#1f5fa8);background:#fff;font:inherit;font-size:16px;cursor:pointer;min-height:54px;color:inherit}
+.unitbtn:hover{border-color:var(--uc,#1f5fa8);background:#f9fbfe}
+.unitbtn .meta{font-size:13px;color:#4a5563;margin-top:4px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.btn{padding:11px 18px;border-radius:12px;border:0;background:#1f5fa8;color:#fff;font:inherit;font-size:16px;font-weight:600;cursor:pointer;min-height:48px;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25}
+.btn.big{width:100%;font-size:17px;min-height:52px}
+.btn.ok{background:#1d7a46}
+.btn.alt{background:#e8eef6;color:#1f2a37}
+.btn:disabled{opacity:.5;cursor:default}
+.btn .en{color:inherit;opacity:.9;font-size:12px;margin-top:1px}
+.topbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}
+.pill{padding:6px 11px;border-radius:20px;border:1.5px solid #cbd5e1;background:#fff;color:#25303b;font:inherit;font-size:13px;cursor:pointer;min-height:36px}
+.pill.on{background:#1f5fa8;color:#fff;border-color:#1f5fa8;font-weight:600}
+.pbar-wrap{margin:4px 0 12px}
+.pbar-lbl{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;font-weight:600;color:#25303b;margin-bottom:5px;gap:8px;flex-wrap:wrap}
+.pbar-lbl .rem{color:#1f5fa8}
+.pbar{height:10px;background:#e2e8f0;border-radius:999px;overflow:hidden}
+.pbar>i{display:block;height:100%;background:#1f5fa8;border-radius:999px;transition:width .2s}
+.badge{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:#edf3fa;color:#1f4b82;font-weight:600;margin-bottom:8px}
+.q{font-size:19px;font-weight:600;margin:4px 0 8px}
+.hint{font-size:13px;color:#4a5563;margin:6px 0 0}
+.ansrow{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin-top:12px}
+.ansrow label{width:100%;font-size:14px;font-weight:600}
+.ansrow input{font:inherit;font-size:19px;padding:10px 12px;border:2px solid #cbd5e1;border-radius:10px;flex:1 1 160px;min-width:0;max-width:100%;min-height:48px}
+.ansrow input.right{border-color:#2e9e5b;background:#e8f7ee}
+.ansrow input.wrong{border-color:#c98a1b;background:#fff6e5}
+.fb{margin-top:12px;padding:12px;border-radius:12px}
+.fb.ok{background:#e8f7ee;border:1px solid #a7dfc0}
+.fb.no{background:#fff6e5;border:1px solid #f3d28f}
+.sol{margin-top:8px;padding-top:8px;border-top:1px dashed rgba(0,0,0,.15);font-size:15px}
+.act{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.act .btn{flex:1 1 160px}
+.stim{margin:12px 0;max-width:100%}
+figure.stim{padding:8px;background:#fff;border:1px solid #e4e9ef;border-radius:10px;text-align:center}
+.stim svg{display:block;width:100%;max-width:340px;height:auto;margin:0 auto}
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.86em;margin:0 2px}
+.frac>span:first-child{border-bottom:1px solid currentColor;padding:0 3px}
+.frac>span:last-child{padding:0 3px}
+.mixed{white-space:nowrap}
+.note{font-size:13px;color:#4a5563}
+.zp{font-size:13px;color:#1d6b3c;background:#edf8f1;border-radius:10px;padding:8px 11px;margin:8px 0 0}
+footer{text-align:center;font-size:13px;color:#5b6673;padding:18px 12px}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+@media(max-width:400px){main{padding:10px}.card{padding:12px}.q{font-size:17px}}
+</style>
+</head>
+<body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science":[["yc5sci-","unit-"],["yc5exam-","exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script>
+<header>
+  <div><a href="./">🏠 数学首页 Math Home</a></div>
+  <h1>⌨️ 随机填空练习<span class="en">Randomized Typed Practice</span></h1>
+  <p class="sub">每个单元所有题型无限随机出题，输入答案即时批改并附完整解题步骤。答错不扣星！<span class="en">Unlimited fresh questions for every unit and question type. Type your answer for instant feedback and worked solutions. Zero penalty!</span></p>
+</header>
+<main id="app" aria-live="polite"></main>
+<footer>Keira's Study Site · 五年级数学 Std 5 Mathematics · 无限随机练习，离线可用 Unlimited client-side practice, works offline</footer>
+<script>
+// Keira Std 5 Math — Seeded Randomized Typed Practice Core & Checker
+(function (root) {
+  'use strict';
+
+  function mulberry32(a) {
+    a = a >>> 0;
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function makeRng(seed) {
+    var r = mulberry32(seed >>> 0);
+    return {
+      next: r,
+      int: function (min, max) { return min + Math.floor(r() * (max - min + 1)); },
+      pick: function (arr) { return arr[Math.floor(r() * arr.length)]; },
+      shuffle: function (arr) {
+        var a = arr.slice();
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(r() * (i + 1));
+          var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+    };
+  }
+
+  function gcd(a, b) {
+    a = Math.abs(Math.round(a)); b = Math.abs(Math.round(b));
+    while (b) { var t = a % b; a = b; b = t; }
+    return a || 1;
+  }
+
+  function simpFrac(n, d) {
+    var g = gcd(n, d);
+    return [n / g, d / g];
+  }
+
+  function fmtInt(n) {
+    var s = String(Math.round(n));
+    var neg = s[0] === '-' ? '-' : '';
+    if (neg) s = s.slice(1);
+    return neg + s.replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+  }
+
+  function fmtDec(n, maxDp) {
+    var s = Number(n).toFixed(maxDp == null ? 3 : maxDp);
+    if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, '');
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    return parts.join('.');
+  }
+
+  function fmtRM(n) {
+    var neg = n < 0 ? '-' : '';
+    var abs = Math.abs(n);
+    var s = abs.toFixed(2);
+    var parts = s.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+    return neg + 'RM' + parts[0] + '.' + parts[1];
+  }
+
+  function fmtFracMarkup(n, d) {
+    var g = gcd(n, d);
+    n = n / g; d = d / g;
+    if (d === 1) return String(n);
+    if (n > d) {
+      var w = Math.floor(n / d), rem = n % d;
+      return '[[' + w + ' ' + rem + '/' + d + ']]';
+    }
+    return '[[' + n + '/' + d + ']]';
+  }
+
+  function fmtFracPlain(n, d) {
+    var g = gcd(n, d);
+    n = n / g; d = d / g;
+    if (d === 1) return String(n);
+    if (n > d) {
+      var w = Math.floor(n / d), rem = n % d;
+      return w + ' ' + rem + '/' + d;
+    }
+    return n + '/' + d;
+  }
+
+  function toZhNum(n) {
+    if (n === 0) return '零';
+    var dig = ['零','一','二','三','四','五','六','七','八','九'];
+    function sec4(x) {
+      var units = ['','十','百','千'], out = '', zero = false;
+      for (var i = 3; i >= 0; i--) {
+        var p = Math.pow(10, i), d = Math.floor(x / p) % 10;
+        if (d === 0) { if (out) zero = true; }
+        else {
+          if (zero) { out += '零'; zero = false; }
+          if (!(d === 1 && i === 1 && out === '')) out += dig[d];
+          out += units[i];
+        }
+      }
+      return out;
+    }
+    if (n === 1000000) return '一百万';
+    var wan = Math.floor(n / 10000), rem = n % 10000;
+    var res = '';
+    if (wan > 0) {
+      res += sec4(wan) + '万';
+      if (rem > 0 && rem < 1000) res += '零';
+    }
+    if (rem > 0) {
+      var rStr = sec4(rem);
+      if (wan > 0 && rem >= 10 && rem < 20) rStr = '一' + rStr;
+      res += rStr;
+    }
+    return res;
+  }
+
+  function normalizeText(raw) {
+    return String(raw == null ? '' : raw)
+      .replace(/[\uFF01-\uFF5E]/g, function (c) { return String.fromCharCode(c.charCodeAt(0) - 0xFEE0); })
+      .replace(/\u3000/g, ' ')
+      .replace(/[−–—]/g, '-')
+      .replace(/×/g, '*')
+      .replace(/ℓ/g, 'l')
+      .replace(/²/g, '2')
+      .replace(/³/g, '3')
+      .replace(/°/g, 'deg')
+      .trim();
+  }
+
+  var UNIT_ALIASES = {
+    mm: ['mm', '毫米'],
+    cm: ['cm', '厘米'],
+    m: ['m', '米'],
+    km: ['km', '公里', '千米'],
+    g: ['g', '克'],
+    kg: ['kg', '公斤', '千克'],
+    ml: ['ml', '毫升'],
+    l: ['l', '升'],
+    cm2: ['cm2', '平方厘米', 'sq cm', 'sqcm'],
+    m2: ['m2', '平方米', 'sq m', 'sqm'],
+    cm3: ['cm3', '立方厘米', 'cu cm', 'cucm'],
+    m3: ['m3', '立方米', 'cu m', 'cum'],
+    deg: ['deg', '度', 'degrees', 'degree'],
+    pct: ['%', 'percent', '百分比'],
+    min: ['min', 'mins', 'minute', 'minutes', '分钟', '分'],
+    hr: ['h', 'hr', 'hrs', 'hour', 'hours', '小时', '时'],
+    day: ['d', 'day', 'days', '天', '日'],
+    mth: ['mth', 'mths', 'month', 'months', '个月', '月'],
+    yr: ['y', 'yr', 'yrs', 'year', 'years', '年'],
+    unit: ['单位', 'unit', 'units'],
+    count: ['个', '人', '条', '份', '本', '粒', '包', '瓶', '辆', '棵', '张', '枚', '块', '支', '套', '只', '项', '位', '天', '次', '岁']
+  };
+
+  function allKnownUnitTokens() {
+    var out = [];
+    Object.keys(UNIT_ALIASES).forEach(function (k) {
+      UNIT_ALIASES[k].forEach(function (a) { out.push({ key: k, tok: a.toLowerCase() }); });
+    });
+    out.sort(function (a, b) { return b.tok.length - a.tok.length; });
+    return out;
+  }
+  var ALL_UNITS = allKnownUnitTokens();
+
+  function parsePureNumber(s) {
+    var t = s.replace(/[,\s]/g, '');
+    if (!/^-?(?:\d+(?:\.\d+)?|\.\d+)$/.test(t)) return NaN;
+    return Number(t);
+  }
+
+  function parseFraction(s) {
+    // Supports "a/b", "w a/b", "-w a/b", or pure number
+    var t = s.trim().replace(/\s+/g, ' ');
+    var m = t.match(/^(-?\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+    if (m) {
+      var w = Number(m[1]), n = Number(m[2]), d = Number(m[3]);
+      if (d === 0 || n >= d) return { ok: false };
+      var sign = w < 0 ? -1 : 1;
+      var num = sign * (Math.abs(w) * d + n);
+      return { ok: true, num: num, den: d, val: num / d, isFrac: true, simplified: gcd(n, d) === 1, mixed: true };
+    }
+    m = t.match(/^(-?\d+)\s*\/\s*(\d+)$/);
+    if (m) {
+      var n2 = Number(m[1]), d2 = Number(m[2]);
+      if (d2 === 0) return { ok: false };
+      return { ok: true, num: n2, den: d2, val: n2 / d2, isFrac: true, simplified: gcd(n2, d2) === 1, mixed: false };
+    }
+    var x = parsePureNumber(t);
+    if (Number.isFinite(x)) {
+      return { ok: true, val: x, isFrac: false, simplified: true };
+    }
+    return { ok: false };
+  }
+
+  function extractTrailingUnit(s) {
+    var low = s.toLowerCase().trim();
+    for (var i = 0; i < ALL_UNITS.length; i++) {
+      var u = ALL_UNITS[i];
+      if (low.endsWith(u.tok)) {
+        var before = s.slice(0, s.length - u.tok.length).trim();
+        if (before && /[\d)]$/.test(before)) {
+          return { rest: before, unitKey: u.key, unitTok: u.tok };
+        }
+      }
+    }
+    return { rest: s.trim(), unitKey: null, unitTok: null };
+  }
+
+  // Answer spec types:
+  // { kind: 'number', value: N, unit?: 'cm', equivUnits?: { m: 0.01 }, tol?: 1e-9 }
+  // { kind: 'money', value: N }
+  // { kind: 'percent', value: N }
+  // { kind: 'fraction', num: N, den: D, requireSimplified?: true, allowDecimal?: true }
+  // { kind: 'ratio', a: A, b: B, requireSimplified?: true }
+  // { kind: 'time24', hh: H, mm: M }
+  // { kind: 'compoundTime', big: A, small: B, bigUnit: 'hr'|'day'|'yr', smallUnit: 'min'|'hr'|'mth' }
+  // { kind: 'coord', x: X, y: Y }
+  function checkAnswer(rawInput, spec) {
+    var s = normalizeText(rawInput);
+    if (!s) return { ok: false, reasonZh: '请先输入答案。', reasonEn: 'Please type an answer first.' };
+
+    if (spec.kind === 'money') {
+      var hadRM = /^rm\s*/i.test(s);
+      var body = s.replace(/^rm\s*/i, '').trim();
+      var ex = extractTrailingUnit(body);
+      if (ex.unitKey) {
+        return { ok: false, reasonZh: '钱币答案请用 RM（不需要其他单位）。', reasonEn: 'For money, use RM only (no other unit).' };
+      }
+      var val = parsePureNumber(body);
+      if (!Number.isFinite(val)) {
+        return { ok: false, reasonZh: '请输入数字或 RM 金额，例如 RM125.50。', reasonEn: 'Type a number or RM amount, e.g. RM125.50.' };
+      }
+      if (Math.abs(val - spec.value) < 1e-6) return { ok: true };
+      return { ok: false, reasonZh: '金额不对，再算一次看看！', reasonEn: 'Amount is not right — try calculating again!' };
+    }
+
+    if (spec.kind === 'percent') {
+      var exP = extractTrailingUnit(s);
+      if (exP.unitKey && exP.unitKey !== 'pct') {
+        return { ok: false, reasonZh: '这题求的是百分比（%），单位不对。', reasonEn: 'This asks for a percentage (%), wrong unit.' };
+      }
+      var vp = parsePureNumber(exP.rest);
+      if (!Number.isFinite(vp)) {
+        return { ok: false, reasonZh: '请输入百分比，例如 25% 或 25。', reasonEn: 'Type a percentage, e.g. 25% or 25.' };
+      }
+      if (Math.abs(vp - spec.value) < 1e-6) return { ok: true };
+      return { ok: false, reasonZh: '百分比数值不对，再检查计算步骤。', reasonEn: 'Percentage value is off — double-check your calculation.' };
+    }
+
+    if (spec.kind === 'number') {
+      if (/^rm\s*/i.test(s)) {
+        return { ok: false, reasonZh: '这题不是钱币，不需要写 RM。', reasonEn: 'This is not a money question — do not write RM.' };
+      }
+      var exN = extractTrailingUnit(s);
+      var num = parsePureNumber(exN.rest);
+      if (!Number.isFinite(num)) {
+        return { ok: false, reasonZh: '请输入数字答案。', reasonEn: 'Please type a number.' };
+      }
+      var tol = spec.tol || 1e-6;
+      if (exN.unitKey) {
+        if (spec.unit && exN.unitKey === spec.unit) {
+          return Math.abs(num - spec.value) < tol
+            ? { ok: true }
+            : { ok: false, reasonZh: '数值不对，再算一次！', reasonEn: 'Number is not right — try again!' };
+        }
+        if (spec.equivUnits && spec.equivUnits[exN.unitKey] != null) {
+          var expectedInUnit = spec.value * spec.equivUnits[exN.unitKey];
+          return Math.abs(num - expectedInUnit) < 1e-5
+            ? { ok: true }
+            : { ok: false, reasonZh: '换算后的数值不对，再检查一次！', reasonEn: 'Converted value is not right — check again!' };
+        }
+        if (!spec.unit && exN.unitKey === 'count') {
+          return Math.abs(num - spec.value) < tol
+            ? { ok: true }
+            : { ok: false, reasonZh: '数值不对，再算一次！', reasonEn: 'Number is not right — try again!' };
+        }
+        return { ok: false, reasonZh: '单位不对，请检查题目要求的单位。', reasonEn: 'Wrong unit — check the unit asked in the question.' };
+      }
+      if (Math.abs(num - spec.value) < tol) return { ok: true };
+      return { ok: false, reasonZh: '数值不对，再检查一次计算步骤！', reasonEn: 'Value is not right — check your steps again!' };
+    }
+
+    if (spec.kind === 'fraction') {
+      var pf = parseFraction(s);
+      if (!pf.ok) {
+        return { ok: false, reasonZh: '请输入分数（如 3/4 或 1 1/2）。', reasonEn: 'Type a fraction (e.g. 3/4 or 1 1/2).' };
+      }
+      var targetVal = spec.num / spec.den;
+      if (Math.abs(pf.val - targetVal) > 1e-7) {
+        return { ok: false, reasonZh: '分数值不对，再算一次！', reasonEn: 'Fraction value is not right — try again!' };
+      }
+      if (!pf.isFrac && !spec.allowDecimal) {
+        return { ok: false, reasonZh: '请用分数作答，不要用小数。', reasonEn: 'Please write your answer as a fraction, not a decimal.' };
+      }
+      if (spec.requireSimplified && pf.isFrac && !pf.simplified) {
+        return { ok: false, reasonZh: '数值对了，但分数还没有化简到最简分数！', reasonEn: 'Right value, but please simplify the fraction to lowest terms!' };
+      }
+      return { ok: true };
+    }
+
+    if (spec.kind === 'ratio') {
+      var mr = s.match(/^(\d+)\s*:\s*(\d+)$/);
+      if (!mr) {
+        return { ok: false, reasonZh: '请用比的格式作答，例如 2 : 3。', reasonEn: 'Write your answer as a ratio, e.g. 2 : 3.' };
+      }
+      var a = Number(mr[1]), b = Number(mr[2]);
+      if (a <= 0 || b <= 0) {
+        return { ok: false, reasonZh: '比的项必须是正整数。', reasonEn: 'Ratio terms must be positive whole numbers.' };
+      }
+      if (a * spec.b !== b * spec.a) {
+        if (a * spec.a === b * spec.b && spec.a !== spec.b) {
+          return { ok: false, reasonZh: '比的顺序写反了！注意题目先问哪一个。', reasonEn: 'The ratio is reversed — check which quantity comes first!' };
+        }
+        return { ok: false, reasonZh: '比不对，再检查两个数量。', reasonEn: 'Ratio is not right — check the two quantities.' };
+      }
+      if (spec.requireSimplified && gcd(a, b) !== 1) {
+        return { ok: false, reasonZh: '比值正确，但还没有化简成最简比！', reasonEn: 'Equivalent ratio, but please simplify to lowest terms!' };
+      }
+      return { ok: true };
+    }
+
+    if (spec.kind === 'time24') {
+      var ts = s.replace(/\s*(?:时|hrs?|hours?|h)$/i, '').trim();
+      var mt = ts.match(/^(\d{1,2})\s*:\s*(\d{2})$/) || ts.match(/^(\d{2})(\d{2})$/);
+      if (!mt) {
+        return { ok: false, reasonZh: '请用 24 小时制格式作答，例如 0930 或 09:30。', reasonEn: 'Use 24-hour time format, e.g. 0930 or 09:30.' };
+      }
+      var hh = Number(mt[1]), mm = Number(mt[2]);
+      if (hh > 23 || mm > 59) {
+        return { ok: false, reasonZh: '时刻超出范围（00:00 至 23:59）。', reasonEn: 'Time out of range (00:00 to 23:59).' };
+      }
+      if (hh === spec.hh && mm === spec.mm) return { ok: true };
+      return { ok: false, reasonZh: '时刻不对，再算一次经过的时间。', reasonEn: 'Time is not right — recheck the elapsed time.' };
+    }
+
+    if (spec.kind === 'compoundTime') {
+      // e.g. bigUnit='hr', smallUnit='min', factor=60
+      var factor = spec.bigUnit === 'hr' ? 60 : (spec.bigUnit === 'day' ? 24 : 12);
+      var targetTotal = spec.big * factor + spec.small;
+      var bigRe = spec.bigUnit === 'hr' ? '(?:小时|时|hours?|hrs?|h)' :
+                  spec.bigUnit === 'day' ? '(?:天|日|days?|d)' : '(?:年|years?|yrs?|y)';
+      var smlRe = spec.smallUnit === 'min' ? '(?:分钟|分|minutes?|mins?|m)' :
+                  spec.smallUnit === 'hr' ? '(?:小时|时|hours?|hrs?|h)' : '(?:个月|月|months?|mths?)';
+
+      var reBoth = new RegExp('^(\\d+)\\s*' + bigRe + '\\s*(\\d+)\\s*' + smlRe + '$', 'i');
+      var reBigOnly = new RegExp('^(\\d+)\\s*' + bigRe + '$', 'i');
+      var reSmlOnly = new RegExp('^(\\d+)\\s*' + smlRe + '$', 'i');
+      var m1 = s.match(reBoth);
+      if (m1) {
+        var b1 = Number(m1[1]), s1 = Number(m1[2]);
+        if (s1 >= factor) {
+          return { ok: false, reasonZh: '小单位满 ' + factor + ' 要进位！', reasonEn: 'Regroup when the smaller unit reaches ' + factor + '!' };
+        }
+        if (b1 * factor + s1 === targetTotal) return { ok: true };
+        return { ok: false, reasonZh: '时间不对，再检查进位或借位。', reasonEn: 'Time is off — check your carrying or borrowing.' };
+      }
+      var m2 = s.match(reBigOnly);
+      if (m2) {
+        if (Number(m2[1]) * factor === targetTotal) return { ok: true };
+        return { ok: false, reasonZh: '时间不对，别忘了小单位。', reasonEn: 'Not quite — check the smaller unit too.' };
+      }
+      var m3 = s.match(reSmlOnly);
+      if (m3) {
+        if (Number(m3[1]) === targetTotal) return { ok: true };
+        return { ok: false, reasonZh: '时间不对，再算一次。', reasonEn: 'Time is not right — try again.' };
+      }
+      // Also allow "3 25" or "3, 25" when two numbers are typed
+      var mPair = s.match(/^(\d+)[\s,]+(\d+)$/);
+      if (mPair) {
+        var bp = Number(mPair[1]), sp = Number(mPair[2]);
+        if (sp >= factor) {
+          return { ok: false, reasonZh: '小单位满 ' + factor + ' 要进位！', reasonEn: 'Regroup when the smaller unit reaches ' + factor + '!' };
+        }
+        if (bp * factor + sp === targetTotal) return { ok: true };
+        return { ok: false, reasonZh: '时间不对，再检查进位或借位。', reasonEn: 'Time is off — check your carrying or borrowing.' };
+      }
+      return { ok: false, reasonZh: '请写出完整时间，例如“3 小时 25 分”或“3h 25m”。', reasonEn: 'Write both units, e.g. "3 h 25 min" or "3 25".' };
+    }
+
+    if (spec.kind === 'coord') {
+      var mc = s.match(/^\(?\s*(\d+)\s*[,\s]\s*(\d+)\s*\)?$/);
+      if (!mc) {
+        return { ok: false, reasonZh: '请用坐标格式作答，例如 (4, 7)。', reasonEn: 'Use coordinate format, e.g. (4, 7).' };
+      }
+      var x = Number(mc[1]), y = Number(mc[2]);
+      if (x === spec.x && y === spec.y) return { ok: true };
+      if (x === spec.y && y === spec.x && spec.x !== spec.y) {
+        return { ok: false, reasonZh: 'x 坐标和 y 坐标写反了！记得“先横后纵”(x, y)。', reasonEn: 'x and y are swapped! Remember: horizontal first, then vertical (x, y).' };
+      }
+      return { ok: false, reasonZh: '坐标不对，再数一数横向和纵向格数。', reasonEn: 'Coordinates are not right — recount horizontal and vertical steps.' };
+    }
+
+    return { ok: false, reasonZh: '答案格式无法识别。', reasonEn: 'Could not read that answer format.' };
+  }
+
+  // ---- Inline SVG visual helpers (self-contained, responsive) ----
+  function svgRectCutout(W, H, cw, ch, unit) {
+    var scale = Math.min(200 / W, 130 / H);
+    var rw = Math.round(W * scale), rh = Math.round(H * scale);
+    var x0 = Math.round((280 - rw) / 2), y0 = 28;
+    var scw = Math.round(cw * scale), sch = Math.round(ch * scale);
+    var pts = [
+      [x0, y0], [x0 + rw - scw, y0], [x0 + rw - scw, y0 + sch],
+      [x0 + rw, y0 + sch], [x0 + rw, y0 + rh], [x0, y0 + rh]
+    ].map(function (p) { return p[0] + ',' + p[1]; }).join(' ');
+    return '<figure class="stim"><svg viewBox="0 0 280 185" role="img" aria-label="Composite rectangle with corner cutout">' +
+      '<polygon points="' + pts + '" fill="#dbeafe" stroke="#1f5fa8" stroke-width="2.2"/>' +
+      '<rect x="' + (x0 + rw - scw) + '" y="' + y0 + '" width="' + scw + '" height="' + sch + '" fill="none" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.5"/>' +
+      '<text x="' + (x0 + rw / 2) + '" y="' + (y0 + rh + 18) + '" text-anchor="middle" font-size="13" fill="#1e293b">' + W + ' ' + unit + '</text>' +
+      '<text x="' + (x0 - 8) + '" y="' + (y0 + rh / 2 + 4) + '" text-anchor="end" font-size="13" fill="#1e293b">' + H + ' ' + unit + '</text>' +
+      '<text x="' + (x0 + rw - scw / 2) + '" y="' + (y0 - 6) + '" text-anchor="middle" font-size="12" fill="#b45309">' + cw + ' ' + unit + '</text>' +
+      '<text x="' + (x0 + rw + 6) + '" y="' + (y0 + sch / 2 + 4) + '" text-anchor="start" font-size="12" fill="#b45309">' + ch + ' ' + unit + '</text>' +
+      '</svg></figure>';
+  }
+
+  function svgTriRect(s, base, height, unit) {
+    var totalW = s + base, maxH = Math.max(s, height);
+    var sc = Math.min(200 / totalW, 120 / maxH);
+    var sw = Math.round(s * sc), bw = Math.round(base * sc), hh = Math.round(height * sc);
+    var x0 = Math.round((280 - (sw + bw)) / 2), yBot = 152;
+    return '<figure class="stim"><svg viewBox="0 0 280 180" role="img" aria-label="Composite square and triangle">' +
+      '<rect x="' + x0 + '" y="' + (yBot - sw) + '" width="' + sw + '" height="' + sw + '" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>' +
+      '<polygon points="' + (x0 + sw) + ',' + yBot + ' ' + (x0 + sw + bw) + ',' + yBot + ' ' + (x0 + sw) + ',' + (yBot - hh) + '" fill="#fef3c7" stroke="#b45309" stroke-width="2.2"/>' +
+      '<text x="' + (x0 + sw / 2) + '" y="' + (yBot + 17) + '" text-anchor="middle" font-size="13" fill="#1e293b">' + s + ' ' + unit + '</text>' +
+      '<text x="' + (x0 - 6) + '" y="' + (yBot - sw / 2 + 4) + '" text-anchor="end" font-size="13" fill="#1e293b">' + s + ' ' + unit + '</text>' +
+      '<text x="' + (x0 + sw + bw / 2) + '" y="' + (yBot + 17) + '" text-anchor="middle" font-size="13" fill="#b45309">' + base + ' ' + unit + '</text>' +
+      '<text x="' + (x0 + sw + 6) + '" y="' + (yBot - hh - 4) + '" text-anchor="start" font-size="12" fill="#b45309">高 h=' + height + ' ' + unit + '</text>' +
+      '</svg></figure>';
+  }
+
+  function svgPolyRect(sides, sideLen, rectLen, unit) {
+    // Simple schematic of a regular polygon attached to a rectangle sharing one edge
+    var xR = 128, yR = 48, rw = 104, rh = 68;
+    var polyPts = '';
+    if (sides === 3) {
+      polyPts = (xR - 58) + ',' + (yR + rh / 2) + ' ' + xR + ',' + yR + ' ' + xR + ',' + (yR + rh);
+    } else if (sides === 5) {
+      polyPts = xR + ',' + yR + ' ' + (xR - 46) + ',' + (yR - 8) + ' ' + (xR - 72) + ',' + (yR + rh / 2) + ' ' + (xR - 46) + ',' + (yR + rh + 8) + ' ' + xR + ',' + (yR + rh);
+    } else {
+      polyPts = xR + ',' + yR + ' ' + (xR - 44) + ',' + (yR - 10) + ' ' + (xR - 76) + ',' + (yR + 18) + ' ' + (xR - 76) + ',' + (yR + rh - 18) + ' ' + (xR - 44) + ',' + (yR + rh + 10) + ' ' + xR + ',' + (yR + rh);
+    }
+    var pName = sides === 3 ? '等边三角形' : sides === 5 ? '正五边形' : '正六边形';
+    return '<figure class="stim"><svg viewBox="0 0 280 155" role="img" aria-label="Regular polygon joined to rectangle">' +
+      '<polygon points="' + polyPts + '" fill="#ede9fe" stroke="#6d28d9" stroke-width="2.2"/>' +
+      '<rect x="' + xR + '" y="' + yR + '" width="' + rw + '" height="' + rh + '" fill="#dbeafe" stroke="#1f5fa8" stroke-width="2.2"/>' +
+      '<line x1="' + xR + '" y1="' + yR + '" x2="' + xR + '" y2="' + (yR + rh) + '" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="2"/>' +
+      '<text x="' + (xR + rw / 2) + '" y="' + (yR - 8) + '" text-anchor="middle" font-size="13" fill="#1e293b">' + rectLen + ' ' + unit + '</text>' +
+      '<text x="' + (xR + rw + 8) + '" y="' + (yR + rh / 2 + 4) + '" text-anchor="start" font-size="13" fill="#1e293b">' + sideLen + ' ' + unit + '</text>' +
+      '<text x="' + (xR - 42) + '" y="' + (yR + rh + 26) + '" text-anchor="middle" font-size="12" fill="#6d28d9">' + pName + ' (边 ' + sideLen + ' ' + unit + ')</text>' +
+      '</svg></figure>';
+  }
+
+  function svgCoordGrid(px, py, qx, qy) {
+    var step = 22, x0 = 36, y0 = 208;
+    var lines = '';
+    for (var i = 0; i <= 8; i++) {
+      var x = x0 + i * step, y = y0 - i * step;
+      lines += '<line x1="' + x + '" y1="' + (y0 - 8 * step) + '" x2="' + x + '" y2="' + y0 + '" stroke="#e2e8f0" stroke-width="1"/>';
+      lines += '<line x1="' + x0 + '" y1="' + y + '" x2="' + (x0 + 8 * step) + '" y2="' + y + '" stroke="#e2e8f0" stroke-width="1"/>';
+      lines += '<text x="' + x + '" y="' + (y0 + 15) + '" text-anchor="middle" font-size="11" fill="#475569">' + i + '</text>';
+      if (i > 0) lines += '<text x="' + (x0 - 10) + '" y="' + (y + 4) + '" text-anchor="end" font-size="11" fill="#475569">' + i + '</text>';
+    }
+    var pX = x0 + px * step, pY = y0 - py * step;
+    var pts = '<circle cx="' + pX + '" cy="' + pY + '" r="5" fill="#dc2626"/><text x="' + (pX + 7) + '" y="' + (pY - 6) + '" font-size="12" font-weight="700" fill="#dc2626">P(' + px + ',' + py + ')</text>';
+    if (qx != null && qy != null) {
+      var qX = x0 + qx * step, qY = y0 - qy * step;
+      pts += '<circle cx="' + qX + '" cy="' + qY + '" r="5" fill="#1f5fa8"/><text x="' + (qX + 7) + '" y="' + (qY - 6) + '" font-size="12" font-weight="700" fill="#1f5fa8">Q(' + qx + ',' + qy + ')</text>';
+    }
+    return '<figure class="stim"><svg viewBox="0 0 260 232" role="img" aria-label="Coordinate grid">' +
+      lines +
+      '<line x1="' + x0 + '" y1="' + y0 + '" x2="' + (x0 + 8 * step + 10) + '" y2="' + y0 + '" stroke="#1e293b" stroke-width="2"/>' +
+      '<line x1="' + x0 + '" y1="' + y0 + '" x2="' + x0 + '" y2="' + (y0 - 8 * step - 10) + '" stroke="#1e293b" stroke-width="2"/>' +
+      '<text x="' + (x0 + 8 * step + 16) + '" y="' + (y0 + 4) + '" font-size="12" font-weight="700" fill="#1e293b">x</text>' +
+      '<text x="' + (x0 - 4) + '" y="' + (y0 - 8 * step - 14) + '" font-size="12" font-weight="700" fill="#1e293b">y</text>' +
+      pts + '</svg></figure>';
+  }
+
+  function svgPieChart(slices) {
+    // slices: [{labelZh, labelEn, pct, color, hidePct?}]
+    var cx = 92, cy = 92, r = 74, ang = -Math.PI / 2;
+    var paths = '', leg = '';
+    slices.forEach(function (sl, idx) {
+      var da = (sl.pct / 100) * Math.PI * 2;
+      var x1 = cx + r * Math.cos(ang), y1 = cy + r * Math.sin(ang);
+      var x2 = cx + r * Math.cos(ang + da), y2 = cy + r * Math.sin(ang + da);
+      var large = sl.pct > 50 ? 1 : 0;
+      paths += '<path d="M' + cx + ',' + cy + ' L' + x1.toFixed(1) + ',' + y1.toFixed(1) +
+        ' A' + r + ',' + r + ' 0 ' + large + ',1 ' + x2.toFixed(1) + ',' + y2.toFixed(1) +
+        ' Z" fill="' + sl.color + '" stroke="#fff" stroke-width="2"/>';
+      var mid = ang + da / 2;
+      var tx = cx + r * 0.62 * Math.cos(mid), ty = cy + r * 0.62 * Math.sin(mid) + 4;
+      paths += '<text x="' + tx.toFixed(1) + '" y="' + ty.toFixed(1) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">' +
+        (sl.hidePct ? '?' : sl.pct + '%') + '</text>';
+      var ly = 36 + idx * 34;
+      leg += '<rect x="184" y="' + (ly - 10) + '" width="13" height="13" rx="3" fill="' + sl.color + '"/>' +
+        '<text x="203" y="' + ly + '" font-size="12" font-weight="600" fill="#1e293b">' + sl.labelZh + ' ' + (sl.hidePct ? '(?)' : sl.pct + '%') + '</text>' +
+        '<text x="203" y="' + (ly + 13) + '" font-size="10" fill="#475569">' + sl.labelEn + '</text>';
+      ang += da;
+    });
+    return '<figure class="stim"><svg viewBox="0 0 320 184" role="img" aria-label="Pie chart">' + paths + leg + '</svg></figure>';
+  }
+
+  root.TypedCore = {
+    makeRng: makeRng,
+    gcd: gcd,
+    simpFrac: simpFrac,
+    fmtInt: fmtInt,
+    fmtDec: fmtDec,
+    fmtRM: fmtRM,
+    fmtFracMarkup: fmtFracMarkup,
+    fmtFracPlain: fmtFracPlain,
+    toZhNum: toZhNum,
+    checkAnswer: checkAnswer,
+    svgRectCutout: svgRectCutout,
+    svgTriRect: svgTriRect,
+    svgPolyRect: svgPolyRect,
+    svgCoordGrid: svgCoordGrid,
+    svgPieChart: svgPieChart
+  };
+})(typeof window !== 'undefined' ? window : globalThis);
+
+// Keira Std 5 Math — Randomized Typed Practice Templates: Units 1–4 (36 templates)
+(function (root) {
+  'use strict';
+  var C = root.TypedCore;
+  var gcd = C.gcd, fmtInt = C.fmtInt, fmtDec = C.fmtDec, fmtRM = C.fmtRM,
+      fmtFracMarkup = C.fmtFracMarkup, fmtFracPlain = C.fmtFracPlain, toZhNum = C.toZhNum;
+
+  var PRIMES_100 = [2,3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,67,71,73,79,83,89,97];
+  var COMP_100 = [4,6,8,9,10,12,14,15,16,18,20,21,22,24,25,26,27,28,30,32,33,34,35,36,38,39,40,42,44,45,46,48,49,50,51,52,54,55,56,57,58,60,62,63,64,65,66,68,69,70,72,74,75,76,77,78,80,81,82,84,85,86,87,88,90,91,92,93,94,95,96,98,99];
+
+  var T14 = [
+    // ==================== UNIT 1: 整数与运算 (10 templates) ====================
+    {
+      id: 'u1_words_to_num', unit: 1, labelZh: '读作转写作', labelEn: 'Words to numerals', cite: 'S4 p.2-4',
+      gen: function (rng) {
+        var n = rng.int(100001, 999999);
+        var zh = toZhNum(n);
+        var s = fmtInt(n);
+        return {
+          qZh: '用数字写出：' + zh,
+          qEn: 'Write in numerals: ' + zh,
+          displayAns: s,
+          spec: { kind: 'number', value: n },
+          solZh: '按数位写出：' + zh + ' = ' + s + '。',
+          solEn: 'Match each place value: ' + zh + ' = ' + s + '.',
+          equiv: [String(n), s, String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',')],
+          wrong: [String(n + 1), String(n - 1), String(n + 100), 'RM' + n]
+        };
+      }
+    },
+    {
+      id: 'u1_place_value', unit: 1, labelZh: '数字的数值', labelEn: 'Digit value', cite: 'S4 p.5-7',
+      gen: function (rng) {
+        var digs = rng.shuffle([1,2,3,4,5,6,7,8,9]).slice(0, 6);
+        var pos = rng.int(0, 5); // 0 = hundred-thousands, 5 = ones
+        var n = 0;
+        for (var i = 0; i < 6; i++) n = n * 10 + digs[i];
+        var d = digs[pos];
+        var mult = Math.pow(10, 5 - pos);
+        var ans = d * mult;
+        var pZh = ['十万位','万位','千位','百位','十位','个位'][pos];
+        var pEn = ['hundred thousands','ten thousands','thousands','hundreds','tens','ones'][pos];
+        return {
+          qZh: '在数目 ' + fmtInt(n) + ' 中，数字 ' + d + ' 的数值是多少？',
+          qEn: 'What is the digit value of ' + d + ' in ' + fmtInt(n) + '?',
+          displayAns: fmtInt(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: '数字 ' + d + ' 在' + pZh + '，数值 = ' + d + ' × ' + fmtInt(mult) + ' = ' + fmtInt(ans) + '。',
+          solEn: 'Digit ' + d + ' is in the ' + pEn + ' place, so its value = ' + d + ' × ' + fmtInt(mult) + ' = ' + fmtInt(ans) + '.',
+          equiv: [String(ans), fmtInt(ans)],
+          wrong: [String(ans + 1), String(ans * 10), String(ans + 10)]
+        };
+      }
+    },
+    {
+      id: 'u1_prime_pick', unit: 1, labelZh: '辨认质数', labelEn: 'Identify prime number', cite: 'S4 p.8-9',
+      gen: function (rng) {
+        var p = rng.pick(PRIMES_100.slice(2)); // 5..97
+        var cs = rng.shuffle(COMP_100).slice(0, 3);
+        var list = rng.shuffle([p, cs[0], cs[1], cs[2]]);
+        return {
+          qZh: '从以下四个数中，写出唯一的质数：' + list.join('，'),
+          qEn: 'Write the only prime number from these four numbers: ' + list.join(', '),
+          displayAns: String(p),
+          spec: { kind: 'number', value: p },
+          solZh: '质数只能被 1 和它本身整除。检查各数，只有 ' + p + ' 是质数（其余三个都是合数）。',
+          solEn: 'A prime number is divisible only by 1 and itself. Checking each, only ' + p + ' is prime (the other three are composite).',
+          equiv: [String(p)],
+          wrong: [String(cs[0]), String(cs[1]), String(p + 1)]
+        };
+      }
+    },
+    {
+      id: 'u1_round', unit: 1, labelZh: '近似值', labelEn: 'Rounding whole numbers', cite: 'S4 p.10-12',
+      gen: function (rng) {
+        var places = [
+          { m: 100, zh: '百位', en: 'hundred' },
+          { m: 1000, zh: '千位', en: 'thousand' },
+          { m: 10000, zh: '万位', en: 'ten thousand' },
+          { m: 100000, zh: '十万位', en: 'hundred thousand' }
+        ];
+        var pl = rng.pick(places);
+        var n = rng.int(100000, 949999);
+        var ans = Math.round(n / pl.m) * pl.m;
+        return {
+          qZh: '把 ' + fmtInt(n) + ' 写成' + pl.zh + '近似值。',
+          qEn: 'Round ' + fmtInt(n) + ' to the nearest ' + pl.en + '.',
+          displayAns: fmtInt(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: '看' + pl.zh + '右边的数字，四舍五入后得到 ' + fmtInt(ans) + '。',
+          solEn: 'Check the digit to the right of the ' + pl.en + ' place; rounding gives ' + fmtInt(ans) + '.',
+          equiv: [String(ans), fmtInt(ans)],
+          wrong: [String(ans + pl.m), String(Math.max(0, ans - pl.m)), String(ans + 1)]
+        };
+      }
+    },
+    {
+      id: 'u1_pattern', unit: 1, labelZh: '数列规律', labelEn: 'Number patterns', cite: 'S4 p.13-15',
+      gen: function (rng) {
+        var step = rng.pick([150, 250, 500, 1200, 2500, 5000, 10000, 12500]);
+        var up = rng.int(0, 1) === 1;
+        var start = up ? rng.int(100000, 800000) : rng.int(200000, 950000);
+        var d = up ? step : -step;
+        var seq = [start, start + d, start + 2 * d, start + 3 * d];
+        var ans = start + 4 * d;
+        var dirZh = up ? '每次加 ' : '每次减 ';
+        var dirEn = up ? 'add ' : 'subtract ';
+        return {
+          qZh: '找出规律，写出下一个数：' + seq.map(fmtInt).join('，') + '，____',
+          qEn: 'Find the pattern and write the next number: ' + seq.map(fmtInt).join(', ') + ', ____',
+          displayAns: fmtInt(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: '规律是' + dirZh + fmtInt(step) + '。' + fmtInt(seq[3]) + (up ? ' + ' : ' − ') + fmtInt(step) + ' = ' + fmtInt(ans) + '。',
+          solEn: 'Pattern: ' + dirEn + fmtInt(step) + ' each time. ' + fmtInt(seq[3]) + (up ? ' + ' : ' − ') + fmtInt(step) + ' = ' + fmtInt(ans) + '.',
+          equiv: [String(ans), fmtInt(ans)],
+          wrong: [String(ans + step), String(ans - 1), String(seq[3])]
+        };
+      }
+    },
+    {
+      id: 'u1_add_sub', unit: 1, labelZh: '整数加减', labelEn: 'Whole number addition & subtraction', cite: 'S4 p.16-19',
+      gen: function (rng) {
+        var isAdd = rng.int(0, 1) === 1;
+        var a, b, ans;
+        if (isAdd) {
+          a = rng.int(120000, 550000);
+          b = rng.int(80000, 999999 - a);
+          ans = a + b;
+        } else {
+          a = rng.int(350000, 980000);
+          b = rng.int(80000, a - 10000);
+          ans = a - b;
+        }
+        var op = isAdd ? '+' : '−';
+        return {
+          qZh: fmtInt(a) + ' ' + op + ' ' + fmtInt(b) + ' =',
+          qEn: 'Calculate: ' + fmtInt(a) + ' ' + op + ' ' + fmtInt(b),
+          displayAns: fmtInt(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: '对齐数位列竖式计算：' + fmtInt(a) + ' ' + op + ' ' + fmtInt(b) + ' = ' + fmtInt(ans) + '。',
+          solEn: 'Align place values and compute: ' + fmtInt(a) + ' ' + op + ' ' + fmtInt(b) + ' = ' + fmtInt(ans) + '.',
+          equiv: [String(ans), fmtInt(ans)],
+          wrong: [String(ans + 10), String(ans - 1), String(ans + 100)]
+        };
+      }
+    },
+    {
+      id: 'u1_mul', unit: 1, labelZh: '整数乘法', labelEn: 'Whole number multiplication', cite: 'S4 p.20-21',
+      gen: function (rng) {
+        var b = rng.int(12, 48);
+        var a = rng.int(1200, Math.floor(950000 / b));
+        var ans = a * b;
+        return {
+          qZh: fmtInt(a) + ' × ' + b + ' =',
+          qEn: 'Calculate: ' + fmtInt(a) + ' × ' + b,
+          displayAns: fmtInt(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: fmtInt(a) + ' × ' + b + ' = ' + fmtInt(a * (b % 10)) + ' + ' + fmtInt(a * (b - (b % 10))) + ' = ' + fmtInt(ans) + '。',
+          solEn: fmtInt(a) + ' × ' + b + ' = ' + fmtInt(a * (b % 10)) + ' + ' + fmtInt(a * (b - (b % 10))) + ' = ' + fmtInt(ans) + '.',
+          equiv: [String(ans), fmtInt(ans)],
+          wrong: [String(ans + a), String(ans - b), String(ans + 1)]
+        };
+      }
+    },
+    {
+      id: 'u1_div', unit: 1, labelZh: '整数除法', labelEn: 'Whole number division', cite: 'S4 p.22-23',
+      gen: function (rng) {
+        var d = rng.int(12, 45);
+        var q = rng.int(1050, Math.floor(950000 / d));
+        var dividend = d * q;
+        return {
+          qZh: fmtInt(dividend) + ' ÷ ' + d + ' =',
+          qEn: 'Calculate: ' + fmtInt(dividend) + ' ÷ ' + d,
+          displayAns: fmtInt(q),
+          spec: { kind: 'number', value: q },
+          solZh: '列长除法：' + fmtInt(dividend) + ' ÷ ' + d + ' = ' + fmtInt(q) + '（验算：' + fmtInt(q) + ' × ' + d + ' = ' + fmtInt(dividend) + '）。',
+          solEn: 'Long division: ' + fmtInt(dividend) + ' ÷ ' + d + ' = ' + fmtInt(q) + ' (check: ' + fmtInt(q) + ' × ' + d + ' = ' + fmtInt(dividend) + ').',
+          equiv: [String(q), fmtInt(q)],
+          wrong: [String(q + 1), String(q - 1), String(q + 10)]
+        };
+      }
+    },
+    {
+      id: 'u1_mixed', unit: 1, labelZh: '混合运算', labelEn: 'Mixed operations', cite: 'S4 p.24-31',
+      gen: function (rng) {
+        var mode = rng.int(0, 2);
+        if (mode === 0) {
+          var b = rng.int(120, 950), c = rng.int(12, 45), prod = b * c;
+          var a = rng.int(prod + 5000, 900000);
+          var ans = a - prod;
+          return {
+            qZh: fmtInt(a) + ' − ' + fmtInt(b) + ' × ' + c + ' =',
+            qEn: 'Calculate: ' + fmtInt(a) + ' − ' + fmtInt(b) + ' × ' + c,
+            displayAns: fmtInt(ans),
+            spec: { kind: 'number', value: ans },
+            solZh: '先乘后减：' + fmtInt(b) + ' × ' + c + ' = ' + fmtInt(prod) + '；' + fmtInt(a) + ' − ' + fmtInt(prod) + ' = ' + fmtInt(ans) + '。',
+            solEn: 'Multiply first: ' + fmtInt(b) + ' × ' + c + ' = ' + fmtInt(prod) + '; then ' + fmtInt(a) + ' − ' + fmtInt(prod) + ' = ' + fmtInt(ans) + '.',
+            equiv: [String(ans), fmtInt(ans)],
+            wrong: [String(ans + 1), String(a + prod), String((a - b) * c)]
+          };
+        } else if (mode === 1) {
+          var d = rng.int(4, 15), ans2 = rng.int(1200, 25000), sum = d * ans2;
+          var x = rng.int(500, sum - 500), y = sum - x;
+          return {
+            qZh: '(' + fmtInt(x) + ' + ' + fmtInt(y) + ') ÷ ' + d + ' =',
+            qEn: 'Calculate: (' + fmtInt(x) + ' + ' + fmtInt(y) + ') ÷ ' + d,
+            displayAns: fmtInt(ans2),
+            spec: { kind: 'number', value: ans2 },
+            solZh: '先算括号：' + fmtInt(x) + ' + ' + fmtInt(y) + ' = ' + fmtInt(sum) + '；再除：' + fmtInt(sum) + ' ÷ ' + d + ' = ' + fmtInt(ans2) + '。',
+            solEn: 'Brackets first: ' + fmtInt(x) + ' + ' + fmtInt(y) + ' = ' + fmtInt(sum) + '; then ' + fmtInt(sum) + ' ÷ ' + d + ' = ' + fmtInt(ans2) + '.',
+            equiv: [String(ans2), fmtInt(ans2)],
+            wrong: [String(ans2 + 1), String(sum), String(ans2 - 1)]
+          };
+        } else {
+          var b3 = rng.int(120, 800), c3 = rng.int(11, 35), prod3 = b3 * c3;
+          var a3 = rng.int(10000, 450000), ans3 = a3 + prod3;
+          return {
+            qZh: fmtInt(a3) + ' + ' + fmtInt(b3) + ' × ' + c3 + ' =',
+            qEn: 'Calculate: ' + fmtInt(a3) + ' + ' + fmtInt(b3) + ' × ' + c3,
+            displayAns: fmtInt(ans3),
+            spec: { kind: 'number', value: ans3 },
+            solZh: '先乘后加：' + fmtInt(b3) + ' × ' + c3 + ' = ' + fmtInt(prod3) + '；' + fmtInt(a3) + ' + ' + fmtInt(prod3) + ' = ' + fmtInt(ans3) + '。',
+            solEn: 'Multiply first: ' + fmtInt(b3) + ' × ' + c3 + ' = ' + fmtInt(prod3) + '; then ' + fmtInt(a3) + ' + ' + fmtInt(prod3) + ' = ' + fmtInt(ans3) + '.',
+            equiv: [String(ans3), fmtInt(ans3)],
+            wrong: [String(ans3 + 1), String((a3 + b3) * c3), String(ans3 - 10)]
+          };
+        }
+      }
+    },
+    {
+      id: 'u1_unknown_word', unit: 1, labelZh: '未知数与解决问题', labelEn: 'Unknowns & problem solving', cite: 'S4 p.32-48',
+      gen: function (rng) {
+        if (rng.int(0, 1) === 0) {
+          var k = rng.int(15, 85), m = rng.int(12, 40), tot = k * m;
+          return {
+            qZh: '求未知数 k 的值：k × ' + m + ' = ' + fmtInt(tot),
+            qEn: 'Find the value of the unknown k: k × ' + m + ' = ' + fmtInt(tot),
+            displayAns: String(k),
+            spec: { kind: 'number', value: k },
+            solZh: '用逆运算：k = ' + fmtInt(tot) + ' ÷ ' + m + ' = ' + k + '。',
+            solEn: 'Use the inverse operation: k = ' + fmtInt(tot) + ' ÷ ' + m + ' = ' + k + '.',
+            equiv: [String(k)],
+            wrong: [String(k + 1), String(k - 1), String(tot)]
+          };
+        } else {
+          var boxes = rng.int(12, 30), perBox = rng.int(120, 450), sold = rng.int(300, boxes * perBox - 200);
+          var tot2 = boxes * perBox, left = tot2 - sold;
+          return {
+            qZh: '工厂有 ' + boxes + ' 箱饼干，每箱有 ' + perBox + ' 包。卖出 ' + fmtInt(sold) + ' 包后，还剩多少包？',
+            qEn: 'A factory has ' + boxes + ' boxes of biscuits with ' + perBox + ' packs in each box. After selling ' + fmtInt(sold) + ' packs, how many packs are left?',
+            displayAns: fmtInt(left),
+            spec: { kind: 'number', value: left },
+            solZh: '总数 = ' + boxes + ' × ' + perBox + ' = ' + fmtInt(tot2) + ' 包；剩下 = ' + fmtInt(tot2) + ' − ' + fmtInt(sold) + ' = ' + fmtInt(left) + ' 包。',
+            solEn: 'Total = ' + boxes + ' × ' + perBox + ' = ' + fmtInt(tot2) + ' packs; left = ' + fmtInt(tot2) + ' − ' + fmtInt(sold) + ' = ' + fmtInt(left) + ' packs.',
+            equiv: [String(left), fmtInt(left), left + ' 包'],
+            wrong: [String(tot2), String(left + 1), String(left + sold * 2)]
+          };
+        }
+      }
+    },
+
+    // ==================== UNIT 2: 分数、小数与百分比 (10 templates) ====================
+    {
+      id: 'u2_frac_of_whole', unit: 2, labelZh: '分数乘整数', labelEn: 'Fraction × whole number', cite: 'S4 p.52-53',
+      gen: function (rng) {
+        var pairs = [[1,2],[1,3],[2,3],[1,4],[3,4],[2,5],[3,5],[4,5],[3,8],[5,8]];
+        var fr = rng.pick(pairs), n = fr[0], d = fr[1];
+        var w = rng.int(0, 2);
+        var mult = d * rng.int(2, 12);
+        var impN = w * d + n;
+        var ans = (impN * mult) / d;
+        var fStr = w > 0 ? '[[' + w + ' ' + n + '/' + d + ']]' : '[[' + n + '/' + d + ']]';
+        return {
+          qZh: fStr + ' × ' + mult + ' =',
+          qEn: 'Calculate: ' + fStr + ' × ' + mult,
+          displayAns: String(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: (w > 0 ? '先化为假分数：' + fStr + ' = [[' + impN + '/' + d + ']]。' : '') + '约分计算：' + impN + ' × (' + mult + ' ÷ ' + d + ') = ' + impN + ' × ' + (mult / d) + ' = ' + ans + '。',
+          solEn: (w > 0 ? 'Convert to improper fraction: ' + fStr + ' = [[' + impN + '/' + d + ']]. ' : '') + 'Cancel and multiply: ' + impN + ' × (' + mult + ' ÷ ' + d + ') = ' + impN + ' × ' + (mult / d) + ' = ' + ans + '.',
+          equiv: [String(ans)],
+          wrong: [String(ans + 1), String(ans - 1), String(mult)]
+        };
+      }
+    },
+    {
+      id: 'u2_frac_mul_frac', unit: 2, labelZh: '分数乘分数', labelEn: 'Fraction × fraction', cite: 'S4 p.54-55',
+      gen: function (rng) {
+        var f1 = rng.pick([[1,2],[2,3],[3,4],[2,5],[3,5],[4,5],[5,6],[3,8],[5,8]]);
+        var f2 = rng.pick([[1,2],[1,3],[2,3],[3,4],[2,5],[4,5],[3,5],[2,7],[3,10]]);
+        var rn = f1[0] * f2[0], rd = f1[1] * f2[1];
+        var g = gcd(rn, rd), sn = rn / g, sd = rd / g;
+        var plain = fmtFracPlain(sn, sd);
+        var mk = fmtFracMarkup(sn, sd);
+        var equivs = [plain];
+        if (sn > sd) equivs.push(sn + '/' + sd);
+        var wrongs = [(sn + 1) + '/' + sd, (sn * 2) + '/' + (sd * 2)];
+        return {
+          qZh: '[[' + f1[0] + '/' + f1[1] + ']] × [[' + f2[0] + '/' + f2[1] + ']] =（写成最简分数）',
+          qEn: 'Calculate in simplest form: [[' + f1[0] + '/' + f1[1] + ']] × [[' + f2[0] + '/' + f2[1] + ']]',
+          displayAns: plain,
+          spec: { kind: 'fraction', num: sn, den: sd, requireSimplified: true, allowDecimal: false },
+          solZh: '分子乘分子，分母乘分母：' + f1[0] + '×' + f2[0] + ' / ' + f1[1] + '×' + f2[1] + ' = [[' + rn + '/' + rd + ']]' + (g > 1 ? '，约分（÷' + g + '）= ' + mk : '') + '。答案：' + plain + '。',
+          solEn: 'Multiply numerators and denominators: ' + rn + '/' + rd + (g > 1 ? ', simplify (÷' + g + ') = ' + mk : '') + '. Answer: ' + plain + '.',
+          equiv: equivs,
+          wrong: wrongs
+        };
+      }
+    },
+    {
+      id: 'u2_dec_round', unit: 2, labelZh: '小数近似值', labelEn: 'Rounding decimals', cite: 'S4 p.56',
+      gen: function (rng) {
+        var dp = rng.pick([1, 2]);
+        var intPart = rng.int(1, 45);
+        var frac = rng.int(101, 989);
+        if (frac % 10 === 0) frac += 3;
+        var num = Number(intPart + '.' + String(frac).padStart(3, '0'));
+        var p = Math.pow(10, dp);
+        var ans = Math.round(num * p) / p;
+        var ansStr = ans.toFixed(dp);
+        var pZh = dp === 1 ? '十分位（一位小数）' : '百分位（两位小数）';
+        var pEn = dp === 1 ? '1 decimal place (tenths)' : '2 decimal places (hundredths)';
+        return {
+          qZh: '把 ' + num.toFixed(3) + ' 写成' + pZh + '近似值。',
+          qEn: 'Round ' + num.toFixed(3) + ' to ' + pEn + '.',
+          displayAns: ansStr,
+          spec: { kind: 'number', value: ans, tol: 1e-6 },
+          solZh: '看第 ' + (dp + 1) + ' 位小数进行四舍五入，得 ' + ansStr + '。',
+          solEn: 'Check the ' + (dp === 1 ? 'hundredths' : 'thousandths') + ' digit and round: ' + ansStr + '.',
+          equiv: [ansStr, fmtDec(ans, dp)],
+          wrong: [(ans + 1 / p).toFixed(dp), (ans - 1 / p).toFixed(dp), num.toFixed(3)]
+        };
+      }
+    },
+    {
+      id: 'u2_dec_add_sub', unit: 2, labelZh: '小数加减', labelEn: 'Adding & subtracting decimals', cite: 'S4 p.57-58',
+      gen: function (rng) {
+        var isAdd = rng.int(0, 1) === 1;
+        var aInt = rng.int(15000, 65000), bInt = rng.int(2500, isAdd ? 30000 : aInt - 1200);
+        var ansInt = isAdd ? aInt + bInt : aInt - bInt;
+        var a = aInt / 1000, b = bInt / 1000, ans = ansInt / 1000;
+        var op = isAdd ? '+' : '−';
+        var ansStr = fmtDec(ans, 3);
+        return {
+          qZh: fmtDec(a, 3) + ' ' + op + ' ' + fmtDec(b, 3) + ' =',
+          qEn: 'Calculate: ' + fmtDec(a, 3) + ' ' + op + ' ' + fmtDec(b, 3),
+          displayAns: ansStr,
+          spec: { kind: 'number', value: ans, tol: 1e-6 },
+          solZh: '对齐小数点计算：' + fmtDec(a, 3) + ' ' + op + ' ' + fmtDec(b, 3) + ' = ' + ansStr + '。',
+          solEn: 'Align the decimal points: ' + fmtDec(a, 3) + ' ' + op + ' ' + fmtDec(b, 3) + ' = ' + ansStr + '.',
+          equiv: [ansStr, ans.toFixed(3)],
+          wrong: [fmtDec(ans + 0.1, 3), fmtDec(ans + 1, 3), fmtDec(ans - 0.01, 3)]
+        };
+      }
+    },
+    {
+      id: 'u2_dec_mul', unit: 2, labelZh: '小数乘法', labelEn: 'Multiplying decimals', cite: 'S4 p.59-60',
+      gen: function (rng) {
+        var m = rng.pick([3,4,5,6,7,8,9,10,12,15,100,1000]);
+        var aInt = rng.int(125, 4850);
+        var a = aInt / 1000;
+        var ans = Math.round(aInt * m) / 1000;
+        var ansStr = fmtDec(ans, 3);
+        return {
+          qZh: fmtDec(a, 3) + ' × ' + m + ' =',
+          qEn: 'Calculate: ' + fmtDec(a, 3) + ' × ' + m,
+          displayAns: ansStr,
+          spec: { kind: 'number', value: ans, tol: 1e-6 },
+          solZh: '按整数相乘后再点回小数点：' + fmtDec(a, 3) + ' × ' + m + ' = ' + ansStr + '。',
+          solEn: 'Multiply and place the decimal point: ' + fmtDec(a, 3) + ' × ' + m + ' = ' + ansStr + '.',
+          equiv: [ansStr, ans.toFixed(3)],
+          wrong: [fmtDec(ans * 10, 3), fmtDec(ans + 1, 3), fmtDec(ans + 0.1, 3)]
+        };
+      }
+    },
+    {
+      id: 'u2_dec_div', unit: 2, labelZh: '小数除法', labelEn: 'Dividing decimals', cite: 'S4 p.61-63',
+      gen: function (rng) {
+        var d = rng.pick([2,4,5,6,8,10,100]);
+        var qInt = rng.int(125, 9500);
+        var q = qInt / 1000;
+        var dividend = Math.round(qInt * d) / 1000;
+        var ansStr = fmtDec(q, 3);
+        return {
+          qZh: fmtDec(dividend, 3) + ' ÷ ' + d + ' =',
+          qEn: 'Calculate: ' + fmtDec(dividend, 3) + ' ÷ ' + d,
+          displayAns: ansStr,
+          spec: { kind: 'number', value: q, tol: 1e-6 },
+          solZh: '对齐小数点列除法：' + fmtDec(dividend, 3) + ' ÷ ' + d + ' = ' + ansStr + '。',
+          solEn: 'Divide keeping the decimal point aligned: ' + fmtDec(dividend, 3) + ' ÷ ' + d + ' = ' + ansStr + '.',
+          equiv: [ansStr, q.toFixed(3)],
+          wrong: [fmtDec(q * 10, 3), fmtDec(q + 0.1, 3), fmtDec(q + 1, 3)]
+        };
+      }
+    },
+    {
+      id: 'u2_frac_to_pct', unit: 2, labelZh: '分数/带分数化百分比', labelEn: 'Fraction / mixed number to %', cite: 'S4 p.64-65',
+      gen: function (rng) {
+        var den = rng.pick([2,4,5,10,20,25,50]);
+        var num = rng.int(1, den - 1);
+        var g = gcd(num, den); num /= g; den /= g;
+        var w = rng.int(0, 3);
+        var pct = Math.round((w + num / den) * 100);
+        var fStr = w > 0 ? '[[' + w + ' ' + num + '/' + den + ']]' : '[[' + num + '/' + den + ']]';
+        return {
+          qZh: '把 ' + fStr + ' 化为百分比。',
+          qEn: 'Convert ' + fStr + ' to a percentage.',
+          displayAns: pct + '%',
+          spec: { kind: 'percent', value: pct },
+          solZh: fStr + ' × 100% = ' + (w > 0 ? (w * 100) + '% + ' + Math.round((num / den) * 100) + '% = ' : '') + pct + '%。',
+          solEn: fStr + ' × 100% = ' + pct + '%.',
+          equiv: [pct + '%', String(pct), pct + ' %'],
+          wrong: [(pct + 5) + '%', (pct - 1) + '%', pct + ' cm']
+        };
+      }
+    },
+    {
+      id: 'u2_pct_of_qty', unit: 2, labelZh: '求数量的百分比', labelEn: 'Percentage of a quantity', cite: 'S4 p.66-67',
+      gen: function (rng) {
+        var p = rng.pick([5,10,15,20,25,30,35,40,45,60,75,80,120,125,150]);
+        var base = rng.pick([40,60,80,100,120,160,200,240,300,400,500,600,800]);
+        var ans = (p * base) / 100;
+        var ansStr = fmtDec(ans, 2);
+        return {
+          qZh: '求 ' + base + ' 的 ' + p + '%。',
+          qEn: 'Find ' + p + '% of ' + base + '.',
+          displayAns: ansStr,
+          spec: { kind: 'number', value: ans, tol: 1e-6 },
+          solZh: '[[' + p + '/100]] × ' + base + ' = ' + ansStr + '。',
+          solEn: '[[' + p + '/100]] × ' + base + ' = ' + ansStr + '.',
+          equiv: [ansStr],
+          wrong: [String(ans + 5), String(ans + 1), String(base - ans === ans ? ans + 10 : base - ans)]
+        };
+      }
+    },
+    {
+      id: 'u2_qty_as_pct', unit: 2, labelZh: '求百分比', labelEn: 'Express as a percentage', cite: 'S4 p.68',
+      gen: function (rng) {
+        var total = rng.pick([20,25,40,50,80,100,200,250,400]);
+        var step = total / gcd(total, 100);
+        var multMax = Math.floor((total - 1) / step);
+        var part = step * rng.int(1, Math.max(1, multMax));
+        var pct = Math.round((part / total) * 100);
+        return {
+          qZh: part + ' 占 ' + total + ' 的百分之几？',
+          qEn: 'What percentage of ' + total + ' is ' + part + '?',
+          displayAns: pct + '%',
+          spec: { kind: 'percent', value: pct },
+          solZh: '[[' + part + '/' + total + ']] × 100% = ' + pct + '%。',
+          solEn: '[[' + part + '/' + total + ']] × 100% = ' + pct + '%.',
+          equiv: [pct + '%', String(pct)],
+          wrong: [(pct + 1) + '%', (pct + 10) + '%', (part === pct ? pct + 5 : part) + '%']
+        };
+      }
+    },
+    {
+      id: 'u2_word', unit: 2, labelZh: '分数百分比应用题', labelEn: 'Fraction / % word problem', cite: 'S4 p.69-78',
+      gen: function (rng) {
+        var total = rng.pick([40,60,80,100,120,160,200]);
+        var pct = rng.pick([15,20,25,30,35,40,45,60,75]);
+        var used = (total * pct) / 100;
+        var left = total - used;
+        return {
+          qZh: '书店有 ' + total + ' 本故事书，卖出了 ' + pct + '%。还剩多少本故事书？',
+          qEn: 'A bookshop had ' + total + ' storybooks and sold ' + pct + '%. How many storybooks are left?',
+          displayAns: String(left),
+          spec: { kind: 'number', value: left },
+          solZh: '剩下百分比 = 100% − ' + pct + '% = ' + (100 - pct) + '%。剩下 = [[' + (100 - pct) + '/100]] × ' + total + ' = ' + left + ' 本。',
+          solEn: 'Remaining % = 100% − ' + pct + '% = ' + (100 - pct) + '%. Left = [[' + (100 - pct) + '/100]] × ' + total + ' = ' + left + ' books.',
+          equiv: [String(left), left + ' 本'],
+          wrong: [String(used === left ? left + 10 : used), String(left + 1), String(total)]
+        };
+      }
+    },
+
+    // ==================== UNIT 3: 钱币 (8 templates) ====================
+    {
+      id: 'u3_add_sub', unit: 3, labelZh: '币值加减', labelEn: 'Adding & subtracting money', cite: 'S4 p.82-85',
+      gen: function (rng) {
+        var isAdd = rng.int(0, 1) === 1;
+        var aSen, bSen, ansSen;
+        if (isAdd) {
+          aSen = rng.int(1200000, 50000000);
+          bSen = rng.int(500000, 99999900 - aSen);
+          ansSen = aSen + bSen;
+        } else {
+          aSen = rng.int(15000000, 95000000);
+          bSen = rng.int(1000000, aSen - 500000);
+          ansSen = aSen - bSen;
+        }
+        var a = aSen / 100, b = bSen / 100, ans = ansSen / 100;
+        var op = isAdd ? '+' : '−';
+        return {
+          qZh: fmtRM(a) + ' ' + op + ' ' + fmtRM(b) + ' =',
+          qEn: 'Calculate: ' + fmtRM(a) + ' ' + op + ' ' + fmtRM(b),
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: '对齐小数点计算：' + fmtRM(a) + ' ' + op + ' ' + fmtRM(b) + ' = ' + fmtRM(ans) + '。',
+          solEn: 'Align the decimal points: ' + fmtRM(a) + ' ' + op + ' ' + fmtRM(b) + ' = ' + fmtRM(ans) + '.',
+          equiv: [fmtRM(ans), ans.toFixed(2), 'RM ' + ans.toFixed(2)],
+          wrong: [fmtRM(ans + 1), fmtRM(ans - 0.1), ans.toFixed(2) + ' cm']
+        };
+      }
+    },
+    {
+      id: 'u3_mul', unit: 3, labelZh: '币值乘法', labelEn: 'Multiplying money', cite: 'S4 p.86-88',
+      gen: function (rng) {
+        var n = rng.int(6, 36);
+        var priceSen = rng.int(12500, Math.floor(90000000 / n));
+        var ans = (priceSen * n) / 100;
+        return {
+          qZh: fmtRM(priceSen / 100) + ' × ' + n + ' =',
+          qEn: 'Calculate: ' + fmtRM(priceSen / 100) + ' × ' + n,
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: fmtRM(priceSen / 100) + ' × ' + n + ' = ' + fmtRM(ans) + '。',
+          solEn: fmtRM(priceSen / 100) + ' × ' + n + ' = ' + fmtRM(ans) + '.',
+          equiv: [fmtRM(ans), ans.toFixed(2)],
+          wrong: [fmtRM(ans + 10), fmtRM(ans - 1), ans.toFixed(2) + ' g']
+        };
+      }
+    },
+    {
+      id: 'u3_div', unit: 3, labelZh: '币值除法', labelEn: 'Dividing money', cite: 'S4 p.89-91',
+      gen: function (rng) {
+        var d = rng.int(4, 32);
+        var qSen = rng.int(15000, Math.floor(90000000 / d));
+        var tot = (qSen * d) / 100, ans = qSen / 100;
+        return {
+          qZh: fmtRM(tot) + ' ÷ ' + d + ' =',
+          qEn: 'Calculate: ' + fmtRM(tot) + ' ÷ ' + d,
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: fmtRM(tot) + ' ÷ ' + d + ' = ' + fmtRM(ans) + '。',
+          solEn: fmtRM(tot) + ' ÷ ' + d + ' = ' + fmtRM(ans) + '.',
+          equiv: [fmtRM(ans), ans.toFixed(2)],
+          wrong: [fmtRM(ans + 1), fmtRM(ans + 0.5), ans.toFixed(2) + ' m']
+        };
+      }
+    },
+    {
+      id: 'u3_mixed', unit: 3, labelZh: '币值混合运算', labelEn: 'Mixed operations with money', cite: 'S4 p.92-100',
+      gen: function (rng) {
+        var a = rng.int(800, 9500);
+        var b = rng.int(25, 180), n = rng.int(6, 28);
+        var prod = b * n, ans = a + prod;
+        return {
+          qZh: fmtRM(a) + ' + ' + fmtRM(b) + ' × ' + n + ' =',
+          qEn: 'Calculate: ' + fmtRM(a) + ' + ' + fmtRM(b) + ' × ' + n,
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: '先乘后加：' + fmtRM(b) + ' × ' + n + ' = ' + fmtRM(prod) + '；' + fmtRM(a) + ' + ' + fmtRM(prod) + ' = ' + fmtRM(ans) + '。',
+          solEn: 'Multiply first: ' + fmtRM(b) + ' × ' + n + ' = ' + fmtRM(prod) + '; then ' + fmtRM(a) + ' + ' + fmtRM(prod) + ' = ' + fmtRM(ans) + '.',
+          equiv: [fmtRM(ans), String(ans), 'RM' + ans],
+          wrong: [fmtRM((a + b) * n), fmtRM(ans + 10), fmtRM(ans - 1)]
+        };
+      }
+    },
+    {
+      id: 'u3_simple_int', unit: 3, labelZh: '单利计算', labelEn: 'Simple interest', cite: 'S4 p.101-102',
+      gen: function (rng) {
+        var P = rng.pick([2000,3000,4000,5000,6000,8000,10000,12000,15000,20000]);
+        var r = rng.pick([2,3,4,5,6]);
+        var yrs = rng.int(2, 5);
+        var interest = (P * r * yrs) / 100;
+        var askTotal = rng.int(0, 1) === 1;
+        var ans = askTotal ? P + interest : interest;
+        return {
+          qZh: '把 ' + fmtRM(P) + ' 存入银行，年利率 ' + r + '%，以单利计算。' + yrs + ' 年后的' + (askTotal ? '本利和（一共多少钱）' : '利息一共') + '是多少？',
+          qEn: fmtRM(P) + ' is saved in a bank at ' + r + '% simple interest per year. What is the ' + (askTotal ? 'total amount (principal + interest)' : 'total interest') + ' after ' + yrs + ' years?',
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: '1 年利息 = ' + fmtRM(P) + ' × ' + r + '% = ' + fmtRM(P * r / 100) + '；' + yrs + ' 年利息 = ' + fmtRM(interest) + (askTotal ? '；本利和 = ' + fmtRM(P) + ' + ' + fmtRM(interest) + ' = ' + fmtRM(ans) : '') + '。',
+          solEn: '1-year interest = ' + fmtRM(P * r / 100) + '; ' + yrs + '-year interest = ' + fmtRM(interest) + (askTotal ? '; total = ' + fmtRM(P) + ' + ' + fmtRM(interest) + ' = ' + fmtRM(ans) : '') + '.',
+          equiv: [fmtRM(ans), String(ans), 'RM' + ans],
+          wrong: [fmtRM(askTotal ? interest : P + interest), fmtRM(ans + 10), fmtRM(P * r / 100)]
+        };
+      }
+    },
+    {
+      id: 'u3_compound_int', unit: 3, labelZh: '复利计算（2年）', labelEn: 'Compound interest (2 years)', cite: 'S4 p.102',
+      gen: function (rng) {
+        var P = rng.pick([1000,2000,4000,5000,8000,10000]);
+        var r = rng.pick([2,4,5,10]);
+        var y1Int = (P * r) / 100;
+        var y1Tot = P + y1Int;
+        var y2Int = Math.round(y1Tot * r) / 100;
+        var ans = Math.round((y1Tot + y2Int) * 100) / 100;
+        return {
+          qZh: '把 ' + fmtRM(P) + ' 存入银行，年利率 ' + r + '%，按复利计算。2 年后户头里一共有多少钱？',
+          qEn: fmtRM(P) + ' is saved at ' + r + '% compound interest per year. What is the total amount after 2 years?',
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: '第 1 年后：' + fmtRM(P) + ' + ' + fmtRM(y1Int) + ' = ' + fmtRM(y1Tot) + '；第 2 年利息：' + fmtRM(y1Tot) + ' × ' + r + '% = ' + fmtRM(y2Int) + '；第 2 年后总额 = ' + fmtRM(y1Tot) + ' + ' + fmtRM(y2Int) + ' = ' + fmtRM(ans) + '。',
+          solEn: 'After Year 1: ' + fmtRM(y1Tot) + '; Year 2 interest: ' + fmtRM(y2Int) + '; Total after Year 2 = ' + fmtRM(ans) + '.',
+          equiv: [fmtRM(ans), ans.toFixed(2), 'RM ' + ans.toFixed(2)],
+          wrong: [fmtRM(P + y1Int * 2), fmtRM(y1Tot), fmtRM(ans + 1)]
+        };
+      }
+    },
+    {
+      id: 'u3_change_bill', unit: 3, labelZh: '购物找零', labelEn: 'Shopping & change', cite: 'S4 p.105-108',
+      gen: function (rng) {
+        var n = rng.int(2, 6);
+        var priceSen = rng.int(1250, 4890);
+        var cost = (priceSen * n) / 100;
+        var pay = Math.ceil((cost + 10) / 50) * 50;
+        var change = Math.round((pay - cost) * 100) / 100;
+        return {
+          qZh: '一个书包售价 ' + fmtRM(priceSen / 100) + '。妈妈买了 ' + n + ' 个，付给店员 ' + fmtRM(pay) + '。店员应找回多少钱？',
+          qEn: 'A school bag costs ' + fmtRM(priceSen / 100) + '. Mum buys ' + n + ' bags and pays ' + fmtRM(pay) + '. How much change should she receive?',
+          displayAns: fmtRM(change),
+          spec: { kind: 'money', value: change },
+          solZh: '总价 = ' + fmtRM(priceSen / 100) + ' × ' + n + ' = ' + fmtRM(cost) + '；找回 = ' + fmtRM(pay) + ' − ' + fmtRM(cost) + ' = ' + fmtRM(change) + '。',
+          solEn: 'Total cost = ' + fmtRM(cost) + '; change = ' + fmtRM(pay) + ' − ' + fmtRM(cost) + ' = ' + fmtRM(change) + '.',
+          equiv: [fmtRM(change), change.toFixed(2)],
+          wrong: [fmtRM(cost), fmtRM(change + 1), fmtRM(change - 0.1)]
+        };
+      }
+    },
+    {
+      id: 'u3_loan_budget', unit: 3, labelZh: '贷款与分期付款', labelEn: 'Loans & instalments', cite: 'S4 p.103-112',
+      gen: function (rng) {
+        var down = rng.pick([500, 800, 1000, 1500, 2000]);
+        var months = rng.pick([6, 10, 12, 18, 24]);
+        var monthly = rng.int(120, 450);
+        var total = down + months * monthly;
+        return {
+          qZh: '爸爸分期付款买一台电脑，先付头期 ' + fmtRM(down) + '，再分 ' + months + ' 个月，每月付 ' + fmtRM(monthly) + '。这台电脑一共付了多少钱？',
+          qEn: 'Dad buys a computer on instalments: a down payment of ' + fmtRM(down) + ', plus ' + months + ' monthly payments of ' + fmtRM(monthly) + '. What is the total paid?',
+          displayAns: fmtRM(total),
+          spec: { kind: 'money', value: total },
+          solZh: '分期总额 = ' + months + ' × ' + fmtRM(monthly) + ' = ' + fmtRM(months * monthly) + '；一共 = ' + fmtRM(down) + ' + ' + fmtRM(months * monthly) + ' = ' + fmtRM(total) + '。',
+          solEn: 'Instalments = ' + months + ' × ' + fmtRM(monthly) + ' = ' + fmtRM(months * monthly) + '; total = ' + fmtRM(down) + ' + ' + fmtRM(months * monthly) + ' = ' + fmtRM(total) + '.',
+          equiv: [fmtRM(total), String(total), 'RM' + total],
+          wrong: [fmtRM(months * monthly), fmtRM(total + monthly), fmtRM(total - 10)]
+        };
+      }
+    },
+
+    // ==================== UNIT 4: 时间与时刻 (8 templates) ====================
+    {
+      id: 'u4_interval_clock', unit: 4, labelZh: '24小时制到达时刻', labelEn: 'Arrival time (24-hour)', cite: 'S4 p.116-117',
+      gen: function (rng) {
+        var sh = rng.int(6, 18), sm = rng.pick([0,5,10,15,20,25,30,35,40,45,50,55]);
+        var dh = rng.int(1, 4), dm = rng.pick([15,20,25,30,35,40,45,50]);
+        var totMin = sh * 60 + sm + dh * 60 + dm;
+        var eh = Math.floor(totMin / 60), em = totMin % 60;
+        var sStr = String(sh).padStart(2, '0') + String(sm).padStart(2, '0');
+        var e24 = String(eh).padStart(2, '0') + ':' + String(em).padStart(2, '0');
+        var eNoColon = String(eh).padStart(2, '0') + String(em).padStart(2, '0');
+        return {
+          qZh: '巴士在 ' + sStr + ' 时出发，行驶了 ' + dh + ' 小时 ' + dm + ' 分钟。巴士在几时到达？（用 24 小时制）',
+          qEn: 'A bus departs at ' + sStr + ' hrs and travels for ' + dh + ' hours ' + dm + ' minutes. What time does it arrive? (24-hour time)',
+          displayAns: e24,
+          spec: { kind: 'time24', hh: eh, mm: em },
+          solZh: sStr + ' 时 + ' + dh + ' 小时 ' + dm + ' 分 = ' + e24 + '（或 ' + eNoColon + ' 时）。',
+          solEn: sStr + ' hrs + ' + dh + ' h ' + dm + ' min = ' + e24 + ' (or ' + eNoColon + ' hrs).',
+          equiv: [e24, eNoColon, eNoColon + ' 时', e24 + '时'],
+          wrong: [String((eh + 1) % 24).padStart(2, '0') + ':' + String(em).padStart(2, '0'), String(eh).padStart(2, '0') + ':' + String((em + 5) % 60).padStart(2, '0')]
+        };
+      }
+    },
+    {
+      id: 'u4_interval_days', unit: 4, labelZh: '跨日历时', labelEn: 'Duration across days', cite: 'S4 p.117-118',
+      gen: function (rng) {
+        var d1 = rng.int(3, 18), gapDays = rng.int(1, 3), d2 = d1 + gapDays;
+        var h1 = rng.int(8, 11); // morning
+        var h2pm = rng.int(1, 8); // afternoon p.m.
+        var h2 = h2pm + 12;
+        var totalHrs = gapDays * 24 + (h2 - h1);
+        var ansD = Math.floor(totalHrs / 24), ansH = totalHrs % 24;
+        var disp = ansD + ' 天 ' + ansH + ' 小时';
+        return {
+          qZh: '露营从 ' + d1 + ' 日上午 ' + h1 + ':00 开始，到 ' + d2 + ' 日下午 ' + h2pm + ':00 结束。露营一共历时多久？（写成 __ 天 __ 小时）',
+          qEn: 'A camp starts on Day ' + d1 + ' at ' + h1 + ':00 a.m. and ends on Day ' + d2 + ' at ' + h2pm + ':00 p.m. How long is the camp? (__ days __ hours)',
+          displayAns: disp,
+          spec: { kind: 'compoundTime', big: ansD, small: ansH, bigUnit: 'day', smallUnit: 'hr' },
+          solZh: d1 + ' 日上午 ' + h1 + ':00 到 ' + d2 + ' 日上午 ' + h1 + ':00 是 ' + ansD + ' 天；再从上午 ' + h1 + ':00 到下午 ' + h2pm + ':00（' + h2 + ':00）是 ' + ansH + ' 小时。共 ' + disp + '。',
+          solEn: 'Day ' + d1 + ' ' + h1 + ':00 a.m. to Day ' + d2 + ' ' + h1 + ':00 a.m. = ' + ansD + ' days; then to ' + h2pm + ':00 p.m. (' + h2 + ':00) = ' + ansH + ' hours. Total: ' + ansD + ' days ' + ansH + ' hours.',
+          equiv: [disp, ansD + '天' + ansH + '小时', ansD + 'd ' + ansH + 'h', ansD + ' days ' + ansH + ' hours', ansD + ' ' + ansH],
+          wrong: [(ansD + 1) + ' 天 ' + ansH + ' 小时', ansD + ' 天 ' + (ansH + 1) + ' 小时', ansD + ' 天 25 小时']
+        };
+      }
+    },
+    {
+      id: 'u4_conv_frac_dec', unit: 4, labelZh: '分数/小数时间换算', labelEn: 'Converting time units', cite: 'S4 p.119-121',
+      gen: function (rng) {
+        var mode = rng.int(0, 3);
+        if (mode === 0) {
+          var fr = rng.pick([[1,4,15],[1,2,30],[3,4,45],[1,5,12],[2,5,24],[3,5,36],[4,5,48],[1,6,10],[5,6,50]]);
+          var w = rng.int(0, 3);
+          var ans = w * 60 + fr[2];
+          var fStr = w > 0 ? '[[' + w + ' ' + fr[0] + '/' + fr[1] + ']]' : '[[' + fr[0] + '/' + fr[1] + ']]';
+          return {
+            qZh: fStr + ' 小时 = ____ 分钟',
+            qEn: fStr + ' hours = ____ minutes',
+            displayAns: ans + ' 分钟',
+            spec: { kind: 'number', value: ans, unit: 'min' },
+            solZh: '1 小时 = 60 分钟，' + fStr + ' × 60 = ' + ans + ' 分钟。',
+            solEn: '1 hour = 60 minutes, so ' + fStr + ' × 60 = ' + ans + ' minutes.',
+            equiv: [String(ans), ans + ' 分钟', ans + ' min'],
+            wrong: [String(ans + 10), ans + ' 小时', String(ans - 5)]
+          };
+        } else if (mode === 1) {
+          var dec = rng.pick([0.25, 0.5, 0.75, 1.25, 1.5, 1.75, 2.5, 3.25]);
+          var ans2 = Math.round(dec * 24);
+          return {
+            qZh: dec + ' 天 = ____ 小时',
+            qEn: dec + ' days = ____ hours',
+            displayAns: ans2 + ' 小时',
+            spec: { kind: 'number', value: ans2, unit: 'hr' },
+            solZh: '1 天 = 24 小时，' + dec + ' × 24 = ' + ans2 + ' 小时。',
+            solEn: '1 day = 24 hours, so ' + dec + ' × 24 = ' + ans2 + ' hours.',
+            equiv: [String(ans2), ans2 + ' 小时', ans2 + ' h'],
+            wrong: [String(ans2 + 2), ans2 + ' 分钟', String(Math.round(dec * 12))]
+          };
+        } else if (mode === 2) {
+          var dec3 = rng.pick([0.25, 0.5, 0.75, 1.25, 1.5, 1.75, 2.25, 2.5, 3.5]);
+          var ans3 = Math.round(dec3 * 12);
+          return {
+            qZh: dec3 + ' 年 = ____ 个月',
+            qEn: dec3 + ' years = ____ months',
+            displayAns: ans3 + ' 个月',
+            spec: { kind: 'number', value: ans3, unit: 'mth' },
+            solZh: '1 年 = 12 个月，' + dec3 + ' × 12 = ' + ans3 + ' 个月。',
+            solEn: '1 year = 12 months, so ' + dec3 + ' × 12 = ' + ans3 + ' months.',
+            equiv: [String(ans3), ans3 + ' 个月', ans3 + ' months'],
+            wrong: [String(ans3 + 1), ans3 + ' 年', String(ans3 + 6)]
+          };
+        } else {
+          var dec4 = rng.pick([0.2, 0.3, 0.4, 0.5, 0.6, 0.75, 1.2, 1.5, 2.4]);
+          var ans4 = Math.round(dec4 * 100);
+          return {
+            qZh: dec4 + ' 个世纪 = ____ 年',
+            qEn: dec4 + ' centuries = ____ years',
+            displayAns: ans4 + ' 年',
+            spec: { kind: 'number', value: ans4, unit: 'yr' },
+            solZh: '1 个世纪 = 100 年，' + dec4 + ' × 100 = ' + ans4 + ' 年。',
+            solEn: '1 century = 100 years, so ' + dec4 + ' × 100 = ' + ans4 + ' years.',
+            equiv: [String(ans4), ans4 + ' 年', ans4 + ' years'],
+            wrong: [String(Math.round(dec4 * 10)), ans4 + ' 个月', String(ans4 + 5)]
+          };
+        }
+      }
+    },
+    {
+      id: 'u4_add_hm', unit: 4, labelZh: '小时与分钟加法', labelEn: 'Adding hours & minutes', cite: 'S4 p.122-123',
+      gen: function (rng) {
+        var h1 = rng.int(1, 7), m1 = rng.int(31, 55);
+        var h2 = rng.int(1, 6), m2 = rng.int(31, 55);
+        var tot = (h1 + h2) * 60 + m1 + m2;
+        var ah = Math.floor(tot / 60), am = tot % 60;
+        var disp = ah + ' 小时 ' + am + ' 分';
+        return {
+          qZh: h1 + ' 小时 ' + m1 + ' 分 + ' + h2 + ' 小时 ' + m2 + ' 分 =',
+          qEn: h1 + ' h ' + m1 + ' min + ' + h2 + ' h ' + m2 + ' min =',
+          displayAns: disp,
+          spec: { kind: 'compoundTime', big: ah, small: am, bigUnit: 'hr', smallUnit: 'min' },
+          solZh: '分钟相加：' + m1 + ' + ' + m2 + ' = ' + (m1 + m2) + ' 分' + (m1 + m2 >= 60 ? '（满 60 进 1 小时，剩 ' + am + ' 分）' : '') + '；小时相加得 ' + disp + '。',
+          solEn: 'Minutes: ' + m1 + ' + ' + m2 + ' = ' + (m1 + m2) + ' min; regroup 60 min = 1 h to get ' + ah + ' h ' + am + ' min.',
+          equiv: [disp, ah + '小时' + am + '分', ah + 'h ' + am + 'm', ah + ' ' + am],
+          wrong: [(h1 + h2) + ' 小时 ' + (m1 + m2) + ' 分', (ah + 1) + ' 小时 ' + am + ' 分']
+        };
+      }
+    },
+    {
+      id: 'u4_sub_hm', unit: 4, labelZh: '小时与分钟减法', labelEn: 'Subtracting hours & minutes', cite: 'S4 p.124-125',
+      gen: function (rng) {
+        var h1 = rng.int(4, 12), m1 = rng.int(5, 28);
+        var h2 = rng.int(1, h1 - 1), m2 = rng.int(m1 + 10, 55);
+        var tot = (h1 * 60 + m1) - (h2 * 60 + m2);
+        var ah = Math.floor(tot / 60), am = tot % 60;
+        var disp = ah + ' 小时 ' + am + ' 分';
+        return {
+          qZh: h1 + ' 小时 ' + m1 + ' 分 − ' + h2 + ' 小时 ' + m2 + ' 分 =',
+          qEn: h1 + ' h ' + m1 + ' min − ' + h2 + ' h ' + m2 + ' min =',
+          displayAns: disp,
+          spec: { kind: 'compoundTime', big: ah, small: am, bigUnit: 'hr', smallUnit: 'min' },
+          solZh: m1 + ' 分不够减 ' + m2 + ' 分，借 1 小时 = 60 分：(' + (m1 + 60) + ' − ' + m2 + ') = ' + am + ' 分；(' + (h1 - 1) + ' − ' + h2 + ') = ' + ah + ' 小时。答案：' + disp + '。',
+          solEn: 'Borrow 1 h = 60 min: (' + (m1 + 60) + ' − ' + m2 + ') = ' + am + ' min; (' + (h1 - 1) + ' − ' + h2 + ') = ' + ah + ' h. Answer: ' + ah + ' h ' + am + ' min.',
+          equiv: [disp, ah + 'h ' + am + 'm', ah + ' ' + am],
+          wrong: [(h1 - h2) + ' 小时 ' + Math.abs(m1 - m2) + ' 分', (ah + 1) + ' 小时 ' + am + ' 分']
+        };
+      }
+    },
+    {
+      id: 'u4_add_sub_ym', unit: 4, labelZh: '年与月加减', labelEn: 'Adding & subtracting years & months', cite: 'S4 p.126-129',
+      gen: function (rng) {
+        var isAdd = rng.int(0, 1) === 1;
+        var y1, m1, y2, m2, tot;
+        if (isAdd) {
+          y1 = rng.int(2, 9); m1 = rng.int(6, 11);
+          y2 = rng.int(1, 7); m2 = rng.int(6, 11);
+          tot = (y1 + y2) * 12 + m1 + m2;
+        } else {
+          y1 = rng.int(5, 14); m1 = rng.int(1, 5);
+          y2 = rng.int(1, y1 - 1); m2 = rng.int(m1 + 3, 11);
+          tot = (y1 * 12 + m1) - (y2 * 12 + m2);
+        }
+        var ay = Math.floor(tot / 12), am = tot % 12;
+        var disp = ay + ' 年 ' + am + ' 个月';
+        var op = isAdd ? '+' : '−';
+        return {
+          qZh: y1 + ' 年 ' + m1 + ' 个月 ' + op + ' ' + y2 + ' 年 ' + m2 + ' 个月 =',
+          qEn: y1 + ' yr ' + m1 + ' mth ' + op + ' ' + y2 + ' yr ' + m2 + ' mth =',
+          displayAns: disp,
+          spec: { kind: 'compoundTime', big: ay, small: am, bigUnit: 'yr', smallUnit: 'mth' },
+          solZh: '1 年 = 12 个月，' + (isAdd ? '满 12 个月进 1 年' : '不够减时借 1 年 = 12 个月') + '，算得 ' + disp + '。',
+          solEn: '1 year = 12 months; ' + (isAdd ? 'regroup 12 months = 1 year' : 'borrow 1 year = 12 months') + ' to get ' + ay + ' yr ' + am + ' mth.',
+          equiv: [disp, ay + '年' + am + '个月', ay + 'y ' + am + 'mth', ay + ' ' + am],
+          wrong: [(ay + 1) + ' 年 ' + am + ' 个月', ay + ' 年 13 个月']
+        };
+      }
+    },
+    {
+      id: 'u4_mul_div_time', unit: 4, labelZh: '时间乘除', labelEn: 'Multiplying & dividing time', cite: 'S4 p.130-134',
+      gen: function (rng) {
+        var isMul = rng.int(0, 1) === 1;
+        if (isMul) {
+          var y = rng.int(1, 5), m = rng.int(4, 11), k = rng.int(3, 6);
+          var tot = (y * 12 + m) * k;
+          var ay = Math.floor(tot / 12), am = tot % 12;
+          var disp = am > 0 ? (ay + ' 年 ' + am + ' 个月') : (ay + ' 年');
+          return {
+            qZh: y + ' 年 ' + m + ' 个月 × ' + k + ' =',
+            qEn: '(' + y + ' yr ' + m + ' mth) × ' + k + ' =',
+            displayAns: disp,
+            spec: { kind: 'compoundTime', big: ay, small: am, bigUnit: 'yr', smallUnit: 'mth' },
+            solZh: '分别乘 ' + k + '：' + (y * k) + ' 年 ' + (m * k) + ' 个月，把 ' + (m * k) + ' 个月进位为 ' + Math.floor((m * k) / 12) + ' 年 ' + am + ' 个月，共 ' + disp + '。',
+            solEn: 'Multiply each part by ' + k + ' and regroup 12 months = 1 year to get ' + ay + ' yr ' + am + ' mth.',
+            equiv: am > 0 ? [disp, ay + 'y ' + am + 'mth', ay + ' ' + am] : [disp, ay + ' 年 0 个月', ay + 'y'],
+            wrong: [(ay + 1) + ' 年 ' + am + ' 个月', (y * k) + ' 年 ' + (m * k) + ' 个月']
+          };
+        } else {
+          var d = rng.int(2, 6), qh = rng.int(1, 5), qm = rng.int(5, 50);
+          var totMin = (qh * 60 + qm) * d;
+          var H = Math.floor(totMin / 60), M = totMin % 60;
+          var disp2 = qh + ' 小时 ' + qm + ' 分';
+          return {
+            qZh: H + ' 小时 ' + M + ' 分 ÷ ' + d + ' =',
+            qEn: '(' + H + ' h ' + M + ' min) ÷ ' + d + ' =',
+            displayAns: disp2,
+            spec: { kind: 'compoundTime', big: qh, small: qm, bigUnit: 'hr', smallUnit: 'min' },
+            solZh: '先化为分钟或分段除：(' + H + '×60 + ' + M + ') ÷ ' + d + ' = ' + (totMin / d) + ' 分 = ' + disp2 + '。',
+            solEn: 'Convert or divide step by step: ' + totMin + ' min ÷ ' + d + ' = ' + (totMin / d) + ' min = ' + qh + ' h ' + qm + ' min.',
+            equiv: [disp2, qh + 'h ' + qm + 'm', qh + ' ' + qm],
+            wrong: [(qh + 1) + ' 小时 ' + qm + ' 分', qh + ' 小时 ' + (qm + 5) + ' 分']
+          };
+        }
+      }
+    },
+    {
+      id: 'u4_word', unit: 4, labelZh: '时间解决问题', labelEn: 'Time word problem', cite: 'S4 p.135-143',
+      gen: function (rng) {
+        var rounds = rng.int(3, 6), perMin = rng.pick([25, 35, 40, 45, 50, 55]);
+        var tot = rounds * perMin;
+        var ah = Math.floor(tot / 60), am = tot % 60;
+        var disp = am > 0 ? (ah + ' 小时 ' + am + ' 分') : (ah + ' 小时');
+        return {
+          qZh: '小美每天练琴 ' + perMin + ' 分钟。她连续练习了 ' + rounds + ' 天，一共练了多久？（用小时和分钟表示）',
+          qEn: 'Mei practises piano for ' + perMin + ' minutes every day. How long does she practise in ' + rounds + ' days? (in hours and minutes)',
+          displayAns: disp,
+          spec: { kind: 'compoundTime', big: ah, small: am, bigUnit: 'hr', smallUnit: 'min' },
+          solZh: '总时间 = ' + perMin + ' × ' + rounds + ' = ' + tot + ' 分钟 = ' + disp + '。',
+          solEn: 'Total = ' + perMin + ' × ' + rounds + ' = ' + tot + ' min = ' + ah + ' h ' + am + ' min.',
+          equiv: am > 0 ? [disp, ah + 'h ' + am + 'm', tot + ' 分钟'] : [disp, ah + ' 小时 0 分', tot + ' 分钟'],
+          wrong: [(ah + 1) + ' 小时 ' + am + ' 分', ah + ' 小时 ' + (am + 5) + ' 分']
+        };
+      }
+    }
+  ];
+
+  root.TYPED_TEMPLATES = (root.TYPED_TEMPLATES || []).concat(T14);
+})(typeof window !== 'undefined' ? window : globalThis);
+
+// Keira Std 5 Math — Randomized Typed Practice Templates: Units 5–8 (32 templates)
+(function (root) {
+  'use strict';
+  var C = root.TypedCore;
+  var gcd = C.gcd, fmtInt = C.fmtInt, fmtDec = C.fmtDec, fmtRM = C.fmtRM;
+
+  var T58 = [
+    // ==================== UNIT 5: 度量衡 (9 templates) ====================
+    {
+      id: 'u5_len_conv', unit: 5, labelZh: '长度单位换算', labelEn: 'Length unit conversion', cite: 'S4 p.148-151',
+      gen: function (rng) {
+        var mode = rng.int(0, 2);
+        if (mode === 0) {
+          var v = rng.int(12, 895) / 100; // m -> cm
+          var ans = Math.round(v * 100);
+          return {
+            qZh: fmtDec(v, 2) + ' m = ____ cm',
+            qEn: fmtDec(v, 2) + ' m = ____ cm',
+            displayAns: ans + ' cm',
+            spec: { kind: 'number', value: ans, unit: 'cm' },
+            solZh: '1 m = 100 cm，' + fmtDec(v, 2) + ' × 100 = ' + ans + ' cm。',
+            solEn: '1 m = 100 cm, so ' + fmtDec(v, 2) + ' × 100 = ' + ans + ' cm.',
+            equiv: [String(ans), ans + ' cm', ans + ' 厘米'],
+            wrong: [String(ans * 10), ans + ' m', String(ans + 1)]
+          };
+        } else if (mode === 1) {
+          var fr = rng.pick([[1,4,250],[1,2,500],[3,4,750],[1,5,200],[2,5,400],[3,5,600],[4,5,800],[1,8,125],[3,8,375]]);
+          var w = rng.int(1, 5);
+          var ans2 = w * 1000 + fr[2];
+          var fStr = '[[' + w + ' ' + fr[0] + '/' + fr[1] + ']]';
+          return {
+            qZh: fStr + ' km = ____ m',
+            qEn: fStr + ' km = ____ m',
+            displayAns: fmtInt(ans2) + ' m',
+            spec: { kind: 'number', value: ans2, unit: 'm' },
+            solZh: '1 km = 1 000 m，' + fStr + ' × 1 000 = ' + fmtInt(ans2) + ' m。',
+            solEn: '1 km = 1 000 m, so ' + fStr + ' × 1 000 = ' + fmtInt(ans2) + ' m.',
+            equiv: [String(ans2), fmtInt(ans2), ans2 + ' m'],
+            wrong: [String(ans2 + 100), ans2 + ' km', String(w * 100 + fr[2])]
+          };
+        } else {
+          var cm = rng.int(12, 98) / 10; // cm -> mm
+          var ans3 = Math.round(cm * 10);
+          return {
+            qZh: fmtDec(cm, 1) + ' cm = ____ mm',
+            qEn: fmtDec(cm, 1) + ' cm = ____ mm',
+            displayAns: ans3 + ' mm',
+            spec: { kind: 'number', value: ans3, unit: 'mm' },
+            solZh: '1 cm = 10 mm，' + fmtDec(cm, 1) + ' × 10 = ' + ans3 + ' mm。',
+            solEn: '1 cm = 10 mm, so ' + fmtDec(cm, 1) + ' × 10 = ' + ans3 + ' mm.',
+            equiv: [String(ans3), ans3 + ' mm'],
+            wrong: [String(ans3 * 10), ans3 + ' cm', String(ans3 + 1)]
+          };
+        }
+      }
+    },
+    {
+      id: 'u5_mass_conv', unit: 5, labelZh: '质量单位换算', labelEn: 'Mass unit conversion', cite: 'S4 p.158-160',
+      gen: function (rng) {
+        if (rng.int(0, 1) === 0) {
+          var kg = rng.int(125, 8750) / 1000;
+          var g = Math.round(kg * 1000);
+          return {
+            qZh: fmtDec(kg, 3) + ' kg = ____ g',
+            qEn: fmtDec(kg, 3) + ' kg = ____ g',
+            displayAns: fmtInt(g) + ' g',
+            spec: { kind: 'number', value: g, unit: 'g' },
+            solZh: '1 kg = 1 000 g，' + fmtDec(kg, 3) + ' × 1 000 = ' + fmtInt(g) + ' g。',
+            solEn: '1 kg = 1 000 g, so ' + fmtDec(kg, 3) + ' × 1 000 = ' + fmtInt(g) + ' g.',
+            equiv: [String(g), fmtInt(g), g + ' g'],
+            wrong: [String(g + 100), g + ' kg', String(Math.round(kg * 100))]
+          };
+        } else {
+          var g2 = rng.int(1150, 9850);
+          var kg2 = g2 / 1000;
+          return {
+            qZh: fmtInt(g2) + ' g = ____ kg',
+            qEn: fmtInt(g2) + ' g = ____ kg',
+            displayAns: fmtDec(kg2, 3) + ' kg',
+            spec: { kind: 'number', value: kg2, unit: 'kg', tol: 1e-6 },
+            solZh: '1 kg = 1 000 g，' + fmtInt(g2) + ' ÷ 1 000 = ' + fmtDec(kg2, 3) + ' kg。',
+            solEn: '1 kg = 1 000 g, so ' + fmtInt(g2) + ' ÷ 1 000 = ' + fmtDec(kg2, 3) + ' kg.',
+            equiv: [fmtDec(kg2, 3), fmtDec(kg2, 3) + ' kg'],
+            wrong: [fmtDec(kg2 * 10, 3), fmtDec(kg2, 3) + ' g', fmtDec(kg2 + 1, 3)]
+          };
+        }
+      }
+    },
+    {
+      id: 'u5_vol_conv', unit: 5, labelZh: '液体体积换算', labelEn: 'Volume of liquid conversion', cite: 'S4 p.168-170',
+      gen: function (rng) {
+        if (rng.int(0, 1) === 0) {
+          var l = rng.int(12, 85) / 10;
+          var ml = Math.round(l * 1000);
+          return {
+            qZh: fmtDec(l, 1) + ' ℓ = ____ mℓ',
+            qEn: fmtDec(l, 1) + ' ℓ = ____ mℓ',
+            displayAns: fmtInt(ml) + ' mℓ',
+            spec: { kind: 'number', value: ml, unit: 'ml' },
+            solZh: '1 ℓ = 1 000 mℓ，' + fmtDec(l, 1) + ' × 1 000 = ' + fmtInt(ml) + ' mℓ。',
+            solEn: '1 ℓ = 1 000 mℓ, so ' + fmtDec(l, 1) + ' × 1 000 = ' + fmtInt(ml) + ' mℓ.',
+            equiv: [String(ml), fmtInt(ml), ml + ' ml', ml + ' mℓ'],
+            wrong: [String(ml / 10), ml + ' l', String(ml + 100)]
+          };
+        } else {
+          var fr = rng.pick([[1,4,250],[1,2,500],[3,4,750],[1,5,200],[2,5,400],[3,5,600],[4,5,800]]);
+          var w = rng.int(1, 5);
+          var ml2 = w * 1000 + fr[2];
+          var fStr = '[[' + w + ' ' + fr[0] + '/' + fr[1] + ']]';
+          return {
+            qZh: fStr + ' ℓ = ____ mℓ',
+            qEn: fStr + ' ℓ = ____ mℓ',
+            displayAns: fmtInt(ml2) + ' mℓ',
+            spec: { kind: 'number', value: ml2, unit: 'ml' },
+            solZh: '1 ℓ = 1 000 mℓ，' + fStr + ' × 1 000 = ' + fmtInt(ml2) + ' mℓ。',
+            solEn: '1 ℓ = 1 000 mℓ, so ' + fStr + ' × 1 000 = ' + fmtInt(ml2) + ' mℓ.',
+            equiv: [String(ml2), fmtInt(ml2), ml2 + ' ml'],
+            wrong: [String(ml2 + 100), ml2 + ' l', String(w * 100 + fr[2])]
+          };
+        }
+      }
+    },
+    {
+      id: 'u5_len_add_sub', unit: 5, labelZh: '长度混合单位加减', labelEn: 'Length mixed-unit add/sub', cite: 'S4 p.152-155',
+      gen: function (rng) {
+        var mVal = rng.int(150, 650) / 100;
+        var cmVal = rng.int(25, 145);
+        var isAdd = rng.int(0, 1) === 1;
+        var mInCm = Math.round(mVal * 100);
+        var ans = isAdd ? mInCm + cmVal : mInCm - cmVal;
+        var op = isAdd ? '+' : '−';
+        return {
+          qZh: fmtDec(mVal, 2) + ' m ' + op + ' ' + cmVal + ' cm = ____ cm',
+          qEn: fmtDec(mVal, 2) + ' m ' + op + ' ' + cmVal + ' cm = ____ cm',
+          displayAns: ans + ' cm',
+          spec: { kind: 'number', value: ans, unit: 'cm' },
+          solZh: '先统一单位为 cm：' + fmtDec(mVal, 2) + ' m = ' + mInCm + ' cm；' + mInCm + ' ' + op + ' ' + cmVal + ' = ' + ans + ' cm。',
+          solEn: 'Convert to cm first: ' + fmtDec(mVal, 2) + ' m = ' + mInCm + ' cm; ' + mInCm + ' ' + op + ' ' + cmVal + ' = ' + ans + ' cm.',
+          equiv: [String(ans), ans + ' cm'],
+          wrong: [String(ans + 10), ans + ' m', String(isAdd ? mInCm - cmVal : mInCm + cmVal)]
+        };
+      }
+    },
+    {
+      id: 'u5_mass_add_sub', unit: 5, labelZh: '质量混合单位加减', labelEn: 'Mass mixed-unit add/sub', cite: 'S4 p.161-164',
+      gen: function (rng) {
+        var kgVal = rng.int(20, 65) / 10;
+        var gVal = rng.int(150, 1450);
+        var isAdd = rng.int(0, 1) === 1;
+        var kgInG = Math.round(kgVal * 1000);
+        var ans = isAdd ? kgInG + gVal : kgInG - gVal;
+        var op = isAdd ? '+' : '−';
+        return {
+          qZh: fmtDec(kgVal, 1) + ' kg ' + op + ' ' + fmtInt(gVal) + ' g = ____ g',
+          qEn: fmtDec(kgVal, 1) + ' kg ' + op + ' ' + fmtInt(gVal) + ' g = ____ g',
+          displayAns: fmtInt(ans) + ' g',
+          spec: { kind: 'number', value: ans, unit: 'g' },
+          solZh: '先统一单位为 g：' + fmtDec(kgVal, 1) + ' kg = ' + fmtInt(kgInG) + ' g；' + fmtInt(kgInG) + ' ' + op + ' ' + fmtInt(gVal) + ' = ' + fmtInt(ans) + ' g。',
+          solEn: 'Convert to g first: ' + fmtDec(kgVal, 1) + ' kg = ' + fmtInt(kgInG) + ' g; ' + fmtInt(kgInG) + ' ' + op + ' ' + fmtInt(gVal) + ' = ' + fmtInt(ans) + ' g.',
+          equiv: [String(ans), fmtInt(ans), ans + ' g'],
+          wrong: [String(ans + 100), ans + ' kg', String(isAdd ? kgInG - gVal : kgInG + gVal)]
+        };
+      }
+    },
+    {
+      id: 'u5_vol_add_sub', unit: 5, labelZh: '液体体积混合单位加减', labelEn: 'Volume mixed-unit add/sub', cite: 'S4 p.171-174',
+      gen: function (rng) {
+        var l1 = rng.int(3, 8), ml1 = rng.int(100, 900);
+        var l2 = rng.int(105, (l1 - 1) * 100) / 100;
+        var tot1 = l1 * 1000 + ml1, tot2 = Math.round(l2 * 1000);
+        var ans = tot1 - tot2;
+        return {
+          qZh: l1 + ' ℓ ' + ml1 + ' mℓ − ' + fmtDec(l2, 2) + ' ℓ = ____ mℓ',
+          qEn: l1 + ' ℓ ' + ml1 + ' mℓ − ' + fmtDec(l2, 2) + ' ℓ = ____ mℓ',
+          displayAns: fmtInt(ans) + ' mℓ',
+          spec: { kind: 'number', value: ans, unit: 'ml' },
+          solZh: '先化为 mℓ：' + fmtInt(tot1) + ' mℓ − ' + fmtInt(tot2) + ' mℓ = ' + fmtInt(ans) + ' mℓ。',
+          solEn: 'Convert to mℓ: ' + fmtInt(tot1) + ' mℓ − ' + fmtInt(tot2) + ' mℓ = ' + fmtInt(ans) + ' mℓ.',
+          equiv: [String(ans), fmtInt(ans), ans + ' ml', ans + ' mℓ'],
+          wrong: [String(ans + 100), ans + ' l', String(tot1 + tot2)]
+        };
+      }
+    },
+    {
+      id: 'u5_mul', unit: 5, labelZh: '度量衡乘法', labelEn: 'Measurement multiplication', cite: 'S4 p.156,165,175',
+      gen: function (rng) {
+        var n = rng.int(3, 9);
+        var m = rng.int(115, 485) / 100;
+        var ansCm = Math.round(m * 100) * n;
+        return {
+          qZh: n + ' × ' + fmtDec(m, 2) + ' m = ____ cm',
+          qEn: n + ' × ' + fmtDec(m, 2) + ' m = ____ cm',
+          displayAns: fmtInt(ansCm) + ' cm',
+          spec: { kind: 'number', value: ansCm, unit: 'cm' },
+          solZh: fmtDec(m, 2) + ' m = ' + Math.round(m * 100) + ' cm；' + n + ' × ' + Math.round(m * 100) + ' cm = ' + fmtInt(ansCm) + ' cm。',
+          solEn: fmtDec(m, 2) + ' m = ' + Math.round(m * 100) + ' cm; ' + n + ' × ' + Math.round(m * 100) + ' cm = ' + fmtInt(ansCm) + ' cm.',
+          equiv: [String(ansCm), fmtInt(ansCm), ansCm + ' cm'],
+          wrong: [String(ansCm + 10), ansCm + ' m', String(Math.round(ansCm / 10))]
+        };
+      }
+    },
+    {
+      id: 'u5_div', unit: 5, labelZh: '度量衡除法', labelEn: 'Measurement division', cite: 'S4 p.157,166,176',
+      gen: function (rng) {
+        var bags = rng.pick([4, 5, 6, 8, 10]);
+        var perG = rng.int(12, 48) * 25; // clean multiples of 25 g
+        var totKg = (perG * bags) / 1000;
+        return {
+          qZh: '把 ' + fmtDec(totKg, 3) + ' kg 的糖平均分成 ' + bags + ' 包。每包重多少 g？',
+          qEn: fmtDec(totKg, 3) + ' kg of sugar is shared equally into ' + bags + ' packs. What is the mass of each pack in g?',
+          displayAns: perG + ' g',
+          spec: { kind: 'number', value: perG, unit: 'g' },
+          solZh: fmtDec(totKg, 3) + ' kg = ' + fmtInt(perG * bags) + ' g；' + fmtInt(perG * bags) + ' g ÷ ' + bags + ' = ' + perG + ' g。',
+          solEn: fmtDec(totKg, 3) + ' kg = ' + fmtInt(perG * bags) + ' g; ' + fmtInt(perG * bags) + ' g ÷ ' + bags + ' = ' + perG + ' g.',
+          equiv: [String(perG), perG + ' g'],
+          wrong: [String(perG + 25), perG + ' kg', String(perG * bags)]
+        };
+      }
+    },
+    {
+      id: 'u5_word', unit: 5, labelZh: '度量衡解决问题', labelEn: 'Measurement word problem', cite: 'S4 p.178-187',
+      gen: function (rng) {
+        var jugL = rng.int(20, 45) / 10; // 2.0 to 4.5 l
+        var cups = rng.int(4, 7), cupMl = rng.pick([150, 200, 250, 300]);
+        var totMl = Math.round(jugL * 1000), usedMl = cups * cupMl;
+        if (usedMl >= totMl) { totMl = usedMl + 450; jugL = totMl / 1000; }
+        var leftMl = totMl - usedMl;
+        return {
+          qZh: '水壶里有 ' + fmtDec(jugL, 2) + ' ℓ 橙汁。倒出 ' + cups + ' 杯，每杯 ' + cupMl + ' mℓ，水壶里还剩多少 mℓ？',
+          qEn: 'A jug has ' + fmtDec(jugL, 2) + ' ℓ of orange juice. ' + cups + ' cups of ' + cupMl + ' mℓ each are poured out. How many mℓ are left?',
+          displayAns: fmtInt(leftMl) + ' mℓ',
+          spec: { kind: 'number', value: leftMl, unit: 'ml', equivUnits: { l: 0.001 } },
+          solZh: fmtDec(jugL, 2) + ' ℓ = ' + fmtInt(totMl) + ' mℓ；倒出 = ' + cups + ' × ' + cupMl + ' = ' + fmtInt(usedMl) + ' mℓ；剩下 = ' + fmtInt(totMl) + ' − ' + fmtInt(usedMl) + ' = ' + fmtInt(leftMl) + ' mℓ。',
+          solEn: fmtDec(jugL, 2) + ' ℓ = ' + fmtInt(totMl) + ' mℓ; poured = ' + fmtInt(usedMl) + ' mℓ; left = ' + fmtInt(leftMl) + ' mℓ.',
+          equiv: [String(leftMl), leftMl + ' ml', fmtDec(leftMl / 1000, 3) + ' l'],
+          wrong: [String(usedMl === leftMl ? leftMl + 50 : usedMl), String(leftMl + 100), leftMl + ' l']
+        };
+      }
+    },
+
+    // ==================== UNIT 6: 空间 (8 templates) ====================
+    {
+      id: 'u6_polygon_props', unit: 6, labelZh: '正多边形内角与对称轴', labelEn: 'Regular polygon properties', cite: 'S4 p.192-193',
+      gen: function (rng) {
+        var polys = [
+          { zh: '等边三角形', en: 'equilateral triangle', sides: 3, angle: 60 },
+          { zh: '正方形', en: 'square', sides: 4, angle: 90 },
+          { zh: '正五边形', en: 'regular pentagon', sides: 5, angle: 108 },
+          { zh: '正六边形', en: 'regular hexagon', sides: 6, angle: 120 },
+          { zh: '正八边形', en: 'regular octagon', sides: 8, angle: 135 }
+        ];
+        var p = rng.pick(polys);
+        if (rng.int(0, 1) === 0) {
+          return {
+            qZh: '一个' + p.zh + '的每一个内角是多少度（°）？',
+            qEn: 'What is the size of each interior angle of a ' + p.en + ' (in °)?',
+            displayAns: p.angle + '°',
+            spec: { kind: 'number', value: p.angle, unit: 'deg' },
+            solZh: p.zh + '有 ' + p.sides + ' 条相等的边，内角和 = (' + p.sides + ' − 2) × 180° = ' + ((p.sides - 2) * 180) + '°，每个内角 = ' + ((p.sides - 2) * 180) + '° ÷ ' + p.sides + ' = ' + p.angle + '°。',
+            solEn: 'A ' + p.en + ' has ' + p.sides + ' equal sides. Interior angle = ((' + p.sides + ' − 2) × 180°) ÷ ' + p.sides + ' = ' + p.angle + '°.',
+            equiv: [String(p.angle), p.angle + '°', p.angle + '度'],
+            wrong: [String(p.angle + 10), String(p.sides), p.angle + ' cm']
+          };
+        } else {
+          return {
+            qZh: '一个' + p.zh + '有多少条对称轴？',
+            qEn: 'How many axes of symmetry does a ' + p.en + ' have?',
+            displayAns: String(p.sides),
+            spec: { kind: 'number', value: p.sides },
+            solZh: '正多边形的对称轴数量等于它的边数，所以' + p.zh + '有 ' + p.sides + ' 条对称轴。',
+            solEn: 'A regular polygon has as many axes of symmetry as sides, so a ' + p.en + ' has ' + p.sides + '.',
+            equiv: [String(p.sides), p.sides + ' 条'],
+            wrong: [String(p.sides + 1), String(p.sides * 2), String(p.angle)]
+          };
+        }
+      }
+    },
+    {
+      id: 'u6_perim_rect_poly', unit: 6, labelZh: '综合图形周长（多边形+长方形）', labelEn: 'Composite perimeter (polygon + rectangle)', cite: 'S4 p.194-195',
+      gen: function (rng) {
+        var sides = rng.pick([3, 5, 6]);
+        var s = rng.int(4, 12), rLen = rng.int(s + 2, s + 12);
+        var outerPolyEdges = sides - 1;
+        var perim = outerPolyEdges * s + 2 * rLen + s; // shared edge NOT counted!
+        var pZh = sides === 3 ? '等边三角形' : sides === 5 ? '正五边形' : '正六边形';
+        var pEn = sides === 3 ? 'equilateral triangle' : sides === 5 ? 'regular pentagon' : 'regular hexagon';
+        return {
+          qZh: '图中图形由一个边长 ' + s + ' cm 的' + pZh + '和一个长 ' + rLen + ' cm、宽 ' + s + ' cm 的长方形拼成（共用一条边）。求整个图形的周长（cm）。',
+          qEn: 'The shape is made of a ' + pEn + ' (side ' + s + ' cm) joined to a ' + rLen + ' cm × ' + s + ' cm rectangle along one shared side. Find the perimeter (cm).',
+          vis: C.svgPolyRect(sides, s, rLen, 'cm'),
+          displayAns: perim + ' cm',
+          spec: { kind: 'number', value: perim, unit: 'cm' },
+          solZh: '周长只算外围边（不算中间共用边）：' + pZh + '外围 ' + outerPolyEdges + ' 条边 = ' + outerPolyEdges + ' × ' + s + ' = ' + (outerPolyEdges * s) + ' cm；长方形外围 = ' + rLen + ' + ' + rLen + ' + ' + s + ' = ' + (2 * rLen + s) + ' cm；总周长 = ' + perim + ' cm。',
+          solEn: 'Count outer edges only (skip shared edge): ' + outerPolyEdges + ' × ' + s + ' + ' + rLen + ' + ' + rLen + ' + ' + s + ' = ' + perim + ' cm.',
+          equiv: [String(perim), perim + ' cm'],
+          wrong: [String(perim + 2 * s), String(perim + 1), perim + ' cm2']
+        };
+      }
+    },
+    {
+      id: 'u6_perim_lshape', unit: 6, labelZh: '综合图形周长（缺角长方形）', labelEn: 'Composite perimeter (stepped shape)', cite: 'S4 p.194-195',
+      gen: function (rng) {
+        var W = rng.int(10, 22), H = rng.int(8, 16);
+        var cw = rng.int(2, Math.floor(W / 2) - 1), ch = rng.int(2, Math.floor(H / 2) - 1);
+        var perim = 2 * (W + H);
+        return {
+          qZh: '图中大长方形长 ' + W + ' m、宽 ' + H + ' m，右上角缺了一块 ' + cw + ' m × ' + ch + ' m 的长方形。求剩下图形的周长（m）。',
+          qEn: 'A ' + W + ' m × ' + H + ' m rectangle has a ' + cw + ' m × ' + ch + ' m corner cut out. Find the perimeter of the remaining shape (m).',
+          vis: C.svgRectCutout(W, H, cw, ch, 'm'),
+          displayAns: perim + ' m',
+          spec: { kind: 'number', value: perim, unit: 'm' },
+          solZh: '把凹进去的两条短边向外平移，外围总长度与原来大长方形相同：2 × (' + W + ' + ' + H + ') = ' + perim + ' m。',
+          solEn: 'Shifting the two indented edges outward gives the same perimeter as the full rectangle: 2 × (' + W + ' + ' + H + ') = ' + perim + ' m.',
+          equiv: [String(perim), perim + ' m'],
+          wrong: [String(perim - cw - ch), String(W * H - cw * ch), perim + ' m2']
+        };
+      }
+    },
+    {
+      id: 'u6_area_cutout', unit: 6, labelZh: '综合图形面积（挖去一角）', labelEn: 'Composite area (cutout)', cite: 'S4 p.196-198',
+      gen: function (rng) {
+        var W = rng.int(10, 20), H = rng.int(7, 14);
+        var cw = rng.int(2, Math.floor(W / 2)), ch = rng.int(2, Math.floor(H / 2));
+        var big = W * H, cut = cw * ch, ans = big - cut;
+        return {
+          qZh: '图中草地原本是 ' + W + ' m × ' + H + ' m 的长方形，右上角挖去一块 ' + cw + ' m × ' + ch + ' m 的小长方形。草地的面积是多少 m²？',
+          qEn: 'A ' + W + ' m × ' + H + ' m lawn has a ' + cw + ' m × ' + ch + ' m rectangle cut from the top-right corner. Find the area of the lawn in m².',
+          vis: C.svgRectCutout(W, H, cw, ch, 'm'),
+          displayAns: ans + ' m²',
+          spec: { kind: 'number', value: ans, unit: 'm2' },
+          solZh: '大长方形面积 = ' + W + ' × ' + H + ' = ' + big + ' m²；挖去面积 = ' + cw + ' × ' + ch + ' = ' + cut + ' m²；草地面积 = ' + big + ' − ' + cut + ' = ' + ans + ' m²。',
+          solEn: 'Full area = ' + big + ' m²; cutout = ' + cut + ' m²; lawn area = ' + big + ' − ' + cut + ' = ' + ans + ' m².',
+          equiv: [String(ans), ans + ' m2', ans + ' m²'],
+          wrong: [String(big + cut), String(big), ans + ' m']
+        };
+      }
+    },
+    {
+      id: 'u6_area_tri_rect', unit: 6, labelZh: '综合图形面积（正方形+三角形）', labelEn: 'Composite area (square + triangle)', cite: 'S4 p.196-198',
+      gen: function (rng) {
+        var s = rng.int(4, 12);
+        var base = rng.int(2, 7) * 2; // even so triangle area is always a clean integer
+        var height = rng.int(4, 12);
+        var sq = s * s, tri = (base * height) / 2, ans = sq + tri;
+        return {
+          qZh: '图中图形由一个边长 ' + s + ' cm 的正方形和一个底 ' + base + ' cm、高 ' + height + ' cm 的三角形组成。求总面积（cm²）。',
+          qEn: 'The composite shape consists of a ' + s + ' cm square and a triangle with base ' + base + ' cm and height ' + height + ' cm. Find the total area (cm²).',
+          vis: C.svgTriRect(s, base, height, 'cm'),
+          displayAns: ans + ' cm²',
+          spec: { kind: 'number', value: ans, unit: 'cm2' },
+          solZh: '正方形面积 = ' + s + ' × ' + s + ' = ' + sq + ' cm²；三角形面积 = [[' + '1/2]] × ' + base + ' × ' + height + ' = ' + tri + ' cm²；总面积 = ' + sq + ' + ' + tri + ' = ' + ans + ' cm²。',
+          solEn: 'Square = ' + sq + ' cm²; triangle = 1/2 × ' + base + ' × ' + height + ' = ' + tri + ' cm²; total = ' + ans + ' cm².',
+          equiv: [String(ans), ans + ' cm2', ans + ' cm²'],
+          wrong: [String(sq + base * height), String(ans + 1), ans + ' cm']
+        };
+      }
+    },
+    {
+      id: 'u6_vol_composite', unit: 6, labelZh: '综合立体体积', labelEn: 'Composite solid volume', cite: 'S4 p.199-201',
+      gen: function (rng) {
+        var a = rng.int(2, 6);
+        var l = rng.int(6, 14), w = rng.int(3, 8), h = rng.int(3, 7);
+        var vCube = a * a * a, vCuboid = l * w * h, ans = vCube + vCuboid;
+        return {
+          qZh: '一个综合立体由一个边长 ' + a + ' cm 的正方体和一个长 ' + l + ' cm、宽 ' + w + ' cm、高 ' + h + ' cm 的长方体组成。求总体积（cm³）。',
+          qEn: 'A composite solid is made of a cube of side ' + a + ' cm and a cuboid measuring ' + l + ' cm × ' + w + ' cm × ' + h + ' cm. Find the total volume (cm³).',
+          displayAns: fmtInt(ans) + ' cm³',
+          spec: { kind: 'number', value: ans, unit: 'cm3' },
+          solZh: '正方体体积 = ' + a + ' × ' + a + ' × ' + a + ' = ' + vCube + ' cm³；长方体体积 = ' + l + ' × ' + w + ' × ' + h + ' = ' + vCuboid + ' cm³；总体积 = ' + vCube + ' + ' + vCuboid + ' = ' + fmtInt(ans) + ' cm³。',
+          solEn: 'Cube = ' + vCube + ' cm³; cuboid = ' + vCuboid + ' cm³; total = ' + fmtInt(ans) + ' cm³.',
+          equiv: [String(ans), fmtInt(ans), ans + ' cm3', ans + ' cm³'],
+          wrong: [String(vCuboid), String(ans + a), ans + ' cm2']
+        };
+      }
+    },
+    {
+      id: 'u6_vol_missing', unit: 6, labelZh: '长方体求未知边长', labelEn: 'Find missing cuboid dimension', cite: 'S4 p.200-201',
+      gen: function (rng) {
+        var l = rng.int(5, 15), w = rng.int(4, 10), h = rng.int(3, 12);
+        var vol = l * w * h;
+        return {
+          qZh: '一个长方体箱子的体积是 ' + fmtInt(vol) + ' cm³，长 ' + l + ' cm，宽 ' + w + ' cm。箱子的高是多少 cm？',
+          qEn: 'A cuboid box has a volume of ' + fmtInt(vol) + ' cm³, length ' + l + ' cm and width ' + w + ' cm. What is its height in cm?',
+          displayAns: h + ' cm',
+          spec: { kind: 'number', value: h, unit: 'cm' },
+          solZh: '高 = 体积 ÷ (长 × 宽) = ' + fmtInt(vol) + ' ÷ (' + l + ' × ' + w + ') = ' + fmtInt(vol) + ' ÷ ' + (l * w) + ' = ' + h + ' cm。',
+          solEn: 'Height = Volume ÷ (length × width) = ' + fmtInt(vol) + ' ÷ ' + (l * w) + ' = ' + h + ' cm.',
+          equiv: [String(h), h + ' cm'],
+          wrong: [String(h + 1), String(l * w), h + ' cm3']
+        };
+      }
+    },
+    {
+      id: 'u6_word', unit: 6, labelZh: '空间解决问题', labelEn: 'Space word problem', cite: 'S4 p.202-209',
+      gen: function (rng) {
+        var s = rng.int(4, 12);
+        var area = s * s;
+        var outerSides = rng.pick([6, 8, 10]);
+        var perim = outerSides * s;
+        return {
+          qZh: '一个正方形菜园的面积是 ' + area + ' m²。一个花坛的外围由 ' + outerSides + ' 条和菜园边长一样长的边围成。这个花坛的周长是多少 m？',
+          qEn: 'A square garden has an area of ' + area + ' m². A flowerbed has ' + outerSides + ' outer edges, each equal to the garden side. What is its perimeter in m?',
+          displayAns: perim + ' m',
+          spec: { kind: 'number', value: perim, unit: 'm' },
+          solZh: '正方形边长 = √' + area + ' = ' + s + ' m（因为 ' + s + ' × ' + s + ' = ' + area + '）；花坛周长 = ' + outerSides + ' × ' + s + ' = ' + perim + ' m。',
+          solEn: 'Square side = ' + s + ' m (since ' + s + ' × ' + s + ' = ' + area + '); perimeter = ' + outerSides + ' × ' + s + ' = ' + perim + ' m.',
+          equiv: [String(perim), perim + ' m'],
+          wrong: [String(s), String(perim + s), perim + ' m2']
+        };
+      }
+    },
+
+    // ==================== UNIT 7: 坐标、比与比例 (7 templates) ====================
+    {
+      id: 'u7_coord_dist', unit: 7, labelZh: '坐标横向/纵向距离', labelEn: 'Coordinate horizontal/vertical distance', cite: 'S4 p.214-215',
+      gen: function (rng) {
+        var px = rng.int(0, 6), py = rng.int(0, 6);
+        var qx = rng.int(0, 8), qy = rng.int(0, 8);
+        if (qx === px) qx = (px + 3) % 9;
+        if (qy === py) qy = (py + 2) % 9;
+        var askH = rng.int(0, 1) === 1;
+        var dist = askH ? Math.abs(qx - px) : Math.abs(qy - py);
+        var dirZh = askH ? '横向距离' : '纵向距离';
+        var dirEn = askH ? 'horizontal distance' : 'vertical distance';
+        var a = askH ? Math.max(px, qx) : Math.max(py, qy);
+        var b = askH ? Math.min(px, qx) : Math.min(py, qy);
+        return {
+          qZh: '点 P (' + px + ', ' + py + ')，点 Q (' + qx + ', ' + qy + ')。P 和 Q 之间的' + dirZh + '是多少单位？',
+          qEn: 'Point P is at (' + px + ', ' + py + ') and Point Q is at (' + qx + ', ' + qy + '). What is the ' + dirEn + ' between P and Q (in units)?',
+          vis: C.svgCoordGrid(px, py, qx, qy),
+          displayAns: dist + ' 单位',
+          spec: { kind: 'number', value: dist, unit: 'unit' },
+          solZh: dirZh + '看 ' + (askH ? 'x 坐标' : 'y 坐标') + ' 的差：' + a + ' − ' + b + ' = ' + dist + ' 单位。',
+          solEn: dirEn + ' = difference in ' + (askH ? 'x' : 'y') + '-coordinates: ' + a + ' − ' + b + ' = ' + dist + ' units.',
+          equiv: [String(dist), dist + ' 单位', dist + ' units'],
+          wrong: [String(dist + 1), String(a + b === dist ? dist + 2 : a + b)]
+        };
+      }
+    },
+    {
+      id: 'u7_coord_move', unit: 7, labelZh: '坐标移动求新点', labelEn: 'Moving on a coordinate grid', cite: 'S4 p.214-215',
+      gen: function (rng) {
+        var px = rng.int(1, 3), py = rng.int(1, 3);
+        var dx = rng.int(1, 4), dy = rng.int(1, 4);
+        var nx = px + dx, ny = py + dy;
+        if (nx === ny) { ny = ny + 1; dy = ny - py; }
+        var disp = '(' + nx + ', ' + ny + ')';
+        return {
+          qZh: '从点 P (' + px + ', ' + py + ') 向右移动 ' + dx + ' 单位，再向上移动 ' + dy + ' 单位，到达新点 R。写出 R 的坐标。',
+          qEn: 'From P (' + px + ', ' + py + '), move ' + dx + ' units right and ' + dy + ' units up to reach R. Write the coordinates of R.',
+          vis: C.svgCoordGrid(px, py, null, null),
+          displayAns: disp,
+          spec: { kind: 'coord', x: nx, y: ny },
+          solZh: '向右加 x：' + px + ' + ' + dx + ' = ' + nx + '；向上加 y：' + py + ' + ' + dy + ' = ' + ny + '。所以 R 的坐标是 ' + disp + '。',
+          solEn: 'Right adds to x: ' + px + ' + ' + dx + ' = ' + nx + '; up adds to y: ' + py + ' + ' + dy + ' = ' + ny + '. R = ' + disp + '.',
+          equiv: [disp, '(' + nx + ',' + ny + ')', nx + ', ' + ny],
+          wrong: ['(' + ny + ', ' + nx + ')', '(' + (nx + 1) + ', ' + ny + ')', '(' + px + ', ' + py + ')']
+        };
+      }
+    },
+    {
+      id: 'u7_ratio_write', unit: 7, labelZh: '写最简比', labelEn: 'Write ratio in simplest form', cite: 'S4 p.216-218',
+      gen: function (rng) {
+        var basePairs = [[1,2],[1,3],[2,3],[1,4],[3,4],[2,5],[3,5],[4,5],[3,7],[5,6]];
+        var pr = rng.pick(basePairs), k = rng.int(2, 6);
+        var red = pr[0] * k, blue = pr[1] * k;
+        var askTotal = rng.int(0, 1) === 1;
+        var a = red, b = askTotal ? (red + blue) : blue;
+        var g = gcd(a, b), sa = a / g, sb = b / g;
+        var disp = sa + ' : ' + sb;
+        return {
+          qZh: '盒子里有 ' + red + ' 个红球和 ' + blue + ' 个蓝球。写出红球数量与' + (askTotal ? '球的总数' : '蓝球数量') + '的最简比。',
+          qEn: 'A box has ' + red + ' red balls and ' + blue + ' blue balls. Write the ratio of red balls to ' + (askTotal ? 'total balls' : 'blue balls') + ' in simplest form.',
+          displayAns: disp,
+          spec: { kind: 'ratio', a: sa, b: sb, requireSimplified: true },
+          solZh: (askTotal ? '总数 = ' + red + ' + ' + blue + ' = ' + (red + blue) + '。' : '') + '比 = ' + a + ' : ' + b + '，两边同除以 ' + g + '，得最简比 ' + disp + '。',
+          solEn: (askTotal ? 'Total = ' + (red + blue) + '. ' : '') + 'Ratio = ' + a + ' : ' + b + ', divide both by ' + g + ' → ' + disp + '.',
+          equiv: [disp, sa + ':' + sb],
+          wrong: [a + ' : ' + b, sb + ' : ' + sa, (sa + 1) + ' : ' + sb]
+        };
+      }
+    },
+    {
+      id: 'u7_ratio_equiv', unit: 7, labelZh: '等值比求未知数', labelEn: 'Equivalent ratio unknown', cite: 'S4 p.217-218',
+      gen: function (rng) {
+        var a = rng.int(2, 9), b = rng.int(2, 9);
+        if (a === b) b++;
+        var k = rng.int(2, 9);
+        var c = a * k, ans = b * k;
+        return {
+          qZh: '求空格里的数：' + a + ' : ' + b + ' = ' + c + ' : ____',
+          qEn: 'Find the missing number: ' + a + ' : ' + b + ' = ' + c + ' : ____',
+          displayAns: String(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: '前项从 ' + a + ' 变成 ' + c + '，乘以 ' + k + '；后项也乘以 ' + k + '：' + b + ' × ' + k + ' = ' + ans + '。',
+          solEn: 'Multiply both terms by ' + k + ' (since ' + a + ' × ' + k + ' = ' + c + '): ' + b + ' × ' + k + ' = ' + ans + '.',
+          equiv: [String(ans)],
+          wrong: [String(ans + 1), String(b + (c - a)), String(ans + k)]
+        };
+      }
+    },
+    {
+      id: 'u7_prop_unitary', unit: 7, labelZh: '比例（归一法）', labelEn: 'Proportion (unitary method)', cite: 'S4 p.219-221',
+      gen: function (rng) {
+        var n = rng.int(2, 6), unitPrice = rng.int(4, 15), m = rng.int(n + 2, n + 9);
+        var costN = n * unitPrice, ans = m * unitPrice;
+        return {
+          qZh: n + ' 份相同的套餐共付 ' + fmtRM(costN) + '。买 ' + m + ' 份相同的套餐要付多少钱？',
+          qEn: n + ' identical meal sets cost ' + fmtRM(costN) + '. How much do ' + m + ' identical meal sets cost?',
+          displayAns: fmtRM(ans),
+          spec: { kind: 'money', value: ans },
+          solZh: '先求 1 份（归一法）：' + fmtRM(costN) + ' ÷ ' + n + ' = ' + fmtRM(unitPrice) + '；' + m + ' 份 = ' + m + ' × ' + fmtRM(unitPrice) + ' = ' + fmtRM(ans) + '。',
+          solEn: '1 set = ' + fmtRM(costN) + ' ÷ ' + n + ' = ' + fmtRM(unitPrice) + '; ' + m + ' sets = ' + m + ' × ' + fmtRM(unitPrice) + ' = ' + fmtRM(ans) + '.',
+          equiv: [fmtRM(ans), String(ans), 'RM' + ans],
+          wrong: [fmtRM(unitPrice), fmtRM(ans + unitPrice), fmtRM(ans - 1)]
+        };
+      }
+    },
+    {
+      id: 'u7_ratio_share', unit: 7, labelZh: '按比求数量', labelEn: 'Find quantity from a ratio', cite: 'S4 p.220-221',
+      gen: function (rng) {
+        var p = rng.pick([[2,3],[3,4],[2,5],[3,5],[4,5],[3,7],[5,7]]);
+        var a = p[0], b = p[1], onePart = rng.int(5, 30);
+        var qtyA = a * onePart, qtyB = b * onePart;
+        return {
+          qZh: '男生与女生的人数比是 ' + a + ' : ' + b + '。已知男生有 ' + qtyA + ' 人，女生有多少人？',
+          qEn: 'The ratio of boys to girls is ' + a + ' : ' + b + '. If there are ' + qtyA + ' boys, how many girls are there?',
+          displayAns: qtyB + ' 人',
+          spec: { kind: 'number', value: qtyB },
+          solZh: a + ' 份 = ' + qtyA + ' 人，1 份 = ' + qtyA + ' ÷ ' + a + ' = ' + onePart + ' 人；女生有 ' + b + ' 份 = ' + b + ' × ' + onePart + ' = ' + qtyB + ' 人。',
+          solEn: a + ' parts = ' + qtyA + ', so 1 part = ' + onePart + '; girls = ' + b + ' × ' + onePart + ' = ' + qtyB + '.',
+          equiv: [String(qtyB), qtyB + ' 人'],
+          wrong: [String(qtyA), String(onePart), String(qtyB + onePart)]
+        };
+      }
+    },
+    {
+      id: 'u7_word', unit: 7, labelZh: '比与比例解决问题', labelEn: 'Ratio & proportion word problem', cite: 'S4 p.222-227',
+      gen: function (rng) {
+        var packs = rng.int(3, 6), perPack = rng.pick([120, 150, 200, 250, 300]), target = rng.int(packs + 2, packs + 8);
+        var massN = packs * perPack, ans = target * perPack;
+        return {
+          qZh: packs + ' 包相同面粉共重 ' + fmtInt(massN) + ' g。' + target + ' 包相同的面粉共重多少 g？',
+          qEn: packs + ' identical packets of flour weigh ' + fmtInt(massN) + ' g. What is the total mass of ' + target + ' packets in g?',
+          displayAns: fmtInt(ans) + ' g',
+          spec: { kind: 'number', value: ans, unit: 'g', equivUnits: { kg: 0.001 } },
+          solZh: '1 包重 = ' + fmtInt(massN) + ' ÷ ' + packs + ' = ' + perPack + ' g；' + target + ' 包 = ' + target + ' × ' + perPack + ' = ' + fmtInt(ans) + ' g。',
+          solEn: '1 packet = ' + perPack + ' g; ' + target + ' packets = ' + target + ' × ' + perPack + ' = ' + fmtInt(ans) + ' g.',
+          equiv: [String(ans), fmtInt(ans), ans + ' g', fmtDec(ans / 1000, 3) + ' kg'],
+          wrong: [String(perPack), String(ans + perPack), ans + ' kg']
+        };
+      }
+    },
+
+    // ==================== UNIT 8: 数据处理 (8 templates) ====================
+    {
+      id: 'u8_pie_pct', unit: 8, labelZh: '饼分图求未知百分比', labelEn: 'Pie chart missing percentage', cite: 'S4 p.232-233',
+      gen: function (rng) {
+        var p1 = rng.pick([15, 20, 25, 30]);
+        var p2 = rng.pick([15, 20, 25, 30]);
+        var p3 = rng.pick([10, 15, 20, 25]);
+        var p4 = 100 - p1 - p2 - p3;
+        var slices = [
+          { labelZh: '食物', labelEn: 'Food', pct: p1, color: '#93c5fd' },
+          { labelZh: '储蓄', labelEn: 'Savings', pct: p2, color: '#86efac' },
+          { labelZh: '文具', labelEn: 'Stationery', pct: p3, color: '#fde68a' },
+          { labelZh: '交通', labelEn: 'Transport', pct: p4, color: '#fca5a5', hidePct: true }
+        ];
+        return {
+          qZh: '饼分图显示零用钱的用途。交通占百分之几（%）？',
+          qEn: 'The pie chart shows how pocket money is spent. What percentage (%) is spent on transport?',
+          vis: C.svgPieChart(slices),
+          displayAns: p4 + '%',
+          spec: { kind: 'percent', value: p4 },
+          solZh: '饼分图总和是 100%：交通 = 100% − ' + p1 + '% − ' + p2 + '% − ' + p3 + '% = ' + p4 + '%。',
+          solEn: 'A pie chart totals 100%: Transport = 100% − ' + p1 + '% − ' + p2 + '% − ' + p3 + '% = ' + p4 + '%.',
+          equiv: [p4 + '%', String(p4)],
+          wrong: [(p4 + 5) + '%', (p4 === 50 ? 45 : (p1 + p2 + p3)) + '%', p4 + ' cm']
+        };
+      }
+    },
+    {
+      id: 'u8_pie_qty', unit: 8, labelZh: '饼分图求数量', labelEn: 'Pie chart quantity from %', cite: 'S4 p.232-233',
+      gen: function (rng) {
+        var total = rng.pick([80, 100, 120, 160, 200, 240, 300, 400]);
+        var p1 = rng.pick([15, 20, 25, 30, 35]);
+        var p2 = rng.pick([20, 25, 30]);
+        var p3 = rng.pick([15, 20]);
+        var p4 = 100 - p1 - p2 - p3;
+        var ans = (total * p1) / 100;
+        var slices = [
+          { labelZh: '榴梿', labelEn: 'Durian', pct: p1, color: '#fde047' },
+          { labelZh: '芒果', labelEn: 'Mango', pct: p2, color: '#fdba74' },
+          { labelZh: '苹果', labelEn: 'Apple', pct: p3, color: '#fca5a5' },
+          { labelZh: '西瓜', labelEn: 'Watermelon', pct: p4, color: '#86efac' }
+        ];
+        return {
+          qZh: '饼分图显示 ' + total + ' 名学生最喜欢的水果。最喜欢榴梿的学生有多少人？',
+          qEn: 'The pie chart shows the favourite fruits of ' + total + ' pupils. How many pupils like durian best?',
+          vis: C.svgPieChart(slices),
+          displayAns: ans + ' 人',
+          spec: { kind: 'number', value: ans },
+          solZh: '榴梿占 ' + p1 + '%：人数 = [[' + p1 + '/100]] × ' + total + ' = ' + ans + ' 人。',
+          solEn: 'Durian is ' + p1 + '%: pupils = [[' + p1 + '/100]] × ' + total + ' = ' + ans + '.',
+          equiv: [String(ans), ans + ' 人'],
+          wrong: [String(p1 === ans ? ans + 5 : p1), String(ans + 10), String(total - ans)]
+        };
+      }
+    },
+    {
+      id: 'u8_mode', unit: 8, labelZh: '众数', labelEn: 'Mode', cite: 'S4 p.234',
+      gen: function (rng) {
+        var pool = rng.shuffle([8, 10, 12, 14, 15, 16, 18, 19, 21, 22, 24, 25, 27, 29]);
+        var mode = pool[0];
+        var arr = rng.shuffle([mode, mode, mode, pool[1], pool[2], pool[3], pool[4]]);
+        return {
+          qZh: '找出这组数据的众数：' + arr.join('，'),
+          qEn: 'Find the mode of this data set: ' + arr.join(', '),
+          displayAns: String(mode),
+          spec: { kind: 'number', value: mode },
+          solZh: '众数是出现次数最多的数据。' + mode + ' 出现了 3 次（最多），所以众数是 ' + mode + '。',
+          solEn: 'The mode appears most often. ' + mode + ' appears 3 times (the most), so the mode is ' + mode + '.',
+          equiv: [String(mode)],
+          wrong: [String(pool[1]), String(pool[2]), String(mode + 1)]
+        };
+      }
+    },
+    {
+      id: 'u8_median_odd', unit: 8, labelZh: '中位数（奇数个数据）', labelEn: 'Median (odd count)', cite: 'S4 p.235',
+      gen: function (rng) {
+        var vals = rng.shuffle([4,6,8,9,11,13,15,17,19,21,23,25,28,30]).slice(0, 7);
+        var sorted = vals.slice().sort(function (a, b) { return a - b; });
+        var med = sorted[3];
+        return {
+          qZh: '找出这组数据的中位数：' + vals.join('，'),
+          qEn: 'Find the median of this data set: ' + vals.join(', '),
+          displayAns: String(med),
+          spec: { kind: 'number', value: med },
+          solZh: '从小到大排列：' + sorted.join('，') + '。共有 7 个数，正中间第 4 个数是 ' + med + '。',
+          solEn: 'Sort in ascending order: ' + sorted.join(', ') + '. The middle (4th) value is ' + med + '.',
+          equiv: [String(med)],
+          wrong: [String(sorted[2]), String(sorted[4]), String(med + 1)]
+        };
+      }
+    },
+    {
+      id: 'u8_median_even', unit: 8, labelZh: '中位数（偶数个数据）', labelEn: 'Median (even count)', cite: 'S4 p.235',
+      gen: function (rng) {
+        var vals = rng.shuffle([3,5,7,8,10,12,14,16,18,20,22,24,26,29]).slice(0, 6);
+        var sorted = vals.slice().sort(function (a, b) { return a - b; });
+        var m1 = sorted[2], m2 = sorted[3], med = (m1 + m2) / 2;
+        var medStr = fmtDec(med, 1);
+        return {
+          qZh: '找出这组数据的中位数：' + vals.join('，'),
+          qEn: 'Find the median of this data set: ' + vals.join(', '),
+          displayAns: medStr,
+          spec: { kind: 'number', value: med, tol: 1e-6 },
+          solZh: '从小到大排列：' + sorted.join('，') + '。中间两个数是 ' + m1 + ' 和 ' + m2 + '，中位数 = (' + m1 + ' + ' + m2 + ') ÷ 2 = ' + medStr + '。',
+          solEn: 'Sorted: ' + sorted.join(', ') + '. Middle two are ' + m1 + ' and ' + m2 + '; median = (' + m1 + ' + ' + m2 + ') ÷ 2 = ' + medStr + '.',
+          equiv: [medStr],
+          wrong: [String(m1), String(m2), fmtDec(med + 1, 1)]
+        };
+      }
+    },
+    {
+      id: 'u8_mean', unit: 8, labelZh: '平均数', labelEn: 'Mean (average)', cite: 'S4 p.236-237',
+      gen: function (rng) {
+        var n = rng.pick([4, 5]);
+        var mean = rng.int(12, 35);
+        var targetSum = n * mean;
+        var arr = [];
+        var rem = targetSum;
+        for (var i = 0; i < n - 1; i++) {
+          var v = mean + rng.int(-8, 8);
+          arr.push(v); rem -= v;
+        }
+        arr.push(rem);
+        return {
+          qZh: '找出这组数据的平均数：' + arr.join('，'),
+          qEn: 'Find the mean (average) of this data set: ' + arr.join(', '),
+          displayAns: String(mean),
+          spec: { kind: 'number', value: mean },
+          solZh: '总和 = ' + arr.join(' + ') + ' = ' + targetSum + '；平均数 = ' + targetSum + ' ÷ ' + n + ' = ' + mean + '。',
+          solEn: 'Sum = ' + targetSum + '; mean = ' + targetSum + ' ÷ ' + n + ' = ' + mean + '.',
+          equiv: [String(mean)],
+          wrong: [String(mean + 1), String(mean - 1), String(targetSum)]
+        };
+      }
+    },
+    {
+      id: 'u8_range', unit: 8, labelZh: '极差', labelEn: 'Range', cite: 'S4 p.238-239',
+      gen: function (rng) {
+        var vals = rng.shuffle([5,8,11,13,16,18,21,24,27,31,34,38,42,45]).slice(0, 6);
+        var mn = Math.min.apply(null, vals), mx = Math.max.apply(null, vals);
+        var ans = mx - mn;
+        return {
+          qZh: '找出这组数据的极差：' + vals.join('，'),
+          qEn: 'Find the range of this data set: ' + vals.join(', '),
+          displayAns: String(ans),
+          spec: { kind: 'number', value: ans },
+          solZh: '极差 = 最大值 − 最小值 = ' + mx + ' − ' + mn + ' = ' + ans + '。',
+          solEn: 'Range = Maximum − Minimum = ' + mx + ' − ' + mn + ' = ' + ans + '.',
+          equiv: [String(ans)],
+          wrong: [String(mx + mn), String(ans + 1), String(mx)]
+        };
+      }
+    },
+    {
+      id: 'u8_mean_missing', unit: 8, labelZh: '已知平均数求缺失数据', labelEn: 'Find missing value from mean', cite: 'S4 p.240-243',
+      gen: function (rng) {
+        var mean = rng.int(16, 40);
+        var total = 4 * mean;
+        var a = mean + rng.int(-6, 6), b = mean + rng.int(-6, 6), c = mean + rng.int(-5, 5);
+        var missing = total - (a + b + c);
+        if (missing < 2) { a -= 4; missing += 4; }
+        return {
+          qZh: '四个数的平均数是 ' + mean + '。其中三个数是 ' + a + '、' + b + ' 和 ' + c + '。第四个数是多少？',
+          qEn: 'The mean of four numbers is ' + mean + '. Three of the numbers are ' + a + ', ' + b + ' and ' + c + '. What is the fourth number?',
+          displayAns: String(missing),
+          spec: { kind: 'number', value: missing },
+          solZh: '四个数的总和 = ' + mean + ' × 4 = ' + total + '；已知三数之和 = ' + a + ' + ' + b + ' + ' + c + ' = ' + (a + b + c) + '；第四个数 = ' + total + ' − ' + (a + b + c) + ' = ' + missing + '。',
+          solEn: 'Total of 4 numbers = ' + mean + ' × 4 = ' + total + '; sum of 3 = ' + (a + b + c) + '; 4th number = ' + total + ' − ' + (a + b + c) + ' = ' + missing + '.',
+          equiv: [String(missing)],
+          wrong: [String(missing + 1), String(total), String(mean === missing ? missing + 2 : mean)]
+        };
+      }
+    }
+  ];
+
+  root.TYPED_TEMPLATES = (root.TYPED_TEMPLATES || []).concat(T58);
+})(typeof window !== 'undefined' ? window : globalThis);
+
+(function () {
+  'use strict';
+  var C = window.TypedCore;
+  var TPLS = window.TYPED_TEMPLATES || [];
+  var STATS_KEY = 'ks:math:typed-stats';
+  var SET_SIZE = 10;
+
+  var UNITS = {
+    1: { zh: '整数与运算', en: 'Whole Numbers & Operations', file: 'unit01-whole-numbers.html', c: '#2f7fd1' },
+    2: { zh: '分数、小数与百分比', en: 'Fractions, Decimals & Percentages', file: 'unit02-fractions-decimals-percentages.html', c: '#2e9e5b' },
+    3: { zh: '钱币', en: 'Money', file: 'unit03-money.html', c: '#d97706' },
+    4: { zh: '时间与时刻', en: 'Time', file: 'unit04-time.html', c: '#7c3aed' },
+    5: { zh: '度量衡', en: 'Measurement', file: 'unit05-measurement.html', c: '#0d9488' },
+    6: { zh: '空间', en: 'Space', file: 'unit06-space.html', c: '#db2777' },
+    7: { zh: '坐标、比与比例', en: 'Coordinates, Ratio & Proportion', file: 'unit07-coordinates-ratio-proportion.html', c: '#2563eb' },
+    8: { zh: '数据处理', en: 'Data Handling', file: 'unit08-data-handling.html', c: '#ea580c' }
+  };
+
+  function esc(s) {
+    return String(s == null ? '' : s)
+      .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  function rich(s) {
+    return esc(s).replace(/[[(?:(d+) )?(d+)/(d+)]]/g, function (_, whole, n, d) {
+      return '<span class="mixed" role="math" aria-label="' + (whole ? whole + ' ' : '') + n + '/' + d + '">' +
+        (whole || '') + '<span class="frac"><span>' + n + '</span><span>' + d + '</span></span></span>';
+    });
+  }
+
+  function loadStats() {
+    try {
+      var raw = localStorage.getItem(STATS_KEY);
+      var o = raw ? JSON.parse(raw) : null;
+      if (o && typeof o === 'object' && o.u) return o;
+    } catch (e) {}
+    return { v: 1, u: {} };
+  }
+
+  function saveStats(st) {
+    try { localStorage.setItem(STATS_KEY, JSON.stringify(st)); } catch (e) {}
+  }
+
+  function recordDone(unit, firstOk, finishedSet) {
+    var st = loadStats();
+    var k = String(unit);
+    var u = st.u[k] || { done: 0, firstOk: 0, sets: 0, t: 0 };
+    u.done++;
+    if (firstOk) u.firstOk++;
+    if (finishedSet) u.sets++;
+    u.t = Date.now();
+    st.u[k] = u;
+    saveStats(st);
+  }
+
+  function templatesFor(unit) {
+    return TPLS.filter(function (t) { return t.unit === unit; });
+  }
+
+  function randomSeed() {
+    try {
+      if (window.crypto && crypto.getRandomValues) {
+        var a = new Uint32Array(1);
+        crypto.getRandomValues(a);
+        return (a[0] % 899999999) + 100000000;
+      }
+    } catch (e) {}
+    return Math.floor(Math.random() * 899999999) + 100000000;
+  }
+
+  function buildSet(unit, filterTplId) {
+    var pool = templatesFor(unit);
+    if (filterTplId) {
+      pool = pool.filter(function (t) { return t.id === filterTplId; });
+    }
+    var baseSeed = randomSeed();
+    var rng = C.makeRng(baseSeed);
+    var list = [];
+    var order = [];
+    while (order.length < SET_SIZE) {
+      order = order.concat(rng.shuffle(pool));
+    }
+    order = order.slice(0, SET_SIZE);
+    for (var i = 0; i < order.length; i++) {
+      var tpl = order[i];
+      var qSeed = ((baseSeed + i * 2654435761) >>> 0);
+      var q = tpl.gen(C.makeRng(qSeed));
+      var qid = 'tp-u' + unit + '-' + tpl.id.replace(/[^a-zA-Z0-9_-]/g, '') + '-' + qSeed.toString(36);
+      list.push({ tpl: tpl, q: q, qid: qid, seed: qSeed });
+    }
+    return list;
+  }
+
+  function formatHint(spec) {
+    if (spec.kind === 'money') return '提示：可输入 RM125.50 或 125.50 · Tip: e.g. RM125.50 or 125.50';
+    if (spec.kind === 'fraction') return '提示：写成最简分数，带分数如 1 1/2 · Tip: simplest fraction, e.g. 3/4 or 1 1/2';
+    if (spec.kind === 'ratio') return '提示：写成最简比，如 2 : 3 · Tip: simplest ratio, e.g. 2 : 3';
+    if (spec.kind === 'time24') return '提示：24 小时制，如 0930 或 09:30 · Tip: 24-hour time, e.g. 0930 or 09:30';
+    if (spec.kind === 'compoundTime') return '提示：如 3 小时 25 分 / 3h 25m / 3 25 · Tip: e.g. 3h 25m or 3 25';
+    if (spec.kind === 'coord') return '提示：坐标格式如 (4, 7) · Tip: coordinates, e.g. (4, 7)';
+    if (spec.kind === 'percent') return '提示：可输入 25% 或 25 · Tip: e.g. 25% or 25';
+    return '提示：输入数字即可（单位可写可不写）· Tip: type the number (unit optional)';
+  }
+
+  var app = document.getElementById('app');
+  var S = null;
+
+  function pickNextUnit() {
+    var st = loadStats();
+    var best = 1, minDone = Infinity;
+    for (var u = 1; u <= 8; u++) {
+      var d = (st.u[String(u)] && st.u[String(u)].done) || 0;
+      if (d < minDone) { minDone = d; best = u; }
+    }
+    return best;
+  }
+
+  function renderMenu() {
+    S = null;
+    var st = loadStats();
+    var recU = pickNextUnit();
+    var recInfo = UNITS[recU];
+    var h = '<button class="next-cta" id="next-up" data-u="' + recU + '">🚀 下一步：开始 单元 ' + recU + ' ' + recInfo.zh + '（10 题）<span class="en">Next up: Start Unit ' + recU + ' ' + recInfo.en + ' (10 fresh questions)</span></button>';
+    h += '<div class="card"><p style="margin:0">选择任意单元开始 <b>10 题随机填空练习</b>。每题数字全新生成，答对答错都会展示完整解题步骤，第一次作答会记录到备考追踪中。<span class="en">Pick any unit for a 10-question randomized typed set. Every question has fresh numbers, full worked solutions, and logs your first try for exam readiness.</span></p><div class="zp">⭐ 星星只会增加，尝试和订正都是进步！Stars only go up — trying and learning from solutions earns progress too.</div></div>';
+    h += '<div class="ugrid">';
+    for (var u = 1; u <= 8; u++) {
+      var info = UNITS[u];
+      var cnt = templatesFor(u).length;
+      var done = (st.u[String(u)] && st.u[String(u)].done) || 0;
+      h += '<button class="unitbtn" style="--uc:' + info.c + '" data-u="' + u + '">' +
+        '<b>单元 ' + u + ' · ' + info.zh + '</b>' +
+        '<span class="en">Unit ' + u + ' · ' + info.en + '</span>' +
+        '<div class="meta"><span>' + cnt + ' 种题型 · ' + cnt + ' types</span><span>已完成 ' + done + ' 题 · ' + done + ' done</span></div>' +
+        '</button>';
+    }
+    h += '</div>';
+    app.innerHTML = h;
+    app.querySelectorAll('[data-u]').forEach(function (b) {
+      b.onclick = function () { startUnit(+b.getAttribute('data-u'), null); };
+    });
+    window.scrollTo(0, 0);
+  }
+
+  function startUnit(unit, filterTplId) {
+    if (!UNITS[unit]) return renderMenu();
+    S = {
+      unit: unit,
+      filter: filterTplId || null,
+      list: buildSet(unit, filterTplId),
+      i: 0,
+      firstOkCount: 0,
+      tries: 0,
+      answered: false
+    };
+    renderQuestion();
+  }
+
+  function renderQuestion() {
+    if (!S) return renderMenu();
+    if (S.i >= S.list.length) return renderEnd();
+    var item = S.list[S.i], q = item.q, tpl = item.tpl, info = UNITS[S.unit];
+    S.tries = 0; S.answered = false;
+    var left = S.list.length - S.i - 1;
+    var pct = Math.round(((S.i) / S.list.length) * 100);
+
+    var uTpls = templatesFor(S.unit);
+    var pills = '<button class="pill' + (!S.filter ? ' on' : '') + '" data-f="">全部题型 All (' + uTpls.length + ')</button>';
+    uTpls.forEach(function (t) {
+      pills += '<button class="pill' + (S.filter === t.id ? ' on' : '') + '" data-f="' + esc(t.id) + '">' + esc(t.labelZh) + '</button>';
+    });
+
+    app.innerHTML =
+      '<div class="topbar">' +
+        '<button class="btn alt" id="menuBtn" style="min-height:40px;padding:6px 12px;font-size:14px">⬅ 选单元 Units</button>' +
+        '<a href="' + info.file + '" style="font-size:14px;color:#1f5fa8;font-weight:600;text-decoration:none">📖 单元 ' + S.unit + ' 课本笔记 Unit ' + S.unit + '</a>' +
+      '</div>' +
+      '<div class="pbar-wrap">' +
+        '<div class="pbar-lbl"><span>单元 ' + S.unit + ' · 第 ' + (S.i + 1) + ' / ' + S.list.length + ' 题</span><span class="rem">还剩 ' + left + ' 题 · ' + left + ' left</span></div>' +
+        '<div class="pbar"><i style="width:' + pct + '%"></i></div>' +
+      '</div>' +
+      '<div class="card" data-qid="' + esc(item.qid) + '" data-tpl="' + esc(tpl.id) + '">' +
+        '<span class="badge">' + esc(tpl.labelZh) + ' · ' + esc(tpl.labelEn) + ' · ' + esc(tpl.cite) + '</span>' +
+        '<div class="q">' + rich(q.qZh) + '<span class="en">' + rich(q.qEn) + '</span></div>' +
+        (q.vis || '') +
+        '<div class="ansrow">' +
+          '<label for="ans">你的答案<span class="en">Your answer</span></label>' +
+          '<input id="ans" autocomplete="off" inputmode="text" placeholder="输入答案 Type answer...">' +
+          '<button class="btn" id="chk">检查<span class="en">Check</span></button>' +
+        '</div>' +
+        '<p class="hint">' + formatHint(q.spec) + '</p>' +
+        '<div id="fb" role="status" aria-live="polite"></div>' +
+        '<div class="act" id="act"></div>' +
+      '</div>' +
+      '<details class="card" style="padding:10px 14px"><summary style="cursor:pointer;font-weight:600;font-size:14px">🎯 按题型专项练习 · Practise a specific question type (' + uTpls.length + ')</summary><div class="pills">' + pills + '</div></details>';
+
+    document.getElementById('menuBtn').onclick = renderMenu;
+    app.querySelectorAll('.pill').forEach(function (p) {
+      p.onclick = function () { startUnit(S.unit, p.getAttribute('data-f') || null); };
+    });
+    var inp = document.getElementById('ans');
+    document.getElementById('chk').onclick = handleCheck;
+    inp.onkeydown = function (e) { if (e.key === 'Enter') { e.preventDefault(); handleCheck(); } };
+    window.scrollTo(0, 0);
+  }
+
+  function handleCheck() {
+    if (!S || S.answered) return;
+    var item = S.list[S.i], q = item.q;
+    var inp = document.getElementById('ans');
+    if (!inp.value.trim()) { inp.focus(); return; }
+    var res = C.checkAnswer(inp.value, q.spec);
+    S.tries++;
+    var first = S.tries === 1;
+    try {
+      window.KS_READY_NEW = window.KS_READY_NEW || {};
+      window.KS_READY_NEW[item.qid] = 1;
+      if (window.KS && KS.readyLog) {
+        KS.readyLog(item.qid, res.ok, 'new:typed-u' + S.unit, 'typed', first, S.unit);
+      }
+    } catch (e) {}
+
+    var fb = document.getElementById('fb'), act = document.getElementById('act');
+    var last = S.i + 1 >= S.list.length;
+    var nextLbl = last ? '看结果<span class="en">See result</span> ➜' : '下一题<span class="en">Next up</span> ➜';
+
+    if (res.ok) {
+      S.answered = true;
+      if (first) S.firstOkCount++;
+      recordDone(S.unit, first, last);
+      inp.classList.remove('wrong'); inp.classList.add('right'); inp.readOnly = true;
+      document.getElementById('chk').disabled = true;
+      fb.className = 'fb ok';
+      fb.innerHTML = '<b>✔ 答对了！Correct!</b>' +
+        '<div class="sol"><b>解题步骤 Worked solution：</b>' + rich(q.solZh) + '<span class="en">' + rich(q.solEn) + '</span></div>';
+      act.innerHTML = '<button class="btn ok big" id="next">' + nextLbl + '</button>';
+      document.getElementById('next').onclick = function () { S.i++; renderQuestion(); };
+    } else {
+      inp.classList.add('wrong');
+      fb.className = 'fb no';
+      fb.innerHTML = '<b>↻ 再试一次！' + esc(res.reasonZh || '差一点点') + '</b>' +
+        '<span class="en"><b>Try again!</b> ' + esc(res.reasonEn || 'Almost there.') + '</span>';
+      act.innerHTML =
+        '<button class="btn" id="retry">↻ 再试一次<span class="en">Try again</span></button>' +
+        '<button class="btn alt" id="showSol">💡 看解题步骤<span class="en">See worked solution</span></button>';
+      document.getElementById('retry').onclick = function () {
+        inp.classList.remove('wrong'); inp.value = ''; fb.className = ''; fb.innerHTML = ''; act.innerHTML = ''; inp.focus();
+      };
+      document.getElementById('showSol').onclick = function () {
+        S.answered = true;
+        recordDone(S.unit, false, last);
+        inp.readOnly = true; document.getElementById('chk').disabled = true;
+        fb.className = 'fb no';
+        fb.innerHTML = '<b>标准答案 Answer：' + esc(q.displayAns) + '</b>' +
+          '<div class="sol"><b>解题步骤 Worked solution：</b>' + rich(q.solZh) + '<span class="en">' + rich(q.solEn) + '</span></div>';
+        act.innerHTML = '<button class="btn big" id="next">' + nextLbl + '</button>';
+        document.getElementById('next').onclick = function () { S.i++; renderQuestion(); };
+      };
+    }
+  }
+
+  function renderEnd() {
+    var info = UNITS[S.unit], n = S.list.length;
+    app.innerHTML =
+      '<div class="card" id="done" style="text-align:center">' +
+        '<div style="font-size:44px">🌟</div>' +
+        '<h2 style="margin:6px 0">单元 ' + S.unit + ' 练习完成！<span class="en">Unit ' + S.unit + ' set complete!</span></h2>' +
+        '<p style="font-size:20px;font-weight:700;margin:8px 0">第一次就答对：' + S.firstOkCount + ' / ' + n + ' 题<span class="en">Right on first try: ' + S.firstOkCount + ' / ' + n + '</span></p>' +
+        '<div class="zp">⭐ 每次练习都在变强，星星只会增加，不会扣分！Every practice set makes you stronger — stars only go up!</div>' +
+        '<div class="act" style="margin-top:16px">' +
+          '<button class="btn ok big" id="again">🚀 下一组 10 题（全新数字）<span class="en">Next up: 10 more fresh questions</span></button>' +
+          '<button class="btn alt" id="allUnits">📚 换其他单元<span class="en">Choose another unit</span></button>' +
+          '<a class="btn alt" href="' + info.file + '" style="text-decoration:none">📖 回到单元 ' + S.unit + '<span class="en">Back to Unit ' + S.unit + '</span></a>' +
+        '</div>' +
+      '</div>';
+    document.getElementById('again').onclick = function () { startUnit(S.unit, S.filter); };
+    document.getElementById('allUnits').onclick = renderMenu;
+    window.scrollTo(0, 0);
+  }
+
+  // Support ?u=1..8 or #u1..#u8 direct entry from unit pages
+  var params = new URLSearchParams(window.location.search);
+  var uParam = Number(params.get('u')) || Number((window.location.hash || '').replace(/^#u/i, ''));
+  if (uParam >= 1 && uParam <= 8) startUnit(uParam, null);
+  else renderMenu();
+})();
+</script>
+</body>
+</html>
