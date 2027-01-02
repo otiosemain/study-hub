@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="zh-Hans" data-exam-zh><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>五年级华文 单元 2 和谐之旅 · Std 5 Chinese Unit 2 A Journey of Harmony</title><link rel="stylesheet" href="../tokens.css"><style>
 :root{--c:#2e8b57;--bg:#fffaf0;--ink:#25303b;--en:#1a6f8f;--card:#fff}
 *{box-sizing:border-box}
@@ -359,7 +359,36 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
 .tbx table{border-collapse:collapse;width:100%;margin-top:6px}
 .tbx th,.tbx td{border:1px solid #c5d5c0;padding:8px;text-align:left;line-height:1.45}
 .tbx th{background:#eef6ea}
-</style></head>
+</style><style id="matching-phone-layout">
+@media (max-width:600px){
+#qarea table.mt,#qarea table.mt tbody{display:block;width:100%;box-sizing:border-box;line-height:1.5}
+#qarea table.mt tr{display:block;width:100%;padding:8px 0;border-bottom:1px dashed #ddd;box-sizing:border-box}
+#qarea table.mt td{display:block;width:100%;min-width:0;padding:3px 0;border-bottom:0;box-sizing:border-box;overflow-wrap:anywhere}
+#qarea table.mt td:nth-child(2){display:none}
+#qarea table.mt select{display:block;width:100%;max-width:100%;min-width:0;min-height:44px;box-sizing:border-box;font-size:16px;line-height:1.5}
+#qarea .q:has(> table.mt) #chk{min-width:44px;min-height:44px;max-width:100%}
+}
+</style>
+<style id="cz-exam-style">
+html.ks-ez-on [data-exam-zh-scope] button.opt{min-height:44px;min-width:44px;box-sizing:border-box}
+html.ks-ez-on [data-exam-zh-scope] button.op>.zh,
+html.ks-ez-on [data-exam-zh-scope] button.opt>.zh{display:flex;align-items:center;flex-wrap:wrap;min-height:44px;min-width:44px;max-width:100%;box-sizing:border-box;flex:1 1 auto;overflow-wrap:anywhere}
+html.ks-ez-on [data-exam-zh-scope] button.dop{display:flex;flex-wrap:wrap;align-items:center;column-gap:4px}
+html.ks-ez-on [data-exam-zh-scope] button.dop>.zh{flex:1 1 44px}
+html.ks-ez-on [data-exam-zh-scope] button.dop>.en{flex:0 0 100%}
+@media(min-width:601px){
+html.ks-ez-on #qarea table.mt{width:100%;table-layout:fixed}
+html.ks-ez-on #qarea table.mt td{overflow-wrap:anywhere}
+html.ks-ez-on #qarea table.mt td:first-child{width:42%}
+html.ks-ez-on #qarea table.mt td:nth-child(2){width:20px;padding-left:2px;padding-right:2px}
+html.ks-ez-on #qarea table.mt select{width:100%;max-width:100%;min-width:44px;min-height:44px;box-sizing:border-box}
+}
+.cz-ph{font-size:13.5px;color:var(--en);margin-top:3px}
+.cz-match{margin:8px 0;padding:8px 10px;border:1px dashed #cfd8e0;border-radius:10px;font-size:15px;overflow-wrap:anywhere}
+.cz-match .cz-match-row{margin:5px 0}
+.cz-match .en{display:block}
+</style>
+</head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit02-harmony/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95">🏠 华文首页 Chinese home</a></p><h1><span class="uic">🤝</span>单元 2：和谐之旅<small>Unit 2: A Journey of Harmony</small></h1>
 <p>单元二以<mark>与他人相处</mark>为主题：做最好的自己、互惠互利、细心观察、传承文化、尊重和关怀身障人士。<br><span class="en">Unit 2 is about <mark>getting along with others</mark>: be your best self, help each other, observe carefully, pass on culture, respect and care for people with disabilities.</span></p>
@@ -622,8 +651,8 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
  <div class="deckbar" style="justify-content:center"><button class="btn bad" id="again">↻ 再练 Again</button><button class="btn good" id="got">✔ 记得 Got it</button></div>
  <p class="hint">点卡片翻转（或按空格键）。 Click the card (or press Space) to flip.</p>
 </div>
-<div id="quiz" class="pane"><div id="qarea"></div></div>
-<div id="score" class="pane"><div class="cov sbcov"><div class="covr"><span class="covb" style="--cc:#2e9e5b">🟢 年中考试 <span class="en">Mid-year exam</span></span><span class="covb" style="--cc:#c0392b">🔴 年终考试 UASA <span class="en">Year-end UASA</span></span></div><div class="zh">单元2会在<mark>年中考试</mark>和<mark>年终考试 UASA</mark> 出现。</div><div class="en">Unit 2 is tested in the <mark>mid-year exam</mark> and the <mark>year-end UASA</mark>.</div><div class="src">📗 第6–10课：年中考 ✅（作业本5A；第9–10课 Zekolah 年中卷也考）＋年终 UASA。</div></div><div class="sblk"><h3 class="sh">🌟 好词好句·答题用语 <span class="en">Model phrases &amp; answer words</span></h3><p class="hint2">黄色的词句是拿分的用语，写答案和作文时用上它们。 <span class="en">The highlighted words and phrases earn marks – use them in answers and compositions.</span></p><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>高兴、成功</mark>的场面，可以用哪些好词？</div><div class="en">Phrases for joy and success</div></div><div class="kwcs"><span class="kwc"><b class="zh">手舞足蹈</b><span class="en">dance for joy</span></span><span class="kwc"><b class="zh">如愿以偿</b><span class="en">get one&#x27;s wish</span></span><span class="kwc"><b class="zh">掌声如雷</b><span class="en">thunderous applause</span></span><span class="kwc"><b class="zh">首屈一指</b><span class="en">the very best</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">演出结束，台下<mark>掌声如雷</mark>；合唱团终于<mark>如愿以偿</mark>，团员们高兴得<mark>手舞足蹈</mark>。</div><div class="en">When the show ended the applause was <mark>掌声如雷</mark>; the choir had <mark>如愿以偿</mark>, and the members <mark>手舞足蹈</mark>.</div></div><div class="kwsrc src">📗 S9 p.40, p.44, p.70-72</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>坚持不放弃</mark>：牵牛花的好句子</div><div class="en">Writing about not giving up: the morning glory</div></div><div class="kwcs"><span class="kwc"><b class="zh">愈……愈……</b><span class="en">the more … the more …</span></span><span class="kwc"><b class="zh">搏斗</b><span class="en">struggle</span></span><span class="kwc"><b class="zh">朝气蓬勃</b><span class="en">full of vigour</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">风<mark>愈</mark>刮<mark>愈</mark>强，牵牛花就<mark>愈</mark>抱<mark>愈</mark>牢，和风雨<mark>搏斗</mark>了一整夜，第二天依然<mark>朝气蓬勃</mark>。</div><div class="en">The harder the wind blew, the tighter it held (<mark>愈…愈…</mark>); it <mark>搏斗</mark> with the storm all night and was still <mark>朝气蓬勃</mark> next day.</div></div><div class="kwsrc src">📗 S9 p.49-53</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>推理、找线索</mark>的故事</div><div class="en">Writing a detective / clue story</div></div><div class="kwcs"><span class="kwc"><b class="zh">蛛丝马迹</b><span class="en">faint clues</span></span><span class="kwc"><b class="zh">敏锐</b><span class="en">sharp</span></span><span class="kwc"><b class="zh">一无所获</b><span class="en">gain nothing</span></span><span class="kwc"><b class="zh">对策</b><span class="en">plan of action</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">一周过去，大家<mark>一无所获</mark>。观察力<mark>敏锐</mark>的日蒙却从泥地的<mark>蛛丝马迹</mark>里找到线索，和奶奶拟好<mark>对策</mark>。</div><div class="en">A week passed and everyone <mark>一无所获</mark>; but sharp-eyed (<mark>敏锐</mark>) Ri Meng found clues in the mud&#x27;s <mark>蛛丝马迹</mark> and planned an <mark>对策</mark> with Grandma.</div></div><div class="kwsrc src">📗 S9 p.55-60</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>传统节日</mark>（端午节）的说明句</div><div class="en">Explaining a festival (Duanwu)</div></div><div class="kwcs"><span class="kwc"><b class="zh">凭吊</b><span class="en">pay homage</span></span><span class="kwc"><b class="zh">同流合污</b><span class="en">go along with wrongdoers</span></span><span class="kwc"><b class="zh">抒情</b><span class="en">express feelings</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">屈原不愿与坏人<mark>同流合污</mark>，投江而死。百姓到江边<mark>凭吊</mark>他，划龙舟、包粽子，端午节就这样流传下来。</div><div class="en">Qu Yuan refused to <mark>同流合污</mark> and drowned himself; people went to the river to <mark>凭吊</mark> him, racing dragon boats and wrapping rice dumplings – and Duanwu was born.</div></div><div class="kwsrc src">📗 S9 p.62-66</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">叙事作文的<mark>开头</mark>：交代时间、地点、人物＋环境描写</div><div class="en">Narrative opening: when, where, who + setting</div></div><div class="kwcs"><span class="kwc"><b class="zh">万里无云</b><span class="en">cloudless sky</span></span><span class="kwc"><b class="zh">和煦的阳光</b><span class="en">warm gentle sun</span></span><span class="kwc"><b class="zh">六要素</b><span class="en">six elements</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">早晨，校园上空<mark>万里无云</mark>，<mark>和煦的阳光</mark>普照大地，老师带领我们来到科学园参观。</div><div class="en">In the morning the sky over school was <mark>万里无云</mark>, <mark>和煦的阳光</mark> lit the land, and our teacher took us to the science park.</div></div><div class="kwsrc src">📗 S9 p.76-77</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">关联词和易混词：递进、竟然／尽然</div><div class="en">Linkers and look-alike words</div></div><div class="kwcs"><span class="kwc"><b class="zh">不但……而且……</b><span class="en">not only … but also …</span></span><span class="kwc"><b class="zh">竟然</b><span class="en">unexpectedly</span></span><span class="kwc"><b class="zh">尽然</b><span class="en">entirely so</span></span><span class="kwc"><b class="zh">工夫／功夫</b><span class="en">time / skill</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">这出舞剧<mark>不但</mark>吸引小观众，<mark>而且</mark>受到大人追捧。工程<mark>竟然</mark>三个月就完成了，但他的话未必<mark>尽然</mark>可信。</div><div class="en">The ballet <mark>不但</mark> charms children <mark>而且</mark> wins adults. The project <mark>竟然</mark> finished in three months, but what he says isn&#x27;t <mark>尽然</mark> true.</div></div><div class="kwsrc src">📗 S9 p.78</div></div></div><div class="sblk"><h3 class="sh">✍️ 题型练习 <span class="en">Question-type drills (UASA 乙组 / 丙组 / 丁组)</span></h3><p class="hint2">先自己填模板的空格，再看参考答案对照。 <a href="skills.html">📘 每种题型怎样写 How to answer each type</a> <span class="en">Fill the template yourself first, then compare with the model answer.</span></p><div class="drill" data-t="lesson" data-id="r1et2jsw"><div class="dhd"><span class="dtype">💡 启示／道理 <i>The lesson (启示)</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第6课）：小老鼠羡慕乌鸦看得见颜色，乌鸦羡慕小老鼠嗅觉灵敏。它们请魔法师交换本领，结果都闯了祸，吃尽苦头才换回来。</div><div class="en">Retold from L6: the mouse and the crow swap their senses by magic, both get into trouble, and swap back.</div></div><div class="dq2">❓ <div class="zh">这个故事告诉我们什么道理？（3分）</div><div class="en">What does the story teach? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这个故事告诉我们，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。与其<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，不如<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">It tells us that __. Rather than __, it&#x27;s better to __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这个故事告诉我们，<mark>每个人都有自己的长处</mark>。与其<mark>羡慕别人</mark>，不如<mark>发挥自己的长处，做最好的自己</mark>。</div><div class="en">It tells us <mark>everyone has their own strengths</mark>. Rather than <mark>envying others</mark>, it&#x27;s better to <mark>use your own strengths and be your best self</mark>.</div><div class="src">📗 S9 p.40-46</div></div></div><div class="drill" data-t="reason" data-id="r1ut4etq"><div class="dhd"><span class="dtype">❓ 原因题（为什么） <i>Why? (reasons)</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第7课）：牵牛花爬上小树的枝丫，才跨出草丛；它爬满古堡的砖墙，把砖墙装点得淡雅脱俗，古堡变成了旅游景区。</div><div class="en">Retold from L7: the vine climbs the tree to escape the grass and covers the castle wall, which becomes a tourist spot.</div></div><div class="dq2">❓ <div class="zh">为什么说牵牛花和小树、砖墙是“互惠互利”的？（3分）</div><div class="en">Why are the vine, the tree and the wall &quot;mutually beneficial&quot;? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>帮助了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>；而且<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>也帮助了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>；所以<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Because __ helped __; and __ helped __; so __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">因为<mark>小树的枝丫让牵牛花跨出草丛</mark>；而且<mark>牵牛花把砖墙装点得淡雅脱俗</mark>，<mark>砖墙也让牵牛花攀爬</mark>；所以<mark>大家都得到好处，古堡还成了旅游景区</mark>。</div><div class="en">Because <mark>the tree&#x27;s branches lifted the vine out of the grass</mark>, and <mark>the vine beautified the wall while the wall let it climb</mark>, so <mark>everyone benefited and the castle became a tourist spot</mark>.</div><div class="src">📗 S9 p.48-53</div></div></div><div class="drill" data-t="detail" data-id="r1tfdg28"><div class="dhd"><span class="dtype">🔍 找事实（根据文章） <i>Find the facts</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第8课）：下雨后，泥地上留下错综的鞋印。日蒙跟着泥迹来到体育室后面，看见一个小洞，洞边有菊花花瓣。</div><div class="en">Retold from L8: after rain, footprints in the mud lead behind the sports room to a small hole with chrysanthemum petals.</div></div><div class="dq2">❓ <div class="zh">日蒙找到了哪两个线索？（2分）</div><div class="en">Which two clues did Ri Meng find? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">日蒙找到了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，而且还发现了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Ri Meng found __, and also discovered __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">日蒙找到了<mark>体育室后面的泥迹和一个小洞</mark>，而且还发现了<mark>洞边的菊花花瓣</mark>。</div><div class="en">Ri Meng found <mark>the mud trail and a small hole behind the sports room</mark>, and also <mark>chrysanthemum petals by the hole</mark>.</div><div class="src">📗 S9 p.55-58</div></div></div><div class="drill" data-t="rhetoric" data-id="r1g04nne"><div class="dhd"><span class="dtype">🎨 修辞作用 <i>Figures of speech</i></span></div><div class="dctx2">📋 <div class="zh">句子：每一张嘴就是钢琴要按下的某一个键。</div><div class="en">Sentence: each mouth is a key the piano must press.</div></div><div class="dq2">❓ <div class="zh">这句话用了什么修辞手法？有什么作用？（3分）</div><div class="en">Which figure of speech? What effect? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这句话用了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（暗喻）的修辞手法，把<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>比作<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，写出了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">It uses __ (metaphor), comparing __ to __, showing __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这句话用了<mark>比喻（暗喻）</mark>的修辞手法，把<mark>团员的嘴</mark>比作<mark>钢琴的琴键</mark>，写出了<mark>他们配合得非常整齐、准确</mark>。</div><div class="en">It uses a <mark>metaphor</mark>, comparing <mark>the singers&#x27; mouths</mark> to <mark>piano keys</mark>, showing <mark>how precisely they worked together</mark>.</div><div class="src">📗 S9 p.72, p.75</div></div></div><div class="drill" data-t="narr" data-id="r0o6klo1"><div class="dhd"><span class="dtype">📚 丁组 记叙文（叙事） <i>Section 丁: narrative</i></span></div><div class="dctx2">📋 <div class="zh">题目：一次难忘的参观</div><div class="en">Title: A memorable visit</div></div><div class="dq2">❓ <div class="zh">用<mark>倒叙</mark>写开头一段（2–3句）。</div><div class="en">Write a flashback opening (2–3 sentences).</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>！”（先写结果／感受）<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（时间），我们<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（地点、人物、做什么），那是我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">&quot;__!&quot; (result / feeling first) __ (when) we __ (where, who, what); it was my __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">“今天参观科学园，<mark>真是收获满满</mark>！”回家的路上，我忍不住对妈妈说。<mark>早上</mark>，老师带领<mark>我们全班</mark>来到<mark>科学园</mark>，那是我<mark>最难忘的一次参观</mark>。</div><div class="en">&quot;Today&#x27;s science-park trip was <mark>so rewarding</mark>!&quot; I told Mum on the way home. <mark>That morning</mark> our <mark>teacher took the class</mark> to <mark>the science park</mark> – my <mark>most memorable visit</mark>.</div><div class="src">📗 S9 p.76-77</div></div></div><div class="drill" data-t="character" data-id="r1xlt8k8"><div class="dhd"><span class="dtype">🧑 人物性格／品德 <i>Character traits</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第10课）：合唱团的团员听不见声音，担心遭人讥笑。他们每天苦练，看着指挥的手势唱歌，终于登上首屈一指的音乐厅演出。</div><div class="en">Retold from L10: the deaf choir fear mockery, practise daily following the conductor&#x27;s hands, and perform in the top concert hall.</div></div><div class="dq2">❓ <div class="zh">合唱团的团员是怎样的人？试举证说明。（4分）</div><div class="en">What kind of people are the choir members? Give evidence. (4)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">他们是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的人，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。他们也很<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，从<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>可以看出来。</div><div class="en">They are __, because __. They are also __, as shown by __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">他们是<mark>勇敢</mark>的人，因为<mark>他们克服了被讥笑的恐惧，站上舞台</mark>。他们也很<mark>有毅力</mark>，<mark>从他们每天苦练、看着手势唱歌可以看出来</mark>。</div><div class="en">They are <mark>brave</mark>, because <mark>they overcame the fear of mockery and went on stage</mark>. They are also <mark>persevering</mark>, <mark>as shown by their daily practice singing to hand signals</mark>.</div><div class="src">📗 S9 p.70-75</div></div></div></div><div class="sblk"><h3 class="sh">🖼️ 看图·读资料 <span class="en">Reading a picture &amp; material boxes (丙组 style)</span></h3><p class="hint2">华文 UASA 试卷没有表格、图表或告示题；最接近的是<mark>丙组的看图／供料作文</mark>（图片＋资料框）。这里只做这一种。 <span class="en">The 华文 UASA papers have no table, graph or notice questions; the closest is <mark>Section 丙&#x27;s picture / material writing</mark> (a picture with keyword boxes). Only that kind is practised here.</span></p><div class="dset" data-u="2"><div class="dtitle">🖼️ 供料作文：牵牛花 <span class="en">Writing from material: the morning glory</span></div><div class="dctx"><div class="zh">丙组的样子：中间是主题，四周是资料框。先看懂每个资料，再回答。</div><div class="en">Section 丙 style: topic in the middle, keyword boxes around it.</div></div><div class="dpic" role="img" aria-label="The morning glory"><div class="kb"><b class="zh">攀缘茎</b><span class="en">climbing stem</span></div><div class="kb"><b class="zh">喇叭形的花</b><span class="en">trumpet-shaped flowers</span></div><div class="kc"><div class="ki">🌺</div><b class="zh">牵牛花</b><span class="en">The morning glory</span></div><div class="kb"><b class="zh">清晨开放</b><span class="en">opens in the early morning</span></div><div class="kb"><b class="zh">美化墙壁</b><span class="en">beautifies walls</span></div></div><div class="src">📗 S9 p.48-53 (第7课 向牵牛花学习); S6 p.10 (丙组格式)</div><div class="dq" data-a="0" data-id="d1wekas5"><div class="dqn">(a) <span class="tag2">选择 MCQ</span></div><div class="zh">哪一个连接词最适合放进“牵牛花有长长的攀缘茎，＿＿能爬上高墙。”</div><div class="en">Which linker fits: &#x27;It has long climbing stems, ＿＿ it can climb high walls&#x27;?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">所以</span><span class="en">so</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">但是</span><span class="en">but</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">即使</span><span class="en">even if</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">或者</span><span class="en">or</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">前面是原因（有攀缘茎），后面是结果（能爬高墙），用因果关系的“所以”。</div><div class="en">Cause then effect, so use 所以.</div></div></div><div class="dq" data-a="1" data-id="d08h24g2"><div class="dqn">(b) <span class="tag2">选择 MCQ</span></div><div class="zh">哪一句<mark>漏掉了</mark>资料里的要点？</div><div class="en">Which paragraph opening misses a point from the material?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">牵牛花靠攀缘茎往上爬，清晨开出喇叭形的花，把墙壁装点得很美。</span><span class="en">Climbs by its stems, opens trumpet flowers at dawn, beautifies walls.</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">牵牛花的花像小喇叭，每天清晨开放。</span><span class="en">Its flowers look like trumpets and open every morning.</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">牵牛花有攀缘茎，喇叭形的花在清晨开放，还能美化墙壁。</span><span class="en">Climbing stem, trumpet flowers at dawn, beautifies walls.</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">清晨，喇叭形的牵牛花沿着攀缘茎爬满墙壁，美化了墙壁。</span><span class="en">At dawn the trumpet flowers climb the wall on their stems and beautify it.</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">B 只写了“喇叭形的花”和“清晨开放”，漏了“攀缘茎”和“美化墙壁”——漏一个要点就会被扣分。</div><div class="en">B misses the climbing stem and beautifying walls – every missing point loses marks.</div></div></div><div class="dq w"><div class="dqn">(c) <span class="tag2">【10 分 marks】</span></div><div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters from the material. (10)</div><textarea class="dta" placeholder="写下你的答案 Write your answer"></textarea><div class="dcnt"></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">牵牛花是一种常见的植物。它有长长的<mark>攀缘茎</mark>，所以能爬上高墙。每天<mark>清晨</mark>，<mark>喇叭形的花</mark>一朵朵<mark>开放</mark>，把墙壁装点得非常漂亮，<mark>美化</mark>了环境。我很喜欢朝气蓬勃的牵牛花。</div><div class="en">The morning glory is a common plant. Its long <mark>climbing stems</mark> let it climb high walls. Every <mark>early morning</mark> its <mark>trumpet-shaped flowers open</mark>, making walls lovely and <mark>beautifying</mark> the place. I love the lively morning glory.</div><div class="kwcs">🔑 <span class="kwc"><b class="zh">攀缘茎</b><span class="en">climbing stem</span></span><span class="kwc"><b class="zh">喇叭形</b><span class="en">trumpet-shaped</span></span><span class="kwc"><b class="zh">清晨开放</b><span class="en">opens at dawn</span></span><span class="kwc"><b class="zh">美化</b><span class="en">beautify</span></span><span class="kwc"><b class="zh">开头＋结尾</b><span class="en">opening + closing</span></span></div></div></div></div></div><div class="slinks"><a class="btn" href="skills.html">📘 全部题型和作文模板 All question types &amp; essay templates</a> <a class="btn alt" href="mistakes.html">🔁 我的错题本 My mistakes</a> <a class="btn alt" href="exam-unit02.html">📝 单元考试练习 Unit exam practice</a></div></div>
+<div id="quiz" class="pane" data-exam-zh-scope><div id="qarea"></div></div>
+<div id="score" class="pane" data-exam-zh-scope><div class="cov sbcov"><div class="covr"><span class="covb" style="--cc:#2e9e5b">🟢 年中考试 <span class="en">Mid-year exam</span></span><span class="covb" style="--cc:#c0392b">🔴 年终考试 UASA <span class="en">Year-end UASA</span></span></div><div class="zh">单元2会在<mark>年中考试</mark>和<mark>年终考试 UASA</mark> 出现。</div><div class="en">Unit 2 is tested in the <mark>mid-year exam</mark> and the <mark>year-end UASA</mark>.</div><div class="src">📗 第6–10课：年中考 ✅（作业本5A；第9–10课 Zekolah 年中卷也考）＋年终 UASA。</div></div><div class="sblk"><h3 class="sh">🌟 好词好句·答题用语 <span class="en">Model phrases &amp; answer words</span></h3><p class="hint2">黄色的词句是拿分的用语，写答案和作文时用上它们。 <span class="en">The highlighted words and phrases earn marks – use them in answers and compositions.</span></p><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>高兴、成功</mark>的场面，可以用哪些好词？</div><div class="en">Phrases for joy and success</div></div><div class="kwcs"><span class="kwc"><b class="zh">手舞足蹈</b><span class="en">dance for joy</span></span><span class="kwc"><b class="zh">如愿以偿</b><span class="en">get one&#x27;s wish</span></span><span class="kwc"><b class="zh">掌声如雷</b><span class="en">thunderous applause</span></span><span class="kwc"><b class="zh">首屈一指</b><span class="en">the very best</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">演出结束，台下<mark>掌声如雷</mark>；合唱团终于<mark>如愿以偿</mark>，团员们高兴得<mark>手舞足蹈</mark>。</div><div class="en">When the show ended the applause was <mark>掌声如雷</mark>; the choir had <mark>如愿以偿</mark>, and the members <mark>手舞足蹈</mark>.</div></div><div class="kwsrc src">📗 S9 p.40, p.44, p.70-72</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>坚持不放弃</mark>：牵牛花的好句子</div><div class="en">Writing about not giving up: the morning glory</div></div><div class="kwcs"><span class="kwc"><b class="zh">愈……愈……</b><span class="en">the more … the more …</span></span><span class="kwc"><b class="zh">搏斗</b><span class="en">struggle</span></span><span class="kwc"><b class="zh">朝气蓬勃</b><span class="en">full of vigour</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">风<mark>愈</mark>刮<mark>愈</mark>强，牵牛花就<mark>愈</mark>抱<mark>愈</mark>牢，和风雨<mark>搏斗</mark>了一整夜，第二天依然<mark>朝气蓬勃</mark>。</div><div class="en">The harder the wind blew, the tighter it held (<mark>愈…愈…</mark>); it <mark>搏斗</mark> with the storm all night and was still <mark>朝气蓬勃</mark> next day.</div></div><div class="kwsrc src">📗 S9 p.49-53</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>推理、找线索</mark>的故事</div><div class="en">Writing a detective / clue story</div></div><div class="kwcs"><span class="kwc"><b class="zh">蛛丝马迹</b><span class="en">faint clues</span></span><span class="kwc"><b class="zh">敏锐</b><span class="en">sharp</span></span><span class="kwc"><b class="zh">一无所获</b><span class="en">gain nothing</span></span><span class="kwc"><b class="zh">对策</b><span class="en">plan of action</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">一周过去，大家<mark>一无所获</mark>。观察力<mark>敏锐</mark>的日蒙却从泥地的<mark>蛛丝马迹</mark>里找到线索，和奶奶拟好<mark>对策</mark>。</div><div class="en">A week passed and everyone <mark>一无所获</mark>; but sharp-eyed (<mark>敏锐</mark>) Ri Meng found clues in the mud&#x27;s <mark>蛛丝马迹</mark> and planned an <mark>对策</mark> with Grandma.</div></div><div class="kwsrc src">📗 S9 p.55-60</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">写<mark>传统节日</mark>（端午节）的说明句</div><div class="en">Explaining a festival (Duanwu)</div></div><div class="kwcs"><span class="kwc"><b class="zh">凭吊</b><span class="en">pay homage</span></span><span class="kwc"><b class="zh">同流合污</b><span class="en">go along with wrongdoers</span></span><span class="kwc"><b class="zh">抒情</b><span class="en">express feelings</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">屈原不愿与坏人<mark>同流合污</mark>，投江而死。百姓到江边<mark>凭吊</mark>他，划龙舟、包粽子，端午节就这样流传下来。</div><div class="en">Qu Yuan refused to <mark>同流合污</mark> and drowned himself; people went to the river to <mark>凭吊</mark> him, racing dragon boats and wrapping rice dumplings – and Duanwu was born.</div></div><div class="kwsrc src">📗 S9 p.62-66</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">叙事作文的<mark>开头</mark>：交代时间、地点、人物＋环境描写</div><div class="en">Narrative opening: when, where, who + setting</div></div><div class="kwcs"><span class="kwc"><b class="zh">万里无云</b><span class="en">cloudless sky</span></span><span class="kwc"><b class="zh">和煦的阳光</b><span class="en">warm gentle sun</span></span><span class="kwc"><b class="zh">六要素</b><span class="en">six elements</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">早晨，校园上空<mark>万里无云</mark>，<mark>和煦的阳光</mark>普照大地，老师带领我们来到科学园参观。</div><div class="en">In the morning the sky over school was <mark>万里无云</mark>, <mark>和煦的阳光</mark> lit the land, and our teacher took us to the science park.</div></div><div class="kwsrc src">📗 S9 p.76-77</div></div><div class="kwi"><div class="kwq">❓ <div class="zh">关联词和易混词：递进、竟然／尽然</div><div class="en">Linkers and look-alike words</div></div><div class="kwcs"><span class="kwc"><b class="zh">不但……而且……</b><span class="en">not only … but also …</span></span><span class="kwc"><b class="zh">竟然</b><span class="en">unexpectedly</span></span><span class="kwc"><b class="zh">尽然</b><span class="en">entirely so</span></span><span class="kwc"><b class="zh">工夫／功夫</b><span class="en">time / skill</span></span></div><div class="kwa"><b class="kwl">✅ 高分例句 High-scoring example</b><div class="zh">这出舞剧<mark>不但</mark>吸引小观众，<mark>而且</mark>受到大人追捧。工程<mark>竟然</mark>三个月就完成了，但他的话未必<mark>尽然</mark>可信。</div><div class="en">The ballet <mark>不但</mark> charms children <mark>而且</mark> wins adults. The project <mark>竟然</mark> finished in three months, but what he says isn&#x27;t <mark>尽然</mark> true.</div></div><div class="kwsrc src">📗 S9 p.78</div></div></div><div class="sblk"><h3 class="sh">✍️ 题型练习 <span class="en">Question-type drills (UASA 乙组 / 丙组 / 丁组)</span></h3><p class="hint2">先自己填模板的空格，再看参考答案对照。 <a href="skills.html">📘 每种题型怎样写 How to answer each type</a> <span class="en">Fill the template yourself first, then compare with the model answer.</span></p><div class="drill" data-t="lesson" data-id="r1et2jsw"><div class="dhd"><span class="dtype">💡 启示／道理 <i>The lesson (启示)</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第6课）：小老鼠羡慕乌鸦看得见颜色，乌鸦羡慕小老鼠嗅觉灵敏。它们请魔法师交换本领，结果都闯了祸，吃尽苦头才换回来。</div><div class="en">Retold from L6: the mouse and the crow swap their senses by magic, both get into trouble, and swap back.</div></div><div class="dq2">❓ <div class="zh">这个故事告诉我们什么道理？（3分）</div><div class="en">What does the story teach? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这个故事告诉我们，<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。与其<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，不如<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">It tells us that __. Rather than __, it&#x27;s better to __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这个故事告诉我们，<mark>每个人都有自己的长处</mark>。与其<mark>羡慕别人</mark>，不如<mark>发挥自己的长处，做最好的自己</mark>。</div><div class="en">It tells us <mark>everyone has their own strengths</mark>. Rather than <mark>envying others</mark>, it&#x27;s better to <mark>use your own strengths and be your best self</mark>.</div><div class="src">📗 S9 p.40-46</div></div></div><div class="drill" data-t="reason" data-id="r1ut4etq"><div class="dhd"><span class="dtype">❓ 原因题（为什么） <i>Why? (reasons)</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第7课）：牵牛花爬上小树的枝丫，才跨出草丛；它爬满古堡的砖墙，把砖墙装点得淡雅脱俗，古堡变成了旅游景区。</div><div class="en">Retold from L7: the vine climbs the tree to escape the grass and covers the castle wall, which becomes a tourist spot.</div></div><div class="dq2">❓ <div class="zh">为什么说牵牛花和小树、砖墙是“互惠互利”的？（3分）</div><div class="en">Why are the vine, the tree and the wall &quot;mutually beneficial&quot;? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>帮助了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>；而且<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>也帮助了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>；所以<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Because __ helped __; and __ helped __; so __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">因为<mark>小树的枝丫让牵牛花跨出草丛</mark>；而且<mark>牵牛花把砖墙装点得淡雅脱俗</mark>，<mark>砖墙也让牵牛花攀爬</mark>；所以<mark>大家都得到好处，古堡还成了旅游景区</mark>。</div><div class="en">Because <mark>the tree&#x27;s branches lifted the vine out of the grass</mark>, and <mark>the vine beautified the wall while the wall let it climb</mark>, so <mark>everyone benefited and the castle became a tourist spot</mark>.</div><div class="src">📗 S9 p.48-53</div></div></div><div class="drill" data-t="detail" data-id="r1tfdg28"><div class="dhd"><span class="dtype">🔍 找事实（根据文章） <i>Find the facts</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第8课）：下雨后，泥地上留下错综的鞋印。日蒙跟着泥迹来到体育室后面，看见一个小洞，洞边有菊花花瓣。</div><div class="en">Retold from L8: after rain, footprints in the mud lead behind the sports room to a small hole with chrysanthemum petals.</div></div><div class="dq2">❓ <div class="zh">日蒙找到了哪两个线索？（2分）</div><div class="en">Which two clues did Ri Meng find? (2)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">日蒙找到了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，而且还发现了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">Ri Meng found __, and also discovered __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">日蒙找到了<mark>体育室后面的泥迹和一个小洞</mark>，而且还发现了<mark>洞边的菊花花瓣</mark>。</div><div class="en">Ri Meng found <mark>the mud trail and a small hole behind the sports room</mark>, and also <mark>chrysanthemum petals by the hole</mark>.</div><div class="src">📗 S9 p.55-58</div></div></div><div class="drill" data-t="rhetoric" data-id="r1g04nne"><div class="dhd"><span class="dtype">🎨 修辞作用 <i>Figures of speech</i></span></div><div class="dctx2">📋 <div class="zh">句子：每一张嘴就是钢琴要按下的某一个键。</div><div class="en">Sentence: each mouth is a key the piano must press.</div></div><div class="dq2">❓ <div class="zh">这句话用了什么修辞手法？有什么作用？（3分）</div><div class="en">Which figure of speech? What effect? (3)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">这句话用了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（暗喻）的修辞手法，把<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>比作<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，写出了<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">It uses __ (metaphor), comparing __ to __, showing __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">这句话用了<mark>比喻（暗喻）</mark>的修辞手法，把<mark>团员的嘴</mark>比作<mark>钢琴的琴键</mark>，写出了<mark>他们配合得非常整齐、准确</mark>。</div><div class="en">It uses a <mark>metaphor</mark>, comparing <mark>the singers&#x27; mouths</mark> to <mark>piano keys</mark>, showing <mark>how precisely they worked together</mark>.</div><div class="src">📗 S9 p.72, p.75</div></div></div><div class="drill" data-t="narr" data-id="r0o6klo1"><div class="dhd"><span class="dtype">📚 丁组 记叙文（叙事） <i>Section 丁: narrative</i></span></div><div class="dctx2">📋 <div class="zh">题目：一次难忘的参观</div><div class="en">Title: A memorable visit</div></div><div class="dq2">❓ <div class="zh">用<mark>倒叙</mark>写开头一段（2–3句）。</div><div class="en">Write a flashback opening (2–3 sentences).</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">“<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>！”（先写结果／感受）<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（时间），我们<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>（地点、人物、做什么），那是我<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。</div><div class="en">&quot;__!&quot; (result / feeling first) __ (when) we __ (where, who, what); it was my __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">“今天参观科学园，<mark>真是收获满满</mark>！”回家的路上，我忍不住对妈妈说。<mark>早上</mark>，老师带领<mark>我们全班</mark>来到<mark>科学园</mark>，那是我<mark>最难忘的一次参观</mark>。</div><div class="en">&quot;Today&#x27;s science-park trip was <mark>so rewarding</mark>!&quot; I told Mum on the way home. <mark>That morning</mark> our <mark>teacher took the class</mark> to <mark>the science park</mark> – my <mark>most memorable visit</mark>.</div><div class="src">📗 S9 p.76-77</div></div></div><div class="drill" data-t="character" data-id="r1xlt8k8"><div class="dhd"><span class="dtype">🧑 人物性格／品德 <i>Character traits</i></span></div><div class="dctx2">📋 <div class="zh">短文（改写自第10课）：合唱团的团员听不见声音，担心遭人讥笑。他们每天苦练，看着指挥的手势唱歌，终于登上首屈一指的音乐厅演出。</div><div class="en">Retold from L10: the deaf choir fear mockery, practise daily following the conductor&#x27;s hands, and perform in the top concert hall.</div></div><div class="dq2">❓ <div class="zh">合唱团的团员是怎样的人？试举证说明。（4分）</div><div class="en">What kind of people are the choir members? Give evidence. (4)</div></div><div class="dtpl"><div class="dtl">🧩 答题模板（填空） Answer template – fill the blanks</div><div class="zh">他们是<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>的人，因为<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>。他们也很<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>，从<input class="blank" aria-label="空格 blank" size="6"><span class="vb">__</span>可以看出来。</div><div class="en">They are __, because __. They are also __, as shown by __.</div></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">他们是<mark>勇敢</mark>的人，因为<mark>他们克服了被讥笑的恐惧，站上舞台</mark>。他们也很<mark>有毅力</mark>，<mark>从他们每天苦练、看着手势唱歌可以看出来</mark>。</div><div class="en">They are <mark>brave</mark>, because <mark>they overcame the fear of mockery and went on stage</mark>. They are also <mark>persevering</mark>, <mark>as shown by their daily practice singing to hand signals</mark>.</div><div class="src">📗 S9 p.70-75</div></div></div></div><div class="sblk"><h3 class="sh">🖼️ 看图·读资料 <span class="en">Reading a picture &amp; material boxes (丙组 style)</span></h3><p class="hint2">华文 UASA 试卷没有表格、图表或告示题；最接近的是<mark>丙组的看图／供料作文</mark>（图片＋资料框）。这里只做这一种。 <span class="en">The 华文 UASA papers have no table, graph or notice questions; the closest is <mark>Section 丙&#x27;s picture / material writing</mark> (a picture with keyword boxes). Only that kind is practised here.</span></p><div class="dset" data-u="2"><div class="dtitle">🖼️ 供料作文：牵牛花 <span class="en">Writing from material: the morning glory</span></div><div class="dctx"><div class="zh">丙组的样子：中间是主题，四周是资料框。先看懂每个资料，再回答。</div><div class="en">Section 丙 style: topic in the middle, keyword boxes around it.</div></div><div class="dpic" role="img" aria-label="The morning glory"><div class="kb"><b class="zh">攀缘茎</b><span class="en">climbing stem</span></div><div class="kb"><b class="zh">喇叭形的花</b><span class="en">trumpet-shaped flowers</span></div><div class="kc"><div class="ki">🌺</div><b class="zh">牵牛花</b><span class="en">The morning glory</span></div><div class="kb"><b class="zh">清晨开放</b><span class="en">opens in the early morning</span></div><div class="kb"><b class="zh">美化墙壁</b><span class="en">beautifies walls</span></div></div><div class="src">📗 S9 p.48-53 (第7课 向牵牛花学习); S6 p.10 (丙组格式)</div><div class="dq" data-a="0" data-id="d1wekas5"><div class="dqn">(a) <span class="tag2">选择 MCQ</span></div><div class="zh">哪一个连接词最适合放进“牵牛花有长长的攀缘茎，＿＿能爬上高墙。”</div><div class="en">Which linker fits: &#x27;It has long climbing stems, ＿＿ it can climb high walls&#x27;?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">所以</span><span class="en">so</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">但是</span><span class="en">but</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">即使</span><span class="en">even if</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">或者</span><span class="en">or</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">前面是原因（有攀缘茎），后面是结果（能爬高墙），用因果关系的“所以”。</div><div class="en">Cause then effect, so use 所以.</div></div></div><div class="dq" data-a="1" data-id="d08h24g2"><div class="dqn">(b) <span class="tag2">选择 MCQ</span></div><div class="zh">哪一句<mark>漏掉了</mark>资料里的要点？</div><div class="en">Which paragraph opening misses a point from the material?</div><div class="dopts"><button class="opt dop" data-k="0"><b>A</b> <span class="zh">牵牛花靠攀缘茎往上爬，清晨开出喇叭形的花，把墙壁装点得很美。</span><span class="en">Climbs by its stems, opens trumpet flowers at dawn, beautifies walls.</span></button><button class="opt dop" data-k="1"><b>B</b> <span class="zh">牵牛花的花像小喇叭，每天清晨开放。</span><span class="en">Its flowers look like trumpets and open every morning.</span></button><button class="opt dop" data-k="2"><b>C</b> <span class="zh">牵牛花有攀缘茎，喇叭形的花在清晨开放，还能美化墙壁。</span><span class="en">Climbing stem, trumpet flowers at dawn, beautifies walls.</span></button><button class="opt dop" data-k="3"><b>D</b> <span class="zh">清晨，喇叭形的牵牛花沿着攀缘茎爬满墙壁，美化了墙壁。</span><span class="en">At dawn the trumpet flowers climb the wall on their stems and beautify it.</span></button></div><div class="dres"></div><div class="dfb" hidden><div class="zh">B 只写了“喇叭形的花”和“清晨开放”，漏了“攀缘茎”和“美化墙壁”——漏一个要点就会被扣分。</div><div class="en">B misses the climbing stem and beautifying walls – every missing point loses marks.</div></div></div><div class="dq w"><div class="dqn">(c) <span class="tag2">【10 分 marks】</span></div><div class="zh">根据资料，写一段不少于40字的短文。（10分）</div><div class="en">Write a paragraph of at least 40 characters from the material. (10)</div><textarea class="dta" placeholder="写下你的答案 Write your answer"></textarea><div class="dcnt"></div><button class="btn alt dbtn">👀 看参考答案 Show model answer</button><div class="dans" hidden><b class="kwl">✅ 参考答案 Model answer</b><div class="zh">牵牛花是一种常见的植物。它有长长的<mark>攀缘茎</mark>，所以能爬上高墙。每天<mark>清晨</mark>，<mark>喇叭形的花</mark>一朵朵<mark>开放</mark>，把墙壁装点得非常漂亮，<mark>美化</mark>了环境。我很喜欢朝气蓬勃的牵牛花。</div><div class="en">The morning glory is a common plant. Its long <mark>climbing stems</mark> let it climb high walls. Every <mark>early morning</mark> its <mark>trumpet-shaped flowers open</mark>, making walls lovely and <mark>beautifying</mark> the place. I love the lively morning glory.</div><div class="kwcs">🔑 <span class="kwc"><b class="zh">攀缘茎</b><span class="en">climbing stem</span></span><span class="kwc"><b class="zh">喇叭形</b><span class="en">trumpet-shaped</span></span><span class="kwc"><b class="zh">清晨开放</b><span class="en">opens at dawn</span></span><span class="kwc"><b class="zh">美化</b><span class="en">beautify</span></span><span class="kwc"><b class="zh">开头＋结尾</b><span class="en">opening + closing</span></span></div></div></div></div></div><div class="slinks"><a class="btn" href="skills.html">📘 全部题型和作文模板 All question types &amp; essay templates</a> <a class="btn alt" href="mistakes.html">🔁 我的错题本 My mistakes</a> <a class="btn alt" href="exam-unit02.html">📝 单元考试练习 Unit exam practice</a></div></div>
 <div id="summary" class="pane"><div class="sum"><div class="sumh">📄 单元 2 总结：和谐之旅 <span class="en">Unit 2 one-page summary: A Journey of Harmony</span></div><div class="summm"><svg class="dg" viewBox="0 0 1340 1366" role="img" aria-label="思维导图 mind map: 和谐之旅" xmlns="http://www.w3.org/2000/svg"><defs>
 <marker id="ak176" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker>
 <marker id="ar176" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9362b"/></marker>
@@ -1416,6 +1445,261 @@ window.__vwl['u2b']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get
   svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf, total:TOTAL};
 
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+</script>
+
+<script id="cz-exam-local">
+(function(){
+ 'use strict';
+ var SCOPE='[data-exam-zh-scope]';
+ var on=true;
+ try{on=localStorage.getItem('ks:_exam-zh')!=='0';}catch(e){}
+ var scopes=[].slice.call(document.querySelectorAll(SCOPE));
+ var TONE=/[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i;
+ var WORD=/[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]+/g;
+ var NEUTRAL=/^(na|ya|nga|wa|Rumah|Ibu)$/;
+ function scoped(e){return !!(e&&e.closest&&e.closest(SCOPE));}
+
+ // Pinyin is Chinese pronunciation, not an English translation. Keep it readable.
+ function isPinyin(w,t,p){
+   if(TONE.test(w))return true;
+   if(NEUTRAL.test(w)){
+     if(p.closest('.zh'))return true;
+     if(p.closest('.expl,.fb')&&/[\u3400-\u9fff]/.test(t))return true;
+   }
+   return false;
+ }
+ function protectPinyin(){
+   scopes.forEach(function(scope){
+     var w=document.createTreeWalker(scope,NodeFilter.SHOW_TEXT),list=[],n;
+     while((n=w.nextNode())){
+       var p=n.parentElement,t=n.nodeValue;
+       if(!p||!t)continue;
+       if(p.closest('script,style,noscript,textarea,svg,.en,#ks-ez,#kv-bar,.kv-b,.ks-auth,[data-ez-skip],.ks-ez-g'))continue;
+       WORD.lastIndex=0;
+       var m;
+       while((m=WORD.exec(t))){if(isPinyin(m[0],t,p)){list.push(n);break;}}
+     }
+     list.forEach(function(n){
+       var t=n.nodeValue,p=n.parentElement,frag=document.createDocumentFragment(),last=0,m;
+       WORD.lastIndex=0;
+       while((m=WORD.exec(t))){
+         if(!isPinyin(m[0],t,p))continue;
+         if(m.index>last)frag.appendChild(document.createTextNode(t.slice(last,m.index)));
+         var s=document.createElement('span');s.className='cz-pinyin';s.setAttribute('data-ez-skip','');
+         s.textContent=m[0];frag.appendChild(s);last=m.index+m[0].length;
+       }
+       if(last<t.length)frag.appendChild(document.createTextNode(t.slice(last)));
+       p.replaceChild(frag,n);
+     });
+   });
+ }
+
+ // Native select options cannot display a separately blurred part of their text.
+ var data=null;
+ try{data=JSON.parse(document.getElementById('data').textContent);}catch(e){}
+ function setText(e,v){if(e.textContent!==v)e.textContent=v;}
+ function forms(){
+   document.querySelectorAll('#qarea table.mt').forEach(function(table){
+     if(!scoped(table)||!data)return;
+     var box=table.closest('.qbox');
+     var q=box&&data.quiz[+box.getAttribute('data-qi')];
+     if(!q||q.t!=='match')return;
+     table.querySelectorAll('select option').forEach(function(o){
+       var z,e;
+       if(o.value===''){z='— 选择';e='choose';}
+       else{
+         var pr=q.p[+o.value];if(!pr)return;
+         z=String(pr[2]);e=String(pr[3]==null?'':pr[3]);
+       }
+       var original=o.value===''?'— 选择 choose —':z+' '+e;
+       setText(o,on?z:original);
+     });
+     var help=box.nextElementSibling;
+     if(!help||!help.classList.contains('cz-match')){
+       help=document.createElement('div');help.className='cz-match';help.setAttribute('data-novoice','');
+       var title=document.createElement('div');title.textContent='选择的英文意思';help.appendChild(title);
+       var first=table.querySelector('select');
+       [].slice.call(first.querySelectorAll('option')).forEach(function(o){
+         if(o.value==='')return;
+         var pr=q.p[+o.value];if(!pr||!pr[3])return;
+         var row=document.createElement('div');row.className='cz-match-row';
+         var z=document.createElement('span');z.textContent=String(pr[2]);
+         var en=document.createElement('span');en.className='en';en.textContent=String(pr[3]);
+         row.appendChild(z);row.appendChild(en);help.appendChild(row);
+       });
+       box.parentNode.insertBefore(help,box.nextSibling);
+     }
+     if(help.hidden===on)help.hidden=!on;
+   });
+
+   // Textarea placeholders cannot be blurred; show their English on a separate line.
+   document.querySelectorAll('#score textarea[placeholder]').forEach(function(ta){
+     if(!ta.hasAttribute('data-cz-original')){
+       var original=ta.getAttribute('placeholder')||'';
+       var m=original.match(/^(.*?[\u3400-\u9fff])\s+([A-Za-z].*)$/);
+       if(!m)return;
+       ta.setAttribute('data-cz-original',original);
+       ta.setAttribute('data-cz-zh',m[1]);
+       var h=document.createElement('div');h.className='en cz-ph';h.setAttribute('data-novoice','');
+       h.textContent=m[2];ta.parentNode.insertBefore(h,ta.nextSibling);
+     }
+     var ph=on?ta.getAttribute('data-cz-zh'):ta.getAttribute('data-cz-original');
+     if(ta.getAttribute('placeholder')!==ph)ta.setAttribute('placeholder',ph);
+     var hint=ta.nextElementSibling;
+     if(hint&&hint.classList.contains('cz-ph')&&hint.hidden===on)hint.hidden=!on;
+   });
+ }
+ function prepare(){protectPinyin();forms();}
+ prepare();
+ // Registered before the deferred shared sync.js, so new content is prepared before it is blurred.
+ new MutationObserver(function(ms){
+   if(ms.some(function(m){return scoped(m.target.nodeType===1?m.target:m.target.parentElement);}))prepare();
+ }).observe(document.body,{childList:true,subtree:true});
+ window.addEventListener('ks-exam-zh',function(ev){on=!!(ev.detail&&ev.detail.on);prepare();});
+ document.addEventListener('DOMContentLoaded',function(){
+   if(window.KS&&KS.examZh)on=KS.examZh.isOn();
+   prepare();
+ });
+
+ // Preserve original voice text and clip IDs: shared gloss wrappers split mixed text.
+ // Restore the original text structure only for the synchronous extraction, then put the wrappers back.
+ var suspended=false;
+ function suspend(area){
+   if(suspended)return function(){};
+   suspended=true;
+   var saved=[],helpers=[];
+   var parents=[],seen=new Set();
+   (area||document).querySelectorAll(area?'.ks-ez-g,.cz-pinyin':'[data-exam-zh-scope] .ks-ez-g,[data-exam-zh-scope] .cz-pinyin').forEach(function(e){
+     if(e.hasAttribute('data-ks-ez-self'))return;
+     if(e.tagName!=='SPAN')return;
+     var p=e.parentNode;
+     if(p&&!seen.has(p)){seen.add(p);parents.push(p);}
+   });
+   function split(n){
+     return n.nodeType===1&&n.tagName==='SPAN'&&!n.hasAttribute('data-ks-ez-self')&&n.classList&&
+       (n.classList.contains('ks-ez-g')||n.classList.contains('cz-pinyin'));
+   }
+   parents.forEach(function(p){
+     var nodes=[].slice.call(p.childNodes),i=0;
+     while(i<nodes.length){
+       if(!(nodes[i].nodeType===3||split(nodes[i]))){i++;continue;}
+       var j=i,has=false,t='';
+       while(j<nodes.length&&(nodes[j].nodeType===3||split(nodes[j]))){
+         if(split(nodes[j]))has=true;
+         t+=nodes[j].textContent;j++;
+       }
+       if(has){
+         var group=nodes.slice(i,j),merged=document.createTextNode(t);
+         p.insertBefore(merged,group[0]);
+         group.forEach(function(n){p.removeChild(n);});
+         saved.push({p:p,merged:merged,group:group});
+       }
+       i=j;
+     }
+   });
+   (area||document).querySelectorAll(area?'.cz-ph,.cz-match':'[data-exam-zh-scope] .cz-ph,[data-exam-zh-scope] .cz-match').forEach(function(e){
+     helpers.push({e:e,p:e.parentNode,next:e.nextSibling});e.parentNode.removeChild(e);
+   });
+   return function resume(){
+     try{
+       // Restore the original wrappers before reinserting helper lines.
+       saved.reverse().forEach(function(x){
+         if(x.merged.parentNode!==x.p)return;
+         x.group.forEach(function(n){x.p.insertBefore(n,x.merged);});
+         x.p.removeChild(x.merged);
+       });
+       helpers.reverse().forEach(function(h){
+         var next=h.next&&h.next.parentNode===h.p?h.next:null;
+         if(!next&&h.next){
+           for(var k=0;k<saved.length;k++){
+             if(saved[k].merged===h.next&&saved[k].p===h.p){next=saved[k].group[0];break;}
+           }
+         }
+         h.p.insertBefore(h.e,next&&next.parentNode===h.p?next:null);
+       });
+     }finally{suspended=false;}
+   };
+ }
+ window.addEventListener('click',function(ev){
+   var t=ev.target,b=t&&t.closest?t.closest('.kv-b'):null;
+   if(!b||!scoped(b))return;
+   var resume=suspend(b.parentElement),done=false;
+   function finish(){if(!done){done=true;resume();}}
+   // Voice buttons stop propagation, but other listeners on the same button still run.
+   b.addEventListener('click',finish,{once:true});
+   setTimeout(function(){b.removeEventListener('click',finish);finish();},0);
+ },true);
+ function wrapVoiceAPI(){
+   if(!window.KSV||KSV.__czOriginal)return;
+   var api=KSV;
+   ['extract','info','collect','attach'].forEach(function(name){
+     var fn=api[name];if(typeof fn!=='function')return;
+     api[name]=function(){
+       var resume=suspend();
+       try{return fn.apply(api,arguments);}finally{resume();}
+     };
+   });
+   api.__czOriginal=true;
+ }
+ Object.defineProperty(window,'KSV',{configurable:true,set:function(v){
+   Object.defineProperty(window,'KSV',{configurable:true,writable:true,value:v});
+   wrapVoiceAPI();
+ }});
+ document.addEventListener('DOMContentLoaded',wrapVoiceAPI);
+ window.addEventListener('load',wrapVoiceAPI);
+
+ // Control buttons act on the first tap. Answer choices: a first tap on blurred English only reveals it.
+ window.addEventListener('click',function(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest||!KS.examZh.applies(t))return;
+   var e=t.closest('.ks-ez-g')||t.closest('.en');
+   if(!e||e.classList.contains('ks-ez-show'))return;
+   var b=e.closest('button');
+   if(!b||b.disabled||b.closest('#ks-ez,#kv-bar,.kv-b'))return;
+   if(b.matches('.op,.opt,.ord,[data-k]'))return;
+   e.classList.add('ks-ez-show');
+   function restore(){
+     e.classList.remove('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文已模糊，按 Enter 显示 Blurred English, press Enter to show');
+   }
+   window.addEventListener('click',function done(){
+     window.removeEventListener('click',done,false);
+     restore();
+   },false);
+   setTimeout(restore,0);
+ },true);
+
+ // Score drills are all on one tab. Moving to another drill re-blurs English.
+ var AREA='.drill,.dq,.dctx';
+ function topArea(e){
+   var a=e&&e.closest?e.closest(AREA):null;
+   while(a&&a.parentElement&&a.parentElement.closest(AREA))a=a.parentElement.closest(AREA);
+   return a;
+ }
+ function move(ev){
+   if(!window.KS||!KS.examZh||!KS.examZh.isOn())return;
+   var t=ev.target;if(!t||!t.closest||!t.closest('#score'))return;
+   var a=topArea(t);if(!a)return;
+   var shown=[].slice.call(document.querySelectorAll('[data-exam-zh-scope] .ks-ez-show'));
+   var others=shown.filter(function(e){return topArea(e)!==a;});
+   if(!others.length)return;
+   var keep=shown.filter(function(e){return topArea(e)===a;});
+   KS.examZh.reblur();
+   keep.forEach(function(e){
+     e.classList.add('ks-ez-show');
+     if(e.hasAttribute('data-ks-ez-tab'))e.setAttribute('aria-label','英文 English');
+   });
+ }
+ document.addEventListener('click',move,false);
+ document.addEventListener('focusin',move,false);
+ document.addEventListener('change',move,false);
+ document.addEventListener('click',function(ev){
+   var t=ev.target;if(!t||!t.closest)return;
+   var b=t.closest('#nq,#retry,#menu,.mode');
+   if(b&&scoped(b)&&window.KS&&KS.examZh&&KS.examZh.isOn())
+     setTimeout(function(){KS.examZh.reblur();},0);
+ },false);
 })();
 </script>
 </body></html>
