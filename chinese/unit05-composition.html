@@ -1046,4 +1046,58 @@ window.__vwl['u5']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get 
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
 })();
 </script>
+<script id="ks-ready-unit">
+/* Readiness (Chinese): log Learn-tab check answers, walkthrough recap checks and Learn visual pick questions
+   that do not call KSM.mark. Writes ONLY the additive ks:chinese:ready log through KS.readyLog.
+   Does not change existing handlers, the -lchk key (saved by position), lesson text or any other key.
+   Ids: lq<unit>-<index among .lq[data-a]>-<fnv of question text>; vw<unit>-<fnv of recap question>;
+        vp<unit>-<index among .vpq>-<fnv of prompt>. Events use kind 'learn', first = first try on that question on this page load. */
+(function(){
+'use strict';
+  var UNIT = 5;
+  function fnv(str){ var h = 0x811c9dc5; for (var i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); }
+  function txt(el){ return el ? (el.textContent || '').replace(/\s+/g, ' ').trim() : ''; }
+  function log(id, ok, src, kind, first){
+    try{ if (window.KS && KS.readyLog) KS.readyLog(id, !!ok, src, kind, !!first, UNIT); }catch(e){}
+  }
+  function init(){
+    // Learn checks
+    [].slice.call(document.querySelectorAll('.lq[data-a]')).forEach(function(q, i){
+      var id = 'lq' + UNIT + '-' + i + '-' + fnv(txt(q.querySelector('.lqt')) || txt(q));
+      q.setAttribute('data-rid', id);
+      [].slice.call(q.querySelectorAll('.lo')).forEach(function(b){
+        b.addEventListener('click', function(){
+          var n = (q.__ksTries = (q.__ksTries || 0) + 1);
+          log(id, +b.dataset.k === +q.dataset.a, 'lchk:U' + UNIT, 'learn', n === 1);
+        });
+      });
+    });
+    // Walkthrough recap check (a wrong tap can be retried)
+    [].slice.call(document.querySelectorAll('.vwl-chk')).forEach(function(c){
+      var id = 'vw' + UNIT + '-' + fnv(txt(c.querySelector('.vwl-chkq')) || txt(c));
+      c.setAttribute('data-rid', id);
+      [].slice.call(c.querySelectorAll('.vwl-chkb')).forEach(function(b){
+        b.addEventListener('click', function(){
+          var n = (c.__ksTries = (c.__ksTries || 0) + 1);
+          log(id, b.getAttribute('data-ok') === '1', 'vwl:U' + UNIT, 'learn', n === 1);
+        });
+      });
+    });
+    // Learn visual pick questions (a wrong tap can be retried until right)
+    [].slice.call(document.querySelectorAll('.vpq[data-a]')).forEach(function(q, i){
+      var id = 'vp' + UNIT + '-' + i + '-' + fnv(txt(q.querySelector('.vpt')) || txt(q.querySelector('.vpp')) || txt(q).slice(0, 80));
+      q.setAttribute('data-rid', id);
+      [].slice.call(q.querySelectorAll('.vpo')).forEach(function(b){
+        b.addEventListener('click', function(){
+          if (q.classList.contains('ok')) return;          // already solved: the existing handler ignores it
+          if (b.disabled) return;
+          var n = (q.__ksTries = (q.__ksTries || 0) + 1);
+          log(id, +b.dataset.i === +q.dataset.a, 'vpick:U' + UNIT, 'learn', n === 1);
+        }, true);
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body></html>
