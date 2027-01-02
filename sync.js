@@ -134,6 +134,15 @@
         });
       });
       o.mistakesCleared = Math.max(+a.mistakesCleared || 0, +b.mistakesCleared || 0);
+      if (subj === 'math' && (a.typed || b.typed)) {
+        o.typed = {};
+        [a.typed, b.typed].forEach(function (tp) {
+          if (tp && typeof tp === 'object') Object.keys(tp).forEach(function (tu) {
+            var n = tp[tu];
+            if (/^[1-8]$/.test(tu) && typeof n === 'number' && isFinite(n)) o.typed[tu] = Math.max(o.typed[tu] || 0, Math.trunc(n));
+          });
+        });
+      }
       out.s[subj] = o;
     });
     return JSON.stringify(out);
@@ -303,10 +312,36 @@
   }
   KS._mergeReady = mergeReady;
 
+  function mergeTyped(lv, cv, newerLocal) {
+    function parse(v) {
+      try { var x = JSON.parse(v); return obj(x) && x.v === 1 && obj(x.u) ? x : null; } catch (e) { return null; }
+    }
+    function obj(x) { return !!x && typeof x === 'object' && !Array.isArray(x); }
+    function num(x) { return typeof x === 'number' && isFinite(x); }
+    var A = parse(lv), B = parse(cv);
+    if (!A || !B) return A ? lv : B ? cv : (newerLocal ? lv : cv);
+    var out = Object.assign({}, newerLocal ? A : B);
+    out.u = Object.assign({}, (newerLocal ? A : B).u);
+    Object.keys(A.u).concat(Object.keys(B.u)).filter(function (k, i, all) { return all.indexOf(k) === i; }).forEach(function (k) {
+      var a = A.u[k], b = B.u[k], m;
+      if (!obj(a) || !obj(b)) m = obj(a) ? a : obj(b) ? b : (newerLocal ? a : b);
+      else {
+        var at = num(a.t) ? a.t : 0, bt = num(b.t) ? b.t : 0, aNew = at === bt ? newerLocal : at > bt;
+        m = Object.assign({}, aNew ? b : a, aNew ? a : b);
+        ['done', 'firstOk', 'sets', 't'].forEach(function (f) {
+          if (num(a[f]) || num(b[f])) m[f] = num(a[f]) && num(b[f]) ? Math.max(a[f], b[f]) : num(a[f]) ? a[f] : b[f];
+        });
+      }
+      Object.defineProperty(out.u, k, { value: m, enumerable: true, writable: true, configurable: true });
+    });
+    return JSON.stringify(out);
+  }
+
   // returns merged string value (or null if both missing)
   function mergeValue(key, lv, lt, cv, ct) {
     if (lv == null) return cv; if (cv == null) return lv; if (lv === cv) return lv;
     if (key === 'ks:hub:stars') return mergeStars(lv, cv);
+    if (key === 'ks:math:typed-stats') return mergeTyped(lv, cv, lt >= ct);
     if (key === 'ks:log:daily') return mergeDailyLog(lv, cv);
     if (key === 'ks:log:radar') return mergeRadar(lv, cv);
     var sub = split(key) ? split(key)[1] : key, newerLocal = lt >= ct;
@@ -1083,6 +1118,20 @@
           if (cleared > st.mistakesCleared) { st.mistakesCleared = cleared; changed = true; }
         }
       }
+      if (subj === 'math') {  // +1 per finished 10-question typed-practice set; keep the highest count per unit
+        try {
+          var ty = JSON.parse(LS.getItem('ks:math:typed-stats'));
+          if (ty && ty.v === 1 && ty.u && typeof ty.u === 'object' && !Array.isArray(ty.u)) {
+            ['1', '2', '3', '4', '5', '6', '7', '8'].forEach(function (tu) {
+              var te = ty.u[tu], tn = te && te.sets;
+              if (typeof tn !== 'number' || !isFinite(tn)) return;
+              tn = Math.max(0, Math.trunc(tn));
+              var tp = st.typed && typeof st.typed === 'object' ? st.typed : {};
+              if (tn > (typeof tp[tu] === 'number' && isFinite(tp[tu]) ? tp[tu] : 0)) { tp[tu] = tn; st.typed = tp; changed = true; }
+            });
+          }
+        } catch (e) {}
+      }
       ledger.s[subj] = st;
     });
 
@@ -1113,6 +1162,7 @@
       var exam  = sumObj(st.exam);
       var mist  = Math.floor((+st.mistakesCleared || 0) / 3) * 2;
       var subTot = learn + notes + cards + quiz + exam + mist;
+      if (subj === 'math' && st.typed && typeof st.typed === 'object') Object.keys(st.typed).forEach(function (tu) { var tn = st.typed[tu]; if (typeof tn === 'number' && isFinite(tn)) subTot += Math.max(0, Math.trunc(tn)); });
       bySubj[subj] = { total: subTot, learn: learn, notes: notes, cards: cards, quiz: quiz, exam: exam, mistakes: mist, mistakesCleared: +st.mistakesCleared || 0 };
       total += subTot;
     });

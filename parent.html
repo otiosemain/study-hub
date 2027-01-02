@@ -422,6 +422,16 @@ renderDeadlines();
         var st = ledger.s[subj] || {};
         var sumObj = function (o) { var t = 0; Object.keys(o || {}).forEach(function (k) { t += (+o[k] || 0); }); return t; };
         var subTot = sumObj(st.learn) + sumObj(st.notes) + sumObj(st.cards10) + sumObj(st.quiz) + sumObj(st.exam) + Math.floor((+st.mistakesCleared || 0) / 3) * 2;
+        if (subj === 'math') {
+          var tp = st.typed && typeof st.typed === 'object' ? st.typed : {};
+          var ty = null; try { ty = J(map['ks:math:typed-stats'], null); } catch (e) {}
+          var tuObj = ty && ty.v === 1 && ty.u && typeof ty.u === 'object' && !Array.isArray(ty.u) ? ty.u : {};
+          ['1', '2', '3', '4', '5', '6', '7', '8'].forEach(function (tu) {
+            var a = tp[tu], b = tuObj[tu] && tuObj[tu].sets;
+            var n = function (x) { return typeof x === 'number' && isFinite(x) ? Math.max(0, Math.trunc(x)) : 0; };
+            subTot += Math.max(n(a), n(b));
+          });
+        }
         bySubj[subj] = subTot;
         total += subTot;
       });

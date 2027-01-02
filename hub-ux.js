@@ -275,6 +275,20 @@
           if (cleared > st.mistakesCleared) { st.mistakesCleared = cleared; changed = true; }
         }
       }
+      if (subj === 'math') {  // +1 per finished 10-question typed-practice set; keep the highest count per unit
+        try {
+          var ty = JSON.parse(LS.getItem('ks:math:typed-stats'));
+          if (ty && ty.v === 1 && ty.u && typeof ty.u === 'object' && !Array.isArray(ty.u)) {
+            ['1', '2', '3', '4', '5', '6', '7', '8'].forEach(function (tu) {
+              var te = ty.u[tu], tn = te && te.sets;
+              if (typeof tn !== 'number' || !isFinite(tn)) return;
+              tn = Math.max(0, Math.trunc(tn));
+              var tp = st.typed && typeof st.typed === 'object' ? st.typed : {};
+              if (tn > (typeof tp[tu] === 'number' && isFinite(tp[tu]) ? tp[tu] : 0)) { tp[tu] = tn; st.typed = tp; changed = true; }
+            });
+          }
+        } catch (e) {}
+      }
       ledger.s[subj] = st;
     });
 
@@ -305,6 +319,7 @@
       var exam  = sumObj(st.exam);
       var mist  = Math.floor((+st.mistakesCleared || 0) / 3) * 2;
       var subTot = learn + notes + cards + quiz + exam + mist;
+      if (subj === 'math' && st.typed && typeof st.typed === 'object') Object.keys(st.typed).forEach(function (tu) { var tn = st.typed[tu]; if (typeof tn === 'number' && isFinite(tn)) subTot += Math.max(0, Math.trunc(tn)); });
       bySubj[subj] = { total: subTot, learn: learn, notes: notes, cards: cards, quiz: quiz, exam: exam, mistakes: mist, mistakesCleared: +st.mistakesCleared || 0 };
       total += subTot;
     });
