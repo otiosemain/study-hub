@@ -1,0 +1,365 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ks-voice" content="1"><title>🆕 未见过的模拟测验 · Unseen mock test · Keira 华文</title><link rel="stylesheet" href="../tokens.css"><style>
+:root{--c:#b03060;--bg:#fffaf0;--ink:#25303b;--en:#1a6f8f;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei","SimHei","WenQuanYi Micro Hei",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:var(--c);color:#fff;padding:18px 22px 10px}
+header .hi{font-size:17px;background:rgba(255,255,255,.2);display:inline-block;border-radius:14px;padding:4px 14px;margin-bottom:8px}header .hi .en{font-size:14px;opacity:.95;margin-left:6px}
+header h1{margin:0;font-size:32px} header h1 small{display:block;font-size:17px;font-weight:400;opacity:.92;margin-top:2px}
+header p{margin:6px 0 0;font-size:15px} header p .en{opacity:.9}
+nav{display:flex;gap:6px;background:var(--c);padding:0 16px;position:sticky;top:0;z-index:5}
+nav button{border:0;background:rgba(255,255,255,.22);color:#fff;font:inherit;font-size:17px;padding:10px 18px;border-radius:12px 12px 0 0;cursor:pointer}
+nav a.navx{margin-left:auto;align-self:center;color:#fff;text-decoration:none;background:rgba(0,0,0,.18);font-size:16px;padding:7px 14px;border-radius:12px}
+nav button.on{background:var(--bg);color:var(--c);font-weight:700}
+main{max-width:900px;margin:0 auto;padding:18px}
+.pane{display:none}.pane.on{display:block}
+.plus .bt{font-weight:700;font-size:18px;margin-bottom:6px}.plus .bt .en{font-weight:400;font-size:14px}
+.mist,.life,.conn{border-radius:14px;padding:10px 14px;margin:12px 0}.mist{background:#fff0ee;border-left:7px solid #d9362b}.life{background:#eefaf1;border-left:7px solid #2e9e5b}.conn{background:#eef4ff;border-left:7px solid #2f7fd1}
+.plus li{margin:5px 0}.plus .zh{font-size:16px}.conn a{font-weight:700;color:#2f7fd1}.conn span.en{margin-left:6px}.cmore{margin-top:6px}
+.wkt{color:var(--c);font-size:21px;margin:16px 0 6px}.wkt .en{font-size:14px;font-weight:400;color:var(--en)}
+.wk{border:2px solid #e3d6b8;border-radius:14px;padding:10px 12px;margin:10px 0;background:#fffdf6}.wkh{font-weight:700;margin-bottom:6px}.wsk{background:var(--c);color:#fff;border-radius:10px;padding:2px 10px;margin-right:6px}.wsk i{font-weight:400}
+.wctx{background:#f6f8fb;border-radius:10px;padding:6px 10px}.wq{margin:6px 0}.wrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.weak{background:#fff0ee;border-radius:10px;padding:8px}.full{background:#eefaf1;border-radius:10px;padding:8px}
+.wl{font-weight:700;font-size:14px;margin-bottom:4px}.why{background:#f3efff;border-radius:10px;padding:6px 10px;margin-top:8px}.why ul{margin:2px 0;padding-left:20px}
+@media(max-width:599px){.wrow{grid-template-columns:1fr}}
+.sum{background:#fff;border-radius:16px;padding:14px;box-shadow:0 2px 6px rgba(0,0,0,.08)}.sumh{font-size:22px;font-weight:700;color:var(--c)}.sumh .en{display:block;font-size:14px;font-weight:400}
+.summm svg{width:100%;height:auto}.sumcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sbt{font-weight:700;margin:8px 0 4px;color:var(--c)}
+.terms{display:flex;flex-wrap:wrap;gap:5px}.term{background:#f6f8fb;border:1px solid #dde3ea;border-radius:9px;padding:2px 8px;font-size:14px}.term b{margin-right:4px}
+.sl{margin:0;padding-left:20px;font-size:14px}.sl .zh{font-size:15px}.sl li{margin:3px 0}
+@media(max-width:599px){.sumcols{grid-template-columns:1fr}}
+.anim{border:3px solid #b03060;border-radius:16px;padding:12px;margin:14px 0;background:#fff}
+.anim .afr{display:none}.anim .afr.on{display:block}.anim svg{width:100%;max-width:720px;display:block;margin:6px auto}
+.acap{background:#f6f8fb;border-radius:10px;padding:8px 12px;margin-top:6px;min-height:58px}.acap .zh{font-size:17px}.acap b{background:#fff1a8}
+.actl{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:8px;flex-wrap:wrap}.apos{font-weight:700;min-width:60px;text-align:center}
+.sec{background:var(--card);border-radius:14px;padding:12px 18px 6px;margin:0 0 18px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid var(--c)}
+.sec h3{margin:6px 0 8px;font-size:24px;color:var(--c)} .sec h3 .en{display:block;font-size:16px;font-weight:400;color:var(--en)}
+.sic{display:inline-block;font-size:28px;margin-right:8px;vertical-align:-3px}
+.src{display:inline-block;font-size:12px;background:#eef2f5;color:#556;border-radius:10px;padding:1px 9px;margin-left:8px;font-weight:400;vertical-align:middle}
+.items{list-style:none;margin:0;padding:0}
+.it{padding:8px 0;border-top:1px dashed #e3e3e3} .it:first-child{border-top:0}
+.it .zh{font-size:20px} .it .en{font-size:16px;color:var(--en);margin-top:2px}
+mark{background:#fff0a6;padding:0 3px;border-radius:4px;font-weight:700;color:inherit}
+.en mark{background:#d9f1fb}
+header mark{color:#25303b}
+header .en mark{background:#e6f7ff}
+.opt{color:var(--ink)}.opt:disabled{color:var(--ink);cursor:default}.opt:disabled .en{color:var(--en)}
+.xbadge{font-size:11px;background:#e8e0ff;color:#5a3fb0;border-radius:9px;padding:1px 7px;vertical-align:middle}
+.tbadge{font-size:11px;background:#e2f5e6;color:#1d7a3a;border-radius:9px;padding:1px 7px;vertical-align:middle;white-space:nowrap}
+/* flashcards */
+.deckbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.btn{border:0;background:var(--c);color:#fff;font:inherit;font-size:16px;padding:8px 16px;border-radius:10px;cursor:pointer}
+.btn.alt{background:#e6e9ee;color:#333}.btn.good{background:#2e9e5b}.btn.bad{background:#d9534f}
+.btn:disabled{opacity:.4;cursor:default}
+.scene{perspective:1000px;margin:10px auto;max-width:620px}
+.card{position:relative;height:330px;transition:transform .5s;transform-style:preserve-3d;cursor:pointer}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.front{background:#fff;border:4px solid var(--c)} .back{background:#f3fbff;border:4px solid var(--en);transform:rotateY(180deg)}
+.face .zh{font-size:32px;font-weight:700}.cimg{width:100%;max-height:150px;margin-bottom:6px}.cimg .dg{max-height:150px;width:auto;max-width:100%} .face .en{font-size:21px;color:var(--en);margin-top:6px}
+.back .zh{font-size:24px;font-weight:600}.back .en{font-size:18px}
+.face .meta{position:absolute;bottom:10px;font-size:12px;color:#778}
+.hint{text-align:center;color:#667;font-size:14px}
+.pgbar{height:10px;background:#e4e4e4;border-radius:6px;overflow:hidden;margin:6px 0}.pgbar i{display:block;height:100%;background:#2e9e5b;width:0}
+.stat{font-size:15px;color:#445}
+/* quiz */
+.qbox{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid var(--c)}
+.qnum{font-size:14px;color:#667}.q .zh{font-size:22px;font-weight:600}.q .en{font-size:16px;color:var(--en)}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opt{border:2px solid #cfd8e0;background:#fff;border-radius:12px;padding:10px 14px;text-align:left;font:inherit;cursor:pointer}
+.opt .zh{font-size:19px}.opt .en{font-size:14px;color:var(--en)}
+.opt:hover:not(:disabled){border-color:var(--c);background:#fffbe9}
+.opt.right{border-color:#2e9e5b;background:#e3f6ea}.opt.wrong{border-color:#d9534f;background:#fde7e6}
+.fb{display:none;border-radius:12px;padding:12px 14px;margin-top:8px}
+.fb.show{display:block}.fb.ok{background:#e3f6ea}.fb.no{background:#fde7e6}
+.fb .zh{font-size:17px}.fb .en{font-size:14px;color:var(--en)}.fb .src{margin:6px 0 0}
+.score{text-align:center;padding:20px}.score .big{font-size:56px;font-weight:800;color:var(--c)}
+.wrongs li{margin:8px 0}
+/* redesign */
+body{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 10%,#fffaf0) 0,#fffaf0 420px)}
+header{background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 70%,#000))}
+.uic{font-size:40px;vertical-align:-6px;margin-right:6px}
+.prog{background:#fff;border-radius:16px;padding:12px 16px;margin:0 0 16px;box-shadow:0 2px 6px rgba(0,0,0,.08);display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.prog div{font-size:14px;color:#445}.prog b{display:block;font-size:22px;color:var(--c)}
+.prog .pgbar{height:12px}
+.mm{position:relative;left:50%;transform:translateX(-50%);width:min(1160px,calc(100vw - 20px));background:#fff;border-radius:18px;padding:12px 14px;margin:0 0 16px;box-shadow:0 2px 8px rgba(0,0,0,.1);border-top:8px solid var(--c)}
+.mm h2{margin:4px 0 6px;font-size:24px;color:var(--c)}.mm h2 .en{font-size:16px;font-weight:400;color:var(--en)}
+.dg{width:100%;height:auto;display:block;margin:0 auto;font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.cap{font-size:13px;color:#667;margin:6px 0 0;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{background:#fff;border:2px solid var(--c);color:var(--c);border-radius:20px;padding:5px 14px;font-size:16px;text-decoration:none;font-weight:600}
+.chip:hover{background:var(--c);color:#fff}
+.fig{margin:14px 0;background:#fdfcf7;border:2px dashed color-mix(in srgb,var(--c) 45%,#fff);border-radius:14px;padding:10px}
+.dgrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.dgw{flex:1 1 300px;min-width:0}
+figcaption{text-align:center;font-size:16px;font-weight:700;color:var(--c);margin-top:6px}figcaption .en{font-weight:400;color:var(--en);font-size:14px}
+.tblw{margin:14px 0;overflow-x:auto}.tblt{font-size:18px;font-weight:700;color:var(--c);margin-bottom:6px}.tblt .en{font-size:14px;font-weight:400;color:var(--en)}
+table.cmp{border-collapse:separate;border-spacing:0;width:100%;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+table.cmp th{background:var(--c);color:#fff;padding:8px 10px;text-align:left;font-size:16px}table.cmp th .en{display:block;font-size:12.5px;font-weight:400;opacity:.95;color:#fff}
+table.cmp td{padding:8px 10px;border-top:1px solid #eee;font-size:16px;vertical-align:top}table.cmp td .en{display:block;font-size:13px;color:var(--en)}
+table.cmp tr:nth-child(even) td{background:color-mix(in srgb,var(--c) 6%,#fff)}table.cmp td:first-child{font-weight:700}
+.bt{font-weight:800;font-size:17px;margin-bottom:4px}.bt .en{font-weight:600;font-size:14px}
+.rem,.dyk,.exp{border-radius:14px;padding:10px 14px;margin:12px 0}
+.rem{background:#fff4f4;border:3px solid #e8505b}.rem .bt{color:#c62f3a}
+.dyk{background:#fffbe6;border:3px dashed #f2b600}.dyk .bt{color:#a87900}
+.ri{padding:5px 0 5px 22px;position:relative}.ri+.ri{border-top:1px dashed rgba(0,0,0,.15)}.ri:before{content:'★';position:absolute;left:0;top:6px;color:#e8505b}.dyk .ri:before{content:'✦';color:#d9a400}
+.rem .zh,.dyk .zh{font-size:18px}.rem .en,.dyk .en{font-size:15px;color:var(--en)}
+.exp{background:#eef8ff;border:3px solid #2f7fd1}.exp .bt{color:#1d5fa6}
+.steps{margin:6px 0 0;padding-left:0;list-style:none;counter-reset:st}
+.steps li{counter-increment:st;position:relative;padding:8px 8px 8px 46px;margin:6px 0;background:#fff;border-radius:10px}
+.steps li:before{content:counter(st);position:absolute;left:8px;top:9px;width:28px;height:28px;border-radius:50%;background:#2f7fd1;color:#fff;font-weight:800;text-align:center;line-height:28px}
+.skill{display:inline-block;font-size:12.5px;background:#2f7fd1;color:#fff;border-radius:8px;padding:1px 8px;margin-bottom:3px}.skill i{font-style:normal;opacity:.9}
+.steps .zh{font-size:17px}.steps .en{font-size:14.5px;color:var(--en)}
+.readrow{text-align:right;margin:10px 0 4px}
+.rd{border:2px solid var(--c);background:#fff;color:var(--c);font:inherit;font-size:15px;border-radius:20px;padding:6px 14px;cursor:pointer}
+.rd.done{background:#2e9e5b;border-color:#2e9e5b;color:#fff}
+.sec.done{border-left-color:#2e9e5b}
+.qimg{background:#fdfcf7;border:2px dashed #cfd8e0;border-radius:12px;padding:8px;margin:8px 0}
+.qimg .dg{max-height:330px}
+.tag{display:inline-block;background:#ffe9a8;color:#7a5a00;border-radius:8px;font-size:12px;padding:1px 8px;margin-left:6px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.mode{font-size:18px;padding:14px}.mode small{font-size:13px;opacity:.9}
+table.mt{width:100%;border-collapse:collapse;margin:12px 0}table.mt td{padding:6px;border-bottom:1px dashed #ddd;vertical-align:middle}table.mt td:first-child{width:45%}
+table.mt select{font:inherit;font-size:16px;padding:6px;border-radius:8px;border:2px solid #cfd8e0;max-width:100%}select.right{border-color:#2e9e5b;background:#e3f6ea}select.wrong{border-color:#d9534f;background:#fde7e6}
+.ordpick{display:grid;gap:8px;margin:12px 0}.ordans{background:#f6f9fc;border-radius:10px;min-height:40px;padding:8px 8px 8px 34px;font-size:17px}
+@media(max-width:599px){.modes{grid-template-columns:1fr}}
+footer{text-align:center;color:#889;font-size:12px;padding:20px}
+.notehead{background:#eef4ff;border-radius:12px;padding:8px 12px;margin-bottom:12px;font-size:15px}.notehead .en{display:block;font-size:13px;color:var(--en)}
+.lintro{background:#fff;border:2px dashed var(--c);border-radius:14px;padding:10px 14px;margin-bottom:14px;font-size:16px}.lintro .en{font-size:14px;color:var(--en)}
+.lsec{background:#fff;border-radius:18px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 8px rgba(0,0,0,.08);border-top:6px solid var(--c)}
+.lsec.done{border-top-color:#2e9e5b}
+.lsec h3{margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;color:var(--c);font-size:22px}.lsec h3 .en{font-size:15px;font-weight:400;color:var(--en)}
+.hook{background:linear-gradient(135deg,#fff7d6,#ffe9c2);border-radius:14px;padding:12px 14px;margin-bottom:12px}.hook .zh{font-size:19px;font-weight:700}
+.bt{font-weight:700}.lsec .bt .en,.analog .en,.tryit .en,.misc .en,.big .en{font-weight:400;font-size:13px;color:var(--en)}
+.chunk{border-left:5px solid color-mix(in srgb,var(--c) 45%,#fff);padding:6px 0 10px 14px;margin:14px 0}
+.cnum{display:inline-block;background:var(--c);color:#fff;border-radius:10px;padding:1px 10px;font-size:13px;font-weight:700}.cnum .en{color:#fff;font-size:12px;font-weight:400}
+.chunk h4{margin:6px 0 4px;font-size:19px}.chunk h4 .en{font-size:14px;font-weight:400;color:var(--en)}
+.cbody .zh{font-size:17px}.cbody .en,.lsec .en{font-size:14px;color:var(--en)}
+.analog{background:#eef4ff;border-radius:12px;padding:8px 12px;margin:8px 0}.tryit{background:#eefaf1;border-radius:12px;padding:8px 12px;margin:8px 0}
+.misc{background:#fff0ee;border-radius:12px;padding:8px 12px;margin:8px 0}.misc .mw{color:#a3271d;margin-top:4px}.misc .mr{color:#1d6b3c;margin-top:2px}.misc .mw .en,.misc .mr .en{display:block;margin-left:22px}
+.lq{background:#f6f3ff;border-radius:12px;padding:8px 12px;margin:8px 0}.lqq{font-weight:700;font-size:14px;color:#6a4fb3}.lqt{margin:2px 0 6px}.lqt .zh{font-weight:700;font-size:17px}.lqq .zh{font-weight:700}.lqq span.en{display:block;font-weight:400}
+.lopts{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lo{font:inherit;font-size:16px;text-align:left;border:2px solid #cfd8e0;background:#fff;border-radius:10px;padding:6px 10px;cursor:pointer}.lo .en{display:block;font-size:13px;color:var(--en)}
+.lo.right{border-color:#2e9e5b;background:#e3f6ea}.lo.wrong{border-color:#d9534f;background:#fde7e6}.lo:disabled{cursor:default;color:inherit}
+.lfb,.lans{margin-top:8px;background:#fff;border-radius:10px;padding:8px 10px;border:1px solid #e3dcf7}.lres{font-weight:700;margin-bottom:2px}
+.lsrc{font-size:12px;color:#889;margin-top:4px}
+.big{background:#fff8d8;border:2px solid #f0c541;border-radius:14px;padding:10px 14px;margin:12px 0}.big .zh{font-size:18px;font-weight:700}
+.ld{font:inherit;font-size:16px;border:2px solid var(--c);background:#fff;color:var(--c);border-radius:12px;padding:8px 16px;cursor:pointer}.ld.done{background:#2e9e5b;border-color:#2e9e5b;color:#fff}
+.sowhat{background:#eefaf1;border-left:7px solid #2e9e5b;border-radius:14px;padding:10px 14px;margin:16px 0}.sowhat li{margin:6px 0}
+.mcat{display:inline-block;font-size:12px;border-radius:8px;padding:0 8px;margin-right:6px;color:#fff;background:#888}.mcat i{font-style:normal;opacity:.9}
+.mc-c{background:#c0392b}.mc-w{background:#8e44ad}.mc-d{background:#2471a3}.mc-e{background:#d68910}.mc-s{background:#1e8449}
+.frame{background:#eef4ff;border-radius:10px;padding:6px 10px;margin-top:8px}
+@media(max-width:599px){.lopts{grid-template-columns:1fr}.prog{grid-template-columns:1fr 1fr}}
+
+@media print{nav,.deckbar,.btn{display:none}.pane{display:block!important}.card{height:auto}}
+
+nav{overflow-x:auto;scrollbar-width:thin}nav button,nav a.navx{white-space:nowrap;flex:0 0 auto}header p.covrow{margin:6px 0 0;font-size:13px}
+.covb{display:inline-block;border:2px solid var(--cc);color:var(--cc);background:#fff;border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700;margin:2px 4px 2px 0}.covb .en{font-weight:400;font-size:12px;color:var(--cc)}
+header .covb{background:rgba(255,255,255,.95)}
+.cov{background:#fff;border:2px dashed #c9d3de;border-radius:14px;padding:10px 14px;margin:0 0 14px}.cov .zh{font-size:16px}.cov .en{font-size:14px;color:var(--en)}
+.sblk{background:#fff;border-radius:16px;padding:12px 16px;margin:0 0 18px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-top:6px solid var(--c)}
+.sh{margin:4px 0 6px;color:var(--c);font-size:22px}.sh .en{font-size:15px;font-weight:400;color:var(--en)}
+.hint2{font-size:14px;color:#556;margin:0 0 8px}.hint2 .en{display:block;color:var(--en)}
+.kwi{border:2px solid #f0e2b0;background:#fffdf4;border-radius:12px;padding:8px 12px;margin:10px 0}.kwq .zh{font-weight:700;font-size:17px}.kwq .en{font-size:14px;color:var(--en)}
+.kwcs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.kwc{background:#fff1a8;border-radius:10px;padding:2px 10px;font-size:15px}.kwc .en{display:block;font-size:12px;color:#5d4b00}
+.kwa{background:#eefaf1;border-radius:10px;padding:6px 10px}.kwa .zh,.dans .zh{font-size:16px}.kwa .en,.dans .en{font-size:14px;color:var(--en)}.kwl{font-size:13px;color:#1d6b3c}
+.kwsrc{margin:4px 0 0}
+.drill{border:2px solid #d9e4f2;border-radius:12px;padding:8px 12px;margin:10px 0;background:#fbfdff}.dhd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
+.dtype{background:#2f7fd1;color:#fff;border-radius:10px;padding:1px 10px;font-size:13px;font-weight:700}.dtype i{font-style:normal;font-weight:400}.dun{background:#eef1f5;color:#445;border-radius:10px;padding:1px 9px;font-size:12.5px}
+.dctx2{background:#f3f6fa;border-radius:10px;padding:6px 10px;margin:4px 0}.dq2 .zh{font-weight:700;font-size:17px}.dq2 .en,.dctx2 .en{font-size:14px;color:var(--en)}
+.dtpl{background:#fff8e1;border:1px dashed #e0b84d;border-radius:10px;padding:6px 10px;margin:6px 0}.dtl{font-size:13px;font-weight:700;color:#8a6500}.dtpl .zh{font-size:17px;line-height:2}.dtpl .en{font-size:14px;color:var(--en)}
+input.blank{font:inherit;font-size:16px;border:0;border-bottom:2px solid #c99a1d;background:#fff;width:6.5em;margin:0 3px;padding:0 4px;text-align:center}
+.vb{display:none}
+.dans{margin-top:6px;background:#eefaf1;border-radius:10px;padding:6px 10px}
+.dset{border:2px solid #d9e4f2;border-radius:14px;padding:10px 12px;margin:10px 0;background:#fff}.dtitle{font-weight:800;font-size:18px;color:#1f4f8a}.dtitle .en{font-weight:400;font-size:14px;color:var(--en)}
+.dctx .zh{font-size:16px}.dctx .en{font-size:14px;color:var(--en)}.dchart{margin:8px 0}.dchart svg{width:100%;height:auto}
+table.dtab{border-collapse:collapse;margin:8px 0;font-size:15px;background:#fff}table.dtab th,table.dtab td{border:1px solid #8a96a3;padding:5px 10px;text-align:center}table.dtab th{background:#eef4ff}table.dtab .en{display:block;font-size:12px;color:var(--en)}
+.dq{border-top:1px dashed #d4dbe3;padding:8px 0;margin-top:6px}.dq .zh{font-size:16.5px}.dq .en{font-size:14px;color:var(--en)}.dqn{font-weight:700;color:#556}.tag2{background:#eef1f5;border-radius:8px;padding:0 8px;font-size:12px;font-weight:400}
+.dopts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.dop{padding:6px 10px}.dop .en{display:block}.dres{font-weight:700;margin:4px 0}
+.dfb{background:#f3f6fa;border-radius:10px;padding:6px 10px}
+textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px;border:1px solid #bbb;border-radius:8px;padding:6px;margin:6px 0;background:#fffef6}
+.slinks{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.slinks a{text-decoration:none}
+.xb{background:#f2f7ff;border:2px solid #9cc0ec;border-radius:14px;padding:10px 14px;margin:12px 0}.xb>.bt{color:#1d5fa6}.xb .zh{font-size:17px}.xb .en{font-size:14px;color:var(--en)}
+.xbb{display:flex;gap:8px;flex-wrap:wrap}.xbm{background:#fff8d8;border-radius:10px;padding:6px 10px;margin:8px 0}.xbk{background:#fff;border-radius:10px;padding:6px 10px}.xbkh{font-size:13.5px;font-weight:700;margin-bottom:4px}.xbkh .en{display:block;font-weight:400}
+.xbkw{display:inline-flex;align-items:center;gap:4px;border:1.5px solid #cfd8e0;border-radius:10px;padding:2px 8px;margin:3px;font-size:15px;cursor:pointer}.xbkw .en{font-size:12px}.xbkw.on{border-color:#2e9e5b;background:#e3f6ea}
+.xbs{font-weight:700;margin-top:6px;color:#1d6b3c}
+.xbmic.rec{background:#d9362b;color:#fff}
+@media(max-width:599px){.dopts{grid-template-columns:1fr}}
+.vb td{vertical-align:top;font-size:15px}.vb td b{font-size:18px}.vb td .en{display:block;font-size:12.5px;color:var(--en)}.vb .srcx{font-size:11.5px;color:#889;white-space:nowrap}
+table.vb{display:table}
+header .hcov{font-size:13.5px;margin-top:6px;color:#fff}
+.dpic{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;gap:8px;margin:10px 0;align-items:stretch}
+.dpic .kb{border:2px solid #8a96a3;border-radius:10px;padding:8px;background:#fff;text-align:center;font-size:16px;display:flex;flex-direction:column;justify-content:center}
+.dpic .kb .en{font-size:12px;color:var(--en)}
+.dpic .kc{grid-row:1/3;grid-column:2;border:3px solid var(--c);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fffdf4;max-width:220px;justify-self:center;width:100%}
+.dpic .kc .ki{font-size:54px;line-height:1.1}.dpic .kc b{font-size:20px}.dpic .kc .en{font-size:12.5px;color:var(--en)}
+.dpic .kb:nth-child(1){grid-column:1;grid-row:1}.dpic .kb:nth-child(2){grid-column:3;grid-row:1}.dpic .kb:nth-child(4){grid-column:1;grid-row:2}.dpic .kb:nth-child(5){grid-column:3;grid-row:2}
+.dcnt{font-size:13px;color:#556}
+.dpic>*{min-width:0;overflow-wrap:anywhere}.fbar select{max-width:100%}
+@media(max-width:599px){.dpic{display:flex;flex-wrap:wrap}.dpic .kb{flex:1 1 40%}.dpic .kc{flex:1 1 100%;order:-1;max-width:none;aspect-ratio:auto;border-radius:14px;padding:6px}.dpic .kc .ki{font-size:40px}}
+
+.tcard{background:#fff;border-radius:16px;padding:12px 16px;margin:0 0 16px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid var(--c)}
+.th{margin:4px 0 8px;color:var(--c);font-size:23px}.th .en{font-size:15px;font-weight:400;color:var(--en)}.tic{font-size:28px;margin-right:8px}
+.tinfo .zh,.ttpl .zh{font-size:17px}.tinfo .en,.ttpl .en,.ttrap .en,.tex .en{font-size:14px;color:var(--en)}.tw2{margin-top:6px}
+.ttpl{background:#fff8e1;border:1px dashed #e0b84d;border-radius:10px;padding:6px 10px;margin:8px 0}
+.tex{margin:8px 0}.ttrap{background:#fff0ee;border-radius:10px;padding:6px 10px;color:#a3271d}
+.tdr{margin-top:8px}.tdr summary{cursor:pointer;font-weight:700;color:var(--c);font-size:16px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.toc a{background:#fff;border:2px solid var(--c);color:var(--c);border-radius:999px;padding:3px 12px;text-decoration:none;font-weight:600}
+.fbar{background:#fff;border-radius:14px;padding:10px 14px;margin:0 0 14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}.fbar select{font:inherit;font-size:16px;padding:4px 8px;border-radius:8px}
+.pg2{font-weight:700;color:#1d6b3c}
+h2.st{color:var(--c);margin:22px 0 10px}h2.st .en{display:block;font-size:15px;font-weight:400;color:var(--en)}
+.vb{display:none}
+.mdash{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}.mdash div{background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:14px}.mdash b{display:block;font-size:28px;color:var(--c)}
+.mlist{background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}.mlist li{margin:6px 0}.dots{letter-spacing:2px;color:#2e9e5b;margin-left:6px}
+.mstat{margin-top:8px;font-weight:700;text-align:center}.ctxl{background:#f3f6fa;border-radius:8px;padding:4px 8px;margin:4px 0}.ctxl .zh{font-size:15px}.ctxl .en{font-size:13px}
+@media(max-width:599px){.mdash{grid-template-columns:1fr}}
+.mpass{background:#fffdf5;border:1px solid #e2d9bf;border-radius:10px;padding:6px 12px;margin:0 0 10px}.mpass summary{cursor:pointer;font-weight:700;color:var(--c)}.mpass p{text-indent:2em;margin:6px 0;font-size:17px;line-height:1.8}.mpass .about{text-indent:0;font-size:14px;color:var(--en)}
+/* style-guide chinese: presentation only */
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.btn,a.btn,button.btn{min-height:var(--tap-min,44px);box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}
+nav button,nav a.navx{min-height:var(--tap-min,44px);box-sizing:border-box}
+.opt,.op,.lo,select{min-height:var(--tap-min,44px);box-sizing:border-box}
+.opt.wrong,select.wrong,.lo.wrong,.op.wrong,.tb.wrong{border-color:var(--color-fix-border,#9a6a00)!important;background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)}
+.fb.no{background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)}
+.btn.bad{background:var(--color-fix,#8a4b00)!important;color:#fff!important}
+.lvis .vwr{background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)!important}
+.lvis .vpo.vno{border-color:var(--color-fix-border,#9a6a00)!important;background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)}
+.src,.xbadge,.tbadge,.face .meta,table.cmp th .en,.skill,.tag,footer,.cnum .en,.lsrc,.mcat,.covb .en,.kwc .en,.dun,table.dtab .en,.tag2,.xbkw .en,.vb td .en,.vb .srcx,.dpic .kb .en,.dpic .kc .en,.lvis .vrt .en,.lvis .vwho .en,.lvis .vpg,.lvis .vnode .zh,.lvis .vchip .en,.lvis .vqp,.lvis .vpo .en,.lvis .vread .en,.lvis .vsrc,.lvis .vsrc .zh,.lvis .vsrc .en,.uprog,table.dt .en,.srcx{font-size:13px}
+.src,.face .meta,footer,.lsrc,.lvis .vpg,.lvis .vqp,.lvis .vsrc,.lvis .vsrc .zh,.lvis .vsrc .en,.vb .srcx,.srcx,.uprog{color:var(--color-muted,#5b6673)}
+.lvis .vnode .zh{line-height:1.35}
+header p[style*="font-size:12px"]{font-size:13px!important}
+
+/* style-guide chinese tap targets */
+header a, main a, footer a, .links a, .box a, .tools a {min-height:44px;box-sizing:border-box}
+header a, .links a, .box.links a {display:inline-flex;align-items:center;padding-top:8px;padding-bottom:8px}
+.ks-in,.ks-out,.ks-auth button{min-height:44px!important;box-sizing:border-box}
+.kv-b,.kv-x{min-width:44px!important;min-height:44px!important;box-sizing:border-box}
+.kv-modes button, .kv-rate button, button.kv-m, .kv-bar button{min-height:44px!important;min-width:44px!important;box-sizing:border-box}
+.ks-step,.ks-stepstrip,.ks-steps-left{line-height:1.4}
+
+/* style-guide chinese inline tap targets */
+li a, main p a, .note a, .box a, .links a, header a {display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
+.kv-mode button, .kv-rate button, .kv-g button {min-height:44px!important;min-width:44px!important;box-sizing:border-box;line-height:1.4}
+#ks-stepstrip, #ks-stepstrip * {line-height:1.4!important}
+svg a {font-size:14px}
+
+/* style-guide chinese summary and voice line */
+summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
+.kv-mode button,.kv-g button{line-height:1.4!important}
+</style><style id="ks-fresh-style">
+.card{position:static;height:auto;transform:none;cursor:auto;background:#fff;border-radius:16px;padding:14px 16px;margin:12px 0;box-shadow:0 2px 6px rgba(0,0,0,.08);line-height:1.6}
+.unitbtn{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:17px;cursor:pointer;min-height:48px}
+.unitbtn .en{display:block;color:var(--en);font-size:14px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:17px;cursor:pointer;min-height:48px}
+.opt .en{display:block;color:var(--en);font-size:14px}
+.opt.right{border-color:#2e9e5b;background:#e3f6ea}.opt.wrong{border-color:#9a6a00;background:#fff4d6}
+.opt:disabled{cursor:default}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:8px 16px;border-radius:12px;border:0;background:var(--c);color:#fff;font:inherit;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.alt{background:#4a5563}
+.btn .en{color:#fff;font-size:14px}
+.fb{margin-top:10px;padding:10px 12px;border-radius:10px}.fb.ok{background:#e3f6ea;border-left:6px solid #2e9e5b}.fb.no{background:#fff4d6;border-left:6px solid #9a6a00;color:#8a4b00}
+.fb .en{display:block;color:var(--en)}
+.q{font-size:19px;font-weight:600}.q .en{display:block;font-weight:400;color:var(--en);font-size:15px}
+.ctx{background:#f6f8fb;border-radius:10px;padding:8px 12px;margin:6px 0 10px;font-size:16px}.ctx .en{display:block;color:var(--en);font-size:14px}
+.note{font-size:14px;color:#4a5563}.note .en{display:block;color:var(--en)}
+.passage{background:#fffdf6;border:2px solid #e3d6b8;border-radius:14px;padding:10px 14px;margin:10px 0}.passage p{margin:6px 0;font-size:17px}
+.passage .about{color:var(--en);font-size:14px}
+.sect{font-size:22px;font-weight:700;color:var(--c);margin:18px 0 6px}
+textarea{width:100%;min-height:120px;font:inherit;font-size:17px;border:2px solid #cfd8e0;border-radius:10px;padding:8px}
+.model{background:#eefaf1;border-radius:10px;padding:8px 12px;margin-top:8px}.model .en{display:block;color:var(--en)}
+.kwc{display:inline-block;background:#fff1a8;border-radius:8px;padding:0 8px;margin:2px}
+.selfm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.selfm select{min-height:48px;font:inherit;font-size:16px}
+.wans{width:100%;min-height:70px}
+.result{font-size:20px}
+</style><style id="ks-mock-style">
+.op{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:17px;cursor:pointer;min-height:48px}
+.op .en{display:block;color:var(--en);font-size:14px}
+.op.sel{border-color:var(--c)}
+.op.right{border-color:#2e9e5b;background:#e3f6ea}.op.wrong{border-color:#9a6a00;background:#fff4d6}
+.expl{background:#eefaf1;border-radius:10px;padding:8px 10px;margin-top:8px}.expl .en{display:block;color:var(--en)}
+table.mk,table.pc{border-collapse:collapse;width:100%;margin:6px 0}table.mk td,table.mk th,table.pc td,table.pc th{border:1px solid #d9e0e8;padding:6px 8px;text-align:left}
+.cover h2{color:var(--c)}
+</style></head><body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><header><div class="hi">🆕 未见过的模拟测验 <span class="en">Unseen mock test</span></div><h1>🆕 未见过的模拟测验<small>Unseen mock · UASA 格式 50 分 · 75 分钟</small></h1><p><a href="./" style="color:#fff">🏠 华文首页 Chinese home</a> · <a href="fresh.html" style="color:#fff">🆕 新题目练习 New questions</a> · <a href="exam.html" style="color:#fff">📝 考试练习 Exam practice</a></p></header><main><div class="card cover" id="cover"><div>五年级 华文(026) Standard 5 Chinese · UASA 格式 format · 原创模拟练习 original practice paper</div><h2>🆕 未见过的模拟测验</h2><div class="en">Unseen mock test · kept unseen to measure first tries</div><div>⏱️ 75 分钟 minutes · 满分 50 分 marks · 范围 Scope：全部单元 all units（年终考试格式 year-end format）</div><div class="instrh">指示 Instructions：</div><ol class="instr"><li>本试卷涵盖甲组、乙组、丙组和丁组。<span class="en">This paper has sections 甲, 乙, 丙 and 丁.</span></li><li>甲组、乙组和丙组必须全部作答，丁组任选一题。<span class="en">Answer all of 甲, 乙 and 丙; choose ONE title in 丁.</span></li><li>所有答案必须写在指定的空格上（网上版写在答题框里）。<span class="en">Write every answer in the space given (online: in the answer boxes).</span></li><li>这份试卷的题目以前没有出现过。甲组和乙组由电脑批改，第一次作答会计入“新题第一次答对”。答错不会扣星星。<span class="en">The questions in this paper have not appeared before. Sections 甲 and 乙 are marked by the computer, and first tries count toward “first try on new questions”. Wrong answers never take away stars.</span></li></ol><table class="mk"><tr><th>组别 Section</th><th>满分 Marks</th><th>说明 Notes</th></tr><tr><td>甲组：现代文</td><td>10 分</td><td class="en">选择题，自动批改 Multiple choice, auto-marked</td></tr><tr><td>乙组：理解文</td><td>15 分</td><td class="en">书面回答，电脑按关键词批改 Written answers, keyword-marked</td></tr><tr><td>丙组：供料作文</td><td>10 分</td><td class="en">不少于40字，自己批改 at least 40 characters, self-marked</td></tr><tr><td>丁组：作文</td><td>15 分</td><td class="en">选答一题，不少于150字，自己批改 choose one, at least 150 characters, self-marked</td></tr></table><div class="pace"><b>⏱️ 时间分配 Pace guide</b>（75 分钟 · 50 分）<table class="pc"><tr><th>部分 Part</th><th>建议时间 Time</th></tr><tr><td>甲组 Section 甲（10 题）</td><td>15 分钟 min</td></tr><tr><td>乙组 Section 乙（15 分）</td><td>22 分钟 min</td></tr><tr><td>丙组 Section 丙（10 分）</td><td>12 分钟 min</td></tr><tr><td>丁组 Section 丁（15 分）</td><td>20 分钟 min</td></tr><tr><td>检查 Check</td><td>6 分钟 min</td></tr></table></div><p><button type="button" class="btn" id="start">开始测验 Start</button></p><p class="note" id="best"></p></div><div id="paper" hidden><div class="sect">甲组：现代文【10 分】</div><div class="sectsub">第 1 至 10 题　阅读下面的文字，然后回答问题。<span class="en">Questions 1–10: read the passage, then choose the best answer.</span></div><div class="passage"><h3>图书馆里的小帮手</h3><p>星期六早上，图书馆里静悄悄的，只有翻书的沙沙声。我和妹妹坐在儿童角落，等着参加故事时间。</p><p>这时，一位老婆婆慢慢走了进来。她眯着眼睛看了看书架上的标签，又低头看手里的小纸条，脸上露出为难的神情。图书馆管理员正在柜台前忙着帮许多人借书，没有注意到她。</p><p>妹妹拉拉我的衣角，小声说：“姐姐，那位老婆婆好像在找书。”我犹豫了一下，心想：故事时间马上就要开始了，如果走开，会不会错过好听的故事？</p><p>可是，看到老婆婆一次又一次地抬头看书架，我还是站了起来，走过去问：“婆婆，需要帮忙吗？”老婆婆笑着把纸条递给我：“我想找一本教人种花的书，可是这些字太小了，我看不清楚。”</p><p>我按照纸条上的书名，在书架间找了一圈，终于在第三排找到了那本书。老婆婆接过书，连声道谢。她说，她年轻时在图书馆工作了三十年，最喜欢看到小朋友爱看书。</p><p>回到座位时，故事时间刚好开始。管理员阿姨微笑着对我点点头。那一刻，我心里暖暖的，比听到一个好听的故事还要开心。</p><p>原来，帮助别人并不需要花很多时间，只要愿意踏出第一步，就能让别人的一天变得不一样。</p><p class="about">📖 About: On a Saturday morning in the library, the narrator hesitates but then helps an old lady find a gardening book, and learns that helping others only needs a willing first step.</p></div><div class="qa card" data-a="0" data-qid="nfmockA01"><div><span class="qn">1.</span> <span class="zh">姐妹俩在图书馆里等着参加什么活动？</span><div class="en">What activity were the sisters waiting for in the library?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">借书比赛</span><span class="en">a book-borrowing contest</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">故事时间</span><span class="en">story time</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">画画课</span><span class="en">a drawing class</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">唱歌表演</span><span class="en">a singing show</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>B</b>　第一段：等着参加故事时间。 <span class="en">Paragraph 1: waiting for story time.</span></div></div><div class="qa card" data-a="1" data-qid="nfmockA02"><div><span class="qn">2.</span> <span class="zh">老婆婆为什么露出为难的神情？</span><div class="en">Why did the old lady look troubled?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">她找不到正在柜台忙着的管理员</span><span class="en">she could not find the librarian who was busy at the counter</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">她忘了带借书证</span><span class="en">she forgot her library card</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">她看不清楚书架上的标签</span><span class="en">she could not see the shelf labels clearly</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">图书馆快要关门了</span><span class="en">the library was about to close</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>C</b>　第二段：她眯着眼睛看标签；第四段：这些字太小了，我看不清楚。 <span class="en">She could not read the small labels.</span></div></div><div class="qa card" data-a="2" data-qid="nfmockA03"><div><span class="qn">3.</span> <span class="zh">“我”一开始为什么犹豫？</span><div class="en">Why did “I” hesitate at first?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">怕错过故事时间</span><span class="en">afraid of missing story time</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">怕妹妹生气</span><span class="en">afraid her sister would be angry</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">不认识那位老婆婆</span><span class="en">she did not know the old lady</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">不知道书放在哪里</span><span class="en">she did not know where the book was</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>A</b>　第三段：如果走开，会不会错过好听的故事？ <span class="en">Paragraph 3: she worried about missing the story.</span></div></div><div class="qa card" data-a="3" data-qid="nfmockA04"><div><span class="qn">4.</span> <span class="zh">老婆婆想找一本什么书？</span><div class="en">What book was the old lady looking for?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">讲故事的书</span><span class="en">a story book</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">教人做菜的书</span><span class="en">a cookery book</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">介绍图书馆历史的书</span><span class="en">a book about the library’s history</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">教人种花的书</span><span class="en">a book about growing flowers</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>D</b>　第四段：我想找一本教人种花的书。 <span class="en">She wanted a book about growing flowers.</span></div></div><div class="qa card" data-a="4" data-qid="nfmockA05"><div><span class="qn">5.</span> <span class="zh">那本书最后在哪里找到？</span><div class="en">Where was the book finally found?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">柜台上面</span><span class="en">on the counter</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">儿童角落</span><span class="en">in the children’s corner</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">第三排书架</span><span class="en">on the third row of shelves</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">老婆婆的手里</span><span class="en">in the old lady’s hand</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>C</b>　第五段：终于在第三排找到了那本书。 <span class="en">It was found on the third row.</span></div></div><div class="qa card" data-a="5" data-qid="nfmockA06"><div><span class="qn">6.</span> <span class="zh">老婆婆年轻时做过什么工作？</span><div class="en">What work did the old lady do when she was young?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">她在图书馆里工作了整整三十年</span><span class="en">she worked in the library for thirty whole years</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">在花园里种花</span><span class="en">she grew flowers in a garden</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">她在附近的一所小学里当了三十年的老师</span><span class="en">she was a teacher at a nearby primary school for thirty years</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">在书店卖书</span><span class="en">she sold books in a bookshop</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>A</b>　第五段：她年轻时在图书馆工作了三十年。 <span class="en">She worked in a library for thirty years.</span></div></div><div class="qa card" data-a="6" data-qid="nfmockA07"><div><span class="qn">7.</span> <span class="zh">“我犹豫了一下”中“犹豫”的意思是什么？</span><div class="en">What does 犹豫 mean here?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">心里非常生气，不想理人</span><span class="en">very angry and unwilling to talk</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">拿不定主意</span><span class="en">unable to decide</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">十分开心</span><span class="en">very happy</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">感到害怕</span><span class="en">feeling afraid</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>B</b>　犹豫：拿不定主意。 <span class="en">犹豫 means being unable to make up one’s mind.</span></div></div><div class="qa card" data-a="7" data-qid="nfmockA08"><div><span class="qn">8.</span> <span class="zh">从“我”帮助老婆婆这件事，可以看出“我”是一个怎样的人？</span><div class="en">What kind of person does helping the old lady show “I” am?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">胆小怕事</span><span class="en">timid</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">骄傲自大</span><span class="en">proud</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">粗心大意</span><span class="en">careless</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">乐于助人</span><span class="en">happy to help others</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>D</b>　“我”虽然犹豫，还是主动帮助老婆婆，是乐于助人的人。 <span class="en">She went to help, so she is helpful.</span></div></div><div class="qa card" data-a="8" data-qid="nfmockA09"><div><span class="qn">9.</span> <span class="zh">“静悄悄”的“悄”在这里读什么音？</span><div class="en">How is 悄 read in 静悄悄?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">qiāo</span><span class="en">qiāo</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">qiǎo</span><span class="en">qiǎo</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">qiào</span><span class="en">qiào</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">xiāo</span><span class="en">xiāo</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>A</b>　“静悄悄”的“悄”读第一声 qiāo。 <span class="en">In 静悄悄, 悄 is read qiāo (first tone).</span></div></div><div class="qa card" data-a="9" data-qid="nfmockA10"><div><span class="qn">10.</span> <span class="zh">这篇文章主要告诉我们什么道理？</span><div class="en">What is the main lesson of this passage?</div></div><div class="ops"><button type="button" class="op" data-k="0"><b>A</b> <span class="zh">在图书馆里看书的时候一定要保持安静</span><span class="en">we must keep quiet when reading in the library</span></button><button type="button" class="op" data-k="1"><b>B</b> <span class="zh">多看故事书可以学到很多有用的知识</span><span class="en">reading story books teaches us much useful knowledge</span></button><button type="button" class="op" data-k="2"><b>C</b> <span class="zh">愿意帮助别人，就能让别人的一天变得不一样</span><span class="en">being willing to help can make someone’s day different</span></button><button type="button" class="op" data-k="3"><b>D</b> <span class="zh">年纪大的人都需要别人帮忙，才能在图书馆里找到书</span><span class="en">older people always need help to find books in the library</span></button></div><div class="expl" hidden>✅ 答案 Answer: <b>C</b>　最后一段：只要愿意踏出第一步，就能让别人的一天变得不一样。 <span class="en">The last paragraph gives this lesson.</span></div></div><div class="sect">乙组：理解文【15 分】</div><div class="sectsub">阅读下面的文字，然后回答问题。写下答案后按“检查”。<span class="en">Read the passage and answer. Write your answer, then press Check.</span></div><div class="passage"><h3>一把旧雨伞</h3><p>放学的钟声响了，天空忽然下起倾盆大雨。同学们有的打电话请家人来接，有的站在走廊上等雨停。我摸了摸书包，才想起早上出门时忘了带雨伞。</p><p>我正发愁，身边的同学立伟撑开了他的雨伞，笑着说：“我们一起走吧，我送你到路口。”我连忙摇头：“不用了，你自己回家吧。”立伟却把雨伞往我这边移了移：“没关系，两个人挤一挤就行了。”</p><p>这把雨伞很旧了，伞面上还有一块补丁。路上，我忍不住问：“你的雨伞怎么这么旧？”立伟说：“这是爷爷用了多年的伞。爷爷说，伞旧了不要紧，补一补还能用。重要的是下雨时，能帮身边的人挡一挡雨。”</p><p>走到路口，雨渐渐小了。我向立伟道谢，他挥挥手说：“下次记得带伞，不过如果又忘了，我的伞还是可以借给你。”</p><p>回到家，我把这件事告诉妈妈。妈妈说：“一把旧伞也能给人温暖，因为撑伞的人有一颗愿意分享的心。”我决定向立伟学习，以后也多关心身边的人。</p><p class="about">📖 About: Caught in heavy rain without an umbrella, the narrator is walked to the junction by classmate Liwei under his old patched umbrella, and learns to care for others and share.</p></div><div class="qb card" data-b="0" data-qid="nfmockB11a"><div><span class="qn">11.</span> <span class="zh">（a）“我”为什么在放学后发愁？</span> 【2 分】<div class="en">(a) Why was “I” worried after school? [2 marks]</div></div><textarea class="wans" aria-label="答案 answer"></textarea><p><button type="button" class="btn chk-b">检查 Check</button></p><div class="expl" hidden>✅ 参考答案 Model answer: 因为天空忽然下起倾盆大雨（1），而“我”早上出门时忘了带雨伞（1）。 <span class="en">Because heavy rain suddenly fell (1), and “I” had forgotten to bring an umbrella (1).</span><div>🔑 关键词 Keywords: <span class="kwc">倾盆大雨</span><span class="kwc">忘了带雨伞</span></div></div></div><div class="qb card" data-b="1" data-qid="nfmockB11b"><div><span class="qn">11.</span> <span class="zh">（b）立伟怎样帮助“我”？</span> 【2 分】<div class="en">(b) How did Liwei help “I”? [2 marks]</div></div><textarea class="wans" aria-label="答案 answer"></textarea><p><button type="button" class="btn chk-b">检查 Check</button></p><div class="expl" hidden>✅ 参考答案 Model answer: 立伟撑开雨伞（1），送“我”到路口（1）。 <span class="en">Liwei opened his umbrella (1) and walked “I” to the junction (1).</span><div>🔑 关键词 Keywords: <span class="kwc">撑开</span><span class="kwc">送到路口</span></div></div></div><div class="qb card" data-b="2" data-qid="nfmockB12"><div><span class="qn">12.</span> <span class="zh">立伟的雨伞是谁的？爷爷对这把伞有什么看法？</span> 【3 分】<div class="en">Whose umbrella was it? What did Grandfather think about it? [3 marks]</div></div><textarea class="wans" aria-label="答案 answer"></textarea><p><button type="button" class="btn chk-b">检查 Check</button></p><div class="expl" hidden>✅ 参考答案 Model answer: 是立伟的爷爷用了多年的伞（1）。爷爷认为伞旧了不要紧，补一补还能用（1）；重要的是下雨时能帮身边的人挡雨（1）。 <span class="en">It was Liwei’s grandfather’s old umbrella (1). Grandfather thought an old umbrella can still be used after patching (1); what matters is sheltering people nearby from the rain (1).</span><div>🔑 关键词 Keywords: <span class="kwc">爷爷</span><span class="kwc">补一补</span><span class="kwc">挡雨</span></div></div></div><div class="qb card" data-b="3" data-qid="nfmockB13"><div><span class="qn">13.</span> <span class="zh">从立伟的言行，可以看出他是一个怎样的人？举例说明。</span> 【4 分】<div class="en">From what Liwei said and did, what kind of person is he? Give an example. [4 marks]</div></div><textarea class="wans" aria-label="答案 answer"></textarea><p><button type="button" class="btn chk-b">检查 Check</button></p><div class="expl" hidden>✅ 参考答案 Model answer: 立伟是一个乐于助人、愿意分享的人（2）。例如，他主动提出送“我”到路口，还把雨伞往“我”这边移（2）。 <span class="en">Liwei is helpful and willing to share (2). For example, he offered to walk “I” to the junction and moved the umbrella towards “I” (2).</span><div>🔑 关键词 Keywords: <span class="kwc">乐于助人</span><span class="kwc">愿意分享</span><span class="kwc">例如</span></div></div></div><div class="qb card" data-b="4" data-qid="nfmockB14"><div><span class="qn">14.</span> <span class="zh">如果你是“我”，以后会怎样对待身边需要帮助的人？为什么？</span> 【4 分】<div class="en">If you were “I”, how would you treat people around you who need help? Why? [4 marks]</div></div><textarea class="wans" aria-label="答案 answer"></textarea><p><button type="button" class="btn chk-b">检查 Check</button></p><div class="expl" hidden>✅ 参考答案 Model answer: 我会主动帮助身边需要帮助的人（2），因为帮助别人能给人温暖，也能让自己学会关心别人（2）。（接受其他合理答案） <span class="en">I would help people who need help (2), because helping others warms their hearts and teaches us to care (2). (Other reasonable answers accepted.)</span><div>🔑 关键词 Keywords: <span class="kwc">主动帮助</span><span class="kwc">关心</span></div></div></div><div class="sect">丙组：供料作文【10 分】</div><div class="sectsub">根据下面所提供的资料，写一段有关“节约用水”的短文，字数不少于40。<span class="en">Using the material below, write a paragraph about “Saving water”, at least 40 characters. Self-marked.</span></div><div class="card"><div style="text-align:center;font-size:22px;font-weight:700">节约用水 <span class="en">Saving water</span></div><svg viewBox="0 0 360 200" role="img" aria-label="节约用水 Save water" style="width:100%;max-width:360px;height:auto;display:block;margin:6px auto"><rect x="0" y="0" width="360" height="200" rx="14" fill="#e8f4ff"/><rect x="150" y="30" width="60" height="16" rx="4" fill="#8a9bb0"/><rect x="196" y="44" width="14" height="26" fill="#8a9bb0"/><path d="M203 76 q-8 12 0 20 q8 -8 0 -20z" fill="#3b9be0"/><rect x="120" y="110" width="120" height="60" rx="8" fill="#ffffff" stroke="#3b9be0" stroke-width="3"/><text x="180" y="146" text-anchor="middle" font-size="20" fill="#1f5fa8">节约用水</text><path d="M60 120 q-14 22 0 36 q14 -14 0 -36z" fill="#3b9be0"/><path d="M300 120 q-14 22 0 36 q14 -14 0 -36z" fill="#3b9be0"/><rect x="40" y="160" width="40" height="22" rx="4" fill="#c98b4b"/><path d="M60 160 q-16 -22 0 -30 q16 8 0 30z" fill="#3aa655"/></svg><div class="kws" style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center"><span class="kwc">随手关紧水龙头<span class="en">turn off the tap properly</span></span><span class="kwc">一水多用<span class="en">use water more than once</span></span><span class="kwc">收集雨水浇花<span class="en">collect rainwater for plants</span></span><span class="kwc">爱护地球资源<span class="en">care for the earth’s resources</span></span></div><textarea id="cw" aria-label="丙组答案"></textarea><div class="note" id="ccnt"></div><p><button type="button" class="btn alt" id="cshow">👀 看参考答案 Show model answer</button></p><div class="model" id="cmodel" hidden><b>参考答案 Model answer</b><div>水是我们每天都需要的资源。我们应该养成节约用水的好习惯：洗手后随手关紧水龙头，洗米水可以拿来浇花，做到一水多用。下雨时，我们也可以收集雨水来浇花。只要大家一起努力，就能爱护地球资源，让清水一直陪伴我们。</div><div class="en">Water is a resource we need every day. We should form the habit of saving water: turn off the tap after washing hands, and use rice-washing water for plants. On rainy days we can collect rainwater for plants. If everyone tries, we can care for the earth’s resources.</div></div><div class="selfm"><label for="cself">自己批改 Self-mark：</label><select id="cself"><option value="">—</option><option value="10">10</option><option value="9">9</option><option value="8">8</option><option value="7">7</option><option value="6">6</option><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option><option value="0">0</option></select><span>/ 10</span></div></div><div class="sect">丁组：作文【15 分】</div><div class="sectsub">任选一题，写一篇不少于150字的文章。<span class="en">Choose ONE title and write at least 150 characters. Self-marked.</span></div><div class="card"><p><label><input type="radio" name="dtitle" value="0"> <b>一、一次帮助别人的经历</b> <span class="en">A time I helped someone</span></label></p><p><label><input type="radio" name="dtitle" value="1"> <b>二、我最喜欢的一个地方</b> <span class="en">My favourite place</span></label></p><textarea id="dw" style="min-height:220px" aria-label="丁组答案"></textarea><div class="note" id="dcnt"></div><p><button type="button" class="btn alt" id="dshow">👀 看参考答案 Show model answers</button></p><div class="model" id="dmodel" hidden><b>一次帮助别人的经历</b><div>那天下午，我在巴刹看到一位老婆婆提着两大袋菜，走得很慢。我连忙走过去，帮她提了一袋，一直送到车站。老婆婆笑着向我道谢，我也觉得很开心。这件事让我明白，帮助别人不需要做大事，只要愿意伸出援手，就能带给别人温暖。</div><div class="en">One afternoon at the market I saw an old lady carrying two heavy bags. I helped carry one to the bus stop. She thanked me and I felt happy. Helping others does not need big deeds; a willing hand brings warmth.</div><b>我最喜欢的一个地方</b><div>我最喜欢的地方是家附近的公园。那里有高大的树木、绿油油的草地，还有一个小池塘。傍晚时，我和家人常到公园散步，看夕阳把天空染成橙色。在那里，我可以放松心情，也可以和朋友一起跑步。公园就像我的好朋友，陪伴我快乐地成长。</div><div class="en">My favourite place is the park near my home, with tall trees, green grass and a small pond. In the evening my family walks there and watches the sunset. I can relax and run with friends there.</div></div><div class="selfm"><label for="dself">自己批改 Self-mark：</label><select id="dself"><option value="">—</option><option value="15">15</option><option value="14">14</option><option value="13">13</option><option value="12">12</option><option value="11">11</option><option value="10">10</option><option value="9">9</option><option value="8">8</option><option value="7">7</option><option value="6">6</option><option value="5">5</option><option value="4">4</option><option value="3">3</option><option value="2">2</option><option value="1">1</option><option value="0">0</option></select><span>/ 15</span></div></div><p style="text-align:center"><button type="button" class="btn" id="submit">交卷 Submit</button></p><div id="res" class="card result" hidden></div></div></main><footer>Keira's Study Site · 五年级华文 · 未见过的模拟测验</footer><script type="application/json" id="mock-data">{"A": [["nfmockA01", 1], ["nfmockA02", 2], ["nfmockA03", 0], ["nfmockA04", 3], ["nfmockA05", 2], ["nfmockA06", 0], ["nfmockA07", 1], ["nfmockA08", 3], ["nfmockA09", 0], ["nfmockA10", 2]], "B": [["nfmockB11a", ["倾盆大雨", "忘了带雨伞"], 2], ["nfmockB11b", ["撑开", "送到路口"], 2], ["nfmockB12", ["爷爷", "补一补", "挡雨"], 3], ["nfmockB13", ["乐于助人", "愿意分享", "例如"], 4], ["nfmockB14", ["主动帮助", "关心"], 4]]}</script><script>
+(function(){
+'use strict';
+var D = JSON.parse(document.getElementById('mock-data').textContent);
+window.KS_READY_NEW = window.KS_READY_NEW || {};
+D.A.forEach(function(x){ window.KS_READY_NEW[x[0]] = 1; });
+D.B.forEach(function(x){ window.KS_READY_NEW[x[0]] = 1; });
+var KEY = 'ks:chinese:exam-freshmock';
+var started = false, done = false, t0 = 0;
+var A = D.A.map(function(){ return { tries: 0, sel: null, first: null }; });
+var B = D.B.map(function(){ return { tries: 0, got: 0, checked: false }; });
+function $(s, r){ return (r || document).querySelector(s); }
+function $$(s, r){ return [].slice.call((r || document).querySelectorAll(s)); }
+function log(id, ok, first){ try { if (window.KS && KS.readyLog) KS.readyLog(id, ok, 'new:mock', 'mock', first); } catch(e){} }
+function best(){
+  try { var h = JSON.parse(localStorage.getItem(KEY) || '[]'); if (!h.length) return; var b = h.reduce(function(x, y){ return y.p > x.p ? y : x; }); $('#best').textContent = '🏆 最好成绩 Best: ' + b.t + '/' + b.n + ' (' + b.p + '%)'; } catch(e){}
+}
+$('#start').onclick = function(){ started = true; t0 = Date.now(); $('#cover').hidden = true; $('#paper').hidden = false; window.scrollTo(0, 0); };
+$$('.qa').forEach(function(qa){
+  var i = +qa.dataset.a;
+  qa.querySelectorAll('.op').forEach(function(b){ b.onclick = function(){
+    if (done) return;
+    var k = +b.dataset.k, st = A[i], ok = k === D.A[i][1];
+    st.tries++;
+    if (st.first === null) st.first = ok;
+    log(D.A[i][0], ok, st.tries === 1);
+    st.sel = k;
+    qa.querySelectorAll('.op').forEach(function(x){ x.classList.remove('sel'); });
+    b.classList.add('sel');
+    var ex = qa.querySelector('.expl');
+    if (ok){
+      qa.querySelectorAll('.op').forEach(function(x){ x.disabled = true; if (+x.dataset.k === D.A[i][1]) x.classList.add('right'); });
+      ex.hidden = false;
+    } else {
+      b.classList.add('wrong'); b.disabled = true;
+      ex.hidden = true;
+      var tip = qa.querySelector('.retrytip');
+      if (!tip){ tip = document.createElement('div'); tip.className = 'retrytip note'; qa.appendChild(tip); }
+      tip.innerHTML = '↻ 差一点，再试一次！不会扣星星。<span class="en">Almost! Try again. No stars are taken away.</span>';
+    }
+  }; });
+});
+function norm(s){ return String(s || '').replace(/s+/g, ''); }
+$$('.qb').forEach(function(qb){
+  var i = +qb.dataset.b;
+  qb.querySelector('.chk-b').onclick = function(){
+    if (done) return;
+    var txt = norm(qb.querySelector('textarea').value), st = B[i], kws = D.B[i][1], m = D.B[i][2];
+    if (!txt){ alert('请先写下答案。 Please write an answer first.'); return; }
+    st.tries++;
+    var hit = kws.filter(function(k){ return txt.indexOf(norm(k)) >= 0; }).length;
+    var got = Math.round(m * hit / kws.length);
+    var ok = hit === kws.length;
+    log(D.B[i][0], ok, st.tries === 1);
+    st.checked = true; st.got = Math.max(st.got, got);
+    var ex = qb.querySelector('.expl'); ex.hidden = false;
+    var r = qb.querySelector('.bres');
+    if (!r){ r = document.createElement('div'); r.className = 'bres note'; ex.parentNode.insertBefore(r, ex); }
+    r.innerHTML = (ok ? '✔ ' : '↻ ') + '关键词找到 ' + hit + ' / ' + kws.length + '，约 ' + got + ' / ' + m + ' 分。对照参考答案，可以修改后再检查。<span class="en">Keywords found ' + hit + ' / ' + kws.length + ', about ' + got + ' / ' + m + ' marks. Compare with the model answer; you may edit and check again.</span>';
+  };
+});
+function count(id, out, min){ var t = $(id); function u(){ var n = (t.value.match(/[㐀-鿿]/g) || []).length; $(out).textContent = n ? ('已写 ' + n + ' 个字 ' + (n >= min ? '✔' : '（至少' + min + '字 at least ' + min + '）')) : ''; } t.addEventListener('input', u); }
+count('#cw', '#ccnt', 40); count('#dw', '#dcnt', 150);
+$('#cshow').onclick = function(){ $('#cmodel').hidden = !$('#cmodel').hidden; };
+$('#dshow').onclick = function(){ $('#dmodel').hidden = !$('#dmodel').hidden; };
+$('#submit').onclick = function(){
+  if (done) return;
+  done = true;
+  var aOk = A.filter(function(s){ return s.first === true; }).length;
+  var aGot = A.filter(function(s, i){ return s.sel === D.A[i][1]; }).length;
+  var bGot = B.reduce(function(x, s){ return x + s.got; }, 0);
+  var c = +($('#cself').value || 0), d = +($('#dself').value || 0);
+  var total = aGot + bGot + c + d, pct = Math.round(100 * total / 50);
+  var g = pct >= 80 ? 'A' : pct >= 65 ? 'B' : pct >= 50 ? 'C' : pct >= 40 ? 'D' : 'E';
+  $$('.qa').forEach(function(qa, i){ qa.querySelectorAll('.op').forEach(function(x){ x.disabled = true; if (+x.dataset.k === D.A[i][1]) x.classList.add('right'); }); qa.querySelector('.expl').hidden = false; });
+  $$('.qb').forEach(function(qb){ qb.querySelector('.expl').hidden = false; });
+  try { var h = JSON.parse(localStorage.getItem(KEY) || '[]'); h.push({ d: new Date().toISOString().slice(0, 10), t: total, n: 50, p: pct, g: g, ts: Date.now(), u: Math.round((Date.now() - t0) / 1000) }); localStorage.setItem(KEY, JSON.stringify(h.slice(-20))); } catch(e){}
+  var res = $('#res'); res.hidden = false;
+  res.innerHTML = '<div class="note">成绩 Result</div><div style="font-size:32px;font-weight:700">' + total + ' / 50</div><div>' + pct + '% · 等级 Grade ' + g + '</div>' +
+    '<div>甲组第一次就答对 ' + aOk + ' / 10 · 甲组最后答对 ' + aGot + ' / 10 · 乙组约 ' + bGot + ' / 15 · 丙组 ' + c + ' / 10 · 丁组 ' + d + ' / 15<span class="en">Section 甲 right on the first try: ' + aOk + ' / 10 · finally right: ' + aGot + ' / 10 · 乙 about ' + bGot + ' / 15 · 丙 ' + c + ' / 10 · 丁 ' + d + ' / 15</span></div>' +
+    '<p class="note">每一次尝试都是进步！答错不会扣星星。<span class="en">Every try is progress! Wrong answers never take away stars.</span></p><p><a class="btn" href="./">⬅ 华文首页 Chinese home</a></p>';
+  $('#submit').disabled = true;
+  res.scrollIntoView({ behavior: 'smooth' });
+};
+best();
+})();
+</script></body></html>

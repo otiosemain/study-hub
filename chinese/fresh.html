@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="ks-voice" content="1"><title>🆕 新题目练习 · New question practice · Keira 华文</title><link rel="stylesheet" href="../tokens.css"><style>
+:root{--c:#b03060;--bg:#fffaf0;--ink:#25303b;--en:#1a6f8f;--card:#fff}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei","SimHei","WenQuanYi Micro Hei",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+header{background:var(--c);color:#fff;padding:18px 22px 10px}
+header .hi{font-size:17px;background:rgba(255,255,255,.2);display:inline-block;border-radius:14px;padding:4px 14px;margin-bottom:8px}header .hi .en{font-size:14px;opacity:.95;margin-left:6px}
+header h1{margin:0;font-size:32px} header h1 small{display:block;font-size:17px;font-weight:400;opacity:.92;margin-top:2px}
+header p{margin:6px 0 0;font-size:15px} header p .en{opacity:.9}
+nav{display:flex;gap:6px;background:var(--c);padding:0 16px;position:sticky;top:0;z-index:5}
+nav button{border:0;background:rgba(255,255,255,.22);color:#fff;font:inherit;font-size:17px;padding:10px 18px;border-radius:12px 12px 0 0;cursor:pointer}
+nav a.navx{margin-left:auto;align-self:center;color:#fff;text-decoration:none;background:rgba(0,0,0,.18);font-size:16px;padding:7px 14px;border-radius:12px}
+nav button.on{background:var(--bg);color:var(--c);font-weight:700}
+main{max-width:900px;margin:0 auto;padding:18px}
+.pane{display:none}.pane.on{display:block}
+.plus .bt{font-weight:700;font-size:18px;margin-bottom:6px}.plus .bt .en{font-weight:400;font-size:14px}
+.mist,.life,.conn{border-radius:14px;padding:10px 14px;margin:12px 0}.mist{background:#fff0ee;border-left:7px solid #d9362b}.life{background:#eefaf1;border-left:7px solid #2e9e5b}.conn{background:#eef4ff;border-left:7px solid #2f7fd1}
+.plus li{margin:5px 0}.plus .zh{font-size:16px}.conn a{font-weight:700;color:#2f7fd1}.conn span.en{margin-left:6px}.cmore{margin-top:6px}
+.wkt{color:var(--c);font-size:21px;margin:16px 0 6px}.wkt .en{font-size:14px;font-weight:400;color:var(--en)}
+.wk{border:2px solid #e3d6b8;border-radius:14px;padding:10px 12px;margin:10px 0;background:#fffdf6}.wkh{font-weight:700;margin-bottom:6px}.wsk{background:var(--c);color:#fff;border-radius:10px;padding:2px 10px;margin-right:6px}.wsk i{font-weight:400}
+.wctx{background:#f6f8fb;border-radius:10px;padding:6px 10px}.wq{margin:6px 0}.wrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.weak{background:#fff0ee;border-radius:10px;padding:8px}.full{background:#eefaf1;border-radius:10px;padding:8px}
+.wl{font-weight:700;font-size:14px;margin-bottom:4px}.why{background:#f3efff;border-radius:10px;padding:6px 10px;margin-top:8px}.why ul{margin:2px 0;padding-left:20px}
+@media(max-width:599px){.wrow{grid-template-columns:1fr}}
+.sum{background:#fff;border-radius:16px;padding:14px;box-shadow:0 2px 6px rgba(0,0,0,.08)}.sumh{font-size:22px;font-weight:700;color:var(--c)}.sumh .en{display:block;font-size:14px;font-weight:400}
+.summm svg{width:100%;height:auto}.sumcols{display:grid;grid-template-columns:1fr 1fr;gap:14px}.sbt{font-weight:700;margin:8px 0 4px;color:var(--c)}
+.terms{display:flex;flex-wrap:wrap;gap:5px}.term{background:#f6f8fb;border:1px solid #dde3ea;border-radius:9px;padding:2px 8px;font-size:14px}.term b{margin-right:4px}
+.sl{margin:0;padding-left:20px;font-size:14px}.sl .zh{font-size:15px}.sl li{margin:3px 0}
+@media(max-width:599px){.sumcols{grid-template-columns:1fr}}
+.anim{border:3px solid #b03060;border-radius:16px;padding:12px;margin:14px 0;background:#fff}
+.anim .afr{display:none}.anim .afr.on{display:block}.anim svg{width:100%;max-width:720px;display:block;margin:6px auto}
+.acap{background:#f6f8fb;border-radius:10px;padding:8px 12px;margin-top:6px;min-height:58px}.acap .zh{font-size:17px}.acap b{background:#fff1a8}
+.actl{display:flex;gap:8px;justify-content:center;align-items:center;margin-top:8px;flex-wrap:wrap}.apos{font-weight:700;min-width:60px;text-align:center}
+.sec{background:var(--card);border-radius:14px;padding:12px 18px 6px;margin:0 0 18px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid var(--c)}
+.sec h3{margin:6px 0 8px;font-size:24px;color:var(--c)} .sec h3 .en{display:block;font-size:16px;font-weight:400;color:var(--en)}
+.sic{display:inline-block;font-size:28px;margin-right:8px;vertical-align:-3px}
+.src{display:inline-block;font-size:12px;background:#eef2f5;color:#556;border-radius:10px;padding:1px 9px;margin-left:8px;font-weight:400;vertical-align:middle}
+.items{list-style:none;margin:0;padding:0}
+.it{padding:8px 0;border-top:1px dashed #e3e3e3} .it:first-child{border-top:0}
+.it .zh{font-size:20px} .it .en{font-size:16px;color:var(--en);margin-top:2px}
+mark{background:#fff0a6;padding:0 3px;border-radius:4px;font-weight:700;color:inherit}
+.en mark{background:#d9f1fb}
+header mark{color:#25303b}
+header .en mark{background:#e6f7ff}
+.opt{color:var(--ink)}.opt:disabled{color:var(--ink);cursor:default}.opt:disabled .en{color:var(--en)}
+.xbadge{font-size:11px;background:#e8e0ff;color:#5a3fb0;border-radius:9px;padding:1px 7px;vertical-align:middle}
+.tbadge{font-size:11px;background:#e2f5e6;color:#1d7a3a;border-radius:9px;padding:1px 7px;vertical-align:middle;white-space:nowrap}
+/* flashcards */
+.deckbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.btn{border:0;background:var(--c);color:#fff;font:inherit;font-size:16px;padding:8px 16px;border-radius:10px;cursor:pointer}
+.btn.alt{background:#e6e9ee;color:#333}.btn.good{background:#2e9e5b}.btn.bad{background:#d9534f}
+.btn:disabled{opacity:.4;cursor:default}
+.scene{perspective:1000px;margin:10px auto;max-width:620px}
+.card{position:relative;height:330px;transition:transform .5s;transform-style:preserve-3d;cursor:pointer}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;padding:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.front{background:#fff;border:4px solid var(--c)} .back{background:#f3fbff;border:4px solid var(--en);transform:rotateY(180deg)}
+.face .zh{font-size:32px;font-weight:700}.cimg{width:100%;max-height:150px;margin-bottom:6px}.cimg .dg{max-height:150px;width:auto;max-width:100%} .face .en{font-size:21px;color:var(--en);margin-top:6px}
+.back .zh{font-size:24px;font-weight:600}.back .en{font-size:18px}
+.face .meta{position:absolute;bottom:10px;font-size:12px;color:#778}
+.hint{text-align:center;color:#667;font-size:14px}
+.pgbar{height:10px;background:#e4e4e4;border-radius:6px;overflow:hidden;margin:6px 0}.pgbar i{display:block;height:100%;background:#2e9e5b;width:0}
+.stat{font-size:15px;color:#445}
+/* quiz */
+.qbox{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid var(--c)}
+.qnum{font-size:14px;color:#667}.q .zh{font-size:22px;font-weight:600}.q .en{font-size:16px;color:var(--en)}
+.opts{display:grid;gap:10px;margin:14px 0}
+.opt{border:2px solid #cfd8e0;background:#fff;border-radius:12px;padding:10px 14px;text-align:left;font:inherit;cursor:pointer}
+.opt .zh{font-size:19px}.opt .en{font-size:14px;color:var(--en)}
+.opt:hover:not(:disabled){border-color:var(--c);background:#fffbe9}
+.opt.right{border-color:#2e9e5b;background:#e3f6ea}.opt.wrong{border-color:#d9534f;background:#fde7e6}
+.fb{display:none;border-radius:12px;padding:12px 14px;margin-top:8px}
+.fb.show{display:block}.fb.ok{background:#e3f6ea}.fb.no{background:#fde7e6}
+.fb .zh{font-size:17px}.fb .en{font-size:14px;color:var(--en)}.fb .src{margin:6px 0 0}
+.score{text-align:center;padding:20px}.score .big{font-size:56px;font-weight:800;color:var(--c)}
+.wrongs li{margin:8px 0}
+/* redesign */
+body{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 10%,#fffaf0) 0,#fffaf0 420px)}
+header{background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 70%,#000))}
+.uic{font-size:40px;vertical-align:-6px;margin-right:6px}
+.prog{background:#fff;border-radius:16px;padding:12px 16px;margin:0 0 16px;box-shadow:0 2px 6px rgba(0,0,0,.08);display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.prog div{font-size:14px;color:#445}.prog b{display:block;font-size:22px;color:var(--c)}
+.prog .pgbar{height:12px}
+.mm{position:relative;left:50%;transform:translateX(-50%);width:min(1160px,calc(100vw - 20px));background:#fff;border-radius:18px;padding:12px 14px;margin:0 0 16px;box-shadow:0 2px 8px rgba(0,0,0,.1);border-top:8px solid var(--c)}
+.mm h2{margin:4px 0 6px;font-size:24px;color:var(--c)}.mm h2 .en{font-size:16px;font-weight:400;color:var(--en)}
+.dg{width:100%;height:auto;display:block;margin:0 auto;font-family:"Noto Sans CJK SC","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif}
+.cap{font-size:13px;color:#667;margin:6px 0 0;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{background:#fff;border:2px solid var(--c);color:var(--c);border-radius:20px;padding:5px 14px;font-size:16px;text-decoration:none;font-weight:600}
+.chip:hover{background:var(--c);color:#fff}
+.fig{margin:14px 0;background:#fdfcf7;border:2px dashed color-mix(in srgb,var(--c) 45%,#fff);border-radius:14px;padding:10px}
+.dgrow{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.dgw{flex:1 1 300px;min-width:0}
+figcaption{text-align:center;font-size:16px;font-weight:700;color:var(--c);margin-top:6px}figcaption .en{font-weight:400;color:var(--en);font-size:14px}
+.tblw{margin:14px 0;overflow-x:auto}.tblt{font-size:18px;font-weight:700;color:var(--c);margin-bottom:6px}.tblt .en{font-size:14px;font-weight:400;color:var(--en)}
+table.cmp{border-collapse:separate;border-spacing:0;width:100%;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.1)}
+table.cmp th{background:var(--c);color:#fff;padding:8px 10px;text-align:left;font-size:16px}table.cmp th .en{display:block;font-size:12.5px;font-weight:400;opacity:.95;color:#fff}
+table.cmp td{padding:8px 10px;border-top:1px solid #eee;font-size:16px;vertical-align:top}table.cmp td .en{display:block;font-size:13px;color:var(--en)}
+table.cmp tr:nth-child(even) td{background:color-mix(in srgb,var(--c) 6%,#fff)}table.cmp td:first-child{font-weight:700}
+.bt{font-weight:800;font-size:17px;margin-bottom:4px}.bt .en{font-weight:600;font-size:14px}
+.rem,.dyk,.exp{border-radius:14px;padding:10px 14px;margin:12px 0}
+.rem{background:#fff4f4;border:3px solid #e8505b}.rem .bt{color:#c62f3a}
+.dyk{background:#fffbe6;border:3px dashed #f2b600}.dyk .bt{color:#a87900}
+.ri{padding:5px 0 5px 22px;position:relative}.ri+.ri{border-top:1px dashed rgba(0,0,0,.15)}.ri:before{content:'★';position:absolute;left:0;top:6px;color:#e8505b}.dyk .ri:before{content:'✦';color:#d9a400}
+.rem .zh,.dyk .zh{font-size:18px}.rem .en,.dyk .en{font-size:15px;color:var(--en)}
+.exp{background:#eef8ff;border:3px solid #2f7fd1}.exp .bt{color:#1d5fa6}
+.steps{margin:6px 0 0;padding-left:0;list-style:none;counter-reset:st}
+.steps li{counter-increment:st;position:relative;padding:8px 8px 8px 46px;margin:6px 0;background:#fff;border-radius:10px}
+.steps li:before{content:counter(st);position:absolute;left:8px;top:9px;width:28px;height:28px;border-radius:50%;background:#2f7fd1;color:#fff;font-weight:800;text-align:center;line-height:28px}
+.skill{display:inline-block;font-size:12.5px;background:#2f7fd1;color:#fff;border-radius:8px;padding:1px 8px;margin-bottom:3px}.skill i{font-style:normal;opacity:.9}
+.steps .zh{font-size:17px}.steps .en{font-size:14.5px;color:var(--en)}
+.readrow{text-align:right;margin:10px 0 4px}
+.rd{border:2px solid var(--c);background:#fff;color:var(--c);font:inherit;font-size:15px;border-radius:20px;padding:6px 14px;cursor:pointer}
+.rd.done{background:#2e9e5b;border-color:#2e9e5b;color:#fff}
+.sec.done{border-left-color:#2e9e5b}
+.qimg{background:#fdfcf7;border:2px dashed #cfd8e0;border-radius:12px;padding:8px;margin:8px 0}
+.qimg .dg{max-height:330px}
+.tag{display:inline-block;background:#ffe9a8;color:#7a5a00;border-radius:8px;font-size:12px;padding:1px 8px;margin-left:6px}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}.mode{font-size:18px;padding:14px}.mode small{font-size:13px;opacity:.9}
+table.mt{width:100%;border-collapse:collapse;margin:12px 0}table.mt td{padding:6px;border-bottom:1px dashed #ddd;vertical-align:middle}table.mt td:first-child{width:45%}
+table.mt select{font:inherit;font-size:16px;padding:6px;border-radius:8px;border:2px solid #cfd8e0;max-width:100%}select.right{border-color:#2e9e5b;background:#e3f6ea}select.wrong{border-color:#d9534f;background:#fde7e6}
+.ordpick{display:grid;gap:8px;margin:12px 0}.ordans{background:#f6f9fc;border-radius:10px;min-height:40px;padding:8px 8px 8px 34px;font-size:17px}
+@media(max-width:599px){.modes{grid-template-columns:1fr}}
+footer{text-align:center;color:#889;font-size:12px;padding:20px}
+.notehead{background:#eef4ff;border-radius:12px;padding:8px 12px;margin-bottom:12px;font-size:15px}.notehead .en{display:block;font-size:13px;color:var(--en)}
+.lintro{background:#fff;border:2px dashed var(--c);border-radius:14px;padding:10px 14px;margin-bottom:14px;font-size:16px}.lintro .en{font-size:14px;color:var(--en)}
+.lsec{background:#fff;border-radius:18px;padding:14px 16px;margin:16px 0;box-shadow:0 2px 8px rgba(0,0,0,.08);border-top:6px solid var(--c)}
+.lsec.done{border-top-color:#2e9e5b}
+.lsec h3{margin:0 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;color:var(--c);font-size:22px}.lsec h3 .en{font-size:15px;font-weight:400;color:var(--en)}
+.hook{background:linear-gradient(135deg,#fff7d6,#ffe9c2);border-radius:14px;padding:12px 14px;margin-bottom:12px}.hook .zh{font-size:19px;font-weight:700}
+.bt{font-weight:700}.lsec .bt .en,.analog .en,.tryit .en,.misc .en,.big .en{font-weight:400;font-size:13px;color:var(--en)}
+.chunk{border-left:5px solid color-mix(in srgb,var(--c) 45%,#fff);padding:6px 0 10px 14px;margin:14px 0}
+.cnum{display:inline-block;background:var(--c);color:#fff;border-radius:10px;padding:1px 10px;font-size:13px;font-weight:700}.cnum .en{color:#fff;font-size:12px;font-weight:400}
+.chunk h4{margin:6px 0 4px;font-size:19px}.chunk h4 .en{font-size:14px;font-weight:400;color:var(--en)}
+.cbody .zh{font-size:17px}.cbody .en,.lsec .en{font-size:14px;color:var(--en)}
+.analog{background:#eef4ff;border-radius:12px;padding:8px 12px;margin:8px 0}.tryit{background:#eefaf1;border-radius:12px;padding:8px 12px;margin:8px 0}
+.misc{background:#fff0ee;border-radius:12px;padding:8px 12px;margin:8px 0}.misc .mw{color:#a3271d;margin-top:4px}.misc .mr{color:#1d6b3c;margin-top:2px}.misc .mw .en,.misc .mr .en{display:block;margin-left:22px}
+.lq{background:#f6f3ff;border-radius:12px;padding:8px 12px;margin:8px 0}.lqq{font-weight:700;font-size:14px;color:#6a4fb3}.lqt{margin:2px 0 6px}.lqt .zh{font-weight:700;font-size:17px}.lqq .zh{font-weight:700}.lqq span.en{display:block;font-weight:400}
+.lopts{display:grid;grid-template-columns:1fr 1fr;gap:6px}.lo{font:inherit;font-size:16px;text-align:left;border:2px solid #cfd8e0;background:#fff;border-radius:10px;padding:6px 10px;cursor:pointer}.lo .en{display:block;font-size:13px;color:var(--en)}
+.lo.right{border-color:#2e9e5b;background:#e3f6ea}.lo.wrong{border-color:#d9534f;background:#fde7e6}.lo:disabled{cursor:default;color:inherit}
+.lfb,.lans{margin-top:8px;background:#fff;border-radius:10px;padding:8px 10px;border:1px solid #e3dcf7}.lres{font-weight:700;margin-bottom:2px}
+.lsrc{font-size:12px;color:#889;margin-top:4px}
+.big{background:#fff8d8;border:2px solid #f0c541;border-radius:14px;padding:10px 14px;margin:12px 0}.big .zh{font-size:18px;font-weight:700}
+.ld{font:inherit;font-size:16px;border:2px solid var(--c);background:#fff;color:var(--c);border-radius:12px;padding:8px 16px;cursor:pointer}.ld.done{background:#2e9e5b;border-color:#2e9e5b;color:#fff}
+.sowhat{background:#eefaf1;border-left:7px solid #2e9e5b;border-radius:14px;padding:10px 14px;margin:16px 0}.sowhat li{margin:6px 0}
+.mcat{display:inline-block;font-size:12px;border-radius:8px;padding:0 8px;margin-right:6px;color:#fff;background:#888}.mcat i{font-style:normal;opacity:.9}
+.mc-c{background:#c0392b}.mc-w{background:#8e44ad}.mc-d{background:#2471a3}.mc-e{background:#d68910}.mc-s{background:#1e8449}
+.frame{background:#eef4ff;border-radius:10px;padding:6px 10px;margin-top:8px}
+@media(max-width:599px){.lopts{grid-template-columns:1fr}.prog{grid-template-columns:1fr 1fr}}
+
+@media print{nav,.deckbar,.btn{display:none}.pane{display:block!important}.card{height:auto}}
+
+nav{overflow-x:auto;scrollbar-width:thin}nav button,nav a.navx{white-space:nowrap;flex:0 0 auto}header p.covrow{margin:6px 0 0;font-size:13px}
+.covb{display:inline-block;border:2px solid var(--cc);color:var(--cc);background:#fff;border-radius:999px;padding:1px 10px;font-size:13px;font-weight:700;margin:2px 4px 2px 0}.covb .en{font-weight:400;font-size:12px;color:var(--cc)}
+header .covb{background:rgba(255,255,255,.95)}
+.cov{background:#fff;border:2px dashed #c9d3de;border-radius:14px;padding:10px 14px;margin:0 0 14px}.cov .zh{font-size:16px}.cov .en{font-size:14px;color:var(--en)}
+.sblk{background:#fff;border-radius:16px;padding:12px 16px;margin:0 0 18px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-top:6px solid var(--c)}
+.sh{margin:4px 0 6px;color:var(--c);font-size:22px}.sh .en{font-size:15px;font-weight:400;color:var(--en)}
+.hint2{font-size:14px;color:#556;margin:0 0 8px}.hint2 .en{display:block;color:var(--en)}
+.kwi{border:2px solid #f0e2b0;background:#fffdf4;border-radius:12px;padding:8px 12px;margin:10px 0}.kwq .zh{font-weight:700;font-size:17px}.kwq .en{font-size:14px;color:var(--en)}
+.kwcs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.kwc{background:#fff1a8;border-radius:10px;padding:2px 10px;font-size:15px}.kwc .en{display:block;font-size:12px;color:#5d4b00}
+.kwa{background:#eefaf1;border-radius:10px;padding:6px 10px}.kwa .zh,.dans .zh{font-size:16px}.kwa .en,.dans .en{font-size:14px;color:var(--en)}.kwl{font-size:13px;color:#1d6b3c}
+.kwsrc{margin:4px 0 0}
+.drill{border:2px solid #d9e4f2;border-radius:12px;padding:8px 12px;margin:10px 0;background:#fbfdff}.dhd{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
+.dtype{background:#2f7fd1;color:#fff;border-radius:10px;padding:1px 10px;font-size:13px;font-weight:700}.dtype i{font-style:normal;font-weight:400}.dun{background:#eef1f5;color:#445;border-radius:10px;padding:1px 9px;font-size:12.5px}
+.dctx2{background:#f3f6fa;border-radius:10px;padding:6px 10px;margin:4px 0}.dq2 .zh{font-weight:700;font-size:17px}.dq2 .en,.dctx2 .en{font-size:14px;color:var(--en)}
+.dtpl{background:#fff8e1;border:1px dashed #e0b84d;border-radius:10px;padding:6px 10px;margin:6px 0}.dtl{font-size:13px;font-weight:700;color:#8a6500}.dtpl .zh{font-size:17px;line-height:2}.dtpl .en{font-size:14px;color:var(--en)}
+input.blank{font:inherit;font-size:16px;border:0;border-bottom:2px solid #c99a1d;background:#fff;width:6.5em;margin:0 3px;padding:0 4px;text-align:center}
+.vb{display:none}
+.dans{margin-top:6px;background:#eefaf1;border-radius:10px;padding:6px 10px}
+.dset{border:2px solid #d9e4f2;border-radius:14px;padding:10px 12px;margin:10px 0;background:#fff}.dtitle{font-weight:800;font-size:18px;color:#1f4f8a}.dtitle .en{font-weight:400;font-size:14px;color:var(--en)}
+.dctx .zh{font-size:16px}.dctx .en{font-size:14px;color:var(--en)}.dchart{margin:8px 0}.dchart svg{width:100%;height:auto}
+table.dtab{border-collapse:collapse;margin:8px 0;font-size:15px;background:#fff}table.dtab th,table.dtab td{border:1px solid #8a96a3;padding:5px 10px;text-align:center}table.dtab th{background:#eef4ff}table.dtab .en{display:block;font-size:12px;color:var(--en)}
+.dq{border-top:1px dashed #d4dbe3;padding:8px 0;margin-top:6px}.dq .zh{font-size:16.5px}.dq .en{font-size:14px;color:var(--en)}.dqn{font-weight:700;color:#556}.tag2{background:#eef1f5;border-radius:8px;padding:0 8px;font-size:12px;font-weight:400}
+.dopts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.dop{padding:6px 10px}.dop .en{display:block}.dres{font-weight:700;margin:4px 0}
+.dfb{background:#f3f6fa;border-radius:10px;padding:6px 10px}
+textarea.dta,textarea.xbt{width:100%;min-height:58px;font:inherit;font-size:16px;border:1px solid #bbb;border-radius:8px;padding:6px;margin:6px 0;background:#fffef6}
+.slinks{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.slinks a{text-decoration:none}
+.xb{background:#f2f7ff;border:2px solid #9cc0ec;border-radius:14px;padding:10px 14px;margin:12px 0}.xb>.bt{color:#1d5fa6}.xb .zh{font-size:17px}.xb .en{font-size:14px;color:var(--en)}
+.xbb{display:flex;gap:8px;flex-wrap:wrap}.xbm{background:#fff8d8;border-radius:10px;padding:6px 10px;margin:8px 0}.xbk{background:#fff;border-radius:10px;padding:6px 10px}.xbkh{font-size:13.5px;font-weight:700;margin-bottom:4px}.xbkh .en{display:block;font-weight:400}
+.xbkw{display:inline-flex;align-items:center;gap:4px;border:1.5px solid #cfd8e0;border-radius:10px;padding:2px 8px;margin:3px;font-size:15px;cursor:pointer}.xbkw .en{font-size:12px}.xbkw.on{border-color:#2e9e5b;background:#e3f6ea}
+.xbs{font-weight:700;margin-top:6px;color:#1d6b3c}
+.xbmic.rec{background:#d9362b;color:#fff}
+@media(max-width:599px){.dopts{grid-template-columns:1fr}}
+.vb td{vertical-align:top;font-size:15px}.vb td b{font-size:18px}.vb td .en{display:block;font-size:12.5px;color:var(--en)}.vb .srcx{font-size:11.5px;color:#889;white-space:nowrap}
+table.vb{display:table}
+header .hcov{font-size:13.5px;margin-top:6px;color:#fff}
+.dpic{display:grid;grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto auto;gap:8px;margin:10px 0;align-items:stretch}
+.dpic .kb{border:2px solid #8a96a3;border-radius:10px;padding:8px;background:#fff;text-align:center;font-size:16px;display:flex;flex-direction:column;justify-content:center}
+.dpic .kb .en{font-size:12px;color:var(--en)}
+.dpic .kc{grid-row:1/3;grid-column:2;border:3px solid var(--c);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fffdf4;max-width:220px;justify-self:center;width:100%}
+.dpic .kc .ki{font-size:54px;line-height:1.1}.dpic .kc b{font-size:20px}.dpic .kc .en{font-size:12.5px;color:var(--en)}
+.dpic .kb:nth-child(1){grid-column:1;grid-row:1}.dpic .kb:nth-child(2){grid-column:3;grid-row:1}.dpic .kb:nth-child(4){grid-column:1;grid-row:2}.dpic .kb:nth-child(5){grid-column:3;grid-row:2}
+.dcnt{font-size:13px;color:#556}
+.dpic>*{min-width:0;overflow-wrap:anywhere}.fbar select{max-width:100%}
+@media(max-width:599px){.dpic{display:flex;flex-wrap:wrap}.dpic .kb{flex:1 1 40%}.dpic .kc{flex:1 1 100%;order:-1;max-width:none;aspect-ratio:auto;border-radius:14px;padding:6px}.dpic .kc .ki{font-size:40px}}
+
+.tcard{background:#fff;border-radius:16px;padding:12px 16px;margin:0 0 16px;box-shadow:0 2px 6px rgba(0,0,0,.08);border-left:8px solid var(--c)}
+.th{margin:4px 0 8px;color:var(--c);font-size:23px}.th .en{font-size:15px;font-weight:400;color:var(--en)}.tic{font-size:28px;margin-right:8px}
+.tinfo .zh,.ttpl .zh{font-size:17px}.tinfo .en,.ttpl .en,.ttrap .en,.tex .en{font-size:14px;color:var(--en)}.tw2{margin-top:6px}
+.ttpl{background:#fff8e1;border:1px dashed #e0b84d;border-radius:10px;padding:6px 10px;margin:8px 0}
+.tex{margin:8px 0}.ttrap{background:#fff0ee;border-radius:10px;padding:6px 10px;color:#a3271d}
+.tdr{margin-top:8px}.tdr summary{cursor:pointer;font-weight:700;color:var(--c);font-size:16px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}.toc a{background:#fff;border:2px solid var(--c);color:var(--c);border-radius:999px;padding:3px 12px;text-decoration:none;font-weight:600}
+.fbar{background:#fff;border-radius:14px;padding:10px 14px;margin:0 0 14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}.fbar select{font:inherit;font-size:16px;padding:4px 8px;border-radius:8px}
+.pg2{font-weight:700;color:#1d6b3c}
+h2.st{color:var(--c);margin:22px 0 10px}h2.st .en{display:block;font-size:15px;font-weight:400;color:var(--en)}
+.vb{display:none}
+.mdash{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}.mdash div{background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 2px 6px rgba(0,0,0,.08);font-size:14px}.mdash b{display:block;font-size:28px;color:var(--c)}
+.mlist{background:#fff;border-radius:14px;padding:10px 14px;box-shadow:0 2px 6px rgba(0,0,0,.06)}.mlist li{margin:6px 0}.dots{letter-spacing:2px;color:#2e9e5b;margin-left:6px}
+.mstat{margin-top:8px;font-weight:700;text-align:center}.ctxl{background:#f3f6fa;border-radius:8px;padding:4px 8px;margin:4px 0}.ctxl .zh{font-size:15px}.ctxl .en{font-size:13px}
+@media(max-width:599px){.mdash{grid-template-columns:1fr}}
+.mpass{background:#fffdf5;border:1px solid #e2d9bf;border-radius:10px;padding:6px 12px;margin:0 0 10px}.mpass summary{cursor:pointer;font-weight:700;color:var(--c)}.mpass p{text-indent:2em;margin:6px 0;font-size:17px;line-height:1.8}.mpass .about{text-indent:0;font-size:14px;color:var(--en)}
+/* style-guide chinese: presentation only */
+:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}
+a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+.btn,a.btn,button.btn{min-height:var(--tap-min,44px);box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}
+nav button,nav a.navx{min-height:var(--tap-min,44px);box-sizing:border-box}
+.opt,.op,.lo,select{min-height:var(--tap-min,44px);box-sizing:border-box}
+.opt.wrong,select.wrong,.lo.wrong,.op.wrong,.tb.wrong{border-color:var(--color-fix-border,#9a6a00)!important;background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)}
+.fb.no{background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)}
+.btn.bad{background:var(--color-fix,#8a4b00)!important;color:#fff!important}
+.lvis .vwr{background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)!important}
+.lvis .vpo.vno{border-color:var(--color-fix-border,#9a6a00)!important;background:var(--color-fix-bg,#fff4d6)!important;color:var(--color-fix,#8a4b00)}
+.src,.xbadge,.tbadge,.face .meta,table.cmp th .en,.skill,.tag,footer,.cnum .en,.lsrc,.mcat,.covb .en,.kwc .en,.dun,table.dtab .en,.tag2,.xbkw .en,.vb td .en,.vb .srcx,.dpic .kb .en,.dpic .kc .en,.lvis .vrt .en,.lvis .vwho .en,.lvis .vpg,.lvis .vnode .zh,.lvis .vchip .en,.lvis .vqp,.lvis .vpo .en,.lvis .vread .en,.lvis .vsrc,.lvis .vsrc .zh,.lvis .vsrc .en,.uprog,table.dt .en,.srcx{font-size:13px}
+.src,.face .meta,footer,.lsrc,.lvis .vpg,.lvis .vqp,.lvis .vsrc,.lvis .vsrc .zh,.lvis .vsrc .en,.vb .srcx,.srcx,.uprog{color:var(--color-muted,#5b6673)}
+.lvis .vnode .zh{line-height:1.35}
+header p[style*="font-size:12px"]{font-size:13px!important}
+
+/* style-guide chinese tap targets */
+header a, main a, footer a, .links a, .box a, .tools a {min-height:44px;box-sizing:border-box}
+header a, .links a, .box.links a {display:inline-flex;align-items:center;padding-top:8px;padding-bottom:8px}
+.ks-in,.ks-out,.ks-auth button{min-height:44px!important;box-sizing:border-box}
+.kv-b,.kv-x{min-width:44px!important;min-height:44px!important;box-sizing:border-box}
+.kv-modes button, .kv-rate button, button.kv-m, .kv-bar button{min-height:44px!important;min-width:44px!important;box-sizing:border-box}
+.ks-step,.ks-stepstrip,.ks-steps-left{line-height:1.4}
+
+/* style-guide chinese inline tap targets */
+li a, main p a, .note a, .box a, .links a, header a {display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
+.kv-mode button, .kv-rate button, .kv-g button {min-height:44px!important;min-width:44px!important;box-sizing:border-box;line-height:1.4}
+#ks-stepstrip, #ks-stepstrip * {line-height:1.4!important}
+svg a {font-size:14px}
+
+/* style-guide chinese summary and voice line */
+summary{min-height:44px;display:flex;align-items:center;box-sizing:border-box;padding-top:8px;padding-bottom:8px}
+.kv-mode button,.kv-g button{line-height:1.4!important}
+</style><style id="ks-fresh-style">
+.card{position:static;height:auto;transform:none;cursor:auto;background:#fff;border-radius:16px;padding:14px 16px;margin:12px 0;box-shadow:0 2px 6px rgba(0,0,0,.08);line-height:1.6}
+.unitbtn{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 14px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:17px;cursor:pointer;min-height:48px}
+.unitbtn .en{display:block;color:var(--en);font-size:14px}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:10px 12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:17px;cursor:pointer;min-height:48px}
+.opt .en{display:block;color:var(--en);font-size:14px}
+.opt.right{border-color:#2e9e5b;background:#e3f6ea}.opt.wrong{border-color:#9a6a00;background:#fff4d6}
+.opt:disabled{cursor:default}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:48px;padding:8px 16px;border-radius:12px;border:0;background:var(--c);color:#fff;font:inherit;font-size:16px;cursor:pointer;text-decoration:none}
+.btn.alt{background:#4a5563}
+.btn .en{color:#fff;font-size:14px}
+.fb{margin-top:10px;padding:10px 12px;border-radius:10px}.fb.ok{background:#e3f6ea;border-left:6px solid #2e9e5b}.fb.no{background:#fff4d6;border-left:6px solid #9a6a00;color:#8a4b00}
+.fb .en{display:block;color:var(--en)}
+.q{font-size:19px;font-weight:600}.q .en{display:block;font-weight:400;color:var(--en);font-size:15px}
+.ctx{background:#f6f8fb;border-radius:10px;padding:8px 12px;margin:6px 0 10px;font-size:16px}.ctx .en{display:block;color:var(--en);font-size:14px}
+.note{font-size:14px;color:#4a5563}.note .en{display:block;color:var(--en)}
+.passage{background:#fffdf6;border:2px solid #e3d6b8;border-radius:14px;padding:10px 14px;margin:10px 0}.passage p{margin:6px 0;font-size:17px}
+.passage .about{color:var(--en);font-size:14px}
+.sect{font-size:22px;font-weight:700;color:var(--c);margin:18px 0 6px}
+textarea{width:100%;min-height:120px;font:inherit;font-size:17px;border:2px solid #cfd8e0;border-radius:10px;padding:8px}
+.model{background:#eefaf1;border-radius:10px;padding:8px 12px;margin-top:8px}.model .en{display:block;color:var(--en)}
+.kwc{display:inline-block;background:#fff1a8;border-radius:8px;padding:0 8px;margin:2px}
+.selfm{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.selfm select{min-height:48px;font:inherit;font-size:16px}
+.wans{width:100%;min-height:70px}
+.result{font-size:20px}
+</style></head><body><!--ks--><script>/*ks-core*/(function(){var S="chinese",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><header><div class="hi">🆕 新题目练习 <span class="en">New question practice</span></div><h1>🆕 新题目练习<small>New question practice · 第一次作答算“新题” first tries count as “new”</small></h1><p><a href="./" style="color:#fff">🏠 华文首页 Chinese home</a> · <a href="mistakes.html" style="color:#fff">🔁 我的错题本 My mistakes</a> · <a href="exam.html" style="color:#fff">📝 考试练习 Exam practice</a></p></header><main><div id="app"></div></main><footer>Keira's Study Site · 五年级华文 · 🆕 新题目练习</footer><script type="application/json" id="fresh-data">{"1": [["nfresh01a", "蚯蚓为什么拒绝在春天开听证会？", "Why did Earthworm refuse a hearing in spring?", "蚯蚓说：“春天是种子发芽的好时机，我忙着翻松土壤，哪儿都不能去。”", "Earthworm said spring is the time for seeds to sprout, so it was busy loosening the soil.", [["春天它要忙着翻松土壤", "in spring it is busy loosening the soil"], ["春天它要在洞里冬眠休息", "in spring it rests and hibernates in its hole"], ["春天大法官要去别的森林办案", "in spring the judge had cases in another forest"], ["春天动物们都不出门", "no animals go out in spring"]], 0, "S9 p.4", "第1课《实力会说话》：大法官提议在春天为蚯蚓召开听证会。", "Lesson 1: the judge suggests holding a hearing for Earthworm in spring."], ["nfresh01b", "老爷爷不但没有责备达义，还做了什么？", "The old man did not scold Dayi. What did he do instead?", "老爷爷带达义回家，拿出扳手把歪了的车头和掉了的链子修好。", "The old man took Dayi home and fixed the bent handlebar and the fallen chain.", [["叫达义的父母来", "called Dayi’s parents"], ["帮达义把自行车修好", "repaired Dayi’s bicycle"], ["要达义赔钱", "asked Dayi to pay for it"], ["把达义的自行车收起来", "took Dayi’s bicycle away"]], 1, "S9 p.11", "第2课《风中的树苗》：达义骑车撞到了正在扶小树苗的老爷爷。", "Lesson 2: Dayi crashes his bicycle into the old man who is holding up a sapling."], ["nfresh01c", "汤姆为什么决定离开网络游戏？", "Why did Tom decide to leave the online game?", "汤姆说线上农场不再是他唯一的消遣，他更想体验真正的农场生活，不要再沉迷虚拟世界。", "Tom says the online farm is no longer his only pastime; he wants to experience a real farm and not be lost in the virtual world.", [["他玩的网络游戏已经关闭了", "the online game he played had closed down"], ["妈妈不准他在假期里再玩游戏", "his mother forbade games during the holiday"], ["他更想体验真正的农场生活", "he wanted to experience real farm life more"], ["乡下没有网络服务", "there was no internet in the countryside"]], 2, "S9 p.16", "第3课《告别网络游戏的汤姆》：汤姆写电邮向网络游戏版主告别。", "Lesson 3: Tom writes an email to say goodbye to the online game."]], "2": [["nfresh02a", "小牵牛花怎样帮助折断的小树？", "How did the little morning glory help the broken tree?", "小牵牛花费尽吃奶的力气伸出攀缘茎，牢牢地抱住小树，风雨越大抱得越牢。", "The morning glory stretched out its climbing stem and held the little tree tightly all night.", [["请草丛外的小鸟飞来帮忙扶住小树", "asked the birds outside the grass to hold the tree"], ["找来绳子把折断的小树紧紧绑起来", "found rope and tied up the broken tree"], ["叫砖墙来扶住小树", "asked the brick wall to hold the tree"], ["伸出攀缘茎，牢牢抱住小树", "stretched out its climbing stem and held the tree tightly"]], 3, "S9 p.49", "第7课《向牵牛花学习》：暴风雨夜里，小树丫被折断了。", "Lesson 7: on a stormy night, the little tree’s branch breaks."], ["nfresh02b", "最后发现，是谁“偷”了百日菊？", "In the end, who was “stealing” the zinnias?", "大家跟着泥迹找到老人家，他拖鞋上有黄色花瓣；原来是他养的猫偷吃了花。", "They followed the mud marks to an old man; his cats had been eating the flowers.", [["老人家养的猫", "the old man’s cats"], ["体育室的校工", "the sports room caretaker"], ["路过的游客", "tourists passing by"], ["宗翔和他的同学", "Zong Xiang and his classmates"]], 0, "S9 p.57-58", "第8课《雨后的线索》：校园里的百日菊常常不见了。", "Lesson 8: zinnias in the school garden keep disappearing."], ["nfresh02c", "合唱团的孩子在表演时只唱哪一个字？", "Which single sound did the choir children sing during the performance?", "他们单用一个“啊”字，在笛声伴奏下发出长长短短、起起伏伏的声音。", "They used only the sound “ah”, making long and short, rising and falling sounds with flute accompaniment.", [["“哦”字", "the sound “o”"], ["“啊”字", "the sound “ah”"], ["“啦”字", "the sound “la”"], ["“呀”字", "the sound “ya”"]], 1, "S9 p.71", "第10课《无声合唱团》：二十一名听障儿童在台上表演。", "Lesson 10: twenty-one children with hearing loss perform on stage."]], "3": [["nfresh03a", "上世纪九十年代开始，鸡场街为什么走向没落？", "Why did Jonker Street decline from the 1990s?", "当地人大批涌向新区，造成老街区人去楼空，也带走了昔日的繁华。", "Many locals moved to new areas, so the old street became empty and lost its past bustle.", [["那里发生了一场烧毁店铺的大火", "a fire broke out there and burnt the shops"], ["当地政府把这条古老的街道封了起来", "the local government closed this old street"], ["当地人大批搬到新区，老街人去楼空", "many locals moved to new areas, leaving the old street empty"], ["夜市不再卖榴梿小吃", "the night market stopped selling durian snacks"]], 2, "S9 p.95", "第13课《鸡场街里的年轻梦》：鸡场街是马六甲的一条古老街道。", "Lesson 13: Jonker Street is an old street in Melaka."], ["nfresh03b", "哪一种是真正意义的太空飞行？", "Which one is space flight in the true sense?", "轨道飞行距离地面400公里，是真正意义的太空飞行。", "Orbital flight, 400 km above the ground, is space flight in the true sense.", [["在太空下面的气流层穿行的亚太空高空飞行", "high-altitude flight through the air layers below space"], ["距地面约20到100公里的亚轨道飞行", "suborbital flight about 20 to 100 km above the ground"], ["飞机环球飞行", "flying around the world by plane"], ["距离地面400公里的轨道飞行", "orbital flight 400 km above the ground"]], 3, "S9 p.103", "第14课《太空旅人》：文章介绍三种太空旅游配套。", "Lesson 14: the article introduces three kinds of space-travel packages."], ["nfresh03c", "伊河海豚跟其他海豚最大的不同是什么？", "What is the biggest difference between the Irrawaddy dolphin and other dolphins?", "伊河海豚头部圆钝，没有长长的吻部，脸显得格外可爱。", "The Irrawaddy dolphin has a rounded head without a long snout, which makes its face look cute.", [["头部圆钝，没有长长的吻部", "its head is rounded, without a long snout"], ["它的身上和鳍上都有黑色的斑点", "it has black spots on its body and fins"], ["它不会跳出水面", "it never jumps out of the water"], ["它只住在深海里", "it lives only in the deep sea"]], 0, "S9 p.108", "第15课《探索生态公园》：古晋湿地国家公园里有“微笑天使”伊河海豚。", "Lesson 15: Kuching Wetland National Park is home to the “smiling angel”, the Irrawaddy dolphin."]], "4": [["nfresh04a", "妈妈怎样帮助“我”面对小飞鼠的死？", "How did Mum help the narrator face the death of the flying squirrel?", "妈妈拿出相册，一边翻一边讲外婆的往事，让“我”明白亲人总有一天会离开，应该珍惜当下。", "Mum showed the album and talked about Grandma, helping the narrator understand that loved ones leave one day and we should cherish the present.", [["马上到宠物店再买一只新的小飞鼠给“我”", "went to the pet shop at once to buy a new flying squirrel"], ["拿出相册，借外婆的故事说明要珍惜当下", "took out a photo album and used Grandma’s story to show we should cherish the present"], ["叫“我”不要再哭了", "told the narrator to stop crying"], ["把小飞鼠的笼子丢掉", "threw away the cage"]], 1, "S9 p.121-122", "第16课《生命中的烙印》：“我”最心爱的小飞鼠死了，“我”很难过。", "Lesson 16: the narrator’s beloved flying squirrel dies and the narrator is very sad."], ["nfresh04b", "锡塔要求每一个格子的麦子比前一格多多少？", "How much more wheat did Sissa want on each square than on the one before?", "第一格一粒，第二格两粒，第三格四粒……每格要比前一格多放一倍麦子。", "One grain on the first square, two on the second, four on the third … each square has twice as many as the one before.", [["多一粒", "one grain more"], ["多十粒", "ten grains more"], ["多一倍", "twice as many"], ["多一百粒", "a hundred grains more"]], 2, "S9 p.132", "第18课《棋盘里的智慧》：锡塔请国王在棋盘的格子里放麦子。", "Lesson 18: Sissa asks the king to put wheat grains on the chessboard squares."], ["nfresh04c", "工匠们最后用什么办法运走巨石？", "How did the craftsmen finally move the huge stones?", "有人提议“巨石来载船”，大家把巨石捆在船底，巨石浸在水中产生浮力，顺利运到大阪。", "Someone suggested letting the stones carry the boat; tied under the boat, the stones gave buoyancy and were carried safely to Osaka.", [["把每一块巨石切成许多小块再搬上船", "cut each huge stone into many small pieces to load"], ["请更多人把巨石抬上船", "asked more people to lift the stones onto the boat"], ["在岸边修一条大路", "built a big road along the shore"], ["把巨石捆在船底，让巨石载船", "tied the stones under the boat, so the stones carried the boat"]], 3, "S9 p.140", "第19课《巨石载船》：工匠们要把巨石从海岛运到大阪。", "Lesson 19: the craftsmen must carry huge stones from an island to Osaka."]], "5": [["nfresh05a", "文章的结尾再次提到开头写的情景或句子，这种写法叫什么？", "When the ending mentions again the scene or sentence from the opening, what is this technique called?", "结尾呼应开头，让文章结构完整，这种写法叫首尾呼应。", "Ending by echoing the opening makes the structure complete; this is 首尾呼应.", [["首尾呼应", "echoing the opening at the end"], ["开门见山", "getting straight to the point"], ["倒叙", "flashback"], ["设问", "asking a question to answer it"]], 0, "S9 p.36, 77", "写作技巧：文章的开头和结尾。", "Writing skills: openings and endings."], ["nfresh05b", "丙组供料作文一般要求写不少于多少字？", "How many characters must a Section 丙 paragraph usually have at least?", "丙组供料作文要求写一段不少于40字的短文；丁组作文才是不少于150字。", "Section 丙 asks for a paragraph of at least 40 characters; Section 丁 asks for at least 150.", [["不少于20字", "at least 20 characters"], ["不少于40字", "at least 40 characters"], ["不少于150字", "at least 150 characters"], ["不少于300字", "at least 300 characters"]], 1, "S6 p.10, 15", "丙组供料作文：根据图画和资料写一段短文。", "Section 丙 guided writing: write a paragraph from a picture and material boxes."], ["nfresh05c", "作文以“俗语说：‘一分耕耘，一分收获。’”开头，这是哪一种开头方法？", "A composition begins with “As the saying goes, ‘You reap what you sow.’” Which opening technique is this?", "引用名言、俗语或诗句来开头，叫引用开头。", "Starting with a famous saying, proverb or poem line is a quotation opening.", [["描写开头", "opening with a description"], ["对话开头", "opening with dialogue"], ["引用开头", "opening with a quotation"], ["悬念开头", "opening with suspense"]], 2, "S9 p.36", "开头的技巧：用一句名言或俗语开始文章。", "Ways to begin: start with a famous saying or proverb."]], "6": [["nfresh06a", "“他只有一个愿望——让妹妹再笑一次。”句中的破折号表示什么？", "In this sentence, what does the dash show?", "破折号后面的“让妹妹再笑一次”解释说明“一个愿望”是什么。", "The words after the dash explain what “one wish” is.", [["前面的声音要拖长来读", "the sound before it is drawn out"], ["说话的人忽然停下来，话没说完", "the speaker suddenly stops before finishing"], ["意思转折", "a sudden change of meaning"], ["解释说明前面的内容", "an explanation of what comes before"]], 3, "S9 p.43, 56-57", "标点符号：破折号“——”。", "Punctuation: the dash “——”."], ["nfresh06b", "“______明天下雨，运动会______照常举行。”应该填哪一组关联词？", "“______ it rains tomorrow, the sports day will ______ go on as planned.” Which pair of conjunctions fits?", "“即使……也……”表示假设的情况不影响结果，是条件（假设）关系。", "即使……也…… shows that a supposed situation does not change the result.", [["即使……也……", "even if … still …"], ["因为……所以……", "because … so …"], ["不但……而且……", "not only … but also …"], ["一边……一边……", "while … at the same time …"]], 0, "S9 p.53, 68", "关联词：表示条件关系。", "Conjunctions: showing a condition."], ["nfresh06c", "“湖面平静得像一面镜子。”这句话用了哪一种修辞手法？", "“The lake is as calm as a mirror.” Which figure of speech is used?", "用“像”把湖面比作镜子，是比喻。", "Using 像 to compare the lake to a mirror is a simile.", [["拟人", "personification"], ["比喻", "simile"], ["夸张", "exaggeration"], ["排比", "parallelism"]], 1, "S9 p.75", "修辞手法：比喻。", "Figures of speech: simile."]]}</script><script type="application/json" id="fresh-units">{"1": ["蜕变之旅", "A Journey of Growing Up"], "2": ["和谐之旅", "A Journey of Harmony"], "3": ["知性之旅", "A Journey of Knowledge"], "4": ["永恒之旅", "A Journey of Lasting Ideas"], "5": ["写作技巧", "Writing Skills"], "6": ["理解与语文知识", "Comprehension and Language"]}</script><script>
+(function(){
+'use strict';
+var DATA = JSON.parse(document.getElementById('fresh-data').textContent);
+var UNITS = JSON.parse(document.getElementById('fresh-units').textContent);
+window.KS_READY_NEW = window.KS_READY_NEW || {};
+Object.keys(DATA).forEach(function(u){ DATA[u].forEach(function(q){ window.KS_READY_NEW[q[0]] = 1; }); });
+function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+var app = document.getElementById('app'), S = null;
+function menu(){
+  S = null;
+  var h = '<div class="card"><p>每个单元有 3 道以前没有出现过的新题目。第一次作答会被记录为“新题”，用来看看你是不是真的学会了。答错不会扣星星。<span class="en">Each unit has 3 new questions that have not appeared before. Your first try is recorded as “new”, to show whether you have really learned it. Wrong answers never take away stars.</span></p></div>';
+  Object.keys(DATA).map(Number).sort(function(a,b){ return a-b; }).forEach(function(u){
+    h += '<button type="button" class="unitbtn" data-unit="' + u + '">单元 ' + u + ' ' + esc(UNITS[u][0]) + ' · ' + DATA[u].length + ' 题<span class="en">Unit ' + u + ' ' + esc(UNITS[u][1]) + ' · ' + DATA[u].length + ' questions</span></button>';
+  });
+  h += '<div class="card"><a class="btn alt" href="fresh-mock.html">🆕 未见过的模拟测验<span class="en">Unseen mock test</span></a></div>';
+  app.innerHTML = h;
+  app.querySelectorAll('[data-unit]').forEach(function(b){ b.onclick = function(){ start(+b.getAttribute('data-unit')); }; });
+}
+function start(u){ S = { unit: u, list: DATA[u], i: 0, score: 0, tries: 0 }; show(); }
+function show(){
+  if (S.i >= S.list.length) return end();
+  var q = S.list[S.i]; S.tries = 0;
+  var h = '<div class="card" data-qid="' + esc(q[0]) + '"><p class="note">单元 ' + S.unit + ' · 第 ' + (S.i+1) + ' / ' + S.list.length + ' 题<span class="en">Unit ' + S.unit + ' · Question ' + (S.i+1) + ' of ' + S.list.length + '</span></p>' +
+    '<div class="ctx">' + esc(q[8]) + '<span class="en">' + esc(q[9]) + '</span></div>' +
+    '<div class="q">' + esc(q[1]) + '<span class="en">' + esc(q[2]) + '</span></div>';
+  var ks = q[5].map(function(_, k){ return k; });
+  ks.forEach(function(k){ var o = q[5][k]; h += '<button type="button" class="opt" data-k="' + k + '"><b>' + 'ABCD'[k] + '</b> ' + esc(o[0]) + '<span class="en">' + esc(o[1]) + '</span></button>'; });
+  h += '<div id="fb"></div><div id="act" style="text-align:right;margin-top:10px"></div></div>';
+  app.innerHTML = h;
+  app.querySelectorAll('.opt').forEach(function(b){ b.onclick = function(){ answer(+b.getAttribute('data-k'), b); }; });
+  window.scrollTo(0, 0);
+}
+function answer(k, btn){
+  var q = S.list[S.i], ok = k === q[6];
+  S.tries++;
+  var first = S.tries === 1;
+  if (first && ok) S.score++;
+  try { if (window.KS && KS.readyLog) KS.readyLog(q[0], ok, 'new:fresh-u' + S.unit, 'fresh', first, S.unit); } catch(e){}
+  var fb = document.getElementById('fb'), act = document.getElementById('act');
+  var last = S.i + 1 >= S.list.length, nextLbl = last ? '看结果 See result ➜' : '下一题 Next ➜';
+  var expl = '<div>' + esc(q[3]) + '<span class="en">' + esc(q[4]) + '</span></div><div class="note">来源 Source: ' + esc(q[7]) + '</div>';
+  if (ok){
+    app.querySelectorAll('.opt').forEach(function(x){ x.disabled = true; if (+x.getAttribute('data-k') === q[6]) x.classList.add('right'); });
+    fb.className = 'fb ok';
+    fb.innerHTML = '<b>✔ 答对了！</b><span class="en"><b>Correct!</b></span>' + expl;
+    act.innerHTML = '<button type="button" class="btn" id="next">' + nextLbl + '</button>';
+  } else {
+    btn.classList.add('wrong'); btn.disabled = true;
+    fb.className = 'fb no';
+    fb.innerHTML = '<b>↻ 差一点，再试一次！</b><span class="en"><b>Almost! Try again.</b></span><div class="note">不会扣星星。 No stars are taken away.</div>';
+    act.innerHTML = '<button type="button" class="btn" id="retry">↻ 再试一次<span class="en">Try again</span></button> <button type="button" class="btn alt" id="skip">' + nextLbl + '</button>';
+    document.getElementById('retry').onclick = function(){
+      app.querySelectorAll('.opt').forEach(function(x){ if (!x.classList.contains('wrong')) x.disabled = false; });
+      fb.className = ''; fb.innerHTML = ''; act.innerHTML = '';
+    };
+  }
+  var nx = document.getElementById('next') || document.getElementById('skip');
+  if (nx) nx.onclick = function(){ S.i++; show(); };
+}
+function end(){
+  var n = S.list.length;
+  app.innerHTML = '<div class="card" id="done"><div style="font-size:40px">🌟</div><div style="font-size:22px">第一次就答对 ' + S.score + ' / ' + n + ' 题</div><span class="en">Right on the first try: ' + S.score + ' / ' + n + '</span><p>每一次尝试都是进步！<span class="en">Every try is progress!</span></p><button type="button" class="btn" id="back">回到选单<span class="en">Back</span></button></div>';
+  document.getElementById('back').onclick = menu;
+}
+menu();
+})();
+</script></body></html>
