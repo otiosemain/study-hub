@@ -963,4 +963,31 @@ window.__vwl['u3']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get 
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
 })();
 </script>
+<script id="ks-ready-lchk">
+/* Readiness (Math): log Learn-tab check answers (additive ks:math:ready only, through KS.readyLog).
+   Does not change the existing check handler, the -lchk key (saved by position) or any lesson text. */
+(function(){
+'use strict';
+  var UNIT = 3;
+  function fnv(str){ var h = 0x811c9dc5; for (var i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); }
+  function qtext(q){ var t = q.querySelector('.lqt'); return (t ? t.textContent : q.textContent).replace(/\s+/g, ' ').trim(); }
+  function init(){
+    var qs = [].slice.call(document.querySelectorAll('.lq[data-a]'));
+    qs.forEach(function(q, i){
+      var id = 'lq' + UNIT + '-' + i + '-' + fnv(qtext(q));
+      q.setAttribute('data-rid', id);
+      [].slice.call(q.querySelectorAll('.lo')).forEach(function(b){
+        b.addEventListener('click', function(){
+          try{
+            if(!window.KS || !KS.readyLog) return;
+            var n = (q.__ksTries = (q.__ksTries || 0) + 1);
+            KS.readyLog(id, +b.dataset.k === +q.dataset.a, 'lchk:U' + UNIT, 'learn', n === 1, UNIT);
+          }catch(e){}
+        });
+      });
+    });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
 </body></html>

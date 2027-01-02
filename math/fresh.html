@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🆕 新题目练习 · New question practice</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+body{font-family:system-ui,"Noto Sans SC","PingFang SC",sans-serif;margin:0;background:var(--color-bg,#f6f8fb);color:var(--color-ink,#25303b);line-height:1.55}
+header{background:#1f5fa8;color:#fff;padding:14px 16px}header a{color:#fff}header h1{margin:6px 0 0;font-size:24px}
+main{max-width:780px;margin:0 auto;padding:14px}
+.en{display:block;color:#3f5f80;font-size:14px;font-weight:400}
+header .en{color:#e5e7eb}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:14px;padding:14px;margin:12px 0}
+.unitbtn{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:16px;cursor:pointer;min-height:48px}
+.btn{padding:10px 16px;border-radius:12px;border:0;background:#1f5fa8;color:#fff;font:inherit;font-size:16px;cursor:pointer;min-height:48px}
+.btn.alt{background:#e8eef6;color:#1f2a37}
+.btn *{color:inherit}
+.q{font-size:18px;font-weight:600}
+.note{font-size:13px;color:#4a5563}
+.ansrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.ansrow input{font:inherit;font-size:18px;padding:10px;border:2px solid #cfd8e0;border-radius:10px;min-width:0;width:min(260px,100%);min-height:48px}
+.ansrow input.right{border-color:#2e9e5b;background:#e8f7ee}.ansrow input.wrong{border-color:#c98a1b;background:#fff6e5}
+.fb{margin-top:10px;padding:10px;border-radius:10px}.fb.ok{background:#e8f7ee}.fb.no{background:#fff6e5}
+.act{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:10px}
+.ctx{background:#f1f6fc;border-radius:10px;padding:10px;margin-bottom:8px}
+.sec{margin-top:18px}
+.mk{font-size:13px;color:#4a5563}
+table.pace{border-collapse:collapse;font-size:14px}table.pace td,table.pace th{border:1px solid #cfd8e0;padding:4px 8px}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+
+*{box-sizing:border-box}
+main,.card{min-width:0;overflow-wrap:break-word}
+.stim{margin:12px 0;max-width:100%}
+figure.stim{padding:8px;background:#fff;border:1px solid #e4e9ef;border-radius:10px;text-align:center}
+.stim svg{display:block;width:100%;max-width:380px;height:auto;margin:0 auto}
+figcaption{font-size:14px;color:#25303b;margin-top:6px}
+table.dt{width:100%;border-collapse:collapse;font-size:16px;table-layout:auto}
+table.dt td,table.dt th{border:1px solid #c5d1de;padding:6px 8px;text-align:center;vertical-align:top}
+table.dt th{background:#edf3fa}
+table.dt .en{font-size:12px;line-height:1.3;font-weight:400}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;text-align:left;margin:8px auto;max-width:360px}
+.legend>div{display:flex;gap:7px;align-items:center}
+.legend i{display:inline-block;width:14px;height:14px;flex:0 0 14px;border:1px solid #8b98a5;border-radius:2px}
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.85em;margin:0 2px}
+.frac>span:first-child{border-bottom:1px solid currentColor;padding:0 3px}
+.frac>span:last-child{padding:0 3px}
+.mixed{white-space:nowrap}
+.ansrow label{max-width:100%}
+.mock-simple .ansrow > label:has(+ input.ai){flex:0 1 auto}
+.simple-answer{display:flex;width:100%;flex-wrap:wrap;gap:8px;align-items:center}
+#chk{flex:0 0 auto}
+input.ai,input#ans{max-width:100%}
+.choices{display:flex;gap:8px;margin:8px 0 12px}
+.choices label{flex:1;display:flex;align-items:center;gap:8px;min-width:0;min-height:48px;padding:8px;border:2px solid #cfd8e0;border-radius:10px;cursor:pointer}
+.choices label:has(input:checked){border-color:#1f5fa8;background:#eaf2fc}
+.choices input{width:20px;height:20px;flex:0 0 20px;margin:0}
+.step{font-weight:600;margin-top:12px}
+
+.progress-note{background:#f6f8fb;padding:8px;margin:0;border-bottom:1px solid #dde3ea}
+.next-open{width:100%;margin:10px 0}
+@media(max-width:400px){
+ main{padding:10px}.card{padding:11px}.q{font-size:17px}
+ table.dt{font-size:14px}table.dt td,table.dt th{padding:5px 3px}
+ table.dt .en{font-size:11px}
+}
+</style>
+</head>
+<body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script>
+<header><a href="./">⬅ 数学首页 Math home</a><h1>🆕 新题目练习<small class="en">New question practice · typed answers</small></h1></header>
+<main><div id="app"></div></main>
+<script type="application/json" id="fresh-data">{"1": [["nfresh01a", "数列 96、113、130、147、…… 中，每相邻两个数的差都相同。这个数列的第 7 个数是多少？", "In the number pattern 96, 113, 130, 147, …, the difference between each pair of neighbouring numbers is the same. What is the 7th number in this pattern?", "每次增加：113 − 96 = 17。从第 1 个数到第 7 个数要增加 6 次：96 + 6 × 17 = 96 + 102 = 198。", "The pattern increases by 113 − 96 = 17 each time. From the 1st number to the 7th number, add 17 a total of 6 times: 96 + 6 × 17 = 96 + 102 = 198.", "198", "S4 p.13-15"], ["nfresh01b", "找出 40 和 50 之间所有质数的总和。", "Find the sum of all the prime numbers between 40 and 50.", "40 和 50 之间的质数是 41、43 和 47。总和：41 + 43 + 47 = 131。", "The prime numbers between 40 and 50 are 41, 43 and 47. Sum: 41 + 43 + 47 = 131.", "131", "S4 p.8-9"], ["nfresh01c", "找出未知数 p 的值：8 × p + 365 = 941", "Find the value of the unknown p: 8 × p + 365 = 941", "8 × p = 941 − 365 = 576；p = 576 ÷ 8 = 72。", "8 × p = 941 − 365 = 576; p = 576 ÷ 8 = 72.", "72", "S4 p.34-36"]], "2": [["nfresh02a", "一袋面粉有 [[5/6]] kg。小华用了这袋面粉的 [[3/4]] 来做饼干。小华用了多少 kg 的面粉？", "A bag contains [[5/6]] kg of flour. Xiao Hua uses [[3/4]] of the flour to make biscuits. How many kg of flour does Xiao Hua use?", "[[5/6]] × [[3/4]] = [[15/24]] = [[5/8]] kg。", "[[5/6]] × [[3/4]] = [[15/24]] = [[5/8]] kg.", "5/8", "S4 p.53-55"], ["nfresh02b", "计算：21.6 ÷ 8 + 1.375", "Calculate: 21.6 ÷ 8 + 1.375", "先算除法：21.6 ÷ 8 = 2.7。再算加法：2.700 + 1.375 = 4.075。", "Divide first: 21.6 ÷ 8 = 2.7. Then add: 2.700 + 1.375 = 4.075.", "4.075", "S4 p.69-78"], ["nfresh02c", "一个水族箱里有 64 条鱼，其中 40 条是小丑鱼。小丑鱼占全部鱼的百分比是多少？", "There are 64 fish in an aquarium. Of these, 40 are clownfish. What percentage of all the fish are clownfish?", "40 ÷ 64 × 100% = 0.625 × 100% = 62.5%。", "40 ÷ 64 × 100% = 0.625 × 100% = 62.5%.", "62.5%", "S4 p.66-68"]], "3": [["nfresh03a", "下表显示一台收音机的两种付款方式。分期付款比现金价多付多少钱？", "The table shows two ways to pay for a radio. How much more does the radio cost when paid for in instalments than at the cash price?", "分期付款：RM80 + 6 × RM34.50 = RM80 + RM207 = RM287。相差：RM287 − RM268 = RM19。", "Instalments: RM80 + 6 × RM34.50 = RM80 + RM207 = RM287. Difference: RM287 − RM268 = RM19.", "RM19", "S4 p.104"], ["nfresh03b", "计算：RM486.00 − (RM72.40 + RM53.60) × 3", "Calculate: RM486.00 − (RM72.40 + RM53.60) × 3", "先算括号：RM72.40 + RM53.60 = RM126.00。再算乘法：RM126.00 × 3 = RM378.00。最后相减：RM486.00 − RM378.00 = RM108.00。", "First work inside the brackets: RM72.40 + RM53.60 = RM126.00. Then multiply: RM126.00 × 3 = RM378.00. Finally subtract: RM486.00 − RM378.00 = RM108.00.", "RM108", "S4 p.92-100"], ["nfresh03c", "把 RM2 400 存入银行，年利率 5%，以单利计算。3 年后，本金和利息一共是多少？", "RM2 400 is deposited in a bank at 5% interest per year, calculated as simple interest. After 3 years, what is the total of the principal and the interest?", "每年利息：RM2 400 × 5% = RM120。3 年利息：RM120 × 3 = RM360。本金和利息：RM2 400 + RM360 = RM2 760。", "Interest per year: RM2 400 × 5% = RM120. Interest for 3 years: RM120 × 3 = RM360. Principal and interest: RM2 400 + RM360 = RM2 760.", "RM2760", "S4 p.102"]], "4": [["nfresh04a", "4 世纪 6 年代 + 35 年 = ______ 年", "4 centuries 6 decades + 35 years = ______ years", "4 世纪 = 400 年；6 年代 = 60 年。400 + 60 + 35 = 495 年。", "4 centuries = 400 years; 6 decades = 60 years. 400 + 60 + 35 = 495 years.", "495", "S4 p.120"], ["nfresh04b", "一列火车在 1326 时出发，行驶了 3 小时 48 分钟。以 24 小时制写出火车到达的时刻。（例如：0815 时或 08:15）", "A train leaves at 1326 and travels for 3 hours 48 minutes. Write the time the train arrives using the 24-hour clock. (For example: 0815 or 08:15)", "13:26 + 3 小时 = 16:26；16:26 + 48 分钟 = 17:14，即 1714 时。", "13:26 + 3 hours = 16:26; 16:26 + 48 minutes = 17:14, which is 1714.", "17:14", "S4 p.137"], ["nfresh04c", "一个社区展览馆星期一开放了 6 小时 50 分钟，星期二和星期三每天开放 7 小时 35 分钟。这三天展览馆一共开放了多少小时？", "A community exhibition hall is open for 6 hours 50 minutes on Monday, and for 7 hours 35 minutes a day on Tuesday and Wednesday. How many hours is the hall open altogether over the three days?", "星期一：6 × 60 + 50 = 410 分钟。星期二和星期三：2 × (7 × 60 + 35) = 2 × 455 = 910 分钟。一共：410 + 910 = 1 320 分钟。1 320 ÷ 60 = 22 小时。", "Monday: 6 × 60 + 50 = 410 minutes. Tuesday and Wednesday: 2 × (7 × 60 + 35) = 2 × 455 = 910 minutes. Altogether: 410 + 910 = 1 320 minutes. 1 320 ÷ 60 = 22 hours.", "22", "S4 p.122-134"]], "5": [["nfresh05a", "计算：4 kg 60 g + 2.8 kg − 950 g = ______ kg", "Calculate: 4 kg 60 g + 2.8 kg − 950 g = ______ kg", "4 kg 60 g = 4.06 kg；950 g = 0.95 kg。4.06 + 2.80 − 0.95 = 6.86 − 0.95 = 5.91 kg。", "4 kg 60 g = 4.06 kg; 950 g = 0.95 kg. 4.06 + 2.80 − 0.95 = 6.86 − 0.95 = 5.91 kg.", "5.91", "S4 p.158-167"], ["nfresh05b", "一个水壶里原有一些水。倒出 1.35 ℓ 后，又倒入 780 ml，现在水壶里有 3.2 ℓ 的水。水壶原来有多少 ml 的水？", "A kettle contains some water. After 1.35 ℓ is poured out and 780 ml is poured in, the kettle contains 3.2 ℓ of water. How many ml of water were in the kettle at first?", "换成 ml：1.35 ℓ = 1 350 ml，3.2 ℓ = 3 200 ml。倒入 780 ml 之前：3 200 − 780 = 2 420 ml。原来：2 420 + 1 350 = 3 770 ml。", "Convert to ml: 1.35 ℓ = 1 350 ml and 3.2 ℓ = 3 200 ml. Before adding 780 ml: 3 200 − 780 = 2 420 ml. At first: 2 420 + 1 350 = 3 770 ml.", "3770", "S4 p.179"], ["nfresh05c", "一条路线由 3 段各长 1.25 km 的路和另 1 段长 650 m 的路组成。整条路线长多少 m？", "A route consists of 3 sections that are each 1.25 km long and another section that is 650 m long. How many m long is the whole route?", "1.25 km = 1 250 m。3 × 1 250 = 3 750 m；3 750 + 650 = 4 400 m。", "1.25 km = 1 250 m. 3 × 1 250 = 3 750 m; 3 750 + 650 = 4 400 m.", "4400", "S4 p.150-151"]], "6": [["nfresh06a", "下图显示一个周长为 86.4 cm 的正八边形。它的每条边长多少 cm？", "The picture shows a regular octagon with a perimeter of 86.4 cm. How many cm long is each side?", "正八边形有 8 条一样长的边：86.4 ÷ 8 = 10.8 cm。", "A regular octagon has 8 equal sides: 86.4 ÷ 8 = 10.8 cm.", "10.8", "S4 p.194-195"], ["nfresh06b", "下图显示一个长方体。计算这个长方体的高 h，以 cm 为单位。", "The picture shows a cuboid. Calculate the height h of the cuboid, in cm.", "底面积：15 × 7 = 105 cm²。高：630 ÷ 105 = 6 cm。", "Base area: 15 × 7 = 105 cm². Height: 630 ÷ 105 = 6 cm.", "6", "S4 p.199-201"], ["nfresh06c", "下图显示一个综合图形。以 cm² 为单位，计算这个综合图形的面积。", "The picture shows a composite shape. In cm², calculate the area of this composite shape.", "长方形：11 × 7 = 77 cm²。三角形：11 × 6 ÷ 2 = 33 cm²。总面积：77 + 33 = 110 cm²。", "Rectangle: 11 × 7 = 77 cm². Triangle: 11 × 6 ÷ 2 = 33 cm². Total area: 77 + 33 = 110 cm².", "110", "S4 p.196-197"]], "7": [["nfresh07a", "下图显示点 K。从点 K 向左移动 3 个单位，再向上移动 4 个单位，到达点 M。写出点 M 的坐标。", "The picture shows point K. Move 3 units to the left from K, then 4 units upwards, to reach point M. Write the coordinates of point M.", "点 K 是 (8, 2)。x 坐标：8 − 3 = 5；y 坐标：2 + 4 = 6。点 M 是 (5, 6)。", "Point K is (8, 2). x-coordinate: 8 − 3 = 5; y-coordinate: 2 + 4 = 6. Point M is (5, 6).", "(5, 6)", "S4 p.214-215"], ["nfresh07b", "下表显示一个花篮里的全部花朵。写出向日葵的数量与全部花朵的数量的比，并化成最简比。", "The table shows all the flowers in a basket. Write the ratio of the number of sunflowers to the total number of flowers in its simplest form.", "全部花朵：14 + 21 + 7 = 42 朵。向日葵与全部花朵的比：21 : 42 = 1 : 2。", "Total flowers: 14 + 21 + 7 = 42. Sunflowers to total flowers: 21 : 42 = 1 : 2.", "1 : 2", "S4 p.216-218"], ["nfresh07c", "做 4 个蛋糕需要 350 g 面粉。照这样计算，1 400 g 面粉可以做多少个蛋糕？", "Making 4 cakes requires 350 g of flour. At the same rate, how many cakes can be made with 1 400 g of flour?", "1 400 ÷ 350 = 4，所以可以做 4 × 4 = 16 个蛋糕。", "1 400 ÷ 350 = 4, so 4 × 4 = 16 cakes can be made.", "16", "S4 p.219-221"]], "8": [["nfresh08a", "下表显示六个数据。X 是其中最大的数据，这组数据的极差是 37。找出 X 的值。", "The table shows six values. X is the largest value, and the range of this set of data is 37. Find the value of X.", "最小的数据是 18。极差 = 最大的数据 − 最小的数据，所以 X = 18 + 37 = 55。", "The smallest value is 18. Range = largest value − smallest value, so X = 18 + 37 = 55.", "55", "S4 p.237"], ["nfresh08b", "下表显示小美八天内每天折的纸鹤数量。这组数据的众数加上极差等于多少？", "The table shows the number of origami cranes Mei made each day over eight days. What is the mode of this set of data plus its range?", "21 出现了 3 次，次数最多，所以众数是 21。极差：23 − 16 = 7。众数 + 极差：21 + 7 = 28。", "21 appears 3 times, more often than any other value, so the mode is 21. Range: 23 − 16 = 7. Mode + range: 21 + 7 = 28.", "28", "S4 p.234-237"], ["nfresh08c", "四个数据的平均数是 34.5。加入第五个数据 52 后，五个数据的平均数是多少？", "The mean of four values is 34.5. After a fifth value, 52, is added, what is the mean of the five values?", "原来四个数据的总和：34.5 × 4 = 138。五个数据的总和：138 + 52 = 190。平均数：190 ÷ 5 = 38。", "Sum of the original four values: 34.5 × 4 = 138. Sum of five values: 138 + 52 = 190. Mean: 190 ÷ 5 = 38.", "38", "S4 p.240"]]}</script>
+<script type="application/json" id="fresh-extra">{"nfresh01a": {"units": []}, "nfresh01b": {"units": []}, "nfresh01c": {"units": []}, "nfresh02a": {"units": ["kg"]}, "nfresh02b": {"units": []}, "nfresh02c": {"units": []}, "nfresh03a": {"units": ["RM"], "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e付款方式\u003cspan class=\"en\"\u003ePayment method\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e价格\u003cspan class=\"en\"\u003ePrice\u003c/span\u003e\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e现金价\u003cspan class=\"en\"\u003eCash price\u003c/span\u003e\u003c/td\u003e\u003ctd\u003eRM268\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e分期付款\u003cspan class=\"en\"\u003eInstalments\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e先付 RM80，之后 6 个月每月付 RM34.50\u003cspan class=\"en\"\u003eRM80 first, then RM34.50 a month for 6 months\u003c/span\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nfresh03b": {"units": ["RM"]}, "nfresh03c": {"units": ["RM"]}, "nfresh04a": {"units": ["years"]}, "nfresh04b": {"units": []}, "nfresh04c": {"units": ["hours"]}, "nfresh05a": {"units": ["kg"]}, "nfresh05b": {"units": ["ml"]}, "nfresh05c": {"units": ["m"]}, "nfresh06a": {"units": ["cm"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 187\" role=\"img\" aria-label=\"正八边形 Regular octagon\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003cpolygon points=\"189.8,20.9 232.1,63.2 232.1,122.8 189.8,165.1 130.2,165.1 87.9,122.8 87.9,63.2 130.2,20.9\" fill=\"#e2efff\" stroke=\"#315b85\" stroke-width=\"2.5\"/\u003e\u003ctext x=\"160.0\" y=\"89.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e正八边形\u003c/text\u003e\u003ctext x=\"160.0\" y=\"111.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e周长 86.4 cm\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e正八边形的 8 条边一样长。\u003cspan class=\"en\"\u003eAll 8 sides of the regular octagon are equal.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nfresh06b": {"units": ["cm"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 210\" role=\"img\" aria-label=\"长方体 Cuboid\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003cpolygon points=\"65.0,175.0 245.0,175.0 245.0,103.0 65.0,103.0\" fill=\"#c7def2\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"245.0,175.0 291.2,139.7 291.2,67.7 245.0,103.0\" fill=\"#a9cbea\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"65.0,103.0 245.0,103.0 291.2,67.7 111.2,67.7\" fill=\"#e8f1fb\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003ctext x=\"155.0\" y=\"198.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e15 cm\u003c/text\u003e\u003ctext x=\"278.1\" y=\"175.4\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e7 cm\u003c/text\u003e\u003ctext x=\"58.0\" y=\"144.0\" text-anchor=\"end\" font-size=\"17\" fill=\"#25303b\" font-weight=\"600\"\u003eh\u003c/text\u003e\u003ctext x=\"155.0\" y=\"144.0\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e630 cm³\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e长方体的体积是 630 cm³，高是 h。\u003cspan class=\"en\"\u003eThe volume of the cuboid is 630 cm³. Its height is h.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nfresh06c": {"units": ["cm2"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 267\" role=\"img\" aria-label=\"综合图形 Composite shape\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003crect x=\"65\" y=\"121\" width=\"176\" height=\"112\" fill=\"#c7def2\" stroke=\"#315b85\" stroke-width=\"2.5\"/\u003e\u003cpolygon points=\"65,121 153.0,25 241,121\" fill=\"#ffe8b3\" stroke=\"#8b6520\" stroke-width=\"2.5\"/\u003e\u003cline x1=\"153.0\" y1=\"25\" x2=\"153.0\" y2=\"121\" stroke=\"#8b6520\" stroke-dasharray=\"5 4\"/\u003e\u003cpath d=\"M153.0,112 h9 v9\" fill=\"none\" stroke=\"#8b6520\"/\u003e\u003ctext x=\"161.0\" y=\"81.0\" text-anchor=\"start\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e6 cm\u003c/text\u003e\u003ctext x=\"153.0\" y=\"255.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e11 cm\u003c/text\u003e\u003ctext x=\"250.0\" y=\"182.0\" text-anchor=\"start\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e7 cm\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e综合图形由一个三角形和一个长方形组成，两部分没有重叠。\u003cspan class=\"en\"\u003eThe shape consists of a triangle and a rectangle, with no overlap.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nfresh07a": {"units": [], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 322\" role=\"img\" aria-label=\"笛卡尔平面 Cartesian plane\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003crect x=\"32\" y=\"22\" width=\"264\" height=\"264\" fill=\"#fff\"/\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"32\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"32.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e0\u003c/text\u003e\u003cline x1=\"54\" y1=\"286\" x2=\"54\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"54.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e1\u003c/text\u003e\u003cline x1=\"76\" y1=\"286\" x2=\"76\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"76.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e2\u003c/text\u003e\u003cline x1=\"98\" y1=\"286\" x2=\"98\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"98.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e3\u003c/text\u003e\u003cline x1=\"120\" y1=\"286\" x2=\"120\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"120.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e4\u003c/text\u003e\u003cline x1=\"142\" y1=\"286\" x2=\"142\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"142.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e5\u003c/text\u003e\u003cline x1=\"164\" y1=\"286\" x2=\"164\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"164.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e6\u003c/text\u003e\u003cline x1=\"186\" y1=\"286\" x2=\"186\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"186.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e7\u003c/text\u003e\u003cline x1=\"208\" y1=\"286\" x2=\"208\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"208.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e8\u003c/text\u003e\u003cline x1=\"230\" y1=\"286\" x2=\"230\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"230.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e9\u003c/text\u003e\u003cline x1=\"252\" y1=\"286\" x2=\"252\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"252.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e10\u003c/text\u003e\u003cline x1=\"274\" y1=\"286\" x2=\"274\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"274.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e11\u003c/text\u003e\u003cline x1=\"296\" y1=\"286\" x2=\"296\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"296.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e12\u003c/text\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"296\" y2=\"286\" stroke=\"#d5deE8\"/\u003e\u003cline x1=\"32\" y1=\"264\" x2=\"296\" y2=\"264\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"268.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e1\u003c/text\u003e\u003cline x1=\"32\" y1=\"242\" x2=\"296\" y2=\"242\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"246.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e2\u003c/text\u003e\u003cline x1=\"32\" y1=\"220\" x2=\"296\" y2=\"220\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"224.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e3\u003c/text\u003e\u003cline x1=\"32\" y1=\"198\" x2=\"296\" y2=\"198\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"202.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e4\u003c/text\u003e\u003cline x1=\"32\" y1=\"176\" x2=\"296\" y2=\"176\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"180.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e5\u003c/text\u003e\u003cline x1=\"32\" y1=\"154\" x2=\"296\" y2=\"154\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"158.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e6\u003c/text\u003e\u003cline x1=\"32\" y1=\"132\" x2=\"296\" y2=\"132\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"136.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e7\u003c/text\u003e\u003cline x1=\"32\" y1=\"110\" x2=\"296\" y2=\"110\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"114.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e8\u003c/text\u003e\u003cline x1=\"32\" y1=\"88\" x2=\"296\" y2=\"88\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"92.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e9\u003c/text\u003e\u003cline x1=\"32\" y1=\"66\" x2=\"296\" y2=\"66\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"70.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e10\u003c/text\u003e\u003cline x1=\"32\" y1=\"44\" x2=\"296\" y2=\"44\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"48.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e11\u003c/text\u003e\u003cline x1=\"32\" y1=\"22\" x2=\"296\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"26.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e12\u003c/text\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"306\" y2=\"286\" stroke=\"#25303b\" stroke-width=\"1.6\"/\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"32\" y2=\"10\" stroke=\"#25303b\" stroke-width=\"1.6\"/\u003e\u003ctext x=\"306.0\" y=\"279.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#25303b\" font-weight=\"600\"\u003ex\u003c/text\u003e\u003ctext x=\"20.0\" y=\"16.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#25303b\" font-weight=\"600\"\u003ey\u003c/text\u003e\u003ccircle cx=\"208\" cy=\"242\" r=\"4.5\" fill=\"#c0392b\"/\u003e\u003ctext x=\"215\" y=\"235\" font-size=\"16\" font-weight=\"700\" fill=\"#c0392b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\"\u003eK\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e点 K 原来的位置\u003cspan class=\"en\"\u003eOriginal position of point K\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nfresh07b": {"units": [], "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e花\u003cspan class=\"en\"\u003eFlowers\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e数量（朵）\u003cspan class=\"en\"\u003eNumber\u003c/span\u003e\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e红玫瑰\u003cspan class=\"en\"\u003eRed roses\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e14\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e向日葵\u003cspan class=\"en\"\u003eSunflowers\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e21\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e百合\u003cspan class=\"en\"\u003eLilies\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e7\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nfresh07c": {"units": ["items", "cakes"]}, "nfresh08a": {"units": [], "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e数据\u003cspan class=\"en\"\u003eData\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e1\u003c/th\u003e\u003cth scope=\"col\"\u003e2\u003c/th\u003e\u003cth scope=\"col\"\u003e3\u003c/th\u003e\u003cth scope=\"col\"\u003e4\u003c/th\u003e\u003cth scope=\"col\"\u003e5\u003c/th\u003e\u003cth scope=\"col\"\u003e6\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e数值\u003cspan class=\"en\"\u003eValue\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e24\u003c/td\u003e\u003ctd\u003e31\u003c/td\u003e\u003ctd\u003e18\u003c/td\u003e\u003ctd\u003e29\u003c/td\u003e\u003ctd\u003e35\u003c/td\u003e\u003ctd\u003eX\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nfresh08b": {"units": [], "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e天\u003cspan class=\"en\"\u003eDay\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e1\u003c/th\u003e\u003cth scope=\"col\"\u003e2\u003c/th\u003e\u003cth scope=\"col\"\u003e3\u003c/th\u003e\u003cth scope=\"col\"\u003e4\u003c/th\u003e\u003cth scope=\"col\"\u003e5\u003c/th\u003e\u003cth scope=\"col\"\u003e6\u003c/th\u003e\u003cth scope=\"col\"\u003e7\u003c/th\u003e\u003cth scope=\"col\"\u003e8\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e折纸数量\u003cspan class=\"en\"\u003eOrigami\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e16\u003c/td\u003e\u003ctd\u003e21\u003c/td\u003e\u003ctd\u003e19\u003c/td\u003e\u003ctd\u003e21\u003c/td\u003e\u003ctd\u003e23\u003c/td\u003e\u003ctd\u003e16\u003c/td\u003e\u003ctd\u003e21\u003c/td\u003e\u003ctd\u003e19\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nfresh08c": {"units": []}}</script>
+<script>
+(function(){
+'use strict';
+var EXTRA = JSON.parse(document.getElementById('fresh-extra').textContent);
+var DATA = JSON.parse(document.getElementById('fresh-data').textContent);
+var UNITS = {1:['整数与运算','Whole Numbers and Operations'],2:['分数、小数与百分比','Fractions, Decimals and Percentages'],3:['钱币','Money'],4:['时间与时刻','Time'],5:['度量衡','Measurement'],6:['空间','Space'],7:['坐标、比与比例','Coordinates, Ratio and Proportion'],8:['数据处理','Data Handling']};
+window.KS_READY_NEW = window.KS_READY_NEW || {};
+Object.keys(DATA).forEach(function(u){ DATA[u].forEach(function(q){ window.KS_READY_NEW[q[0]] = 1; }); });
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+function baseNorm(s){
+  return String(s == null ? '' : s).trim()
+    .replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248);})
+    .replace(/．/g,'.').replace(/／/g,'/').replace(/，/g,',').replace(/：/g,':')
+    .replace(/（/g,'(').replace(/）/g,')').replace(/％/g,'%').trim();
+}
+var UNIT_NAMES = {
+ RM:['rm','令吉'],
+ min:['分钟','分','min','mins','minute','minutes'],
+ hours:['小时','h','hr','hrs','hour','hours'],
+ years:['年','year','years'],
+ m:['m','米','公尺'],cm:['cm','厘米','公分'],km:['km','公里'],mm:['mm','毫米'],
+ kg:['kg','公斤'],g:['g','克'],
+ ml:['ml','mℓ','毫升'],litre:['l','ℓ','升'],
+ cm2:['cm²','cm2','cm^2','平方厘米'],m2:['m²','m2','m^2','平方米'],
+ cm3:['cm³','cm3','cm^3','立方厘米'],m3:['m³','m3','m^3','立方米'],
+ units:['个单位','单位','unit','units'],
+ people:['人','名','位','people','visitors','volunteers'],
+ items:['个','件','items','item'],cakes:['个蛋糕','蛋糕','cakes','cake'],
+ jars:['瓶','jars','jar'],packets:['包','packets','packet'],
+ percent:['%']
+};
+function numeric(s){
+  s=s.trim();
+  var m=s.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+  if(m) return +m[3] ? (+m[1])+(+m[2])/(+m[3]) : NaN;
+  if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) s=s.replace(/,/g,'');
+  s=s.replace(/\s+/g,'');
+  m=s.match(/^(-?\d+)\/(\d+)$/);
+  if(m) return +m[2] ? (+m[1])/(+m[2]) : NaN;
+  if(/^-?(?:\d+(?:\.\d+)?|\.\d+)$/.test(s)) return Number(s);
+  return NaN;
+}
+function checkAns(given,want,id){
+  var g=baseNorm(given),w=baseNorm(want);
+  if(!g) return false;
+  var m;
+  if(w.charAt(0)==='('){
+    var coord=/^(?:\(\s*(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)\s*\)|(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?))$/;
+    var a=g.match(coord),b=w.match(coord);
+    if(!a||!b) return false;
+    return Number(a[1]||a[3])===Number(b[1]||b[3]) && Number(a[2]||a[4])===Number(b[2]||b[4]);
+  }
+  if(w.indexOf(' : ' )>=0){
+    var rp=/^(\d+)\s*:\s*(\d+)$/;
+    a=g.match(rp);b=w.match(rp);
+    return !!(a&&b&&Number(a[1])===Number(b[1])&&Number(a[2])===Number(b[2]));
+  }
+  if(/^\d{2}:\d{2}$/.test(w)){
+    g=g.replace(/\s*时$/,'').trim();
+    m=g.match(/^(\d{2}):(\d{2})$/)||g.match(/^(\d{2})(\d{2})$/);
+    return !!(m&&m[1]+':'+m[2]===w);
+  }
+  var units=((EXTRA[id]||{}).units||[]).slice();
+  if(/^RM/i.test(w)&&units.indexOf('RM')<0) units.push('RM');
+  if(w.endsWith('%')) units.push('percent');
+  w=w.replace(/^RM/i,'').replace(/%$/,'');
+  g=g.toLowerCase();
+  var aliases=[];
+  units.forEach(function(u){(UNIT_NAMES[u]||[]).forEach(function(v){aliases.push(v);});});
+  aliases.sort(function(x,y){return y.length-x.length;});
+  if(units.indexOf('RM')>=0 && /^rm/.test(g)) g=g.slice(2).trim();
+  else {
+    for(var i=0;i<aliases.length;i++){
+      if(g.endsWith(aliases[i])){g=g.slice(0,-aliases[i].length).trim();break;}
+    }
+  }
+  var x=numeric(g),y=numeric(w);
+  return Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<1e-9;
+}
+function rich(s){
+  return esc(s).replace(/\[\[(?:(\d+) )?(\d+)\/(\d+)\]\]/g,function(_,whole,n,d){
+    return '<span class="mixed" role="math" aria-label="'+(whole?whole+' ':'')+n+'/'+d+'">'+(whole||'')+
+      '<span class="frac"><span>'+n+'</span><span>'+d+'</span></span></span>';
+  });
+}
+function vis(id){return (EXTRA[id]||{}).vis||'';}
+
+var app = document.getElementById('app'), S = null;
+function menu(){
+  S = null;
+  var h = '<div class="card"><p>每个单元有 3 道以前没有出现过的新题目，用<b>输入答案</b>的方式作答。求最简比时，请写出化简后的比；带分数可写成 1 1/2（中间留一个空格）。第一次作答会被记录为“新题”。答错不会扣星星。<span class="en">Each unit has 3 new questions that have not appeared before. Type your answer. When asked for the simplest ratio, write the simplified ratio. A mixed number can be typed as 1 1/2, with a space between the whole number and the fraction. Your first try is recorded as "new". Wrong answers never take away stars.</span></p></div>';
+  Object.keys(DATA).map(Number).sort(function(a,b){return a-b;}).forEach(function(u){
+    h += '<button class="unitbtn" data-unit="' + u + '">单元 ' + u + ' ' + UNITS[u][0] + ' · ' + DATA[u].length + ' 题<span class="en">Unit ' + u + ' ' + UNITS[u][1] + ' · ' + DATA[u].length + ' questions</span></button>';
+  });
+  app.innerHTML = h;
+  app.querySelectorAll('[data-unit]').forEach(function(b){ b.onclick = function(){ var u = +b.getAttribute('data-unit'); S = { list: DATA[u], unit: u, i: 0, score: 0 }; show(); }; });
+}
+function show(){
+  if (S.i >= S.list.length) return end();
+  var q = S.list[S.i]; S.tries = 0; S.answered = false;
+  app.innerHTML = '<div class="card" data-qid="' + q[0] + '"><p class="note">单元 ' + S.unit + ' · 第 ' + (S.i+1) + ' / ' + S.list.length + ' 题<span class="en">Unit ' + S.unit + ' · Question ' + (S.i+1) + ' of ' + S.list.length + '</span></p>' +
+    '<div class="q">' + rich(q[1]) + '<span class="en">' + rich(q[2]) + '</span></div>' + vis(q[0]) +
+    '<div class="ansrow"><label for="ans" style="width:100%">答案<span class="en">Answer</span></label><input id="ans" style="width:auto;flex:1 1 140px;min-width:0" autocomplete="off" inputmode="text"> <button class="btn" id="chk">检查<span class="en">Check</span></button></div>' +
+    '<div id="fb" role="status" aria-live="polite"></div><div class="act" id="act"></div></div>';
+  var inp = document.getElementById('ans');
+  document.getElementById('chk').onclick = answer;
+  inp.onkeydown = function(e){ if(e.key === 'Enter'){ e.preventDefault(); answer(); } };
+  window.scrollTo(0, 0);
+}
+function answer(){
+  if (!S || S.answered) return;
+  var q = S.list[S.i], inp = document.getElementById('ans');
+  if(!inp.value.trim()){ inp.focus(); return; }
+  var ok = checkAns(inp.value, q[5], q[0]);
+  S.tries++;
+  var first = S.tries === 1;
+  try { if (window.KS && KS.readyLog) KS.readyLog(q[0], ok, 'new:fresh-u' + S.unit, 'fresh', first, S.unit); } catch(e){}
+  var fb = document.getElementById('fb'), act = document.getElementById('act');
+  var last = S.i + 1 >= S.list.length;
+  var nextLbl = last ? '看结果<span class="en">See result</span> ➜' : '下一题<span class="en">Next</span> ➜';
+  if (ok) {
+    S.answered = true;
+    if (first) S.score++;
+    inp.classList.remove('wrong'); inp.classList.add('right'); inp.readOnly = true;
+    document.getElementById('chk').disabled = true;
+    fb.className = 'fb ok';
+    fb.innerHTML = '<b>✔ 答对了！</b> ' + rich(q[3]) + '<span class="en"><b>Correct!</b> ' + rich(q[4]) + '</span><div class="note">来源 Source: ' + esc(q[6]) + '</div>';
+    act.innerHTML = '<button class="btn" id="next">' + nextLbl + '</button>';
+  } else {
+    inp.classList.add('wrong');
+    fb.className = 'fb no';
+    fb.innerHTML = '<b>↻ 差一点，再试一次！</b><span class="en"><b>Almost! Try again.</b></span>';
+    act.innerHTML = '<button class="btn" id="retry">↻ 再试一次<span class="en">Try again</span></button> <button class="btn alt" id="skip">看答案并继续<span class="en">See answer and continue</span></button>';
+    document.getElementById('retry').onclick = function(){ inp.classList.remove('wrong'); inp.value = ''; fb.className=''; fb.innerHTML=''; act.innerHTML=''; inp.focus(); };
+    document.getElementById('skip').onclick = function(){
+      S.answered = true; inp.readOnly = true; document.getElementById('chk').disabled = true;
+      fb.innerHTML = '<b>答案 Answer：' + esc(q[5]) + '</b><div>' + rich(q[3]) + '<span class="en">' + rich(q[4]) + '</span></div><div class="note">来源 Source: ' + esc(q[6]) + '</div>';
+      act.innerHTML = '<button class="btn" id="next">' + nextLbl + '</button>';
+      document.getElementById('next').onclick = function(){ S.i++; show(); };
+    };
+  }
+  var nx = document.getElementById('next');
+  if (nx) nx.onclick = function(){ S.i++; show(); };
+}
+function end(){
+  var n = S.list.length;
+  app.innerHTML = '<div class="card" id="done"><div style="font-size:40px">🌟</div><div style="font-size:22px">第一次就答对 ' + S.score + ' / ' + n + ' 题</div><span class="en">Right on the first try: ' + S.score + ' / ' + n + '</span><p>每一次尝试都是进步！<span class="en">Every try is progress!</span></p><button class="btn" id="back">回到选单<span class="en">Back</span></button></div>';
+  document.getElementById('back').onclick = menu;
+}
+menu();
+})();
+</script>
+</body></html>

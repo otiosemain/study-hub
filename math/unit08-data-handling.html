@@ -298,7 +298,31 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
 @media (max-width:440px){.vwl{padding:8px 4px;margin-left:-12px;margin-right:-12px}.vwl .vwl-misc{grid-template-columns:1fr}.vwl .vwl-legend,.vwl .vwl-cap,.vwl .vwl-misc,.vwl .vwl-ctl,.vwl .vwl-head,.vwl .vwl-taps,.vwl .vwl-info,.vwl .vwl-chk,.vwl .vwl-say{margin-left:4px;margin-right:4px}.vwl .vwl-dots{gap:6px;flex-wrap:nowrap}.vwl .vwl-dot{width:44px;height:44px;min-width:44px}}
 .vwl .vwl-misc .mw-h,.vwl .vwl-misc .mr-h{font-weight:800}
 .vwl svg text{font-family:inherit}
-</style></head>
+</style><style id="tbfix-style">
+
+figure.tbfix{display:block;box-sizing:border-box;width:100%;max-width:100%;min-width:0;margin:12px 0;padding:12px;border:1px solid #b9cbd9;border-left:4px solid #4d8b70;border-radius:10px;background:#fff;color:#25303b;text-align:left;font-weight:400;line-height:1.5;overflow-wrap:anywhere;clear:both}
+figure.tbfix .tb-p{margin:0 0 10px}
+figure.tbfix .tb-p:last-child{margin-bottom:0}
+figure.tbfix .zh,figure.tbfix .en{display:block}
+figure.tbfix .zh{font-size:16px;color:#25303b;font-weight:400}
+figure.tbfix .en{font-size:14px;color:#1a6f8f;font-weight:400}
+figure.tbfix .tb-svg{display:block;width:100%;max-width:460px;height:auto!important;max-height:none!important;margin:8px auto 12px}
+figure.tbfix .dchart svg{display:block;width:100%;height:auto;margin:0 auto}
+figure.tbfix table{box-sizing:border-box;width:100%;max-width:100%;border-collapse:collapse;table-layout:auto;margin:8px 0 auto;background:#fff;font-size:15px}
+figure.tbfix th,figure.tbfix td{box-sizing:border-box;border:1px solid #8a96a3;padding:5px 6px;text-align:center;background:#fff;color:#25303b;overflow-wrap:anywhere}
+figure.tbfix th{background:#eef4ff}
+figure.tbfix figcaption{margin-top:8px;font-size:13px;color:#465565}
+figure.tbfix .tb-frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.3;margin:0 3px;max-width:100%}
+figure.tbfix .tb-frac>span:first-child{border-bottom:1px solid currentColor;padding:0 4px}
+figure.tbfix .tb-blank{display:inline-block;width:58px;height:20px;vertical-align:middle;border-radius:4px;background:#cfe0f5;border-bottom:1px solid #7488a3}
+figure.tbfix .tb-nums{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:18px;margin:8px 0}
+figure.tbfix u{text-underline-offset:4px;text-decoration-thickness:2px}
+figure.tbfix .tbfix-say{display:inline-block;margin:10px 0 0;min-height:44px;padding:6px 12px;border:1px solid #8aa0b0;border-radius:8px;background:#f6faf8;color:#25303b;font:inherit;font-size:14px;cursor:pointer;max-width:100%}
+figure.tbfix .tbfix-say:focus-visible{outline:3px solid #2a6fdb;outline-offset:2px}
+@media(max-width:520px){figure.tbfix{padding:8px}figure.tbfix th,figure.tbfix td{padding:4px 3px}}
+@media print{figure.tbfix .tbfix-say{display:none}}
+</style>
+</head>
 <body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script><script src="../voice.js" data-dir="audio/unit08-data-handling/" defer></script>
 <header><div class="hi">👋 Keira，你好！今天也一起加油吧！ <span class="en">Hi Keira! Let's learn something new today!</span></div><p style="margin:8px 0 0"><a href="./" style="color:#fff;text-decoration:none;font-size:15px;opacity:.95;display:inline-flex;align-items:center;min-height:44px">🏠 首页 Home</a></p><h1><span class="uic">📊</span>单元 8：数据处理<small>Unit 8: Data Handling</small></h1>
 <p>这一单元学习<mark>分析饼分图</mark>，以及一组数据的<mark>众数、中位数、平均数和极差</mark>。<br><span class="en">This unit covers <mark>reading pie charts</mark> and the <mark>mode, median, mean and range</mark> of a set of data.</span></p>
@@ -432,13 +456,13 @@ figure.lvis.vwl-target{outline:4px solid var(--color-fix-border,#9a6a00);outline
 <section class="sec" id="s3"><h3><span class="sic">➗</span><span class="zh">8.3 平均数与极差</span><span class="en">8.3 Mean and range</span><span class="src">S4 p.236-239</span></h3><ul class="items">
 <li class="it"><div class="zh"><mark>平均数</mark> = <mark>数据的总和 ÷ 数据的个数</mark>：44 ÷ 8 = <mark>5.5</mark>。 </div><div class="en"><mark>Mean</mark> = <mark>total ÷ number of values</mark>: 44 ÷ 8 = <mark>5.5</mark>.</div></li>
 <li class="it"><div class="zh"><mark>极差</mark> = <mark>最大值 − 最小值</mark>：600 mℓ − 100 mℓ = <mark>500 mℓ</mark>。 </div><div class="en"><mark>Range</mark> = <mark>largest − smallest</mark>: 600 mℓ − 100 mℓ = <mark>500 mℓ</mark>.</div></li>
-<li class="it"><div class="zh">用<mark>表格</mark>整理数据（数目和次数），再算总和：3×4 + 3×6 + 2×7 = 44。 </div><div class="en">Tidy the data in a <mark>table</mark> (value and frequency), then total: 3×4 + 3×6 + 2×7 = 44.</div></li>
+<li class="it"><div class="zh">用<mark>表格</mark>整理数据（数目和次数），再算总和：3×4 + 3×6 + 2×7 = 44。 </div><div class="en">Tidy the data in a <mark>table</mark> (value and frequency), then total: 3×4 + 3×6 + 2×7 = 44.</div><figure class="tbfix" data-tbfix="B8.1"><div class="tb-body"><div class="tb-p"><div class="zh"><b>平均数</b></div><div class="en"><b>Mean</b></div></div><div class="tb-p"><div class="zh">平均数是指一组数据的总和除以数据的个数。</div><div class="en">The mean is the sum of a set of data divided by the number of data values.</div></div><div class="tb-p"><div class="zh">2. 找出这组数据的平均数。<br>6, 4, 7, 6, 6, 4, 7, 4</div><div class="en">2. Find the mean of this set of data.<br>6, 4, 7, 6, 6, 4, 7, 4</div></div><div class="tb-p"><div class="zh">把数据整理在表格里：</div><div class="en">Arrange the data in a table:</div></div><table class="tb-table"><thead><tr><th>数目<span class="en">Value</span></th><th>次数<span class="en">Frequency</span></th></tr></thead><tbody><tr><td>4</td><td>3</td></tr><tr><td>6</td><td>3</td></tr><tr><td>7</td><td>2</td></tr></tbody></table><div class="tb-p"><div class="zh">数据的总和：<br>3 × 4 = 12<br>3 × 6 = 18<br>2 × 7 = 14<br>12 + 18 + 14 = 44</div><div class="en">Sum of the data:<br>3 × 4 = 12<br>3 × 6 = 18<br>2 × 7 = 14<br>12 + 18 + 14 = 44</div></div><div class="tb-p"><div class="zh">数据的个数：<br>3 + 3 + 2 = 8<br>平均数 = <span class="tb-frac"><span>数据的总和</span><span>数据的个数</span></span> = <span class="tb-frac"><span>44</span><span>8</span></span> = 5.5</div><div class="en">Number of data values:<br>3 + 3 + 2 = 8<br>Mean = sum of the data ÷ number of data values = 44 ÷ 8 = 5.5</div></div></div><button type="button" class="tbfix-say">🔊 朗读课本内容 <span class="tb-small">Read textbook text</span></button><figcaption class="src">📗 课本 S4 p.236</figcaption></figure></li>
 </ul>
 <div class="tblw"><div class="tblt">📊 四个统计量 <span class="en">Four statistics</span></div><table class="cmp"><thead><tr><th>名称<span class="en">Name</span></th><th>怎样求<span class="en">How</span></th><th>1,1,2,2,2,3,3,4<span class="en">1,1,2,2,2,3,3,4</span></th></tr></thead><tbody><tr><td>众数<span class=en>mode</span></td><td>次数最多<span class=en>most often</span></td><td>2</td></tr><tr><td>中位数<span class=en>median</span></td><td>排列后中间<span class=en>middle after ordering</span></td><td>(2 + 2) ÷ 2 = 2<span class=en>2</span></td></tr><tr><td>平均数<span class=en>mean</span></td><td>总和 ÷ 个数<span class=en>total ÷ count</span></td><td>18 ÷ 8 = 2.25<span class=en>2.25</span></td></tr><tr><td>极差<span class=en>range</span></td><td>最大 − 最小<span class=en>largest − smallest</span></td><td>4 − 1 = 3<span class=en>3</span></td></tr></tbody></table></div>
 <div class="readrow"><button class="rd" data-s="2">☐ 我读完了这一节 I've read this section</button></div>
 </section>
 <section class="sec" id="s4"><h3><span class="sic">🧩</span><span class="zh">8.4 解决问题</span><span class="en">8.4 Problem solving</span><span class="src">S4 p.240-243</span></h3><ul class="items">
-<li class="it"><div class="zh"><mark>由平均数找总和</mark>：平均 116 × 3 小时 = 348，再<mark>逆向</mark>求缺的数据。 </div><div class="en"><mark>Total from the mean</mark>: 116 × 3 hours = 348, then work <mark>backwards</mark> to the missing value.</div></li>
+<li class="it"><div class="zh"><mark>由平均数找总和</mark>：平均 116 × 3 小时 = 348，再<mark>逆向</mark>求缺的数据。 </div><div class="en"><mark>Total from the mean</mark>: 116 × 3 hours = 348, then work <mark>backwards</mark> to the missing value.</div><figure class="tbfix" data-tbfix="B8.2"><div class="tb-body"><div class="tb-p"><div class="zh"><b>1. 解决问题</b></div><div class="en"><b>1. Problem solving</b></div></div><div class="tb-p"><div class="zh">从下午 6 时至晚上 8 时，空气污染指数从 115 开始，每小时上升了 1 点。</div><div class="en">From 6 p.m. to 8 p.m., the air pollution index started at 115 and rose by 1 point every hour.</div></div><div class="tb-p"><div class="zh">a 计算从下午 6 时至晚上 8 时平均每小时的空气污染指数（API）。</div><div class="en">a Calculate the average hourly air pollution index (API) from 6 p.m. to 8 p.m.</div></div><div class="tb-p"><div class="zh">1. 找出从下午 6 时至晚上 8 时的 API，并计算平均数。</div><div class="en">1. Find the API from 6 p.m. to 8 p.m., and calculate the mean.</div></div><table class="tb-table"><thead><tr><th>时刻<span class="en">Time</span></th><th>下午 6 时<span class="en">6 p.m.</span></th><th>晚上 7 时<span class="en">7 p.m.</span></th><th>晚上 8 时<span class="en">8 p.m.</span></th></tr></thead><tbody><tr><td>API</td><td>115</td><td>116</td><td>117</td></tr></tbody></table><div class="tb-p"><div class="zh">2. 用平均数的方程式进行运算。</div><div class="en">2. Work out the answer using the equation for the mean.</div></div><div class="tb-p"><div class="zh">3. <span class="tb-frac"><span>115 + 116 + 117</span><span>3</span></span> = <span class="tb-blank" role="img" aria-label="课本留空 textbook blank"></span><br><span class="tb-frac"><span>115 + 116 + 117</span><span>3</span></span> = <span class="tb-frac"><span>348</span><span>3</span></span><br>= 116</div></div><div class="tb-p"><div class="zh">4. 以逆向计算找出下午 6 时的 API：<br>3 × 116 = 348<br>348 − 117 − 116 = 115</div><div class="en">4. Work backwards to find the API at 6 p.m.:<br>3 × 116 = 348<br>348 − 117 − 116 = 115</div></div><div class="tb-p"><div class="zh"><b>答 平均每小时的 API 是 116。</b></div><div class="en"><b>Answer: The average hourly API is 116.</b></div></div><div class="tb-p"><div class="zh">b 从下午 6 时至晚上 9 时，平均每小时的 API 是 117。计算晚上 9 时的 API。</div><div class="en">b From 6 p.m. to 9 p.m., the average hourly API is 117. Calculate the API at 9 p.m.</div></div></div><button type="button" class="tbfix-say">🔊 朗读课本内容 <span class="tb-small">Read textbook text</span></button><figcaption class="src">📗 课本 S4 p.240</figcaption></figure></li>
 <li class="it"><div class="zh">饼分图 + 分数：70 间单层排屋中 3/5 是华裔居住 → 非华裔 = 2/5 × 70 = <mark>28 间</mark>。 </div><div class="en">Pie chart + fractions: 3/5 of 70 terrace houses are Chinese households → others = 2/5 × 70 = <mark>28</mark>.</div></li>
 <li class="it"><div class="zh">答案写清楚<mark>单位</mark>（秒、mℓ、RM）。 </div><div class="en">Write the <mark>units</mark> in the answer (s, mℓ, RM).</div></li>
 </ul>
@@ -980,5 +1004,112 @@ window.__vwl['u8']={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get 
 
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
 })();
+</script>
+<script id="ks-ready-lchk">
+/* Readiness (Math): log Learn-tab check answers (additive ks:math:ready only, through KS.readyLog).
+   Does not change the existing check handler, the -lchk key (saved by position) or any lesson text. */
+(function(){
+'use strict';
+  var UNIT = 8;
+  function fnv(str){ var h = 0x811c9dc5; for (var i = 0; i < str.length; i++){ h ^= str.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(36); }
+  function qtext(q){ var t = q.querySelector('.lqt'); return (t ? t.textContent : q.textContent).replace(/\s+/g, ' ').trim(); }
+  function init(){
+    var qs = [].slice.call(document.querySelectorAll('.lq[data-a]'));
+    qs.forEach(function(q, i){
+      var id = 'lq' + UNIT + '-' + i + '-' + fnv(qtext(q));
+      q.setAttribute('data-rid', id);
+      [].slice.call(q.querySelectorAll('.lo')).forEach(function(b){
+        b.addEventListener('click', function(){
+          try{
+            if(!window.KS || !KS.readyLog) return;
+            var n = (q.__ksTries = (q.__ksTries || 0) + 1);
+            KS.readyLog(id, +b.dataset.k === +q.dataset.a, 'lchk:U' + UNIT, 'learn', n === 1, UNIT);
+          }catch(e){}
+        });
+      });
+    });
+  }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script>
+<script id="tbfix-voice">
+
+(function(){
+ 'use strict';
+ var active=null;
+ function reset(){if(active){active.setAttribute('aria-pressed','false');active=null;}}
+ function textOf(root){
+   var out='';
+   root.childNodes.forEach(function(n){
+     if(n.nodeType===3){out+=n.nodeValue;return;}
+     if(n.nodeType!==1)return;
+     if(n.matches('svg,button,.tb-blank')){out+=' ';return;}
+     if(n.matches('.tb-frac')){out+=' '+textOf(n.children[0])+' / '+textOf(n.children[1])+' ';return;}
+     out+=textOf(n)+' ';
+   });
+   return out;
+ }
+ document.addEventListener('click',function(e){
+   var b=e.target.closest && e.target.closest('.tbfix-say');
+   if(!b){
+     if(active && e.target.closest && e.target.closest('.kv-b,.kv-stop')){
+       speechSynthesis.cancel();reset();
+     }
+     return;
+   }
+   e.preventDefault();e.stopPropagation();
+   if(!window.speechSynthesis || !window.SpeechSynthesisUtterance)return;
+   var was=active===b;
+   try{if(window.KSV)KSV.stop();}catch(_){}
+   speechSynthesis.cancel();reset();
+   if(was)return;
+   var f=b.closest('figure.tbfix'),body=f && f.querySelector('.tb-body');
+   if(!body)return;
+   var mode=(window.KSV&&KSV.mode)||'both';
+   var langs=mode==='zh'?['zh']:mode==='en'?['en']:['zh','en'];
+   function part(lang){
+     if(lang==='en')return [...body.querySelectorAll('.en')].map(textOf).join(' ');
+     var clone=body.cloneNode(true);
+     clone.querySelectorAll('.en').forEach(function(n){n.remove();});
+     return textOf(clone);
+   }
+   var qs=langs.map(function(l){return {l:l,t:part(l).replace(/\s+/g,' ').trim()};}).filter(function(x){return x.t;});
+   if(!qs.length)return;
+   active=b;b.setAttribute('aria-pressed','true');
+   qs.forEach(function(x,i){
+     var u=new SpeechSynthesisUtterance(x.t);
+     u.lang=x.l==='zh'?'zh-CN':'en-GB';
+     u.rate=(window.KSV&&KSV.rate)||1;
+     u.onend=function(){if(i===qs.length-1&&active===b)reset();};
+     u.onerror=function(){if(active===b)reset();};
+     speechSynthesis.speak(u);
+   });
+ },true);
+ addEventListener('pagehide',function(){if(active&&window.speechSynthesis){speechSynthesis.cancel();reset();}});
+
+ // Reveal the textbook solution after the quiz question is answered.
+ function reveal(){
+   document.querySelectorAll('.qbox.q').forEach(function(box){
+     var tpl=box.querySelector('template[data-tb-solution]');
+     if(!tpl)return;
+     var outer=tpl.closest('figure.tbfix');
+     var fb=box.querySelector(':scope > .fb');
+     if(fb && (fb.classList.contains('show') || fb.textContent.trim())){
+       fb.appendChild(tpl.content.cloneNode(true));
+       tpl.remove();
+     }
+   });
+ }
+ function init(){
+   var pending=false;
+   new MutationObserver(function(){
+     if(pending || !document.querySelector('template[data-tb-solution]'))return;
+     pending=true;
+     setTimeout(function(){pending=false;reveal();},0);
+   }).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
+})();
+
 </script>
 </body></html>

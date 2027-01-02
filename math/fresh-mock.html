@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🆕 未见过的模拟测验 · Unseen mock test</title>
+<link rel="stylesheet" href="../tokens.css">
+<style>
+body{font-family:system-ui,"Noto Sans SC","PingFang SC",sans-serif;margin:0;background:var(--color-bg,#f6f8fb);color:var(--color-ink,#25303b);line-height:1.55}
+header{background:#1f5fa8;color:#fff;padding:14px 16px}header a{color:#fff}header h1{margin:6px 0 0;font-size:24px}
+main{max-width:780px;margin:0 auto;padding:14px}
+.en{display:block;color:#3f5f80;font-size:14px;font-weight:400}
+header .en{color:#e5e7eb}
+.card{background:#fff;border:1px solid #dde3ea;border-radius:14px;padding:14px;margin:12px 0}
+.unitbtn{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border-radius:12px;border:2px solid #cfd8e0;background:#fff;font:inherit;font-size:16px;cursor:pointer;min-height:48px}
+.btn{padding:10px 16px;border-radius:12px;border:0;background:#1f5fa8;color:#fff;font:inherit;font-size:16px;cursor:pointer;min-height:48px}
+.btn.alt{background:#e8eef6;color:#1f2a37}
+.btn *{color:inherit}
+.q{font-size:18px;font-weight:600}
+.note{font-size:13px;color:#4a5563}
+.ansrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.ansrow input{font:inherit;font-size:18px;padding:10px;border:2px solid #cfd8e0;border-radius:10px;min-width:0;width:min(260px,100%);min-height:48px}
+.ansrow input.right{border-color:#2e9e5b;background:#e8f7ee}.ansrow input.wrong{border-color:#c98a1b;background:#fff6e5}
+.fb{margin-top:10px;padding:10px;border-radius:10px}.fb.ok{background:#e8f7ee}.fb.no{background:#fff6e5}
+.act{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:10px}
+.ctx{background:#f1f6fc;border-radius:10px;padding:10px;margin-bottom:8px}
+.sec{margin-top:18px}
+.mk{font-size:13px;color:#4a5563}
+table.pace{border-collapse:collapse;font-size:14px}table.pace td,table.pace th{border:1px solid #cfd8e0;padding:4px 8px}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+
+*{box-sizing:border-box}
+main,.card{min-width:0;overflow-wrap:break-word}
+.stim{margin:12px 0;max-width:100%}
+figure.stim{padding:8px;background:#fff;border:1px solid #e4e9ef;border-radius:10px;text-align:center}
+.stim svg{display:block;width:100%;max-width:380px;height:auto;margin:0 auto}
+figcaption{font-size:14px;color:#25303b;margin-top:6px}
+table.dt{width:100%;border-collapse:collapse;font-size:16px;table-layout:auto}
+table.dt td,table.dt th{border:1px solid #c5d1de;padding:6px 8px;text-align:center;vertical-align:top}
+table.dt th{background:#edf3fa}
+table.dt .en{font-size:12px;line-height:1.3;font-weight:400}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:6px;text-align:left;margin:8px auto;max-width:360px}
+.legend>div{display:flex;gap:7px;align-items:center}
+.legend i{display:inline-block;width:14px;height:14px;flex:0 0 14px;border:1px solid #8b98a5;border-radius:2px}
+.frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;font-size:.85em;margin:0 2px}
+.frac>span:first-child{border-bottom:1px solid currentColor;padding:0 3px}
+.frac>span:last-child{padding:0 3px}
+.mixed{white-space:nowrap}
+.ansrow label{max-width:100%}
+.mock-simple .ansrow > label:has(+ input.ai){flex:0 1 auto}
+.simple-answer{display:flex;width:100%;flex-wrap:wrap;gap:8px;align-items:center}
+#chk{flex:0 0 auto}
+input.ai,input#ans{max-width:100%}
+.choices{display:flex;gap:8px;margin:8px 0 12px}
+.choices label{flex:1;display:flex;align-items:center;gap:8px;min-width:0;min-height:48px;padding:8px;border:2px solid #cfd8e0;border-radius:10px;cursor:pointer}
+.choices label:has(input:checked){border-color:#1f5fa8;background:#eaf2fc}
+.choices input{width:20px;height:20px;flex:0 0 20px;margin:0}
+.step{font-weight:600;margin-top:12px}
+
+.progress-note{background:#f6f8fb;padding:8px;margin:0;border-bottom:1px solid #dde3ea}
+.next-open{width:100%;margin:10px 0}
+@media(max-width:400px){
+ main{padding:10px}.card{padding:11px}.q{font-size:17px}
+ table.dt{font-size:14px}table.dt td,table.dt th{padding:5px 3px}
+ table.dt .en{font-size:11px}
+}
+</style>
+</head>
+<body><!--ks--><script>/*ks-core*/(function(){var S="math",G={"science": [["yc5sci-", "unit-"], ["yc5exam-", "exam-"]]};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script>
+<header><a href="./">⬅ 数学首页 Math home</a><h1>🆕 未见过的模拟测验<small class="en">Unseen mock test · 50 marks · 75 minutes</small></h1></header>
+<main><div id="app"></div></main>
+<script type="application/json" id="fresh-a">[["nmka01", 1, 1, "用数字 0、3、5、7、1、8 组成六位数，每个数字只用一次。能组成的最小的六位数是多少？", "Use the digits 0, 3, 5, 7, 1 and 8 to form a 6-digit number. Use each digit once. What is the smallest 6-digit number?", "第一位不能是 0，所以第一位用最小的非零数字 1。其余数字从小到大排列：0、3、5、7、8。最小的六位数是 103 578。", "The first digit cannot be 0, so start with 1, the smallest non-zero digit. Arrange the remaining digits from smallest to largest: 0, 3, 5, 7, 8. The smallest 6-digit number is 103 578.", "103578", "S4 p.6"], ["nmka02", 7, 1, "下图显示一个农场里的全部动物。写出鸭子的数量与全部动物的数量的比，并化成最简比。", "The picture shows all the animals on a farm. Write the ratio of the number of ducks to the total number of animals in its simplest form.", "鸭子有 4 只，兔子有 8 只。全部动物有 4 + 8 = 12 只。鸭子与全部动物的比是 4 : 12 = 1 : 3。", "There are 4 ducks and 8 rabbits. There are 4 + 8 = 12 animals altogether. The ratio of ducks to all animals is 4 : 12 = 1 : 3.", "1 : 3", "S4 p.216"], ["nmka03", 1, 2, "计算：(84 − 36) ÷ 6 + 17 × 4", "Calculate: (84 − 36) ÷ 6 + 17 × 4", "先算括号：(84 − 36) = 48。再算除法和乘法：48 ÷ 6 = 8，17 × 4 = 68。最后相加：8 + 68 = 76。", "First work inside the brackets: 84 − 36 = 48. Then divide and multiply: 48 ÷ 6 = 8 and 17 × 4 = 68. Finally add: 8 + 68 = 76.", "76", "S4 p.24-33"], ["nmka04", 2, 2, "计算：[[1 2/3]] × [[3/10]]", "Calculate: [[1 2/3]] × [[3/10]]", "[[1 2/3]] = [[5/3]]；[[5/3]] × [[3/10]] = [[15/30]] = [[1/2]]。", "[[1 2/3]] = [[5/3]]; [[5/3]] × [[3/10]] = [[15/30]] = [[1/2]].", "1/2", "S4 p.54"], ["nmka05", 2, 2, "计算：18.06 − 2.735 × 4", "Calculate: 18.06 − 2.735 × 4", "先算乘法：2.735 × 4 = 10.940。再算减法：18.060 − 10.940 = 7.120 = 7.12。", "Multiply first: 2.735 × 4 = 10.940. Then subtract: 18.060 − 10.940 = 7.120 = 7.12.", "7.12", "S4 p.69-78"], ["nmka06", 3, 2, "计算：RM315.60 ÷ 8 + RM14.85", "Calculate: RM315.60 ÷ 8 + RM14.85", "先算除法：RM315.60 ÷ 8 = RM39.45。再算加法：RM39.45 + RM14.85 = RM54.30。", "Divide first: RM315.60 ÷ 8 = RM39.45. Then add: RM39.45 + RM14.85 = RM54.30.", "54.30", "S4 p.92-100"], ["nmka07", 4, 2, "3.4 小时 − 96 分钟 = ______ 分钟", "3.4 hours − 96 minutes = ______ minutes", "3.4 小时 = 3.4 × 60 = 204 分钟；204 − 96 = 108 分钟。", "3.4 hours = 3.4 × 60 = 204 minutes; 204 − 96 = 108 minutes.", "108", "S4 p.119-121"], ["nmka08", 5, 2, "下图显示一桶牛奶。阿玲从桶里倒出 5 杯牛奶，每杯 425 ml。以 ml 为单位，桶里还剩多少牛奶？", "The picture shows a jug of milk. Ah Ling pours milk from the jug into 5 cups, with 425 ml in each cup. In ml, how much milk is left in the jug?", "5 杯：5 × 425 ml = 2 125 ml。4.5 ℓ = 4 500 ml。剩下：4 500 − 2 125 = 2 375 ml。", "5 cups: 5 × 425 ml = 2 125 ml. 4.5 ℓ = 4 500 ml. Left: 4 500 − 2 125 = 2 375 ml.", "2375", "S4 p.168-177"], ["nmka09", 6, 2, "下图显示一个 L 形的菜园。园丁要绕着整个菜园围上篱笆。以 m 为单位，篱笆一共长多少？", "The picture shows an L-shaped vegetable garden. A gardener wants to put a fence around the whole outer edge of the garden. In m, how long is the fence altogether?", "没有标出的横边：17 − 11 = 6 m。没有标出的直边：11 − 7 = 4 m。周长：17 + 7 + 6 + 4 + 11 + 11 = 56 m。", "Unlabelled horizontal side: 17 − 11 = 6 m. Unlabelled vertical side: 11 − 7 = 4 m. Perimeter: 17 + 7 + 6 + 4 + 11 + 11 = 56 m.", "56", "S4 p.194-195"], ["nmka10", 8, 2, "下表显示六个星期内，一个鸟园每周救治的小鸟数量。找出这组数据的中位数。", "The table shows the number of birds treated each week at a bird park over six weeks. Find the median of this set of data.", "从小到大排列：14、15、16、19、21、22。中间两个数是 16 和 19。中位数：(16 + 19) ÷ 2 = 35 ÷ 2 = 17.5。", "Arrange from smallest to largest: 14, 15, 16, 19, 21, 22. The two middle numbers are 16 and 19. Median: (16 + 19) ÷ 2 = 35 ÷ 2 = 17.5.", "17.5", "S4 p.235"], ["nmka11", 7, 2, "下面的笛卡尔平面显示熊猫馆 P 和企鹅馆 Q 的位置。写出 P 和 Q 之间的横向距离和直向距离。", "The Cartesian plane below shows the panda house P and the penguin house Q. Write the horizontal distance and the vertical distance between P and Q.", "P 是 (2, 9)，Q 是 (11, 3)。横向距离：11 − 2 = 9 个单位。直向距离：9 − 3 = 6 个单位。", "P is (2, 9) and Q is (11, 3). Horizontal distance: 11 − 2 = 9 units. Vertical distance: 9 − 3 = 6 units.", "9", "S4 p.214"], ["nmka12", 8, 3, "下面的饼分图显示 360 名访客最喜欢的海洋动物。喜欢海马的访客比喜欢章鱼的访客多多少人？", "The pie chart below shows the favourite sea animals of 360 visitors. How many more visitors chose seahorses than chose octopuses?", "海马：100% − 35% − 20% − 15% = 30%。相差：30% − 15% = 15%。360 × 15% = 54 人。", "Seahorses: 100% − 35% − 20% − 15% = 30%. Difference: 30% − 15% = 15%. 360 × 15% = 54 people.", "54", "S4 p.241-242"], ["nmka13", 6, 3, "下图显示一个由长方体和正方体组成的综合立体。长方体长 14 cm、宽 6 cm、高 3 cm。以 cm³ 为单位，计算综合立体的体积。", "The picture shows a composite solid made of a cuboid and a cube. The cuboid is 14 cm long, 6 cm wide and 3 cm high. In cm³, calculate the volume of the composite solid.", "长方体：14 × 6 × 3 = 252 cm³。正方体：5 × 5 × 5 = 125 cm³。总体积：252 + 125 = 377 cm³。", "Cuboid: 14 × 6 × 3 = 252 cm³. Cube: 5 × 5 × 5 = 125 cm³. Total volume: 252 + 125 = 377 cm³.", "377", "S4 p.199"]]</script><script type="application/json" id="fresh-b">[{"id": "nmkb1", "unit": 5, "cz": "熊猫园举办周末活动。根据以下各题的资料作答。", "ce": "A panda park holds a weekend event. Use the information in each part to answer the questions.", "src": "S4 p.160", "rows": [["nmkb1a", 5, "下表显示两只熊猫早上吃的竹笋。以 kg 为单位，两只熊猫早上吃的竹笋一共有多少？", "The table shows the bamboo shoots eaten by two pandas in the morning. In kg, what was the total mass of bamboo shoots eaten by the two pandas in the morning?", "840 g = 0.84 kg。乐乐：2.75 + 0.84 = 3.59 kg。一共：2.75 + 3.59 = 6.34 kg。", "840 g = 0.84 kg. Lele: 2.75 + 0.84 = 3.59 kg. Altogether: 2.75 + 3.59 = 6.34 kg.", "6.34"], ["nmkb1b", 7, "礼品店里，熊猫玩偶与竹叶书签的数量比是 7 : 4。熊猫玩偶比竹叶书签多 27 个。两种物品一共有多少个？", "In the gift shop, the ratio of panda dolls to bamboo-leaf bookmarks is 7 : 4. There are 27 more panda dolls than bookmarks. How many of these two items are there altogether?", "相差的份数：7 − 4 = 3 份。3 份 = 27 个，所以 1 份 = 27 ÷ 3 = 9 个。一共：7 + 4 = 11 份；11 × 9 = 99 个。", "Difference in parts: 7 − 4 = 3 parts. 3 parts = 27 items, so 1 part = 27 ÷ 3 = 9 items. Altogether: 7 + 4 = 11 parts; 11 × 9 = 99 items.", "99"], ["nmkb1c", 4, "熊猫园上午的表演用了 1 小时 35 分钟。下午的表演时间比上午表演时间的 2 倍少 25 分钟。下午的表演用了多少分钟？", "The morning show at the panda park lasts 1 hour 35 minutes. The afternoon show lasts 25 minutes less than twice as long as the morning show. How many minutes does the afternoon show last?", "上午：1 小时 35 分钟 = 60 + 35 = 95 分钟。上午时间的 2 倍：95 × 2 = 190 分钟。下午：190 − 25 = 165 分钟。", "Morning: 1 hour 35 minutes = 60 + 35 = 95 minutes. Twice the morning time: 95 × 2 = 190 minutes. Afternoon: 190 − 25 = 165 minutes.", "165"], ["nmkb1d", 3, "下表显示熊猫园礼品店的价格。小林说：“我用 RM60 买 6 张熊猫贴纸和 3 个熊猫钥匙圈，钱足够。”这个说明是否正确？加以证明。", "The table shows prices at the panda park gift shop. Lin says, “RM60 is enough for me to buy 6 panda stickers and 3 panda keychains.” Is this statement correct? Prove it.", "贴纸：6 × RM3.85 = RM23.10。钥匙圈：3 × RM12.60 = RM37.80。总价：RM23.10 + RM37.80 = RM60.90。RM60.90 \u003e RM60，所以不正确。", "Stickers: 6 × RM3.85 = RM23.10. Keychains: 3 × RM12.60 = RM37.80. Total: RM23.10 + RM37.80 = RM60.90. RM60.90 \u003e RM60, so the statement is incorrect.", "60.90"]]}, {"id": "nmkb2", "unit": 1, "cz": "社区蜂场举办蜂蜜节。根据以下各题的资料作答。", "ce": "A community bee farm holds a honey festival. Use the information in each part to answer the questions.", "src": "S4 p.37", "rows": [["nmkb2a", 1, "下表显示两个蜂场今年收集的蜂蜜瓶数。两个蜂场一共收集了多少瓶蜂蜜？", "The table shows the number of honey jars collected by two bee farms this year. How many jars of honey did the two bee farms collect altogether?", "南区：158 406 − 73 289 = 85 117 瓶。一共：158 406 + 85 117 = 243 523 瓶。", "South: 158 406 − 73 289 = 85 117 jars. Altogether: 158 406 + 85 117 = 243 523 jars.", "243523"], ["nmkb2b", 2, "蜂蜜节上，蜂场准备了 480 包蜜枣。上午卖出了全部蜜枣的 35%，下午卖出了全部蜜枣的 45%。还剩下多少包蜜枣？", "For the honey festival, the bee farm prepared 480 packets of honey dates. It sold 35% of all the packets in the morning and 45% of all the packets in the afternoon. How many packets are left?", "剩下的百分比：100% − 35% − 45% = 20%。剩下的数量：480 × 20% = 96 包。", "Percentage left: 100% − 35% − 45% = 20%. Number left: 480 × 20% = 96 packets.", "96"], ["nmkb2c", 8, "下表显示五天内每天到蜂场的志愿者人数。这五天平均每天有 22 名志愿者。星期五有多少名志愿者？", "The table shows the number of volunteers at the bee farm each day for five days. There were 22 volunteers per day on average over these five days. How many volunteers were there on Friday?", "五天总人数：22 × 5 = 110。前四天：17 + 26 + 19 + 23 = 85。星期五：110 − 85 = 25 名。", "Total for five days: 22 × 5 = 110. First four days: 17 + 26 + 19 + 23 = 85. Friday: 110 − 85 = 25 volunteers.", "25"], ["nmkb2d", 6, "下图显示蜂场的一块长方形苗圃。两个三角形区域彼此不重叠。负责人说：“种向日葵的面积是 84 m²。”这个说明是否正确？加以证明。", "The picture shows a rectangular garden bed at the bee farm. The two triangular areas do not overlap. The person in charge says, “The area planted with sunflowers is 84 m².” Is this statement correct? Prove it.", "整块苗圃：13 × 8 = 104 m²。一个三角形：5 × 4 ÷ 2 = 10 m²。两个三角形：10 × 2 = 20 m²。向日葵：104 − 20 = 84 m²。所以正确。", "Whole garden bed: 13 × 8 = 104 m². One triangle: 5 × 4 ÷ 2 = 10 m². Two triangles: 10 × 2 = 20 m². Sunflowers: 104 − 20 = 84 m². Therefore, the statement is correct.", "84"]]}]</script>
+<script type="application/json" id="fresh-extra">{"nmka01": {"units": []}, "nmka02": {"units": [], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 155\" role=\"img\" aria-label=\"4 只鸭子和 8 只兔子 4 ducks and 8 rabbits\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003ctext x=\"12.0\" y=\"18.0\" text-anchor=\"start\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e鸭子\u003c/text\u003e\u003ctext x=\"12.0\" y=\"34.0\" text-anchor=\"start\" font-size=\"12\" fill=\"#3f5f80\" font-weight=\"400\"\u003eDucks\u003c/text\u003e\u003cellipse cx=\"25\" cy=\"60\" rx=\"13\" ry=\"8\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003ccircle cx=\"33\" cy=\"50\" r=\"6\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003cpath d=\"M38,50 l8,2 l-8,3z\" fill=\"#d66b00\"/\u003e\u003cellipse cx=\"59\" cy=\"60\" rx=\"13\" ry=\"8\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003ccircle cx=\"67\" cy=\"50\" r=\"6\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003cpath d=\"M72,50 l8,2 l-8,3z\" fill=\"#d66b00\"/\u003e\u003cellipse cx=\"93\" cy=\"60\" rx=\"13\" ry=\"8\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003ccircle cx=\"101\" cy=\"50\" r=\"6\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003cpath d=\"M106,50 l8,2 l-8,3z\" fill=\"#d66b00\"/\u003e\u003cellipse cx=\"127\" cy=\"60\" rx=\"13\" ry=\"8\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003ccircle cx=\"135\" cy=\"50\" r=\"6\" fill=\"#f4b942\" stroke=\"#8a5a00\"/\u003e\u003cpath d=\"M140,50 l8,2 l-8,3z\" fill=\"#d66b00\"/\u003e\u003ctext x=\"12.0\" y=\"88.0\" text-anchor=\"start\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e兔子\u003c/text\u003e\u003ctext x=\"12.0\" y=\"104.0\" text-anchor=\"start\" font-size=\"12\" fill=\"#3f5f80\" font-weight=\"400\"\u003eRabbits\u003c/text\u003e\u003cellipse cx=\"18\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"26\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"22\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"18\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"26\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"54\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"62\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"58\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"54\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"62\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"90\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"98\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"94\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"90\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"98\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"126\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"134\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"130\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"126\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"134\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"162\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"170\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"166\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"162\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"170\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"198\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"206\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"202\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"198\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"206\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"234\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"242\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"238\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"234\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"242\" cy=\"134\" r=\"1.4\"/\u003e\u003cellipse cx=\"270\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"278\" cy=\"120\" rx=\"3.5\" ry=\"10\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003cellipse cx=\"274\" cy=\"137\" rx=\"12\" ry=\"11\" fill=\"#b8d8ef\" stroke=\"#356784\"/\u003e\u003ccircle cx=\"270\" cy=\"134\" r=\"1.4\"/\u003e\u003ccircle cx=\"278\" cy=\"134\" r=\"1.4\"/\u003e\u003c/svg\u003e\u003cfigcaption\u003e每个图形代表 1 只动物。\u003cspan class=\"en\"\u003eEach picture represents 1 animal.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nmka03": {"units": []}, "nmka04": {"units": []}, "nmka05": {"units": []}, "nmka06": {"units": ["RM"]}, "nmka07": {"units": ["min"]}, "nmka08": {"units": ["ml"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 210\" role=\"img\" aria-label=\"牛奶桶 4.5 ℓ Milk jug 4.5 ℓ\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003cpath d=\"M100 42 L100 28 L188 28 L188 42 L215 70 L215 190 Q215 200 205 200 L83 200 Q73 190 73 190 L73 70 Z\" fill=\"#eef6ff\" stroke=\"#315b85\" stroke-width=\"2\"/\u003e\n\u003cpath d=\"M76 96 L212 96 L212 195 L76 195Z\" fill=\"#d9ecfa\"/\u003e\n\u003cpath d=\"M215 90 Q260 90 256 130 Q253 160 215 160\" fill=\"none\" stroke=\"#315b85\" stroke-width=\"3\"/\u003e\u003ctext x=\"144.0\" y=\"151.0\" text-anchor=\"middle\" font-size=\"24\" fill=\"#25303b\" font-weight=\"600\"\u003e4.5 ℓ\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e牛奶桶里原有的牛奶\u003cspan class=\"en\"\u003eMilk originally in the jug\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nmka09": {"units": ["m"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"L 形菜园 L-shaped vegetable garden\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003cpolygon points=\"65,186 303,186 303,88 219,88 219,32 65,32\" fill=\"#dcefd9\" stroke=\"#2d6a45\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/\u003e\u003ctext x=\"184.0\" y=\"209.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e17 m\u003c/text\u003e\u003ctext x=\"56.0\" y=\"114.0\" text-anchor=\"end\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e11 m\u003c/text\u003e\u003ctext x=\"142.0\" y=\"22.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e11 m\u003c/text\u003e\u003ctext x=\"310.0\" y=\"142.0\" text-anchor=\"start\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e7 m\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e所有的角都是直角。\u003cspan class=\"en\"\u003eAll corners are right angles.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nmka10": {"units": [], "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e周\u003cspan class=\"en\"\u003eWeek\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e1\u003c/th\u003e\u003cth scope=\"col\"\u003e2\u003c/th\u003e\u003cth scope=\"col\"\u003e3\u003c/th\u003e\u003cth scope=\"col\"\u003e4\u003c/th\u003e\u003cth scope=\"col\"\u003e5\u003c/th\u003e\u003cth scope=\"col\"\u003e6\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e小鸟数量\u003cspan class=\"en\"\u003eBirds\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e19\u003c/td\u003e\u003ctd\u003e14\u003c/td\u003e\u003ctd\u003e22\u003c/td\u003e\u003ctd\u003e16\u003c/td\u003e\u003ctd\u003e21\u003c/td\u003e\u003ctd\u003e15\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nmka11": {"units": ["units"], "pair": {"labels": [["横向距离（单位）", "Horizontal distance (units)"], ["直向距离（单位）", "Vertical distance (units)"]], "second": "6"}, "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 314 322\" role=\"img\" aria-label=\"笛卡尔平面 Cartesian plane\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003crect x=\"32\" y=\"22\" width=\"264\" height=\"264\" fill=\"#fff\"/\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"32\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"32.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e0\u003c/text\u003e\u003cline x1=\"54\" y1=\"286\" x2=\"54\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"54.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e1\u003c/text\u003e\u003cline x1=\"76\" y1=\"286\" x2=\"76\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"76.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e2\u003c/text\u003e\u003cline x1=\"98\" y1=\"286\" x2=\"98\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"98.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e3\u003c/text\u003e\u003cline x1=\"120\" y1=\"286\" x2=\"120\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"120.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e4\u003c/text\u003e\u003cline x1=\"142\" y1=\"286\" x2=\"142\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"142.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e5\u003c/text\u003e\u003cline x1=\"164\" y1=\"286\" x2=\"164\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"164.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e6\u003c/text\u003e\u003cline x1=\"186\" y1=\"286\" x2=\"186\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"186.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e7\u003c/text\u003e\u003cline x1=\"208\" y1=\"286\" x2=\"208\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"208.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e8\u003c/text\u003e\u003cline x1=\"230\" y1=\"286\" x2=\"230\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"230.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e9\u003c/text\u003e\u003cline x1=\"252\" y1=\"286\" x2=\"252\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"252.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e10\u003c/text\u003e\u003cline x1=\"274\" y1=\"286\" x2=\"274\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"274.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e11\u003c/text\u003e\u003cline x1=\"296\" y1=\"286\" x2=\"296\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"296.0\" y=\"304.0\" text-anchor=\"middle\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e12\u003c/text\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"296\" y2=\"286\" stroke=\"#d5deE8\"/\u003e\u003cline x1=\"32\" y1=\"264\" x2=\"296\" y2=\"264\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"268.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e1\u003c/text\u003e\u003cline x1=\"32\" y1=\"242\" x2=\"296\" y2=\"242\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"246.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e2\u003c/text\u003e\u003cline x1=\"32\" y1=\"220\" x2=\"296\" y2=\"220\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"224.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e3\u003c/text\u003e\u003cline x1=\"32\" y1=\"198\" x2=\"296\" y2=\"198\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"202.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e4\u003c/text\u003e\u003cline x1=\"32\" y1=\"176\" x2=\"296\" y2=\"176\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"180.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e5\u003c/text\u003e\u003cline x1=\"32\" y1=\"154\" x2=\"296\" y2=\"154\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"158.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e6\u003c/text\u003e\u003cline x1=\"32\" y1=\"132\" x2=\"296\" y2=\"132\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"136.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e7\u003c/text\u003e\u003cline x1=\"32\" y1=\"110\" x2=\"296\" y2=\"110\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"114.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e8\u003c/text\u003e\u003cline x1=\"32\" y1=\"88\" x2=\"296\" y2=\"88\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"92.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e9\u003c/text\u003e\u003cline x1=\"32\" y1=\"66\" x2=\"296\" y2=\"66\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"70.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e10\u003c/text\u003e\u003cline x1=\"32\" y1=\"44\" x2=\"296\" y2=\"44\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"48.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e11\u003c/text\u003e\u003cline x1=\"32\" y1=\"22\" x2=\"296\" y2=\"22\" stroke=\"#d5deE8\"/\u003e\u003ctext x=\"25.0\" y=\"26.0\" text-anchor=\"end\" font-size=\"11\" fill=\"#25303b\" font-weight=\"400\"\u003e12\u003c/text\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"306\" y2=\"286\" stroke=\"#25303b\" stroke-width=\"1.6\"/\u003e\u003cline x1=\"32\" y1=\"286\" x2=\"32\" y2=\"10\" stroke=\"#25303b\" stroke-width=\"1.6\"/\u003e\u003ctext x=\"306.0\" y=\"279.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#25303b\" font-weight=\"600\"\u003ex\u003c/text\u003e\u003ctext x=\"20.0\" y=\"16.0\" text-anchor=\"middle\" font-size=\"13\" fill=\"#25303b\" font-weight=\"600\"\u003ey\u003c/text\u003e\u003ccircle cx=\"76\" cy=\"88\" r=\"4.5\" fill=\"#c0392b\"/\u003e\u003ctext x=\"83\" y=\"81\" font-size=\"16\" font-weight=\"700\" fill=\"#c0392b\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\"\u003eP\u003c/text\u003e\u003ccircle cx=\"274\" cy=\"220\" r=\"4.5\" fill=\"#1558a6\"/\u003e\u003ctext x=\"281\" y=\"213\" font-size=\"16\" font-weight=\"700\" fill=\"#1558a6\" stroke=\"#fff\" stroke-width=\"3\" paint-order=\"stroke\"\u003eQ\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003eP：熊猫馆　Q：企鹅馆\u003cspan class=\"en\"\u003eP: Panda house　Q: Penguin house\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nmka12": {"units": ["people"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 224\" role=\"img\" aria-label=\"访客最喜欢的海洋动物饼分图 Pie chart of visitors’ favourite sea animals\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003cpath d=\"M160,112 L160.00,12.00 A100,100 0 0,1 240.90,170.78 Z\" fill=\"#8ecae6\" stroke=\"#fff\" stroke-width=\"2\"/\u003e\u003ctext x=\"217.0\" y=\"87.9\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e35%\u003c/text\u003e\u003cpath d=\"M160,112 L240.90,170.78 A100,100 0 0,1 129.10,207.11 Z\" fill=\"#ffd166\" stroke=\"#fff\" stroke-width=\"2\"/\u003e\u003ctext x=\"179.8\" y=\"177.9\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e20%\u003c/text\u003e\u003cpath d=\"M160,112 L129.10,207.11 A100,100 0 0,1 64.89,142.90 Z\" fill=\"#f4a6a6\" stroke=\"#fff\" stroke-width=\"2\"/\u003e\u003ctext x=\"114.7\" y=\"162.3\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e15%\u003c/text\u003e\u003cpath d=\"M160,112 L64.89,142.90 A100,100 0 0,1 160.00,12.00 Z\" fill=\"#b5d99c\" stroke=\"#fff\" stroke-width=\"2\"/\u003e\u003ctext x=\"108.2\" y=\"79.4\" text-anchor=\"middle\" font-size=\"16\" fill=\"#25303b\" font-weight=\"600\"\u003e?\u003c/text\u003e\u003c/svg\u003e\u003cdiv class=\"legend\"\u003e\u003cdiv\u003e\u003ci style=\"background:#8ecae6\"\u003e\u003c/i\u003e\u003cspan\u003e海龟\u003cspan class=\"en\"\u003eTurtle\u003c/span\u003e\u003c/span\u003e\u003c/div\u003e\u003cdiv\u003e\u003ci style=\"background:#ffd166\"\u003e\u003c/i\u003e\u003cspan\u003e海豚\u003cspan class=\"en\"\u003eDolphin\u003c/span\u003e\u003c/span\u003e\u003c/div\u003e\u003cdiv\u003e\u003ci style=\"background:#f4a6a6\"\u003e\u003c/i\u003e\u003cspan\u003e章鱼\u003cspan class=\"en\"\u003eOctopus\u003c/span\u003e\u003c/span\u003e\u003c/div\u003e\u003cdiv\u003e\u003ci style=\"background:#b5d99c\"\u003e\u003c/i\u003e\u003cspan\u003e海马\u003cspan class=\"en\"\u003eSeahorse\u003c/span\u003e\u003c/span\u003e\u003c/div\u003e\u003c/div\u003e\u003cfigcaption\u003e360 名访客最喜欢的海洋动物\u003cspan class=\"en\"\u003eFavourite sea animals of 360 visitors\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nmka13": {"units": ["cm3"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 350 245\" role=\"img\" aria-label=\"长方体上方有一个正方体 A cube on top of a cuboid\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003cpolygon points=\"55.0,205.0 279.0,205.0 279.0,157.0 55.0,157.0\" fill=\"#c7def2\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"279.0,205.0 331.8,164.7 331.8,116.7 279.0,157.0\" fill=\"#a9cbea\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"55.0,157.0 279.0,157.0 331.8,116.7 107.8,116.7\" fill=\"#e8f1fb\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"55.0,157.0 135.0,157.0 135.0,77.0 55.0,77.0\" fill=\"#f6d58d\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"135.0,157.0 179.0,123.4 179.0,43.4 135.0,77.0\" fill=\"#e8bd62\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003cpolygon points=\"55.0,77.0 135.0,77.0 179.0,43.4 99.0,43.4\" fill=\"#ffe8b3\" stroke=\"#315b85\" stroke-width=\"2\" stroke-linejoin=\"round\"/\u003e\u003ctext x=\"167.0\" y=\"230.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e14 cm\u003c/text\u003e\u003ctext x=\"313.4\" y=\"202.8\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e6 cm\u003c/text\u003e\u003ctext x=\"50.0\" y=\"186.0\" text-anchor=\"end\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e3 cm\u003c/text\u003e\u003ctext x=\"95.0\" y=\"122.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e5 cm\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e上方是正方体，下方是长方体。正方体的每条边长 5 cm。\u003cspan class=\"en\"\u003eThe upper solid is a cube and the lower solid is a cuboid. Each edge of the cube is 5 cm.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}, "nmkb1a": {"marks": 2, "units": ["kg"], "src": "S4 p.160", "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e熊猫\u003cspan class=\"en\"\u003ePanda\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e早上的竹笋\u003cspan class=\"en\"\u003eBamboo shoots in the morning\u003c/span\u003e\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e多多\u003cspan class=\"en\"\u003eDodo\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e2.75 kg\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e乐乐\u003cspan class=\"en\"\u003eLele\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e比多多多 840 g\u003cspan class=\"en\"\u003e840 g more than Dodo\u003c/span\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nmkb1b": {"marks": 3, "units": ["items"], "src": "S4 p.225"}, "nmkb1c": {"marks": 3, "units": ["min"], "src": "S4 p.135-143"}, "nmkb1d": {"marks": 4, "units": ["RM"], "src": "S4 p.105-112", "judge": "incorrect", "support": ["写出购买这些物品的总价（RM）", "Write the total price of these items (RM)"], "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e物品\u003cspan class=\"en\"\u003eItem\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e价格\u003cspan class=\"en\"\u003ePrice\u003c/span\u003e\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e熊猫贴纸\u003cspan class=\"en\"\u003ePanda sticker\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e每张 RM3.85\u003cspan class=\"en\"\u003eRM3.85 each\u003c/span\u003e\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e熊猫钥匙圈\u003cspan class=\"en\"\u003ePanda keychain\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e每个 RM12.60\u003cspan class=\"en\"\u003eRM12.60 each\u003c/span\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nmkb2a": {"marks": 3, "units": ["jars"], "src": "S4 p.37", "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e蜂场\u003cspan class=\"en\"\u003eBee farm\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e蜂蜜瓶数\u003cspan class=\"en\"\u003eNumber of honey jars\u003c/span\u003e\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e北区\u003cspan class=\"en\"\u003eNorth\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e158 406\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e南区\u003cspan class=\"en\"\u003eSouth\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e比北区少 73 289\u003cspan class=\"en\"\u003e73 289 fewer than the North\u003c/span\u003e\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nmkb2b": {"marks": 3, "units": ["packets"], "src": "S4 p.70"}, "nmkb2c": {"marks": 3, "units": ["people"], "src": "S4 p.240", "vis": "\u003cdiv class=\"stim\"\u003e\u003ctable class=\"dt\"\u003e\u003cthead\u003e\u003ctr\u003e\u003cth scope=\"col\"\u003e星期\u003cspan class=\"en\"\u003eDay\u003c/span\u003e\u003c/th\u003e\u003cth scope=\"col\"\u003e志愿人数\u003cspan class=\"en\"\u003eVolunteers\u003c/span\u003e\u003c/th\u003e\u003c/tr\u003e\u003c/thead\u003e\u003ctbody\u003e\u003ctr\u003e\u003ctd\u003e星期一\u003cspan class=\"en\"\u003eMonday\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e17\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e星期二\u003cspan class=\"en\"\u003eTuesday\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e26\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e星期三\u003cspan class=\"en\"\u003eWednesday\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e19\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e星期四\u003cspan class=\"en\"\u003eThursday\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e23\u003c/td\u003e\u003c/tr\u003e\u003ctr\u003e\u003ctd\u003e星期五\u003cspan class=\"en\"\u003eFriday\u003c/span\u003e\u003c/td\u003e\u003ctd\u003e?\u003c/td\u003e\u003c/tr\u003e\u003c/tbody\u003e\u003c/table\u003e\u003c/div\u003e"}, "nmkb2d": {"marks": 3, "units": ["m2"], "src": "S4 p.197", "judge": "correct", "support": ["写出种向日葵的面积（m²）", "Write the area planted with sunflowers (m²)"], "vis": "\u003cfigure class=\"stim\"\u003e\u003csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 205\" role=\"img\" aria-label=\"苗圃平面图 Plan of the garden bed\" font-family=\"system-ui,Noto Sans SC,sans-serif\" font-size=\"15\" fill=\"#25303b\"\u003e\u003crect x=\"37\" y=\"32\" width=\"247\" height=\"152\" fill=\"#fce9a8\" stroke=\"#806b20\" stroke-width=\"2.5\"/\u003e\u003cpolygon points=\"56,146 151,146 56,70\" fill=\"#cdb8e8\" stroke=\"#654695\" stroke-width=\"2\"/\u003e\u003cpath d=\"M56,136 h10 v10\" fill=\"none\" stroke=\"#654695\"/\u003e\u003ctext x=\"103.5\" y=\"165.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e5 m\u003c/text\u003e\u003ctext x=\"51.0\" y=\"108.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003ctext x=\"62.0\" y=\"113.0\" text-anchor=\"start\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003ctext x=\"61.0\" y=\"63.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003ctext x=\"59\" y=\"121\" font-size=\"1\"\u003e\u003c/text\u003e\u003ctext x=\"64.0\" y=\"134.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003cpolygon points=\"170,146 265,146 170,70\" fill=\"#cdb8e8\" stroke=\"#654695\" stroke-width=\"2\"/\u003e\u003cpath d=\"M170,136 h10 v10\" fill=\"none\" stroke=\"#654695\"/\u003e\u003ctext x=\"217.5\" y=\"165.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e5 m\u003c/text\u003e\u003ctext x=\"165.0\" y=\"108.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003ctext x=\"176.0\" y=\"113.0\" text-anchor=\"start\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003ctext x=\"175.0\" y=\"63.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003ctext x=\"173\" y=\"121\" font-size=\"1\"\u003e\u003c/text\u003e\u003ctext x=\"178.0\" y=\"134.0\" text-anchor=\"middle\" font-size=\"14\" fill=\"#25303b\" font-weight=\"600\"\u003e\u003c/text\u003e\u003cline x1=\"56\" y1=\"146\" x2=\"56\" y2=\"70\" stroke=\"#654695\" stroke-width=\"2\"/\u003e\u003ctext x=\"60.0\" y=\"113.0\" text-anchor=\"start\" font-size=\"13\" fill=\"#25303b\" font-weight=\"600\"\u003e4 m\u003c/text\u003e\u003cline x1=\"170\" y1=\"146\" x2=\"170\" y2=\"70\" stroke=\"#654695\" stroke-width=\"2\"/\u003e\u003ctext x=\"174.0\" y=\"113.0\" text-anchor=\"start\" font-size=\"13\" fill=\"#25303b\" font-weight=\"600\"\u003e4 m\u003c/text\u003e\u003ctext x=\"160.5\" y=\"22.0\" text-anchor=\"middle\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e13 m\u003c/text\u003e\u003ctext x=\"290.0\" y=\"113.0\" text-anchor=\"start\" font-size=\"15\" fill=\"#25303b\" font-weight=\"600\"\u003e8 m\u003c/text\u003e\u003c/svg\u003e\u003cfigcaption\u003e紫色三角形区域种薰衣草，黄色部分种向日葵。\u003cspan class=\"en\"\u003eLavender grows in the purple triangles. Sunflowers grow in the yellow area.\u003c/span\u003e\u003c/figcaption\u003e\u003c/figure\u003e"}}</script>
+<script>
+(function(){
+'use strict';
+var EXTRA = JSON.parse(document.getElementById('fresh-extra').textContent);
+var A = JSON.parse(document.getElementById('fresh-a').textContent);
+var BB = JSON.parse(document.getElementById('fresh-b').textContent);
+window.KS_READY_NEW = window.KS_READY_NEW || {};
+A.forEach(function(q){ window.KS_READY_NEW[q[0]] = 1; });
+BB.forEach(function(c){ c.rows.forEach(function(r){ window.KS_READY_NEW[r[0]] = 1; }); });
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+function baseNorm(s){
+  return String(s == null ? '' : s).trim()
+    .replace(/[０-９]/g,function(c){return String.fromCharCode(c.charCodeAt(0)-65248);})
+    .replace(/．/g,'.').replace(/／/g,'/').replace(/，/g,',').replace(/：/g,':')
+    .replace(/（/g,'(').replace(/）/g,')').replace(/％/g,'%').trim();
+}
+var UNIT_NAMES = {
+ RM:['rm','令吉'],
+ min:['分钟','分','min','mins','minute','minutes'],
+ hours:['小时','h','hr','hrs','hour','hours'],
+ years:['年','year','years'],
+ m:['m','米','公尺'],cm:['cm','厘米','公分'],km:['km','公里'],mm:['mm','毫米'],
+ kg:['kg','公斤'],g:['g','克'],
+ ml:['ml','mℓ','毫升'],litre:['l','ℓ','升'],
+ cm2:['cm²','cm2','cm^2','平方厘米'],m2:['m²','m2','m^2','平方米'],
+ cm3:['cm³','cm3','cm^3','立方厘米'],m3:['m³','m3','m^3','立方米'],
+ units:['个单位','单位','unit','units'],
+ people:['人','名','位','people','visitors','volunteers'],
+ items:['个','件','items','item'],cakes:['个蛋糕','蛋糕','cakes','cake'],
+ jars:['瓶','jars','jar'],packets:['包','packets','packet'],
+ percent:['%']
+};
+function numeric(s){
+  s=s.trim();
+  var m=s.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+  if(m) return +m[3] ? (+m[1])+(+m[2])/(+m[3]) : NaN;
+  if(/^\d{1,3}(,\d{3})+(\.\d+)?$/.test(s)) s=s.replace(/,/g,'');
+  s=s.replace(/\s+/g,'');
+  m=s.match(/^(-?\d+)\/(\d+)$/);
+  if(m) return +m[2] ? (+m[1])/(+m[2]) : NaN;
+  if(/^-?(?:\d+(?:\.\d+)?|\.\d+)$/.test(s)) return Number(s);
+  return NaN;
+}
+function checkAns(given,want,id){
+  var g=baseNorm(given),w=baseNorm(want);
+  if(!g) return false;
+  var m;
+  if(w.charAt(0)==='('){
+    var coord=/^(?:\(\s*(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?)\s*\)|(\d+(?:\.\d+)?)\s*,\s*(\d+(?:\.\d+)?))$/;
+    var a=g.match(coord),b=w.match(coord);
+    if(!a||!b) return false;
+    return Number(a[1]||a[3])===Number(b[1]||b[3]) && Number(a[2]||a[4])===Number(b[2]||b[4]);
+  }
+  if(w.indexOf(' : ' )>=0){
+    var rp=/^(\d+)\s*:\s*(\d+)$/;
+    a=g.match(rp);b=w.match(rp);
+    return !!(a&&b&&Number(a[1])===Number(b[1])&&Number(a[2])===Number(b[2]));
+  }
+  if(/^\d{2}:\d{2}$/.test(w)){
+    g=g.replace(/\s*时$/,'').trim();
+    m=g.match(/^(\d{2}):(\d{2})$/)||g.match(/^(\d{2})(\d{2})$/);
+    return !!(m&&m[1]+':'+m[2]===w);
+  }
+  var units=((EXTRA[id]||{}).units||[]).slice();
+  if(/^RM/i.test(w)&&units.indexOf('RM')<0) units.push('RM');
+  if(w.endsWith('%')) units.push('percent');
+  w=w.replace(/^RM/i,'').replace(/%$/,'');
+  g=g.toLowerCase();
+  var aliases=[];
+  units.forEach(function(u){(UNIT_NAMES[u]||[]).forEach(function(v){aliases.push(v);});});
+  aliases.sort(function(x,y){return y.length-x.length;});
+  if(units.indexOf('RM')>=0 && /^rm/.test(g)) g=g.slice(2).trim();
+  else {
+    for(var i=0;i<aliases.length;i++){
+      if(g.endsWith(aliases[i])){g=g.slice(0,-aliases[i].length).trim();break;}
+    }
+  }
+  var x=numeric(g),y=numeric(w);
+  return Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<1e-9;
+}
+function rich(s){
+  return esc(s).replace(/\[\[(?:(\d+) )?(\d+)\/(\d+)\]\]/g,function(_,whole,n,d){
+    return '<span class="mixed" role="math" aria-label="'+(whole?whole+' ':'')+n+'/'+d+'">'+(whole||'')+
+      '<span class="frac"><span>'+n+'</span><span>'+d+'</span></span></span>';
+  });
+}
+function vis(id){return (EXTRA[id]||{}).vis||'';}
+
+var app = document.getElementById('app'), tries = {}, logged = {}, t0 = 0, timer = null, left = 75 * 60, submitted = false;
+function fmt(t){ var m = Math.floor(t/60), s = t%60; return String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0'); }
+
+function cover(){
+  app.innerHTML = '<div class="card"><h2 style="margin-top:0;font-size:21px">指示<span class="en">Instructions</span></h2><p>1. 回答所有试题。<br>2. 考试时不得使用计算机。<br>3. 时间：1 小时 15 分钟。<span class="en">1. Answer all questions.<br>2. Do not use a calculator during the test.<br>3. Time allowed: 1 hour 15 minutes.</span></p>' +
+  '<p>这份模拟测验的题目全部是<b>以前没有出现过的新题目</b>。A 组 13 题（26 分），B 组 2 题，每题 4 个小题（24 分），共 50 分。<span class="en">Every question in this mock is new and has not appeared before. Section A has 13 questions (26 marks). Section B has 2 questions with 4 parts each (24 marks). Total: 50 marks.</span></p>' +
+  '<p>输入答案时，可以只写数目，或写上题目要求的单位。求最简比时，请写出化简后的比。证明题要先选择正确或不正确，再输入证明用的数值。有两个或多个部分的小题，所有部分都答对才得到该小题的分数。<span class="en">Type the number alone or with the unit requested. When asked for the simplest ratio, write the simplified ratio. For prove-it questions, choose Correct or Incorrect, then type the value that supports your answer. In a part with two or more answers, all answers must be correct to receive the marks for that part.</span></p>' +
+  '<table class="pace"><tr><th>部分<span class="en">Part</span></th><th>建议时间<span class="en">Suggested time</span></th></tr><tr><td>A 组<span class="en">Section A</span></td><td>约 35 分钟<span class="en">About 35 min</span></td></tr><tr><td>B 组<span class="en">Section B</span></td><td>约 32 分钟<span class="en">About 32 min</span></td></tr><tr><td>检查<span class="en">Check</span></td><td>约 8 分钟<span class="en">About 8 min</span></td></tr></table>' +
+  '<p class="note">评分（参考）：A ≥ 80 分，B ≥ 65 分，C ≥ 50 分，D ≥ 40 分，其余为 E（百分制）。第一次作答会被记录为“新题”。答错不会扣星星。<span class="en">Suggested grades: A ≥ 80, B ≥ 65, C ≥ 50, D ≥ 40, otherwise E (percentage). First tries are recorded as "new". Wrong answers never take away stars.</span></p>' +
+  '<p><button class="btn" id="start">⏱ 开始考试（计时）<span class="en">Start (timed)</span></button> <button class="btn alt" id="notimer">📝 练习模式（不计时）<span class="en">Practice (no timer)</span></button></p></div>';
+  document.getElementById('start').onclick = function(){ start(true); };
+  document.getElementById('notimer').onclick = function(){ start(false); };
+}
+function inputRow(id,cls,z,e){
+ var iid=cls+'-'+id;
+ return '<div class="ansrow"><label for="'+iid+'">'+esc(z)+(e?'<span class="en">'+esc(e)+'</span>':'')+'</label><input id="'+iid+'" class="'+cls+'" autocomplete="off" inputmode="text" aria-label="'+esc(z+' '+e)+'"></div>';
+}
+function qhtml(id,label,zh,en,marks){
+ var ex=EXTRA[id]||{};
+ var h='<div class="card qa" data-id="'+id+'"><div class="q"><span class="qn">'+label+'</span> '+rich(zh)+'<span class="en">'+rich(en)+'</span></div>'+vis(id)+'<div class="mk">【'+marks+' 分 marks】</div>';
+ if(ex.judge){
+   h+='<div class="step">1. 选择判断<span class="en">Choose your decision</span></div><div class="choices" role="radiogroup" aria-label="判断 Decision">'+
+   '<label><input type="radio" class="judge" name="j-'+id+'" value="correct"><span>正确<span class="en">Correct</span></span></label>'+
+   '<label><input type="radio" class="judge" name="j-'+id+'" value="incorrect"><span>不正确<span class="en">Incorrect</span></span></label></div>'+
+   '<div class="step">2. 用数值加以证明<span class="en">Support your decision with a value</span></div>'+
+   inputRow(id,'ai',ex.support[0],ex.support[1]);
+ }else if(ex.pair){
+   h+=inputRow(id,'ai',ex.pair.labels[0][0],ex.pair.labels[0][1])+inputRow(id,'ai2',ex.pair.labels[1][0],ex.pair.labels[1][1]);
+ }else{
+   h+=inputRow(id,'ai','答案','Answer');
+ }
+ return h+'<div class="fb" hidden></div></div>';
+}
+function response(el){
+ var parts=[].slice.call(el.querySelectorAll('input.ai,input.ai2')).map(function(x){return !!x.value.trim();});
+ if(el.querySelector('input.judge')) parts.push(!!el.querySelector('input.judge:checked'));
+ return {any:parts.some(Boolean),full:parts.every(Boolean)};
+}
+function answered(el){
+ var ex=EXTRA[el.dataset.id]||{},ok=checkAns(el.querySelector('input.ai').value,el._q?el._q.ans:'',el.dataset.id);
+ return ok;
+}
+function nextOpen(){
+ var cards=[].slice.call(app.querySelectorAll('.qa')),target=null;
+ var current=document.activeElement&&document.activeElement.closest?document.activeElement.closest('.qa'):null;
+ var idx=current?cards.indexOf(current):lastIndex;
+ for(var k=1;k<=cards.length;k++){
+   var c=cards[(idx+k+cards.length)%cards.length];
+   if(!response(c).full){target=c;break;}
+ }
+ if(target){target.scrollIntoView({behavior:'smooth',block:'start'});target.querySelector('input').focus({preventScroll:true});lastIndex=cards.indexOf(target);}
+ else {var sub=document.getElementById('submit');sub.scrollIntoView({behavior:'smooth',block:'center'});sub.focus({preventScroll:true});}
+}
+var lastIndex=-1;
+function updateProgress(){
+ if(submitted)return;
+ var p=document.getElementById('progress');if(!p)return;
+ var cards=[].slice.call(app.querySelectorAll('.qa')),done=cards.filter(function(c){return response(c).full;}).length;
+ p.innerHTML=biHTML('已完成 '+done+' / '+cards.length+' 小题，还有 '+(cards.length-done)+' 小题','Completed '+done+' / '+cards.length+' parts; '+(cards.length-done)+' remaining');
+ var b=document.getElementById('next-open');
+ if(b)b.innerHTML=done===cards.length?biHTML('全部已作答，前往交卷','All answered: go to Submit'):biHTML('下一个未完成的题目 ➜','Next unanswered question ➜');
+}
+function biHTML(z,e){return esc(z)+'<span class="en">'+esc(e)+'</span>';}
+function start(timed){
+  t0 = Date.now(); submitted = false; lastIndex=-1;
+  var h = '<p class="note" id="clock">' + (timed ? biHTML('剩余时间 '+fmt(left),'Time left '+fmt(left)) : biHTML('练习模式（不计时）','Practice mode (no timer)')) + '</p>';
+  h += '<div class="progress-note"><div id="progress" aria-live="polite"></div></div><button class="btn alt next-open" id="next-open"></button>';
+  h += '<h2 class="sec">'+biHTML('A 组（BAHAGIAN A） · 26 分','Section A · 26 marks')+'</h2><p>'+biHTML('回答所有试题。','Answer all questions.')+'</p>';
+  A.forEach(function(q, i){ h += qhtml(q[0], (i+1) + '.', q[3], q[4], q[2]); });
+  h += '<h2 class="sec">'+biHTML('B 组（BAHAGIAN B） · 24 分','Section B · 24 marks')+'</h2><p>'+biHTML('回答所有试题。','Answer all questions.')+'</p>';
+  BB.forEach(function(c, ci){
+    h += '<div class="card ctx" id="'+c.id+'"><b>'+ (14+ci) + '.</b> <div>' + rich(c.cz) + '<span class="en">' + rich(c.ce) + '</span></div>'+vis(c.id)+'</div>';
+    c.rows.forEach(function(r, ri){ h += qhtml(r[0], (14+ci) + '(' + 'abcd'[ri] + ')', r[2], r[3], EXTRA[r[0]].marks); });
+  });
+  h += '<p><button class="btn" id="submit">📨 交卷<span class="en">Submit</span></button></p>'.replace('<button class="btn" id="submit">📨 交卷<span class="en">Submit</span></button>','<button class="btn" id="submit">📨 交卷<span class="en" style="color:#fff">Submit</span></button>');
+  app.innerHTML = h;
+  if(timed){ left = 75*60; timer = setInterval(function(){ left--; var el = document.getElementById('clock'); if(el) el.innerHTML = biHTML('剩余时间 '+fmt(Math.max(left,0)),'Time left '+fmt(Math.max(left,0))); if(left <= 0){ clearInterval(timer); submit(true); } }, 1000); }
+  document.getElementById('submit').onclick = function(){ submit(false); };
+  document.getElementById('next-open').onclick=nextOpen;
+  app.addEventListener('input',updateProgress);
+  app.addEventListener('change',updateProgress);
+  app.addEventListener('focusin',rememberFocus);
+  updateProgress();
+  window.scrollTo(0, 0);
+}
+function rememberFocus(e){
+ var c=e.target.closest&&e.target.closest('.qa');
+ if(c)lastIndex=[].slice.call(app.querySelectorAll('.qa')).indexOf(c);
+}
+function items(){
+  var out = [];
+  A.forEach(function(q){ out.push({ id: q[0], m: q[2], unit: q[1], ans: q[7], ez: q[5], ee: q[6], src: q[8] }); });
+  BB.forEach(function(c){ c.rows.forEach(function(r){ out.push({ id: r[0], m: EXTRA[r[0]].marks, unit: r[1], ans: r[6], ez: r[4], ee: r[5], src: EXTRA[r[0]].src || c.src }); }); });
+  return out;
+}
+function submit(force){
+  if(submitted) return;
+  var blanks = [].slice.call(app.querySelectorAll('.qa')).filter(function(el){return !response(el).full;}).length;
+  if(!force && blanks && !confirm('还有 ' + blanks + ' 题没有完成，确定要交卷吗？ ' + blanks + ' question(s) are incomplete. Submit anyway?')) return;
+  submitted = true; clearInterval(timer);
+  var got = 0, firstRight = 0, n = 0;
+  items().forEach(function(q){
+    var el = app.querySelector('.qa[data-id="' + q.id + '"]'), inp = el.querySelector('input.ai'), fb = el.querySelector('.fb');
+    var ex=EXTRA[q.id]||{},resp=response(el);
+    var ok = checkAns(inp.value, q.ans, q.id), expected=q.ans;
+    if(ex.pair){
+      ok=checkAns(el.querySelector('.ai2').value,ex.pair.second,q.id)&&ok;
+      expected='横向 '+q.ans+' 个单位，直向 '+ex.pair.second+' 个单位';
+    }
+    if(ex.judge){
+      var j=el.querySelector('input.judge:checked');
+      ok=!!(j&&j.value===ex.judge)&&ok;
+      expected=(ex.judge==='correct'?'正确 Correct':'不正确 Incorrect')+'；'+q.ans+(ex.units.indexOf('RM')>=0?'':'') ;
+      if(ex.units.indexOf('RM')>=0) expected=(ex.judge==='correct'?'正确 Correct':'不正确 Incorrect')+'；RM'+q.ans;
+      else if(ex.units.indexOf('m2')>=0) expected+=' m²';
+    }
+    [].slice.call(el.querySelectorAll('input')).forEach(function(x){if(x.type==='radio')x.disabled=true;else x.readOnly=true;});
+    n++;
+    if(resp.any && !logged[q.id]){
+      logged[q.id] = 1;
+      try { if (window.KS && KS.readyLog) KS.readyLog(q.id, ok, 'new:mock', 'mock', true, q.unit); } catch(e){}
+      if(ok) firstRight++;
+    }
+    var solution='<div>' + rich(q.ez) + '<span class="en">' + rich(q.ee) + '</span></div><div class="note">来源 Source: ' + esc(q.src) + '</div>';
+    if(ok){ got += q.m; inp.classList.add('right'); fb.className = 'fb ok'; fb.innerHTML = '✔ 对了！ Correct! +' + q.m + solution; }
+    else {
+      inp.classList.add('wrong'); fb.className = 'fb no';
+      fb.innerHTML = (resp.any ? '↻ 差一点 Almost! ' : '↻ 还没作答 Not answered yet ') + '答案 Answer：<b>' + esc(expected) + '</b>' +
+        (ex.pair?'<span class="en">Horizontal '+esc(q.ans)+' units; vertical '+esc(ex.pair.second)+' units</span>':'') + solution;
+    }
+    fb.hidden = false;
+  });
+  var pct = Math.round(100 * got / 50);
+  var grade=pct>=80?'A':pct>=65?'B':pct>=50?'C':pct>=40?'D':'E';
+  var res = document.createElement('div'); res.className = 'card'; res.id = 'result';
+  res.innerHTML = '<div class="note">成绩 Result</div><div style="font-size:32px;font-weight:700">' + got + ' / 50</div><div>' + pct + '% · 等级 Grade ' + grade + '</div><div>第一次就答对 ' + firstRight + ' / ' + n + ' 题<span class="en">Right on the first try: ' + firstRight + ' / ' + n + '</span></div><p class="note">每一次尝试都是进步！答错不会扣星星。<span class="en">Every try is progress! Wrong answers never take away stars.</span></p><p><a class="btn" href="./">⬅ 数学首页 Math home</a></p>';
+  app.insertBefore(res, app.firstChild);
+  document.getElementById('submit').disabled = true;
+  var nb=document.getElementById('next-open');if(nb)nb.hidden=true;
+  document.getElementById('progress').innerHTML=biHTML('已交卷','Test submitted');
+  window.scrollTo(0, 0);
+}
+cover();
+})();
+</script>
+</body></html>
