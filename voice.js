@@ -103,8 +103,16 @@
 
   // ---- playback ----
   // Chinese-only exam mode (page opted in with <html data-exam-zh>, device key ks:_exam-zh = '1'): read Chinese only.
-  function examZh() {
-    try { return document.documentElement.hasAttribute('data-exam-zh') && !!LS && LS.getItem('ks:_exam-zh') !== '0'; } catch (e) { return false; }
+  function examZh(el) {
+    try {
+      if (!(document.documentElement.hasAttribute('data-exam-zh') && !!LS && LS.getItem('ks:_exam-zh') !== '0')) return false;
+      if (el && el.closest) {
+        if (el.closest('[data-ez-skip]')) return false;
+        // data-exam-zh-scope limits Chinese-only reading to those containers; without any, the whole page
+        if (document.querySelector('[data-exam-zh-scope]')) return !!el.closest('[data-exam-zh-scope]');
+      }
+      return true;
+    } catch (e) { return false; }
   }
   var mode = lget('ks:_voice-mode', 'both'), rate = parseFloat(lget('ks:_voice-rate', '1')) || 1;
   var audio = null, cur = null, queue = [], token = 0;
@@ -156,7 +164,7 @@
   function play(btn, el, extraSkip) {
     if (cur === btn) return stop();
     stop();
-    var t = info(el, extraSkip), ez = examZh(), langs = ez ? ['zh'] : mode === 'zh' ? ['zh'] : mode === 'en' ? ['en'] : ['zh', 'en'], base = baseFor(el);
+    var t = info(el, extraSkip), ez = examZh(el), langs = ez ? ['zh'] : mode === 'zh' ? ['zh'] : mode === 'en' ? ['en'] : ['zh', 'en'], base = baseFor(el);
     var items = langs.filter(function (l) { return t[l]; }).map(function (l) { return { lang: l, text: t[l], url: base ? base + t.id + '-' + l + '.mp3' : null }; });
     if (!items.length && !ez) items = ['zh', 'en'].filter(function (l) { return t[l]; }).map(function (l) { return { lang: l, text: t[l], url: base ? base + t.id + '-' + l + '.mp3' : null }; }).slice(0, 1);
     if (!items.length) return;

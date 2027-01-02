@@ -1625,6 +1625,8 @@
   // ---- 中文考试模式 Chinese-only exam mode (shared; a page opts in with <html ... data-exam-zh>) ----
   // Setting: device-only key ks:_exam-zh ('1' = on). Reveal log: device-only key ks:_exam-zh-reveals (additive daily counts).
   // Both start with ks:_ so sync.js isData() never uploads them. No Math.random here (keeps page shuffles unchanged).
+  // Optional scope: data-exam-zh-scope on one or more containers limits the mode to those containers. None = whole page.
+  // data-ez-skip exempts that element and its whole subtree.
   (function () {
     var root = document.documentElement;
     if (!root || !root.hasAttribute('data-exam-zh')) return;   // not opted in: do nothing at all
@@ -1638,6 +1640,13 @@
       'html.ks-ez-on .en,html.ks-ez-on .ks-ez-g{filter:blur(5px);cursor:pointer;-webkit-user-select:none;user-select:none}',
       'html.ks-ez-on .en.ks-ez-show,html.ks-ez-on .ks-ez-g.ks-ez-show{filter:none;cursor:auto;-webkit-user-select:auto;user-select:auto}',
       'html.ks-ez-on .en:focus-visible,html.ks-ez-on .ks-ez-g:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}',
+      'html.ks-ez-on.ks-ez-scoped .en,html.ks-ez-on.ks-ez-scoped .ks-ez-g{filter:none;cursor:auto;-webkit-user-select:auto;user-select:auto}',
+      'html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope].en,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] .en,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope].ks-ez-g,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] .ks-ez-g{filter:blur(5px);cursor:pointer;-webkit-user-select:none;user-select:none}',
+      'html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope].ks-ez-show,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] .ks-ez-show{filter:none;cursor:auto;-webkit-user-select:auto;user-select:auto}',
+      'html.ks-ez-on [data-ez-skip].en,html.ks-ez-on [data-ez-skip] .en,html.ks-ez-on [data-ez-skip].ks-ez-g,html.ks-ez-on [data-ez-skip] .ks-ez-g,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] [data-ez-skip].en,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] [data-ez-skip] .en,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] [data-ez-skip].ks-ez-g,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] [data-ez-skip] .ks-ez-g,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope][data-ez-skip]{filter:none;cursor:auto;-webkit-user-select:auto;user-select:auto;outline:none}',
+      'html.ks-ez-on.ks-ez-scoped .en:focus-visible,html.ks-ez-on.ks-ez-scoped .ks-ez-g:focus-visible{outline:none}',
+      'html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] .en:focus-visible,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] .ks-ez-g:focus-visible{outline:3px solid var(--color-focus,#1f5fa8);outline-offset:2px}',
+      'html.ks-ez-on [data-ez-skip] .en:focus-visible,html.ks-ez-on [data-ez-skip] .ks-ez-g:focus-visible,html.ks-ez-on [data-ez-skip].en:focus-visible,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] [data-ez-skip] .en:focus-visible,html.ks-ez-on.ks-ez-scoped [data-exam-zh-scope] [data-ez-skip] .ks-ez-g:focus-visible{outline:none}',
       '#ks-ez{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin:8px 12px;max-width:calc(100vw - 24px);font:14px/1.25 "Noto Sans CJK SC","PingFang SC","Microsoft YaHei",Arial,sans-serif}',
       '#ks-ez .ks-ez-t{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:6px;max-width:190px;text-align:left;border:2px solid #8a94a6;border-radius:22px;background:#fff;color:#25303b;padding:6px 12px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.18);min-height:44px}',
       '#ks-ez .ks-ez-t[aria-checked="true"]{background:#5b3fa6;border-color:#5b3fa6;color:#fff}',
@@ -1657,7 +1666,21 @@
     var wrapped = [];   // spans we added, for exact unwrap
     var marked = [];    // elements marked in place
     var busy = false;
+    var scoped = false;
+    function syncScope() {
+      var now = !!document.querySelector('[data-exam-zh-scope]');
+      var changed = now !== scoped;
+      scoped = now;
+      root.classList.toggle('ks-ez-scoped', scoped);
+      return changed;
+    }
+    function applies(e) {
+      if (!e || !e.closest) return false;
+      if (e.closest('[data-ez-skip]')) return false;
+      return !scoped || !!e.closest('[data-exam-zh-scope]');
+    }
     function wrapAll() {
+      if (syncScope()) unwrapAll();   // scopes were added to or removed from the page: rebuild for the new area
       var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
       var list = [], n;
       while ((n = w.nextNode())) {
@@ -1665,6 +1688,7 @@
         if (!/[A-Za-z]{2}/.test(t)) continue;
         var p = n.parentNode;
         if (!p || p.nodeType !== 1 || (p.closest && p.closest(SKIP_CLOSEST))) continue;
+        if (scoped && !(p.closest && p.closest('[data-exam-zh-scope]'))) continue;
         if (p.closest && p.closest('.ks-ez-g')) continue;
         // element holding only English text: mark the element itself, so page scripts that rewrite its text keep the blur
         if (p !== document.body && p.children.length === 0 && !/[\u3400-\u9fff]/.test(p.textContent) && !/^(BUTTON|A|LABEL|OPTION|SELECT|SUMMARY)$/.test(p.tagName) && p.childNodes.length === 1) {
@@ -1708,7 +1732,7 @@
     }
     function markFocusable() {
       document.querySelectorAll('.en,.ks-ez-g').forEach(function (e) {
-        if (e.closest('#ks-ez')) return;
+        if (e.closest('#ks-ez') || !applies(e)) return;
         if (!e.hasAttribute('tabindex')) { e.setAttribute('tabindex', '0'); e.setAttribute('data-ks-ez-tab', '1'); }
         if (e.hasAttribute('data-ks-ez-tab') && !e.hasAttribute('aria-label')) e.setAttribute('aria-label', e.classList.contains('ks-ez-show') ? '英文 English' : '英文已模糊，按 Enter 显示 Blurred English, press Enter to show');
       });
@@ -1734,7 +1758,7 @@
       var e = el.closest('.en'); return e;
     }
     function reveal(e) {
-      if (!e || e.classList.contains('ks-ez-show')) return false;
+      if (!e || !applies(e) || e.classList.contains('ks-ez-show')) return false;
       // reveal this line only: if the tap landed on a gloss inside an .en, reveal the gloss; otherwise the .en line
       e.classList.add('ks-ez-show');
       if (e.hasAttribute('data-ks-ez-tab')) e.setAttribute('aria-label', '英文 English');
@@ -1743,6 +1767,7 @@
     }
     function reblur() {
       document.querySelectorAll('.ks-ez-show').forEach(function (e) {
+        if (!applies(e)) return;
         e.classList.remove('ks-ez-show');
         if (e.hasAttribute('data-ks-ez-tab')) e.setAttribute('aria-label', '英文已模糊，按 Enter 显示 Blurred English, press Enter to show');
       });
@@ -1750,7 +1775,7 @@
     document.addEventListener('click', function (ev) {
       if (!on) return;
       var e = target(ev.target);
-      if (!e || e.closest('#ks-ez')) return;
+      if (!e || e.closest('#ks-ez') || !applies(e) || !applies(ev.target)) return;
       if (e.classList.contains('ks-ez-show')) return;   // already shown: normal behaviour
       // answer options / check buttons: first tap only reveals, so English is never picked by accident.
       // tabs, links and navigation buttons still do their normal action on that tap.
@@ -1764,7 +1789,7 @@
       if (ev.key !== 'Enter' && ev.key !== ' ' && ev.key !== 'Spacebar') return;
       var e = ev.target;
       if (!e || !e.classList || !(e.classList.contains('en') || e.classList.contains('ks-ez-g'))) return;
-      if (e.classList.contains('ks-ez-show')) return;
+      if (!applies(e) || e.classList.contains('ks-ez-show')) return;
       ev.preventDefault(); ev.stopPropagation();
       reveal(e);
     }, true);
@@ -1776,6 +1801,8 @@
       if (ev.target.closest('#ks-ez')) return;
       var b = ev.target.closest('button,a,[role=button]');
       if (!b) return;
+      // scoped page: buttons outside the scope do not re-blur its questions, except navigation between tabs
+      if ((scoped || b.closest('[data-ez-skip]')) && !applies(b) && !b.closest('nav') && !b.matches('.mode')) return;
       var txt = (b.textContent || '');
       if (b.matches(NEXT_SEL) || /下一题|下一道|下一个|Next question|继续下一|再来一题|换一题/.test(txt) || b.closest('nav')) {
         setTimeout(reblur, 0);
@@ -1784,6 +1811,7 @@
     function qsig() {
       var parts = [];
       document.querySelectorAll('[data-qid],.qnum,#quiz .qbox .q,#rv .qbox .q,.dq .dq2,.pq').forEach(function (e) {
+        if (!applies(e)) return;
         if (!(e.offsetWidth || e.offsetHeight || e.getClientRects().length)) return;
         parts.push((e.getAttribute('data-qid') || '') + ':' + (e.textContent || '').replace(/\s+/g, ' ').slice(0, 80));
       });
@@ -1852,7 +1880,7 @@
       apply();
     }
     window.KS = window.KS || {};
-    window.KS.examZh = { isOn: function () { return on; }, set: function (v) { setOn(v, true); }, reblur: reblur, key: KEY, revealKey: RKEY };
+    window.KS.examZh = { isOn: function (el) { return on && (el === undefined || el === null || applies(el)); }, applies: applies, set: function (v) { setOn(v, true); }, reblur: reblur, key: KEY, revealKey: RKEY };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
   })();
 
