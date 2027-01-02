@@ -338,6 +338,17 @@ figure.lvis[data-vis=shadow].vwl-target{outline:4px solid var(--color-fix-border
 <div id="learn" class="pane on"><div class="lintro"><b>🎓 怎样学？</b> 一步一步读，每一步后回答“想一想”，学完一课就按“我学会了”。学完再到 <b>📖 笔记</b> 复习。<div class="en"><b>How to learn:</b> read one step at a time, answer each “Check” question, then tick “I've learned this”. Afterwards revise in <b>📖 Notes</b>.</div></div>
 <section class="lsec" id="l1"><h3><span class="sic">🧪</span><span class="zh">第 1 课 · 1.1 科学程序技能</span><span class="en">Lesson 1 · 1.1 Science Process Skills</span></h3>
 <div class="hook"><div class="bt">🤔 你有没有想过…… <span class="en">Have you ever wondered…</span></div><div class="zh">医生为什么不直接说“你生病了”，而要先量体温、听心跳？</div><div class="en">Why doesn&#x27;t the doctor just say &quot;you&#x27;re ill&quot; – why measure your temperature and listen to your heart first?</div><button class="btn alt lrv">💡 看看答案 Reveal</button><div class="lans" hidden><div class="zh">医生像科学家一样，先<mark>观察和测量</mark>收集资料，再作出<mark>推断</mark>，答案才可靠。</div><div class="en">Like a scientist, the doctor <mark>observes and measures</mark> to collect data first, then makes an <mark>inference</mark> – so the answer is reliable.</div></div></div>
+<figure class="vwl" id="vwl-u1b" data-vwl="u1b">
+<div class="vwl-head"><b>👀 一步一步看：科学程序技能的区别</b> <span class="en">Watch step by step: telling the science process skills apart</span></div>
+<svg class="vwl-svg" id="vwl-svgb" viewBox="0 0 520 430" role="img" aria-label="科学程序技能区别的分步图 Step-by-step picture of science process skills" xmlns="http://www.w3.org/2000/svg"><g id="vwl-dynb"></g></svg>
+<div class="vwl-legend" aria-hidden="true"><span>橙色 = 推断 <span class="en">orange = inferring</span></span><span>蓝色 = 预测 <span class="en">blue = predicting</span></span></div>
+<div class="vwl-cap" aria-live="polite"><div class="zh" id="vwl-czb"></div><div class="en" id="vwl-ceb"></div><div class="vwl-meta"><span class="vwl-src" id="vwl-srcb"></span><span class="vwl-hint" id="vwl-hintb" hidden>按 ▶ 下一步继续 · Press ▶ Next step to continue</span></div></div>
+<div class="vwl-misc" id="vwl-miscb" hidden><div class="vwl-mw"><span class="zh">❌ 错误的想法：<s>同时改变两样东西，可以更快得到答案</s></span><span class="en">Wrong idea: <s>Changing two things at once gets the answer faster</s></span></div><div class="vwl-mr"><span class="zh">✅ 正确：同时改变两样，就不知道是哪一样造成结果</span><span class="en">Right: If two things change, you cannot tell which caused the result</span></div></div>
+<div class="vwl-pos" id="vwl-posb"></div>
+<div class="vwl-dots" id="vwl-dotsb" role="group" aria-label="选择步骤 Choose a step"></div>
+<div class="vwl-ctl"><button type="button" class="vwl-back" id="vwl-backb">◀ 上一步 <span class="en">Back</span></button><button type="button" class="vwl-replay" id="vwl-replayb">↺ 重播这一步 <span class="en">Replay step</span></button><button type="button" class="vwl-next" id="vwl-nextb">▶ 下一步 <span class="en">Next step</span></button></div>
+
+</figure>
 <div class="chunk"><div class="cnum">步骤 1 <span class="en">Step 1</span></div><h4>观察和推断 <span class="en">Observing and inferring</span></h4><div class="cbody"><div class="zh"><mark>观察</mark>：用眼、耳、鼻、舌、皮肤等感官（或放大镜、温度计等仪器）收集资料。<mark>推断</mark>：对观察到的现象作出<mark>合理的解释</mark>。例：看到钉子被磁铁吸起（观察），推断钉子是磁性物体（推断）。</div><div class="en"><mark>Observing</mark>: using your senses (or instruments like a magnifier or thermometer) to collect information. <mark>Inferring</mark>: giving a <mark>sensible explanation</mark> of what you observed. e.g. a nail is picked up by a magnet (observation) → the nail is magnetic (inference).</div></div><figure class="fig"><div class="dgrow"><div class="dgw"><svg class="dg" viewBox="0 0 960 700" role="img" aria-label="科学程序技能 science process skills" xmlns="http://www.w3.org/2000/svg"><defs>
 <marker id="ak94" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#25303b"/></marker>
 <marker id="ar94" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#d9362b"/></marker>
@@ -1353,5 +1364,278 @@ window.__vwl={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){re
 // initial: show step 1 (play it unless reduced motion)
 if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
 })();
+</script>
+<script>
+
+/* Phase 3: Unit 1 guided walkthrough. Pure steps fn(S,u) + stateAt(t); keeps state in memory only (no stored progress writes). */
+(function(){
+'use strict';
+var root=document.getElementById('vwl-u1b'); if(!root) return;
+var svg=document.getElementById('vwl-svgb'), dyn=document.getElementById('vwl-dynb');
+var RM=false; try{RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+var clamp=function(u){return Math.max(0,Math.min(1,u));};
+var E=function(u){u=clamp(u);return u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;};
+var seg=function(u,a,b){return clamp((u-a)/(b-a));};
+var esc=function(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');};
+var f1=function(n){n=+n; if(!isFinite(n)) n=0; return (Math.round(n*100)/100).toString();};
+
+/* ---------- scene actions (pure) ---------- */
+function add(S,u,id,it){var o={}; for(var k in it)o[k]=it[k]; o.op=(it.op==null?1:it.op)*E(u); S[id]=o;}
+function del(S,u,id){if(!S[id])return; if(u>=1){delete S[id];return;} S[id].op=(S[id].op==null?1:S[id].op)*(1-E(u));}
+function mv(S,u,id,to){var it=S[id]; if(!it)return; for(var p in to){var v=to[p]; if(typeof v==='number'&&typeof it[p]==='number') it[p]+=(v-it[p])*E(u); else if(u>=.5) it[p]=v;}}
+function hl(S,u){if(u>0) for(var i=1;i<arguments.length;i++){var id=arguments[i]; if(S[id]) S[id].hl=true;}}
+function fly(S,u,id,pts,fill){ /* a dot that travels along a polyline during u in (0,1) */
+  if(u<=0||u>=1){delete S[id];return;}
+  var p=along(pts,E(u)); S[id]={type:'dot',x:p[0],y:p[1],fill:fill||'#1f5fa8',op:1};}
+function along(pts,f){var L=[],tot=0,i; for(i=1;i<pts.length;i++){var d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]); L.push(d); tot+=d;}
+  var want=clamp(f)*tot; for(i=0;i<L.length;i++){ if(want<=L[i]||i===L.length-1){var r=L[i]?want/L[i]:0; return [pts[i][0]+(pts[i+1][0]-pts[i][0])*r, pts[i][1]+(pts[i+1][1]-pts[i][1])*r];} want-=L[i];} return pts[0];}
+
+/* ---------- geometry (Phase 3 Unit 1) ---------- */
+var INK='#25303b', CUR='#1f5fa8', GRN='#1d6b3c', AMB='#8a4b00', PUR='#5b3ea6';
+function txt(x,y,s,size,o){o=o||{}; return '<text x="'+f1(x)+'" y="'+f1(y)+'" text-anchor="'+(o.anchor||'middle')+'" font-size="'+(size||26)+'" font-weight="'+(o.w||700)+'" fill="'+(o.c||INK)+'">'+esc(s)+'</text>';}
+function bil(x,y,zh,en,size,o){o=o||{}; size=size||26; return txt(x,y,zh,size,o)+txt(x,y+size*1.15,en,Math.max(14,size*0.7),{anchor:o.anchor,c:'#4a5563',w:400});}
+function pill(x,y,w,h,fill,stroke){return '<rect x="'+f1(x)+'" y="'+f1(y)+'" width="'+f1(w)+'" height="'+f1(h)+'" rx="12" fill="'+fill+'" stroke="'+stroke+'" stroke-width="2.5"/>';}
+
+function threeEl(){
+  var s='';
+  s+=bil(260,38,'三种变数','Three kinds of variables',26,{c:CUR});
+  var rows=[
+    ['操纵性变数','manipulated','我们故意改变的东西','what we change on purpose','#eef7fd',CUR],
+    ['反应性变数','responding','我们测量或观察的结果','the result we measure or observe','#fff6ee','#b45309'],
+    ['固定性变数','constant','保持不变的东西，让实验公平','what we keep the same so the test is fair','#eef8f1',GRN]
+  ];
+  rows.forEach(function(r,i){
+    var y=74+i*118;
+    s+=pill(18,y,484,110,r[4],r[5]);
+    s+=txt(260,y+30,r[0],24,{c:r[5]});
+    s+=txt(260,y+52,r[1],15,{c:'#4a5563',w:400});
+    s+=txt(260,y+76,r[2],16);
+    s+=txt(260,y+98,r[3],13,{c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+function shadowSetup(dist, shadow, label){
+  var s='';
+  var lampX=70, blockX=70+dist, screenX=430;
+  s+='<rect x="36" y="150" width="46" height="28" rx="4" fill="#f6d365" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<polygon points="82,150 108,138 108,190 82,178" fill="#ffe08a" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(70,214,'光源',16);
+  s+=txt(70,234,'lamp',13,{c:'#4a5563',w:400});
+  s+='<rect x="'+f1(blockX)+'" y="132" width="28" height="64" fill="#c4a574" stroke="'+INK+'" stroke-width="2"/>';
+  s+=txt(blockX+14,214,'木块',16);
+  s+=txt(blockX+14,234,'block',13,{c:'#4a5563',w:400});
+  s+='<rect x="'+screenX+'" y="78" width="14" height="150" fill="#e8eef4" stroke="'+INK+'" stroke-width="2"/>';
+  var sh=shadow;
+  s+='<rect x="'+f1(screenX-2)+'" y="'+f1(153-sh/2)+'" width="18" height="'+f1(sh)+'" fill="#4b5563" opacity="0.85"/>';
+  s+=txt(462,150,'屏幕',16,{anchor:'start'});
+  s+=txt(462,170,'screen',13,{anchor:'start',c:'#4a5563',w:400});
+  s+='<line x1="82" y1="196" x2="'+f1(blockX)+'" y2="196" stroke="'+CUR+'" stroke-width="2" stroke-dasharray="5 4"/>';
+  s+=txt((82+blockX)/2,188,label,14,{c:CUR});
+  return s;
+}
+
+function expEl(){
+  var s='';
+  s+=bil(260,36,'影子实验','The shadow experiment',26,{c:CUR});
+  s+=txt(260,94,'问题：物体与光源的距离如何影响影子的大小？',16);
+  s+=txt(260,116,'How does the distance from the object to the light affect the shadow?',13,{c:'#4a5563',w:400});
+  s+='<g transform="translate(0,68)">'+shadowSetup(78, 78, '8 cm')+'</g>';
+  s+=pill(36,312,448,108,'#eef7fd',CUR);
+  s+=txt(260,340,'器材：手电筒、木块、屏幕',18);
+  s+=txt(260,362,'apparatus: torch, wooden block, screen',14,{c:'#4a5563',w:400});
+  s+=txt(260,388,'8 cm → 影子 10 cm　　16 cm → 影子 4 cm',18,{c:CUR});
+  s+=txt(260,408,'8 cm → shadow 10 cm; 16 cm → shadow 4 cm',14,{c:'#4a5563',w:400});
+  return s;
+}
+
+function manEl(){
+  var s='';
+  s+=bil(260,36,'操纵性变数','Manipulated variable',26,{c:CUR});
+  s+=txt(260,94,'我们故意改变的：木块与光源的距离',18,{c:CUR});
+  s+=txt(260,116,'What we change on purpose: distance from block to lamp',14,{c:'#4a5563',w:400});
+  // two positions
+  s+=pill(16,120,488,130,'#eef7fd',CUR);
+  s+='<rect x="40" y="168" width="40" height="24" rx="4" fill="#f6d365" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="150" y="150" width="24" height="56" fill="#c4a574" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="300" y="132" width="10" height="106" fill="#dbe3ea" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="298" y="146" width="14" height="70" fill="#4b5563"/>';
+  s+=txt(116,214,'8 cm',16,{c:CUR});
+  s+=txt(360,150,'影子 10 cm',16);
+  s+=txt(400,214,'近：影子较大',15,{c:CUR});
+
+  s+=pill(16,264,488,130,'#f7fafc','#74808e');
+  s+='<rect x="40" y="312" width="40" height="24" rx="4" fill="#f6d365" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="210" y="294" width="24" height="56" fill="#c4a574" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="300" y="276" width="10" height="106" fill="#dbe3ea" stroke="'+INK+'" stroke-width="2"/>';
+  s+='<rect x="298" y="306" width="14" height="36" fill="#4b5563"/>';
+  s+=txt(146,358,'16 cm',16,{c:CUR});
+  s+=txt(360,300,'影子 4 cm',16);
+  s+=txt(410,358,'远：影子较小',15,{c:CUR});
+  s+=txt(260,424,'只改变距离，其他保持不变',18,{c:GRN});
+  return s;
+}
+
+function respEl(){
+  var s='';
+  s+=bil(260,36,'反应性变数和固定性变数','Responding and constant variables',24,{c:CUR});
+  s+=pill(16,74,488,150,'#fff6ee','#b45309');
+  s+=txt(260,106,'📏 反应性变数：影子的长度',22,{c:'#b45309'});
+  s+=txt(260,130,'responding: length of the shadow',15,{c:'#4a5563',w:400});
+  s+=txt(260,160,'用钢卷尺测量屏幕上影子的长度，单位是厘米 (cm)',16);
+  s+=txt(260,184,'Measure the shadow on the screen with a steel tape, in cm',13,{c:'#4a5563',w:400});
+  s+=txt(260,208,'8 cm → 10 cm　　16 cm → 4 cm',18);
+
+  s+=pill(16,240,488,150,'#eef8f1',GRN);
+  s+=txt(260,272,'🔒 固定性变数：木块大小、光源位置',22,{c:GRN});
+  s+=txt(260,296,'constant: block size, lamp position',15,{c:'#4a5563',w:400});
+  s+=txt(260,326,'同一个木块，光源不移动，屏幕也不换',16);
+  s+=txt(260,350,'the same block, the lamp does not move, the same screen',13,{c:'#4a5563',w:400});
+  s+=txt(260,374,'保持不变，实验才公平',16,{c:GRN});
+  s+=txt(260,422,'物体越靠近光源，影子越大',18,{c:CUR});
+  return s;
+}
+
+function unfairEl(){
+  var s='';
+  s+=bil(260,34,'公平测试','A fair test',26,{c:CUR});
+  s+=pill(16,70,488,140,'#eef8f1',GRN);
+  s+=txt(260,100,'✅ 公平：只改变一样',22,{c:GRN});
+  s+=txt(260,124,'fair: change only one thing',15,{c:'#4a5563',w:400});
+  s+=txt(260,154,'只改变木块与光源的距离',18);
+  s+=txt(260,178,'木块大小和光源位置保持不变',16);
+  s+=txt(260,200,'only the distance changes; block and lamp stay the same',13,{c:'#4a5563',w:400});
+
+  s+=pill(16,224,488,150,'#fff4d6','#9a6a00');
+  s+=txt(260,254,'❌ 不公平：同时改变两样',22,{c:AMB});
+  s+=txt(260,278,'unfair: change two things at once',15,{c:'#4a5563',w:400});
+  s+=txt(260,308,'如果距离和木块大小都改变，',18);
+  s+=txt(260,332,'就不知道是哪一样造成影子变化',18);
+  s+=txt(260,358,'if both change, you cannot tell which caused the result',13,{c:'#4a5563',w:400});
+  s+=txt(260,412,'公平测试 = 只改变一个变数',20,{c:GRN});
+  return s;
+}
+
+function recapEl(){
+  var s='';
+  s+=pill(16,14,488,64,'#e8f6ec',GRN);
+  s+=txt(260,40,'只改变一样，测量一样，其余保持不变',20,{c:GRN});
+  s+=txt(260,64,'Change one thing, measure one thing, keep the rest the same',14,{c:'#4a5563',w:400});
+  var rows=[
+    ['操纵性变数','manipulated','木块与光源的距离','distance from block to lamp','#eef7fd',CUR],
+    ['反应性变数','responding','影子的长度','length of the shadow','#fff6ee','#b45309'],
+    ['固定性变数','constant','木块大小、光源位置','block size, lamp position','#eef8f1',GRN],
+    ['公平测试','fair test','只有一个操纵性变数','only one manipulated variable','#f4f0ff',PUR],
+    ['结果','result','8 cm → 影子 10 cm；16 cm → 影子 4 cm','closer to the light, bigger shadow','#f7fafc',CUR]
+  ];
+  rows.forEach(function(r,i){
+    var y=92+i*66;
+    s+=pill(16,y,488,58,r[4],r[5]);
+    s+=txt(110,y+26,r[0],18,{c:r[5]});
+    s+=txt(110,y+46,r[1],13,{c:'#4a5563',w:400});
+    s+=txt(200,y+26,r[2],16,{anchor:'start'});
+    s+=txt(200,y+46,r[3],13,{anchor:'start',c:'#4a5563',w:400});
+  });
+  return s;
+}
+
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+
+/* ---------- geometry (second walkthrough) ---------- */
+function scene(html){return {type:'html', html:html, op:1};}
+/* ---------- script ---------- */
+var CH=[], BEATS=[];
+var chapter=function(n){CH.push({name:n,beat:BEATS.length});};
+var step=function(dur,cap,fn){BEATS.push({dur:dur,cap:cap,fn:fn});};
+chapter('walk');
+step(6,{zh:"科学程序技能有 12 种，是科学家做研究时使用的方法。",en:"There are 12 science process skills. They are the methods scientists use when they investigate.",src:"课本 S6 p.1"},function(S,u){add(S,u,'s0',scene("<text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f5fa8\">科学程序技能</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#4a5563\">Science process skills</text><rect x=\"28\" y=\"110\" width=\"464\" height=\"180\" rx=\"14\" fill=\"#eef7fd\" stroke=\"#1f5fa8\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">科学程序技能有 12 种</text><text x=\"260.0\" y=\"162\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">There are 12 science process skills</text><text x=\"260.0\" y=\"188\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f5fa8\">是科学家做研究时使用的方法</text><text x=\"260.0\" y=\"206\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">they are the methods scientists use when they investigate</text>"));});
+step(6,{zh:"观察：用眼睛、耳朵、鼻子等感官（或仪器）收集资料。例如用放大镜看叶子。分类：根据相同和不同的地方，把物体分组。",en:"Observing: using your senses (or instruments) to gather information, for example using a magnifying glass to look at a leaf. Classifying: grouping objects by their similarities and differences.",src:"课本 S6 p.1"},function(S,u){del(S,u,'s0');add(S,u,'s1',scene("<text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f5fa8\">观察和分类</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#4a5563\">Observing and classifying</text><rect x=\"28\" y=\"90\" width=\"464\" height=\"130\" rx=\"14\" fill=\"#eef7fd\" stroke=\"#1f5fa8\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"122\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">观察</text><text x=\"260.0\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">observing</text><text x=\"260.0\" y=\"168\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f5fa8\">用眼睛、耳朵、鼻子等感官（或仪器）收集资料</text><text x=\"260.0\" y=\"186\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">using your senses (or instruments) to gather information</text><rect x=\"28\" y=\"240\" width=\"464\" height=\"130\" rx=\"14\" fill=\"#eef8f1\" stroke=\"#1d6b3c\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"272\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">分类</text><text x=\"260.0\" y=\"292\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">classifying</text><text x=\"260.0\" y=\"318\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1d6b3c\">根据相同和不同的地方，把物体分组</text><text x=\"260.0\" y=\"336\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">grouping objects by their similarities and differences</text>"));});
+step(6,{zh:"推断：对观察到的现象，作出合理的解释。例如钉子能被磁铁吸起，推断钉子是磁性物体。预测：根据观察、资料或规律，说出将来会发生的事。先观察，再推断；推断是对观察的解释。预测是说出将来会发生的事。",en:"Inferring: giving a reasonable explanation for what you observed. For example, the nail is picked up by a magnet, so we infer that the nail is a magnetic object. Predicting: saying what will happen in the future based on observations, data or a pattern. First observe, then infer: an inference explains an observation. A prediction says what will happen in the future.",src:"课本 S6 p.1-2"},function(S,u){del(S,u,'s1');add(S,u,'s2',scene("<text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f5fa8\">推断和预测</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#4a5563\">Inferring and predicting</text><rect x=\"28\" y=\"86\" width=\"464\" height=\"140\" rx=\"14\" fill=\"#fff6ee\" stroke=\"#b45309\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"118\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">推断</text><text x=\"260.0\" y=\"138\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">inferring</text><text x=\"260.0\" y=\"164\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#b45309\">对观察到的现象，作出合理的解释</text><text x=\"260.0\" y=\"182\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">giving a reasonable explanation for what you observed</text><rect x=\"28\" y=\"240\" width=\"464\" height=\"140\" rx=\"14\" fill=\"#eef7fd\" stroke=\"#1f5fa8\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"272\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">预测</text><text x=\"260.0\" y=\"292\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">predicting</text><text x=\"260.0\" y=\"318\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f5fa8\">根据观察、资料或规律，说出将来会发生的事</text><text x=\"260.0\" y=\"336\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">saying what will happen in the future</text>"));});
+step(6,{zh:"操作性定义：根据做了什么和观察到什么来下定义。例如把要测试的物质涂在红色和蓝色石蕊试纸上，根据颜色变化来确定物质的酸碱性。",en:"Defining operationally: defining something by what you do and what you observe. For example, rub a substance on red and blue litmus paper and decide if it is acidic or alkaline from the colour change.",src:"课本 S6 p.2"},function(S,u){del(S,u,'s2');add(S,u,'s3',scene("<text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f5fa8\">操作性定义</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#4a5563\">Defining operationally</text><rect x=\"28\" y=\"90\" width=\"464\" height=\"140\" rx=\"14\" fill=\"#eef8f1\" stroke=\"#1d6b3c\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"122\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">根据做了什么和观察到什么来下定义</text><text x=\"260.0\" y=\"142\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">defining something by what you do and what you observe</text><rect x=\"28\" y=\"250\" width=\"464\" height=\"130\" rx=\"14\" fill=\"#eef7fd\" stroke=\"#1f5fa8\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"282\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">例：石蕊试纸</text><text x=\"260.0\" y=\"302\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">e.g. litmus paper</text><text x=\"260.0\" y=\"328\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f5fa8\">根据颜色变化来确定物质的酸碱性</text><text x=\"260.0\" y=\"346\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">decide if it is acidic or alkaline from the colour change</text>"));});
+step(6,{zh:"假设：对变数之间的关系作出可以测试的说明。例如糖在热水里比在冷水里溶解得更快。",en:"Making a hypothesis: a testable statement about the relationship between variables. For example, sugar dissolves faster in hot water than in cold water.",src:"课本 S6 p.2"},function(S,u){del(S,u,'s3');add(S,u,'s4',scene("<text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f5fa8\">假设</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#4a5563\">Making a hypothesis</text><rect x=\"28\" y=\"100\" width=\"464\" height=\"180\" rx=\"14\" fill=\"#fff6ee\" stroke=\"#b45309\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"132\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">对变数之间的关系作出可以测试的说明</text><text x=\"260.0\" y=\"152\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">a testable statement about the relationship between variables</text><text x=\"260.0\" y=\"178\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#b45309\">例：糖在热水里比在冷水里溶解得更快</text><text x=\"260.0\" y=\"196\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">e.g. sugar dissolves faster in hot water than in cold water</text>"));});
+step(6,{zh:"推断是对观察的解释。预测是说出将来会发生的事。操作性定义是根据做了什么和观察到什么来下定义。",en:"An inference explains an observation. A prediction says what will happen in the future. An operational definition defines something by what you do and what you observe.",src:"课本 S6 p.1-2"},function(S,u){del(S,u,'s4');add(S,u,'s5',scene("<text x=\"260\" y=\"36\" text-anchor=\"middle\" font-size=\"24\" font-weight=\"700\" fill=\"#1f5fa8\">分清楚</text><text x=\"260\" y=\"58\" text-anchor=\"middle\" font-size=\"15\" fill=\"#4a5563\">Tell them apart</text><rect x=\"28\" y=\"70\" width=\"464\" height=\"104\" rx=\"14\" fill=\"#fff6ee\" stroke=\"#b45309\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"102\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">推断</text><text x=\"260.0\" y=\"122\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">inferring</text><text x=\"260.0\" y=\"148\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#b45309\">解释已经观察到的现象</text><text x=\"260.0\" y=\"166\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">explains what has been observed</text><rect x=\"28\" y=\"182\" width=\"464\" height=\"104\" rx=\"14\" fill=\"#eef7fd\" stroke=\"#1f5fa8\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"214\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">预测</text><text x=\"260.0\" y=\"234\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">predicting</text><text x=\"260.0\" y=\"260\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1f5fa8\">说出将来会发生的事</text><text x=\"260.0\" y=\"278\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">says what will happen in the future</text><rect x=\"28\" y=\"294\" width=\"464\" height=\"104\" rx=\"14\" fill=\"#eef8f1\" stroke=\"#1d6b3c\" stroke-width=\"2.5\"/><text x=\"260.0\" y=\"326\" text-anchor=\"middle\" font-size=\"20\" font-weight=\"700\" fill=\"#25303b\">操作性定义</text><text x=\"260.0\" y=\"346\" text-anchor=\"middle\" font-size=\"14\" fill=\"#4a5563\">defining operationally</text><text x=\"260.0\" y=\"372\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#1d6b3c\">说出做了什么和观察到什么</text><text x=\"260.0\" y=\"390\" text-anchor=\"middle\" font-size=\"13\" fill=\"#4a5563\">says what you do and what you observe</text>"));});
+/* ---------- timing + stateAt ---------- */
+var SETTLE=.4, EPS=.001;
+var acc=0; BEATS.forEach(function(b){b.t0=acc; b.t1=acc+b.dur+SETTLE; acc=b.t1;});
+var TOTAL=acc;
+function stateAt(t){
+  var S={}, i=0;
+  for(; i<BEATS.length && t>=BEATS[i].t1; i++) BEATS[i].fn(S,1);
+  Object.keys(S).forEach(function(k){S[k].hl=false;});
+  if(i>=BEATS.length) i=BEATS.length-1; else BEATS[i].fn(S,clamp((t-BEATS[i].t0)/BEATS[i].dur));
+  return {S:S,i:i};
+}
+function beatAt(tt){var i=0; while(i<BEATS.length-1 && tt>=BEATS[i].t1) i++; return i;}
+
+/* ---------- drawing ---------- */
+function render(S){
+  var out='';
+  Object.keys(S).forEach(function(id){
+    var it=S[id]; if(!it || it.type!=='html') return;
+    var op=clamp(it.op==null?1:it.op); if(op<.01) return;
+    out+='<g opacity="'+f1(op)+'">'+it.html+'</g>';
+  });
+  dyn.innerHTML=out;
+  var misc=root.querySelector('.vwl-misc'); if(misc) misc.hidden=true;
+}
+
+/* ---------- player ---------- */
+var t=BEATS[0].t0, playing=false, raf=null, last=null, hold=false;
+var $=function(id){return document.getElementById(id);};
+var dots=$('vwl-dotsb');
+BEATS.forEach(function(b,k){var d=document.createElement('button'); d.type='button'; d.className='vwl-dot'; d.textContent=String(k+1); d.setAttribute('aria-label','第 '+(k+1)+' 步 Step '+(k+1)); d.onclick=function(){jump(k);}; dots.appendChild(d);});
+function endOf(i){return BEATS[i].t1-EPS;}
+function startOf(i){return BEATS[i].t0;}
+function stopLoop(){playing=false; if(raf){cancelAnimationFrame(raf); raf=null;} last=null;}
+function playFrom(tt){ t=tt; if(RM){ t=endOf(beatAt(t)); stopLoop(); paint(); return;} playing=true; last=null; if(!raf) raf=requestAnimationFrame(tick); paint(); }
+function tick(now){
+  raf=null;
+  var dt=last==null?0:Math.min(.1,(now-last)/1000); last=now;
+  if(playing){
+    var i=beatAt(t), nt=t+dt;
+    if(nt>=endOf(i)){ nt=endOf(i); playing=false; }
+    t=nt;
+  }
+  paint();
+  if(playing) raf=requestAnimationFrame(tick);
+}
+function paint(){
+  var st=stateAt(t), i=st.i, b=BEATS[i];
+  render(st.S);
+  var atEnd=!playing && t>=BEATS[i].t1-0.03;
+  $('vwl-czb').textContent=b.cap.zh; $('vwl-ceb').textContent=b.cap.en; $('vwl-srcb').textContent=b.cap.src;
+  $('vwl-hintb').hidden=!(atEnd && i<BEATS.length-1);
+  var left=BEATS.length-1-i;
+  $('vwl-posb').innerHTML='<span>第 '+(i+1)+' 步 / 共 '+BEATS.length+' 步 · 还剩 '+left+' 步</span> · <span>Step '+(i+1)+' of '+BEATS.length+'</span>';
+  [].forEach.call(dots.children,function(d,k){ if(k===i) d.setAttribute('aria-current','step'); else d.removeAttribute('aria-current'); d.classList.toggle('seen',k<i);});
+  $('vwl-backb').disabled=(i===0);
+  $('vwl-nextb').disabled=(i===BEATS.length-1);
+  if($('vwl-tryb')) $('vwl-tryb').hidden=!(i===BEATS.length-1);
+  root.setAttribute('data-step',String(i+1)); root.setAttribute('data-playing',playing?'1':'0'); root.setAttribute('data-end',atEnd?'1':'0');
+}
+function jump(k){ stopLoop(); playFrom(startOf(k)); }
+$('vwl-nextb').onclick=function(){var i=beatAt(t); if(i<BEATS.length-1) jump(i+1);};
+$('vwl-backb').onclick=function(){var i=beatAt(t); if(i>0){ stopLoop(); t=endOf(i-1); paint(); }};
+$('vwl-replayb').onclick=function(){var i=beatAt(t); stopLoop(); playFrom(startOf(i));};
+if($('vwl-tryb')) $('vwl-tryb').onclick=function(){
+  var f=document.querySelector('figure.lvis[data-vis="shadow"]'); if(!f) return;
+  var nav=document.querySelector('nav'), off=(nav?nav.getBoundingClientRect().height:0)+12;
+  var y=f.getBoundingClientRect().top+window.pageYOffset-off;
+  try{ window.scrollTo({top:y,behavior:RM?'auto':'smooth'}); }catch(e){ window.scrollTo(0,y); }
+  f.classList.add('vwl-target');
+  if(!f.hasAttribute('tabindex')) f.setAttribute('tabindex','-1');   // runtime only, so the figure itself can take focus
+  try{ f.focus({preventScroll:true}); }catch(e){ f.focus(); }
+  clearTimeout(f._vwlT); f._vwlT=setTimeout(function(){f.classList.remove('vwl-target');},2600);
+};
+window.__vwlb={stateAt:stateAt,BEATS:BEATS,render:render,beatAt:beatAt,get t(){return t;},setTime:function(x){stopLoop(); t=x; paint();},
+  seek:function(i,u){stopLoop(); var b=BEATS[i]; t=u>=1?endOf(i):b.t0+clamp(u)*b.dur; paint();},
+  svgText:function(){return svg.outerHTML;}, reduced:RM, endOf:endOf};
+
+// initial: show step 1 (play it unless reduced motion)
+if(RM){ t=endOf(0); paint(); } else { paint(); playFrom(startOf(0)); }
+})();
+
 </script>
 </body></html>
