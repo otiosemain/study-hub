@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>🆕 未见过的模拟测验 · Unseen mock exam — 历史 History (UASA 029)</title>
+<link rel="stylesheet" href="../tokens.css"><style>
+body{font-family:system-ui,"Noto Sans SC",sans-serif;margin:0;background:#f7f4f9;color:#1f2a37}
+header{background:linear-gradient(135deg,#6b4299,#4a2c6e);background-color:#4a2c6e;color:#fff;padding:16px 18px}
+header a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;font-weight:600}
+header h1{margin:4px 0 0;font-size:23px}
+header .en{display:block;color:#efe6fa;font-size:14px;font-weight:400}
+main{max-width:860px;margin:0 auto;padding:16px}
+.en{display:block;color:#4b5563;font-size:14px}
+.card{background:#fff;border:1px solid #dfd7ea;border-radius:14px;padding:16px;margin:12px 0;box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.sect{background:#4a2c6e;color:#fff;padding:10px 14px;border-radius:10px;font-weight:800;font-size:18px;margin:20px 0 10px}
+.bar{position:sticky;top:0;z-index:20;background:#fff;border-bottom:2px solid #dfd7ea;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.bar[hidden]{display:none}
+.timer{font-weight:800;font-size:18px;color:#4a2c6e}.timer.low{color:#c62828}
+.btn{min-height:44px;padding:10px 18px;border-radius:12px;border:0;background:#6b4299;color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.btn.alt{background:#efe8f8;color:#4a2c6e;border:2px solid #c9b7e2}
+.opt{display:block;width:100%;min-height:46px;text-align:left;margin:6px 0;padding:10px 12px;border-radius:10px;border:2px solid #cfd8e0;background:#fff;color:#1f2a37;font:inherit;font-size:15.5px;cursor:pointer}
+.opt.sel{border-color:#2f7fd1;background:#eaf3ff}
+.opt.right{border-color:#1f7a44;background:#e6f6ec;color:#134a29}
+.opt.wrong{border-color:#c62828;background:#fdecea;color:#7f1d1d}
+table.tk,table.mtb,table.mk{width:100%;border-collapse:collapse;margin-top:8px}
+table.tk td,table.mtb td,table.mk td,table.mk th{border:1px solid #cbd5e1;padding:8px;vertical-align:middle}
+table.mk th{background:#f3eef9;color:#4a2c6e}
+.tb{min-width:44px;min-height:44px;border:2px solid #cfd8e0;background:#fff;border-radius:8px;font-size:18px;cursor:pointer;margin:0 2px}
+.tb.sel{border-color:#2f7fd1;background:#eaf3ff}
+.tb.right{border-color:#1f7a44;background:#e6f6ec}
+.tb.wrong{border-color:#c62828;background:#fdecea}
+select.bm,select.sm{min-height:44px;font:inherit;font-size:15px;padding:6px 8px;border-radius:8px;border:2px solid #cfd8e0;background:#fff}
+select.right{border-color:#1f7a44;background:#e6f6ec}
+select.wrong{border-color:#c62828;background:#fdecea}
+textarea{width:100%;box-sizing:border-box;min-height:64px;font:inherit;font-size:15px;padding:8px;border-radius:8px;border:1px solid #cbd5e1;margin-top:6px}
+.model{background:#eef6ff;border:2px solid #2f7fd1;border-radius:10px;padding:10px 12px;margin-top:8px}
+.kw{display:inline-block;background:#fff4c2;color:#6b4f00;border-radius:6px;padding:2px 8px;font-size:13.5px;margin-top:6px}
+.q{font-size:16.5px;font-weight:700;line-height:1.45;white-space:pre-line}
+.hint{font-size:14px;color:#4b5563;line-height:1.5}
+.big{font-size:40px;font-weight:900;color:#4a2c6e}
+.rlist{background:#f8f6fb;border:1px solid #e2d8ee;border-radius:8px;padding:8px 10px;margin:8px 0;font-size:14.5px}
+</style></head><body><!--ks--><script>/*ks-core*/(function(){var S="sejarah",G={};window.KS_SUBJECT=S;try{var L=localStorage;Object.keys(G).forEach(function(s){var f='ks:_mig:'+s;if(L.getItem(f))return;var ks=[];for(var i=0;i<L.length;i++)ks.push(L.key(i));ks.forEach(function(k){G[s].forEach(function(m){if(k.indexOf(m[0])===0){var n='ks:'+s+':'+m[1]+k.slice(m[0].length);if(L.getItem(n)===null)L.setItem(n,L.getItem(k));}});});L.setItem(f,'1');});}catch(e){}})();</script><script src="../sync.js" defer></script>
+<header><a href="./">⬅ 历史首页 History home</a><h1>🆕 未见过的模拟测验<span class="en">Unseen mock exam · SJKC Sejarah (029) UASA format · 50 marks · 75 minutes</span></h1></header>
+<div class="bar" id="bar" hidden>
+  <div>⏱️ <span class="timer" id="timer">75:00</span> <span class="hint" id="mode-lbl"></span></div>
+  <button type="button" class="btn" id="submit-btn">✅ 交卷批改 Submit &amp; mark</button>
+</div>
+<main><div id="app"></div></main>
+<script type="application/json" id="mock-data">{"title": ["未见过的模拟测验（UASA 格式）", "Unseen mock exam (UASA format)"], "mins": 75, "A": [["nsjm_a01", 1, "早期马来王国中，“政府”（kerajaan）一词的含义是什么？", "In early Malay kingdoms, what did the term 'kerajaan' mean?", "📗 课本 p.4", [["君主统治的州属或国家", "A state or country ruled by a monarch"], ["只负责海上贸易的商会", "A guild that handled only sea trade"], ["由外国顾问管理的殖民港口", "A colonial port run by foreign advisers"], ["各州轮流举行的宗教庆典", "A religious festival rotated among states"]], 0], ["nsjm_a02", 1, "以下哪一组州属都实行君主制度，并以“苏丹”或“拉惹”或“严端”作为州统治者？\nI 玻璃市　II 槟城　III 森美兰　IV 马六甲", "Which pair of states both practise the monarchy system with a Sultan, Raja or Yang di-Pertuan Besar?\nI Perlis  II Penang  III Negeri Sembilan  IV Melaka", "📗 课本 p.5", [["II 和 IV", "II and IV"], ["I 和 III", "I and III"], ["I 和 II", "I and II"], ["III 和 IV", "III and IV"]], 1], ["nsjm_a03", 2, "在马来半岛早期，伊斯兰教主要由哪些群体带入并传播？", "In the early Malay Peninsula, which groups mainly brought and spread Islam?", "📗 课本 p.18", [["葡萄牙水手与西班牙士兵", "Portuguese sailors and Spanish soldiers"], ["英国参政司与殖民官员", "British Residents and colonial officers"], ["穆斯林商人、学者和传教士", "Muslim merchants, scholars and missionaries"], ["欧洲探险家与制图师", "European explorers and mapmakers"]], 2], ["nsjm_a04", 3, "马来语在发展过程中吸纳了梵语、阿拉伯语、汉语、淡米尔语及英语词汇，这说明了马来语的哪项特质？", "Malay absorbed loanwords from Sanskrit, Arabic, Chinese, Tamil and English. What trait of the Malay language does this show?", "📗 课本 p.32, 38", [["封闭排外，拒绝变化", "Closed and resistant to change"], ["只适合书面使用，不适合口语", "Suitable only for writing, not speech"], ["缺乏本土基本词汇", "Lacking basic native vocabulary"], ["开放包容，持续发展", "Open, receptive and continuously developing"]], 3], ["nsjm_a05", 4, "哪一个欧洲国家在 1511 年攻占马六甲，成为最早殖民马六甲的欧洲势力？", "Which European power captured Melaka in 1511, becoming the first European power to colonise Melaka?", "📗 课本 p.47", [["葡萄牙", "Portugal"], ["荷兰", "The Netherlands"], ["英国", "Britain"], ["日本", "Japan"]], 0], ["nsjm_a06", 5, "在霹雳州巴西沙叻（Pasir Salak）领导人民反对英国参政司毕治（J.W.W. Birch）的英雄是谁？", "Which hero led the people at Pasir Salak, Perak against the British Resident J.W.W. Birch?", "📗 课本 p.63", [["多赛益", "Dol Said"], ["拿督马哈拉惹里拉", "Dato' Maharaja Lela"], ["督江谷", "Tok Janggut"], ["仁答", "Rentap"]], 1], ["nsjm_a07", 5, "以下哪两位地方英雄是在东马（砂拉越与沙巴）奋起抗英的？\nI 沙里夫马沙荷　II 巴哈曼　III 末沙烈　IV 严端安达", "Which two local heroes resisted colonial rule in East Malaysia (Sarawak and Sabah)?\nI Sharif Masahor  II Dato' Bahaman  III Mat Salleh  IV Yamtuan Antah", "📗 课本 p.62, 66", [["I 和 II", "I and II"], ["II 和 IV", "II and IV"], ["I 和 III", "I and III"], ["III 和 IV", "III and IV"]], 2], ["nsjm_a08", 6, "1956 年前往伦敦谈判独立的国家独立代表团由哪两方面代表组成？", "The 1956 Independence Mission to London consisted of representatives from which two groups?", "📗 课本 p.82", [["四名英国议员和四名商人", "Four British MPs and four merchants"], ["四名州务大臣和四名法官", "Four Chief Ministers and four judges"], ["四名教师代表和四名军官", "Four teacher delegates and four army officers"], ["四名马来统治者代表和四名联盟代表", "Four Malay Rulers' representatives and four Alliance representatives"]], 3], ["nsjm_a09", 6, "1957 年 8 月 30 日午夜 12 时，吉隆坡降下英国联合杰克旗、升起马来亚联合邦旗，这一刻象征什么？", "At midnight on 30 August 1957 in Kuala Lumpur, the Union Jack was lowered and the Federation of Malaya flag was raised. What did this symbolise?", "📗 课本 p.85", [["英国殖民统治结束，马来亚成为独立国家", "The end of British colonial rule and Malaya becoming an independent nation"], ["马来亚联邦正式开始实施", "The start of the Malayan Union"], ["第二次世界大战在欧洲结束", "The end of World War II in Europe"], ["海峡殖民地重新合并", "The re-merger of the Straits Settlements"]], 0], ["nsjm_a10", 7, "马来西亚国家元首每一届的法定任期是多久？", "How long is one constitutional term for the Yang di-Pertuan Agong of Malaysia?", "📗 课本 p.93", [["三年", "Three years"], ["五年", "Five years"], ["七年", "Seven years"], ["终身制", "For life"]], 1], ["nsjm_a11", 7, "以下哪两项属于国家元首的职责？\nI 担任马来西亚武装部队最高统帅　II 亲自征收各州地方门牌税　III 维护马来人与沙巴、砂拉越土著的特权及其他族群合法权益　IV 负责每天审理地方法庭交通案件", "Which two are duties of the Yang di-Pertuan Agong?\nI Supreme Commander of the Malaysian Armed Forces  II Personally collecting local council rates  III Safeguarding the special position of Malays and natives of Sabah & Sarawak and legitimate interests of other communities  IV Trying daily traffic cases in magistrates' courts", "📗 课本 p.96–97", [["I 和 II", "I and II"], ["II 和 IV", "II and IV"], ["I 和 III", "I and III"], ["III 和 IV", "III and IV"]], 2], ["nsjm_a12", 8, "马来西亚国徽上方的十四角星代表什么？", "What does the 14-pointed star at the top of the Malaysian Coat of Arms represent?", "📗 课本 p.114", [["14 座国家皇宫", "14 national palaces"], ["14 位古代苏丹", "14 ancient Sultans"], ["14 个主要节日", "14 major festivals"], ["13 个州属与联邦直辖区的团结", "The unity of the 13 states and the Federal Territories"]], 3], ["nsjm_a13", 9, "1997 年马来西亚国庆日，国旗正式获命名为哪一个名称？", "On National Day 1997, what official name was given to Malaysia's national flag?", "📗 课本 p.124", [["辉煌条纹（Jalur Gemilang）", "Jalur Gemilang (Stripes of Glory)"], ["独立之星（Bintang Merdeka）", "Bintang Merdeka"], ["团结之旗（Bendera Perpaduan）", "Bendera Perpaduan"], ["马来亚红白旗（Sang Saka）", "Sang Saka"]], 0], ["nsjm_a14", 9, "在国旗“辉煌条纹”的标志中，新月与十四角星的颜色是什么？", "On the Jalur Gemilang, what colour are the crescent moon and the 14-pointed star?", "📗 课本 p.125", [["白色", "White"], ["黄色", "Yellow"], ["深蓝色", "Dark blue"], ["鲜红色", "Bright red"]], 1], ["nsjm_a15", 10, "1957 年领导国歌评选委员会、为我国选出《Negaraku》旋律的是哪一位领袖？", "Which leader chaired the 1957 National Anthem Selection Committee that chose the melody of Negaraku?", "📗 课本 p.137", [["拿督翁嘉化", "Dato' Onn Jaafar"], ["敦陈祯禄", "Tun Tan Cheng Lock"], ["东姑阿都拉曼", "Tunku Abdul Rahman"], ["拿督斯里安华", "Dato' Seri Anwar"]], 2], ["nsjm_a16", 10, "以下哪两项是唱国歌《Negaraku》的意义？\nI 培养爱国精神　II 增强各族团结　III 比较谁的声音最大　IV 取代州歌在州典礼的使用", "Which two describe the significance of singing Negaraku?\nI Fostering patriotism  II Strengthening unity among ethnic groups  III Competing to see who sings loudest  IV Replacing state anthems at state ceremonies", "📗 课本 p.141", [["II 和 IV", "II and IV"], ["I 和 IV", "I and IV"], ["III 和 IV", "III and IV"], ["I 和 II", "I and II"]], 3], ["nsjm_a17", 11, "《1963/67 年国语法令》规定马来语作为官方语言，这意味着什么？", "The National Language Act 1963/67 provides that Malay is the official language. What does this mean?", "📗 课本 p.150–151", [["政府机关的正式公文、会议和官方事务使用马来语", "Official government documents, meetings and administration use Malay"], ["人民在家里不可以使用其他母语", "Citizens may not speak other mother tongues at home"], ["所有商店招牌只能写英文", "All shop signs must be written only in English"], ["华小和淡小一律取消母语课", "Chinese and Tamil schools abolish mother-tongue classes"]], 0], ["nsjm_a18", 11, "在日常生活中，下列哪一项行为最能体现我们爱护与巩固国语？", "In daily life, which action best shows that we love and strengthen our national language?", "📗 课本 p.156–157", [["把国语和外语随意混杂写进正式公函", "Mixing Malay and foreign slang into formal letters"], ["以标准、礼貌的国语与不同族群朋友沟通和阅读国语读物", "Using standard, polite Malay to communicate across communities and reading Malay books"], ["只在考试前一天才翻开国语课本", "Opening the Malay textbook only the night before an exam"], ["嘲笑国语说得不流利的同学", "Laughing at classmates who are still learning Malay"]], 1], ["nsjm_a19", 11, "在马来西亚，国语在国民团结方面最重要的功用是什么？", "In Malaysia, what is the most important role of the national language in national unity?", "📗 课本 p.152–153", [["只用于外国大使馆的签证申请", "Used only for visa forms at foreign embassies"], ["取代所有传统节日的习俗", "Replacing all traditional festival customs"], ["作为各族群互相沟通、增进了解的共同语言桥梁", "Serving as a common language bridge for all communities to communicate and understand one another"], ["限制人民学习其他外语", "Restricting citizens from learning other languages"]], 2], ["nsjm_a20", 12, "我国国花大红花的学名是什么？", "What is the scientific name of Malaysia's national flower, the hibiscus?", "📗 课本 p.165", [["Rafflesia arnoldii", "Rafflesia arnoldii"], ["Nelumbo nucifera", "Nelumbo nucifera"], ["Jasminum sambac", "Jasminum sambac"], ["Hibiscus rosa-sinensis", "Hibiscus rosa-sinensis"]], 3]], "B": [{"k": "tick", "q": ["判断下列有关我国国家遗产与独立历史的说明。正确的选 ✓，错误的选 ✗。", "Judge each statement about Malaysia's heritage and independence. Choose ✓ for True and ✗ for False."], "s": "📗 课本 p.4–85", "rows": [["nsjm_b1a", 1, "马来西亚共有九个实行君主制度的州属。", "Malaysia has nine states that practise the monarchy system.", true], ["nsjm_b1b", 2, "《联邦宪法》禁止非穆斯林在马来西亚信奉自己的宗教。", "The Federal Constitution forbids non-Muslims from practising their own religions in Malaysia.", false], ["nsjm_b1c", 3, "马来语属于南岛语系，历史上曾是马来群岛的贸易通用语。", "Malay belongs to the Austronesian family and served as a trade lingua franca in the archipelago.", true], ["nsjm_b1d", 4, "1874 年《邦咯条约》使砂拉越成为第一个接受英国参政司的州属。", "The 1874 Pangkor Treaty made Sarawak the first state to accept a British Resident.", false], ["nsjm_b1e", 6, "我国独立领袖以协商与谈判的方式，和平争取到国家独立。", "Our independence leaders won independence peacefully through negotiation and consensus.", true]]}, {"k": "match", "q": ["把地方英雄（左栏）与他们反抗殖民势力的地区（右栏）配对。", "Match each local hero (left) with the state/region where they resisted colonial rule (right)."], "s": "📗 课本 p.60–69", "h": [["地方英雄", "Local hero"], ["地区", "State / Region"]], "rows": [["nsjm_b2a", 5, "多赛益 Dol Said", "南宁（马六甲） Naning (Melaka)"], ["nsjm_b2b", 5, "仁答 Rentap", "砂拉越 Sarawak"], ["nsjm_b2c", 5, "巴哈曼 Dato' Bahaman", "彭亨 Pahang"], ["nsjm_b2d", 5, "督江谷 Tok Janggut", "吉兰丹 Kelantan"], ["nsjm_b2e", 5, "末沙烈 Mat Salleh", "沙巴 Sabah"]], "right": [["砂拉越", "Sarawak"], ["沙巴", "Sabah"], ["南宁（马六甲）", "Naning (Melaka)"], ["吉兰丹", "Kelantan"], ["彭亨", "Pahang"]], "ans": [2, 0, 4, 3, 1]}, {"k": "tick", "q": ["判断下列有关国家元首与国家象征的说明。正确的选 ✓，错误的选 ✗。", "Judge each statement about the Yang di-Pertuan Agong and national symbols. Choose ✓ for True and ✗ for False."], "s": "📗 课本 p.92–166", "rows": [["nsjm_b3a", 7, "马来西亚的三个政府机关是立法机关、行政机关和司法机关。", "Malaysia's three branches of government are the Legislative, Executive and Judicial branches.", true], ["nsjm_b3b", 8, "马来西亚国徽上的格言是“Bersekutu Bertambah Mutu”（团结就是力量）。", "The motto on Malaysia's Coat of Arms is 'Bersekutu Bertambah Mutu' (Unity is Strength).", true], ["nsjm_b3c", 9, "国旗“辉煌条纹”上的深蓝色象征马来统治者的皇室颜色。", "Dark blue on Jalur Gemilang symbolises the royal colour of the Malay Rulers.", false], ["nsjm_b3d", 10, "国歌《Negaraku》的旋律改编自柔佛州州歌。", "The melody of Negaraku was adapted from the Johor state anthem.", false], ["nsjm_b3e", 12, "国花大红花的五片花瓣象征《国家原则》的五项原则。", "The five petals of the hibiscus symbolise the five principles of Rukun Negara.", true]]}, {"k": "match", "q": ["把国家象征（左栏）与它的正确含义或由来（右栏）配对。", "Match each national symbol (left) with its correct meaning or origin (right)."], "s": "📗 课本 p.114–166", "h": [["国家象征", "National symbol"], ["含义或由来", "Meaning or origin"]], "rows": [["nsjm_b4a", 8, "国徽两只马来亚虎 Two Malayan tigers", "象征勇敢与力量 Courage and strength"], ["nsjm_b4b", 9, "国旗深蓝色方格 Dark blue canton", "象征各族人民团结 Unity of all races"], ["nsjm_b4c", 10, "国歌《Negaraku》旋律 Anthem melody", "源自霹雳州歌《Terang Bulan》 From Perak's Terang Bulan"], ["nsjm_b4d", 11, "《联邦宪法》第 152 条 Article 152", "确立马来语为国语 Establishes Malay as national language"], ["nsjm_b4e", 12, "国花大红花鲜红色 Bright red of hibiscus", "象征勇敢与生命力 Courage and vitality"]], "right": [["确立马来语为国语", "Establishes Malay as national language"], ["象征勇敢与力量", "Symbolises courage and strength"], ["象征勇敢与生命力", "Symbolises courage and vitality"], ["源自霹雳州歌《Terang Bulan》", "Adapted from Perak's 'Terang Bulan'"], ["象征各族人民团结", "Symbolises unity of all races"]], "ans": [1, 4, 3, 0, 2]}], "C": [{"stem": ["阅读以下短文，回答问题。\n1957 年 8 月 31 日，我国摆脱外来殖民统治，迎来独立。独立前，许多地方英雄与各族领袖为了捍卫国家主权付出了巨大努力。", "Read the short passage and answer the questions.\nOn 31 August 1957, our country ended colonial rule and achieved independence. Before independence, many local heroes and leaders of all communities worked hard to defend our sovereignty."], "s": "📗 课本 p.60–86", "parts": [{"p": "a", "m": 1, "qz": "写出一位在 1956 年率领国家独立代表团前往伦敦谈判的领袖名字。", "qe": "Name one leader who led the 1956 Independence Mission to London.", "mz": "东姑阿都拉曼（Tunku Abdul Rahman）。", "me": "Tunku Abdul Rahman.", "kw": "东姑阿都拉曼 / Tunku Abdul Rahman"}, {"p": "b", "m": 2, "qz": "独立领袖采用“协商与谈判”的方式争取独立，这带来什么好处？（写出两个）", "qe": "Independence leaders used negotiation and consensus to gain independence. State two benefits of this approach.", "mz": "1. 避免流血冲突与战争破坏；2. 促进各族之间的团结与和谐。（接受任何合理答案）", "me": "1. Avoided bloodshed and war destruction; 2. Strengthened unity and harmony among all communities. (Accept any reasonable answers.)", "kw": "避免流血 / 和平 / 各族团结 / 和谐"}, {"p": "c", "m": 2, "qz": "身为小学生，你可以用哪两种具体行动来珍惜先辈争取来的国家独立？", "qe": "As a primary school pupil, state two concrete actions you can take to appreciate the independence won by our forebears.", "mz": "1. 努力求学，将来为国家作出贡献；2. 尊重不同族群的同学，维护校园和谐。（接受任何合理答案）", "me": "1. Study hard to contribute to the nation in the future; 2. Respect classmates of all races and maintain harmony. (Accept any reasonable answers.)", "kw": "努力学习 / 尊重各族 / 维护团结 / 遵守法律"}]}, {"stem": ["国徽、国旗、国歌、国语和国花都是马来西亚重要的国家象征，代表国家的主权与全民的身份认同。", "The Coat of Arms, National Flag, National Anthem, National Language and National Flower are Malaysia's important national symbols representing our sovereignty and shared identity."], "s": "📗 课本 p.110–169", "parts": [{"p": "a", "m": 1, "qz": "写出马来西亚国旗的正式名称。", "qe": "Write the official name of Malaysia's national flag.", "mz": "辉煌条纹（Jalur Gemilang）。", "me": "Jalur Gemilang.", "kw": "辉煌条纹 / Jalur Gemilang"}, {"p": "b", "m": 2, "qz": "为什么学校每周集会都要升国旗和唱国歌？（写出两个原因）", "qe": "Why do schools raise the national flag and sing the national anthem at weekly assemblies? State two reasons.", "mz": "1. 培养学生的爱国精神；2. 提醒学生尊重国家象征并维护各族团结。（接受任何合理答案）", "me": "1. To foster patriotism among pupils; 2. To remind pupils to respect national symbols and uphold unity. (Accept any reasonable answers.)", "kw": "爱国精神 / 尊重国家象征 / 团结 / 感恩"}, {"p": "c", "m": 2, "qz": "如果你看到校园里的国旗已经破旧或褪色，应该怎样妥善处理？请说明理由。", "qe": "If you notice a torn or faded national flag at school, what is the proper way to handle it, and why?", "mz": "应通知老师把破旧国旗收下并换上新的，并按礼仪妥善处理（不可随意丢进垃圾桶），因为国旗代表国家尊严，必须受到尊重。", "me": "Inform a teacher to take it down, replace it with a new one, and dispose of it respectfully (never toss it into the rubbish bin), because the flag represents national dignity and must be respected.", "kw": "通知老师 / 换上新国旗 / 不可乱丢 / 尊重国家尊严"}]}]}</script>
+<script>
+(function(){
+'use strict';
+var PAPER = JSON.parse(document.getElementById('mock-data').textContent);
+var app = document.getElementById('app');
+var bar = document.getElementById('bar');
+window.KS_READY_NEW = window.KS_READY_NEW || {};
+PAPER.A.forEach(function(q){ window.KS_READY_NEW[q[0]] = 1; });
+PAPER.B.forEach(function(b){ b.rows.forEach(function(r){ window.KS_READY_NEW[r[0]] = 1; }); });
+
+var tmr = null, left = PAPER.mins * 60, timed = false, ansA = {}, ansB = {};
+function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+function fmt(t){ var m=Math.floor(t/60), s=t%60; return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0'); }
+function stopTimer(){ if(tmr){ clearInterval(tmr); tmr=null; } }
+
+function cover(){
+  stopTimer(); bar.hidden = true; ansA = {}; ansB = {};
+  app.innerHTML = '<div class="card">' +
+    '<h2>📝 ' + esc(PAPER.title[0]) + '<span class="en">' + esc(PAPER.title[1]) + '</span></h2>' +
+    '<p class="hint">这份试卷全部由<b>从未出现过的新题</b>组成，按照真实的华小五年级历史 UASA（029）格式设计。A 组和 B 组自动批改并计入“新题第一次答对”准备度；C 组由你自己对照参考答案打分。答错不会扣星星。<span class="en">Every question on this paper is brand new, matching the real Year 5 Sejarah (029) UASA format. Sections A and B are auto-marked and logged to your First-Try New readiness score; Section C is self-marked. Wrong answers never remove stars.</span></p>' +
+    '<table class="mk"><tr><th>部分 Section</th><th>题型 Type</th><th>满分 Marks</th><th>建议时间 Pace</th></tr>' +
+    '<tr><td>甲组 Bahagian A</td><td>20 题选择题 MCQ</td><td>20</td><td>20 分钟 min</td></tr>' +
+    '<tr><td>乙组 Bahagian B</td><td>4 题客观题（✓/✗、配对）</td><td>20</td><td>25 分钟 min</td></tr>' +
+    '<tr><td>丙组 Bahagian C</td><td>2 题结构题（自评 Self-mark）</td><td>10</td><td>22 分钟 min</td></tr>' +
+    '<tr><td>检查 Check</td><td>复查答案 Review</td><td>—</td><td>8 分钟 min</td></tr>' +
+    '<tr><th colspan="2">总分 Total</th><th>50</th><th>75 分钟 min</th></tr></table>' +
+    '<div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">' +
+    '<button type="button" class="btn" id="start-timed">⏱️ 计时开始（75 分钟） Timed mode</button>' +
+    '<button type="button" class="btn alt" id="start-free">📝 练习模式（不计时） Practice mode</button>' +
+    '</div></div>';
+  document.getElementById('start-timed').onclick = function(){ begin(true); };
+  document.getElementById('start-free').onclick = function(){ begin(false); };
+}
+
+function begin(isTimed){
+  timed = isTimed; left = PAPER.mins * 60; ansA = {}; ansB = {};
+  bar.hidden = false;
+  document.getElementById('timer').textContent = timed ? fmt(left) : '∞';
+  document.getElementById('timer').classList.remove('low');
+  document.getElementById('mode-lbl').textContent = timed ? '计时模式 Timed' : '练习模式 Practice';
+  if(timed){
+    tmr = setInterval(function(){
+      left--;
+      var el = document.getElementById('timer');
+      el.textContent = fmt(Math.max(left, 0));
+      el.classList.toggle('low', left <= 300);
+      if(left <= 0){ stopTimer(); submitPaper(); }
+    }, 1000);
+  }
+  var h = '<div class="sect">甲组 BAHAGIAN A · 选择题 MCQ【20 分 marks】</div>';
+  PAPER.A.forEach(function(q, i){
+    h += '<div class="card" data-ai="' + i + '"><div class="q">' + (i+1) + '. ' + esc(q[2]) + '<span class="en">' + esc(q[3]) + '</span></div>';
+    q[5].forEach(function(o, k){
+      h += '<button type="button" class="opt" data-ai="' + i + '" data-k="' + k + '"><b>' + 'ABCD'[k] + '.</b> ' + esc(o[0]) + '<span class="en">' + esc(o[1]) + '</span></button>';
+    });
+    h += '</div>';
+  });
+  h += '<div class="sect">乙组 BAHAGIAN B · 客观题 Objective【20 分 marks】</div>';
+  PAPER.B.forEach(function(b, bi){
+    h += '<div class="card"><div class="q">' + (bi+1) + '. ' + esc(b.q[0]) + '<span class="en">' + esc(b.q[1]) + '</span></div>';
+    if(b.k === 'tick'){
+      h += '<table class="tk">';
+      b.rows.forEach(function(r, ri){
+        h += '<tr><td>(' + 'abcde'[ri] + ') ' + esc(r[2]) + '<span class="en">' + esc(r[3]) + '</span></td><td style="width:110px;text-align:center;white-space:nowrap">' +
+          '<button type="button" class="tb" data-bi="' + bi + '" data-ri="' + ri + '" data-v="1">✓</button>' +
+          '<button type="button" class="tb" data-bi="' + bi + '" data-ri="' + ri + '" data-v="0">✗</button></td></tr>';
+      });
+      h += '</table>';
+    } else {
+      h += '<div class="rlist"><b>' + esc(b.h[1][0]) + ' ' + esc(b.h[1][1]) + '</b>';
+      b.right.forEach(function(rt, k){ h += '<div><b>' + 'PQRST'[k] + '.</b> ' + esc(rt[0]) + ' <span class="en" style="display:inline">' + esc(rt[1]) + '</span></div>'; });
+      h += '</div><table class="mtb">';
+      var opts = '<option value="">—</option>' + b.right.map(function(_, k){ return '<option value="' + k + '">' + 'PQRST'[k] + '</option>'; }).join('');
+      b.rows.forEach(function(r, ri){
+        h += '<tr><td>(' + 'abcde'[ri] + ') ' + esc(r[2]) + '</td><td style="width:96px"><select class="bm" data-bi="' + bi + '" data-ri="' + ri + '" aria-label="match ' + (ri+1) + '">' + opts + '</select></td></tr>';
+      });
+      h += '</table>';
+    }
+    h += '</div>';
+  });
+  h += '<div class="sect">丙组 BAHAGIAN C · 结构题 Structured【10 分 marks】</div>';
+  PAPER.C.forEach(function(c, ci){
+    h += '<div class="card"><div class="q">' + (ci+1) + '. ' + esc(c.stem[0]) + '<span class="en">' + esc(c.stem[1]) + '</span></div>';
+    c.parts.forEach(function(p){
+      h += '<div style="margin-top:10px"><div><b>(' + esc(p.p) + ')</b> ' + esc(p.qz) + ' 【' + p.m + ' 分】<span class="en">' + esc(p.qe) + '</span></div>' +
+        '<textarea placeholder="在这里写答案 Write your answer here"></textarea></div>';
+    });
+    h += '</div>';
+  });
+  h += '<div style="text-align:center;margin:20px 0"><button type="button" class="btn" id="submit-bottom">✅ 交卷批改 Submit &amp; mark</button></div>';
+  app.innerHTML = h;
+  app.querySelectorAll('.opt').forEach(function(btn){
+    btn.onclick = function(){
+      var i = +btn.getAttribute('data-ai'), k = +btn.getAttribute('data-k');
+      ansA[i] = k;
+      app.querySelectorAll('.opt[data-ai="' + i + '"]').forEach(function(x){ x.classList.remove('sel'); });
+      btn.classList.add('sel');
+    };
+  });
+  app.querySelectorAll('.tb').forEach(function(btn){
+    btn.onclick = function(){
+      var bi = +btn.getAttribute('data-bi'), ri = +btn.getAttribute('data-ri'), v = btn.getAttribute('data-v') === '1';
+      ansB[bi + '-' + ri] = v;
+      app.querySelectorAll('.tb[data-bi="' + bi + '"][data-ri="' + ri + '"]').forEach(function(x){ x.classList.remove('sel'); });
+      btn.classList.add('sel');
+    };
+  });
+  app.querySelectorAll('select.bm').forEach(function(sel){
+    sel.onchange = function(){
+      var bi = +sel.getAttribute('data-bi'), ri = +sel.getAttribute('data-ri');
+      if(sel.value === '') delete ansB[bi + '-' + ri];
+      else ansB[bi + '-' + ri] = +sel.value;
+    };
+  });
+  document.getElementById('submit-btn').onclick = submitPaper;
+  document.getElementById('submit-bottom').onclick = submitPaper;
+  window.scrollTo(0, 0);
+}
+
+function submitPaper(){
+  stopTimer(); bar.hidden = true;
+  var scoreA = 0, scoreB = 0;
+  PAPER.A.forEach(function(q, i){
+    if(ansA[i] !== undefined){
+      var ok = (ansA[i] === q[6]);
+      if(ok) scoreA++;
+      try { if(window.KS && KS.readyLog) KS.readyLog(q[0], ok, 'new:mock', 'mock', true, q[1]); } catch(e){}
+    }
+  });
+  PAPER.B.forEach(function(b, bi){
+    b.rows.forEach(function(r, ri){
+      var key = bi + '-' + ri;
+      if(ansB[key] !== undefined){
+        var ok = (b.k === 'tick') ? (ansB[key] === r[4]) : (ansB[key] === b.ans[ri]);
+        if(ok) scoreB++;
+        try { if(window.KS && KS.readyLog) KS.readyLog(r[0], ok, 'new:mock', 'mock', true, r[1]); } catch(e){}
+      }
+    });
+  });
+  var autoTotal = scoreA + scoreB;
+  var h = '<div class="card" style="text-align:center"><div class="hint">成绩 Result（假设 Assumption: A ≥ 80%）</div>' +
+    '<div class="big" id="score-total">' + autoTotal + ' / 50</div>' +
+    '<table class="mk"><tr><td>甲组 Bahagian A（自动批改）</td><td>' + scoreA + ' / 20</td></tr>' +
+    '<tr><td>乙组 Bahagian B（自动批改）</td><td>' + scoreB + ' / 20</td></tr>' +
+    '<tr><td>丙组 Bahagian C（自评 Self-marked）</td><td id="score-c">0 / 10</td></tr></table>' +
+    '<p class="hint">甲组和乙组的作答已记录到“新题第一次答对”准备度档案。请对照下方丙组参考答案为自己打分。<span class="en">Your Section A &amp; B answers are logged to your First-Try New readiness record. Compare Section C below and select your self-marks.</span></p></div>';
+  h += '<div class="sect">甲组答案 Review · Bahagian A</div>';
+  PAPER.A.forEach(function(q, i){
+    var u = ansA[i], ok = (u === q[6]);
+    h += '<div class="card"><div class="q">' + (i+1) + '. ' + esc(q[2]) + '</div>' +
+      '<div class="hint">' + (u===undefined ? '未作答 Unanswered' : (ok ? '✔ 答对了 Correct' : '✘ 你选了 ' + 'ABCD'[u])) +
+      ' · 正确答案 Answer: <b>' + 'ABCD'[q[6]] + '. ' + esc(q[5][q[6]][0]) + '</b> (' + esc(q[4]) + ')</div></div>';
+  });
+  h += '<div class="sect">乙组答案 Review · Bahagian B</div>';
+  PAPER.B.forEach(function(b, bi){
+    h += '<div class="card"><div class="q">' + (bi+1) + '. ' + esc(b.q[0]) + '</div><ul>';
+    b.rows.forEach(function(r, ri){
+      var key = bi + '-' + ri, u = ansB[key];
+      var exp = (b.k === 'tick') ? (r[4] ? '✓' : '✗') : ('PQRST'[b.ans[ri]] + '. ' + b.right[b.ans[ri]][0]);
+      var ok = (u !== undefined) && ((b.k === 'tick') ? (u === r[4]) : (u === b.ans[ri]));
+      h += '<li>(' + 'abcde'[ri] + ') ' + (u===undefined?'未作答':(ok?'✔':'✘')) + ' 答案: <b>' + esc(exp) + '</b></li>';
+    });
+    h += '</ul></div>';
+  });
+  h += '<div class="sect">丙组自评 Self-mark · Bahagian C</div>';
+  PAPER.C.forEach(function(c, ci){
+    h += '<div class="card"><div class="q">' + (ci+1) + '. ' + esc(c.stem[0]) + '<span class="en">' + esc(c.stem[1]) + '</span></div>';
+    c.parts.forEach(function(p){
+      var opts = ''; for(var m=0;m<=p.m;m++) opts += '<option value="' + m + '">' + m + '</option>';
+      h += '<div style="margin-top:10px"><div><b>(' + esc(p.p) + ')</b> ' + esc(p.qz) + ' 【' + p.m + ' 分】</div>' +
+        '<div class="model"><b>⭐ 参考答案 Model answer</b><div>' + esc(p.mz) + '<span class="en">' + esc(p.me) + '</span></div>' +
+        '<div class="kw">🔑 评分关键词: ' + esc(p.kw) + '</div>' +
+        '<div style="margin-top:8px">我的分数 My marks: <select class="sm">' + opts + '</select> / ' + p.m + '</div></div></div>';
+    });
+    h += '</div>';
+  });
+  h += '<div style="display:flex;gap:10px;flex-wrap:wrap;margin:16px 0"><button type="button" class="btn" id="back">⬅ 回到封面 Back to cover</button><a class="btn alt" href="./" style="text-decoration:none;display:inline-flex;align-items:center">🏠 历史首页 History home</a></div>';
+  app.innerHTML = h;
+  app.querySelectorAll('select.sm').forEach(function(s){
+    s.onchange = function(){
+      var sc = 0; app.querySelectorAll('select.sm').forEach(function(x){ sc += +x.value || 0; });
+      document.getElementById('score-c').textContent = sc + ' / 10';
+      document.getElementById('score-total').textContent = (autoTotal + sc) + ' / 50';
+    };
+  });
+  document.getElementById('back').onclick = cover;
+  window.scrollTo(0, 0);
+}
+cover();
+})();
+</script></body></html>
